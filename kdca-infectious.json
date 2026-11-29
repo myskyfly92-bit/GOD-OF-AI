@@ -3,34 +3,33 @@
  "source": "질병관리청 전수신고 감염병 발생현황 (공공데이터포털)",
  "currentWeek": {
   "year": 2026,
-  "week": 48,
-  "label": "2026년 48주",
-  "start": "2026-11-22",
-  "end": "2026-11-28"
+  "week": 49,
+  "label": "2026년 49주",
+  "start": "2026-11-29",
+  "end": "2026-12-05"
  },
  "baseWeek": {
-  "year": 2026,
-  "week": 46,
-  "label": "2026년 46주",
-  "start": "2026-11-08",
-  "end": "2026-11-14"
- },
- "prevWeek": {
-  "year": 2026,
-  "week": 45,
-  "label": "2026년 45주",
-  "start": "2026-11-01",
-  "end": "2026-11-07"
- },
- "provisionalWeek": {
   "year": 2026,
   "week": 47,
   "label": "2026년 47주",
   "start": "2026-11-15",
   "end": "2026-11-21"
  },
+ "prevWeek": {
+  "year": 2026,
+  "week": 46,
+  "label": "2026년 46주",
+  "start": "2026-11-08",
+  "end": "2026-11-14"
+ },
+ "provisionalWeek": {
+  "year": 2026,
+  "week": 48,
+  "label": "2026년 48주",
+  "start": "2026-11-22",
+  "end": "2026-11-28"
+ },
  "trendWeeks": [
-  "2026년 35주",
   "2026년 36주",
   "2026년 37주",
   "2026년 38주",
@@ -41,7 +40,8 @@
   "2026년 43주",
   "2026년 44주",
   "2026년 45주",
-  "2026년 46주"
+  "2026년 46주",
+  "2026년 47주"
  ],
  "grades": {
   "제1급": {
@@ -67,12 +67,11 @@
   },
   "제2급": {
    "diseases": 21,
-   "base": 1924,
-   "prev": 1904,
-   "provisional": 2216,
-   "outnatn": 3,
+   "base": 2216,
+   "prev": 1924,
+   "provisional": 1271,
+   "outnatn": 1,
    "trend": [
-    2156,
     1899,
     1913,
     1909,
@@ -83,17 +82,17 @@
     1863,
     1838,
     1904,
-    1924
+    1924,
+    2216
    ]
   },
   "제3급": {
    "diseases": 28,
-   "base": 695,
-   "prev": 858,
-   "provisional": 497,
-   "outnatn": 8,
+   "base": 497,
+   "prev": 695,
+   "provisional": 233,
+   "outnatn": 6,
    "trend": [
-    214,
     208,
     238,
     217,
@@ -104,7 +103,8 @@
     548,
     861,
     858,
-    695
+    695,
+    497
    ]
   }
  },
@@ -112,137 +112,137 @@
   {
    "name": "카바페넴내성장내세균목(CRE) 감염증",
    "grade": "제2급",
-   "base": 1062,
-   "prev": 1080,
-   "provisional": 1142,
-   "dmstc": 1062,
+   "base": 1142,
+   "prev": 1062,
+   "provisional": 721,
+   "dmstc": 1142,
    "outnatn": 0
   },
   {
    "name": "수두",
    "grade": "제2급",
-   "base": 549,
-   "prev": 526,
-   "provisional": 720,
-   "dmstc": 548,
-   "outnatn": 1
+   "base": 720,
+   "prev": 549,
+   "provisional": 363,
+   "dmstc": 720,
+   "outnatn": 0
   },
   {
    "name": "쯔쯔가무시증",
    "grade": "제3급",
-   "base": 530,
-   "prev": 678,
-   "provisional": 329,
-   "dmstc": 530,
+   "base": 329,
+   "prev": 530,
+   "provisional": 139,
+   "dmstc": 329,
    "outnatn": 0
   },
   {
    "name": "성홍열",
    "grade": "제2급",
-   "base": 181,
-   "prev": 168,
-   "provisional": 195,
-   "dmstc": 181,
+   "base": 195,
+   "prev": 181,
+   "provisional": 99,
+   "dmstc": 195,
    "outnatn": 0
   },
   {
    "name": "C형간염",
    "grade": "제3급",
-   "base": 87,
-   "prev": 95,
-   "provisional": 97,
-   "dmstc": 87,
+   "base": 97,
+   "prev": 87,
+   "provisional": 51,
+   "dmstc": 97,
    "outnatn": 0
   },
   {
    "name": "유행성이하선염",
    "grade": "제2급",
-   "base": 76,
-   "prev": 84,
-   "provisional": 93,
-   "dmstc": 76,
+   "base": 93,
+   "prev": 76,
+   "provisional": 56,
+   "dmstc": 93,
+   "outnatn": 0
+  },
+  {
+   "name": "A형간염",
+   "grade": "제2급",
+   "base": 42,
+   "prev": 33,
+   "provisional": 19,
+   "dmstc": 42,
    "outnatn": 0
   },
   {
    "name": "매독",
    "grade": "제3급",
-   "base": 37,
-   "prev": 35,
-   "provisional": 38,
+   "base": 38,
+   "prev": 37,
+   "provisional": 17,
    "dmstc": 36,
-   "outnatn": 1
-  },
-  {
-   "name": "A형간염",
-   "grade": "제2급",
-   "base": 33,
-   "prev": 23,
-   "provisional": 42,
-   "dmstc": 32,
-   "outnatn": 1
+   "outnatn": 2
   },
   {
    "name": "레지오넬라증",
    "grade": "제3급",
    "base": 16,
-   "prev": 17,
-   "provisional": 16,
+   "prev": 16,
+   "provisional": 15,
    "dmstc": 16,
+   "outnatn": 0
+  },
+  {
+   "name": "백일해",
+   "grade": "제2급",
+   "base": 9,
+   "prev": 5,
+   "provisional": 5,
+   "dmstc": 9,
+   "outnatn": 0
+  },
+  {
+   "name": "E형간염",
+   "grade": "제2급",
+   "base": 7,
+   "prev": 2,
+   "provisional": 0,
+   "dmstc": 6,
+   "outnatn": 1
+  },
+  {
+   "name": "폐렴구균 감염증",
+   "grade": "제2급",
+   "base": 6,
+   "prev": 9,
+   "provisional": 7,
+   "dmstc": 6,
    "outnatn": 0
   },
   {
    "name": "신증후군출혈열",
    "grade": "제3급",
-   "base": 10,
-   "prev": 9,
-   "provisional": 6,
-   "dmstc": 10,
-   "outnatn": 0
-  },
-  {
-   "name": "폐렴구균 감염증",
-   "grade": "제2급",
-   "base": 9,
-   "prev": 4,
-   "provisional": 6,
-   "dmstc": 9,
-   "outnatn": 0
-  },
-  {
-   "name": "뎅기열",
-   "grade": "제3급",
-   "base": 7,
-   "prev": 8,
+   "base": 6,
+   "prev": 10,
    "provisional": 4,
-   "dmstc": 0,
-   "outnatn": 7
-  },
-  {
-   "name": "백일해",
-   "grade": "제2급",
-   "base": 5,
-   "prev": 7,
-   "provisional": 9,
-   "dmstc": 5,
-   "outnatn": 0
-  },
-  {
-   "name": "장출혈성대장균감염증",
-   "grade": "제2급",
-   "base": 4,
-   "prev": 6,
-   "provisional": 1,
-   "dmstc": 4,
+   "dmstc": 6,
    "outnatn": 0
   },
   {
    "name": "B형간염",
    "grade": "제3급",
-   "base": 3,
-   "prev": 6,
-   "provisional": 5,
-   "dmstc": 3,
+   "base": 5,
+   "prev": 3,
+   "provisional": 2,
+   "dmstc": 5,
    "outnatn": 0
+  },
+  {
+   "name": "뎅기열",
+   "grade": "제3급",
+   "base": 4,
+   "prev": 7,
+   "provisional": 2,
+   "dmstc": 0,
+   "outnatn": 4
   }
  ],
  "grade1Recent": [],
@@ -250,25 +250,20 @@
   {
    "name": "뎅기열",
    "grade": "제3급",
-   "count": 21
+   "count": 13
   },
   {
    "name": "매독",
    "grade": "제3급",
-   "count": 8
-  },
-  {
-   "name": "장티푸스",
-   "grade": "제2급",
-   "count": 2
-  },
-  {
-   "name": "C형간염",
-   "grade": "제3급",
-   "count": 2
+   "count": 3
   },
   {
    "name": "수두",
+   "grade": "제2급",
+   "count": 1
+  },
+  {
+   "name": "장티푸스",
    "grade": "제2급",
    "count": 1
   },
@@ -281,24 +276,9 @@
    "name": "E형간염",
    "grade": "제2급",
    "count": 1
-  },
-  {
-   "name": "레지오넬라증",
-   "grade": "제3급",
-   "count": 1
-  },
-  {
-   "name": "쯔쯔가무시증",
-   "grade": "제3급",
-   "count": 1
-  },
-  {
-   "name": "유비저",
-   "grade": "제3급",
-   "count": 1
   }
  ],
- "totalBase": 2619,
- "totalPrev": 2762,
- "generatedAt": "2026-11-28T04:15:21.870355+00:00"
+ "totalBase": 2713,
+ "totalPrev": 2619,
+ "generatedAt": "2026-11-29T03:17:22.985799+00:00"
 }
