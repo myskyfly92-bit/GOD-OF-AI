@@ -1,50 +1,247 @@
 {
-  "generatedAt": "2026-11-28T20:19:24.395Z",
+  "generatedAt": "2026-11-29T01:25:09.944Z",
   "items": [
     {
       "title": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
       "source": "YTN",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SdzJlWTJnSTZQUHlhUVkzUTVJQXQ5LVU3Q2lzRy0wWHcyb2hFRDdSNmNRT0hJVUhBVnlzX0FpSlZZQVB5U1hjd20zdFUxVDdHakxiQ0Y0ZTdaZEFqOVE?oc=5",
-      "date": "2026-11-28T20:11:00.000Z",
+      "date": "2026-11-29T00:30:43.000Z",
       "lang": "ko",
       "titleKo": "\"미국, 베네수엘라·이라크에 OPEC 탈퇴 압박\"",
-      "count": 7,
+      "count": 19,
       "sources": [
-        "Investing.com 한국어",
-        "Reuters",
-        "New York Post",
-        "The Jerusalem Post",
-        "YTN",
-        "Türkiye Today"
+        "Anadolu Ajansı",
+        "Al Jazeera",
+        "US Muslims",
+        "CTV News",
+        "ANI News",
+        "Investing.com 한국어"
       ],
       "related": [
         {
-          "titleKo": "이란, 이라크에 국경 무역 관련 미국 압박에 맞설 것 촉구",
-          "source": "Investing.com 한국어",
-          "link": "https://kr.investing.com/news/world-news/article-2192252"
+          "titleKo": "이라크, 밀수를 차단하기 위해 이란과의 국경을 강화하다",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/en/middle-east/iraq-fortifies-border-with-iran-to-curb-smuggling/4141735"
         },
         {
-          "titleKo": "이란, 이라크에 국경 간 무역에 대한 미국의 개입 거부 촉구",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/iran-urges-iraq-reject-us-interference-cross-border-trade-2026-11-28/"
+          "titleKo": "이란, 국경 단속 속에서 이라크가 트럼프의 '도구'가 되지 않도록 경고",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown"
         },
         {
-          "titleKo": "미국이 경제적 압박을 강화하는 가운데 이란, 이라크에 트럼프 편들지 말라고 경고",
-          "source": "New York Post",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2RqMDdETlU4NGtoTGZWYzg3MFc2a21DNWVucG9lZVBIY1NHVGFLWVBTMGRvQmlISGlyQW5LWmV4T2pwVGNaLWFjRWJVMDladGE5V1VSUWNEZWNUQWYtS01HbkR1ZEktc2FYWlE5Q0lmWHVQZG83bGpDUWVkTlAtZ3ROSFJrZEZFTlBndXZqSldyZnFuYmdPRFY1UHItNDZvTWdEME1aU0J5Q0dkODJTVVluV2JrN2ZQRV9BcEdEcnJiYlpuSlE?oc=5"
+          "titleKo": "이라크와 이란, 안보 협정 및 국경 통제 논의",
+          "source": "US Muslims",
+          "link": "https://www.usmuslims.com/service/amp/iraq-iran-discuss-security-agreement-border-control-384336h.htm"
         },
         {
-          "titleKo": "이란, 도널드 트럼프의 도구가 되지 말라고 이라크에 경고",
-          "source": "The Jerusalem Post",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKdE5xUWtwWHVocTBLNWFpTmtERTRHTElmUERqY082QkdXSVc5bmE5QW9fa1h2RjNkRlp6VEpwRTR6b3hfUnprOVZGSUhoWC1XeElYVTl3RERhSDRUaUEtamc3Mm5JbkZoZHc?oc=5"
+          "titleKo": "이란 안보 수장, 이라크와의 경제 관계에 영향을 미치는 '외국인'에 대해 경고",
+          "source": "CTV News",
+          "link": "https://www.ctvnews.ca/world/mideast-conflict/article/iran-security-chief-warns-against-foreigners-impacting-economic-ties-with-iraq/"
         },
         {
-          "titleKo": "이란 최고지도자 고문, 이라크에 '트럼프의 도구'가 되지 말라고 경고",
-          "source": "Türkiye Today",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUNDVE44YXRvcndFQjFKM296cGN6THZWNl9tNzd0QXhzOU1KTUFnaGd4SE90ZXFnRkEwVE1HQjl1NFFGYV9qbjlzSTFqOWRIYWxJNTU3ZW9teXdRc1JRYzduQnRCbDc0RVFWTFN4Q2lycmdTdnBfN3QwbF9qV05lNjNvUFlHd0NraGZVUWVMOHdqRHMzcXVWN0NMX0dFT3pFdmRzNzBxYkZXWlpNZ0tXTVB4YmY?oc=5"
+          "titleKo": "이란 안보 수장, 이라크와의 경제 관계에 대한 외국 개입 경고",
+          "source": "ANI News",
+          "link": "https://www.aninews.in/news/world/middle-east/iran-security-chief-warns-against-foreign-interference-in-economic-ties-with-iraq20261129032915"
         }
       ],
       "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      }
+    },
+    {
+      "title": "이라크 국가안보보좌관, 총리 특사로 이란 방문",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xeFJkcEIteE0xTk5BR2VhSlZ3UHdWVHZnbEtKWEZITzZDQUVFQTVRV0pJcnJ6ODZPY3hoRmtIVEJwelhyaTlObWh0ZDNicUcxYzVScU85UUJmTjM2Y1IzdtIBeEFVX3lxTE9ldXNTak1FRFljaUhzcDA3VDBHVGVCUVpoT0FGMngza1JUeHVpbkpzSnVJZ0d0Z1FuLTRqcXRmSG1pYWN3U2U5WmtpdGxLVmNJU2NJRlgwLXRLelQwS01BRnFwN1RiZzJfWHB1OWduOHgxazhOc09wYw?oc=5",
+      "date": "2026-11-28T23:50:39.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 국가안보보좌관, 총리 특사로 이란 방문",
+      "count": 9,
+      "sources": [
+        "Al Arabiya English",
+        "NewsCord",
+        "Mehr News Agency",
+        "WANA News Agency",
+        "Middle East Monitor",
+        "뉴시스"
+      ],
+      "related": [
+        {
+          "titleKo": "이란의 모센 레자이 국가안보수석, 이라크 국가안보수석과 회담",
+          "source": "Al Arabiya English",
+          "link": "https://english.alarabiya.net/webtv/media/2026/11/29/iranian-security-chief-mohsen-rezaei-meets-with-iraqi-national-security"
+        },
+        {
+          "titleKo": "모센 레자이, 이란-이라크 안보 회담에 대한 외국 개입에 대해 바그다드에 경고: 8개 매체의 보도 방식",
+          "source": "NewsCord",
+          "link": "https://newscord.org/article/mohsen-rezaee-warns-baghdad-against-foreign-interference-in-iran-iraq-security-t--Story_20261128_Foreignpowersmustnotc25881c1"
+        },
+        {
+          "titleKo": "레자이 소장이 이라크 안보 대표단을 맞이하다",
+          "source": "Mehr News Agency",
+          "link": "https://en.mehrnews.com/news/249754/Iraqi-security-delegation-received-by-Maj-Gen-Rezaei"
+        },
+        {
+          "titleKo": "레자이 소장이 이라크 안보 대표단을 맞이하다",
+          "source": "Mehr News Agency",
+          "link": "https://en.mehrnews.com/news/249754/Iraqi-security-delegation-received-by-Maj-Gen-Rezaei"
+        },
+        {
+          "titleKo": "이라크 국가안보보좌관, 테헤란에서 이란 최고국가안보회의(SNSC) 사무총장과 회담 -",
+          "source": "WANA News Agency",
+          "link": "https://wanaen.com/iraqi-national-security-adviser-meets-irans-snsc-secretary-in-tehran/"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      }
+    },
+    {
+      "title": "트럼프 \"강력한 이라크\" 지지…친이란 세력 견제",
+      "source": "연합뉴스TV",
+      "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129084806B5j",
+      "date": "2026-11-28T23:48:00.000Z",
+      "lang": "ko",
+      "titleKo": "트럼프 \"강력한 이라크\" 지지…친이란 세력 견제",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261129084806B5j",
+      "body": "도널드 트럼프 미국 대통령이 이라크에서 친이란 무장세력과 대립각을 세워온 중앙정부를 공개 지지했습니다. 트럼프 대통령은 현지 시간 27일 SNS에 “석유의 밀수를 막고 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력을 지지한다“고 밝혔습니다. 이\n브라우저가 video 태그를 지원하지 않습니다. 죄송하지만 다른 브라우저를 사용하여 주십시오.",
+      "bodyKo": "도널드 트럼프 미국 대통령이 이라크에서 친이란 무장세력과 대립각을 세워온 중앙정부를 공개 지지했습니다. 트럼프 대통령은 현지 시간 27일 SNS에 “석유의 밀수를 막고 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력을 지지한다“고 밝혔습니다. 이\n브라우저가 video 태그를 지원하지 않습니다. 죄송하지만 다른 브라우저를 사용하여 주십시오.",
+      "tried": true,
+      "count": 4,
+      "sources": [
+        "연합뉴스TV",
+        "노컷뉴스",
+        "JTBC",
+        "뉴시스"
+      ],
+      "related": [
+        {
+          "titleKo": "트럼프 \"강력한 이라크\" 공개 지지‥친이란 무장세력 우회 압박",
+          "source": "노컷뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQY0gwdTRIYVdWTS1fRWlrX3NWcTRTNGhNbVBKLVFTQ1ZSTDMzVHlyeTYweWQtNVFiNUFPd3diYzg5VThTbXlrN3B2cDgwcFJRX3c?oc=5"
+        },
+        {
+          "titleKo": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박",
+          "source": "JTBC",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qOFNfS3B5eFpiZkF3eE5RRTlLejZHaS1vZWY1bkFSRzlNeEYwdnBrR3BacFptcnBmSDJRT0ZObDN4ano5SE9XWmUwdmc3MzYwdUE?oc=5"
+        },
+        {
+          "titleKo": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMmVaSER6M1VYd1JTRnpuNXFPel9NV1lBWC1qcFJwMHlqRldBUnkyTk03blFUdFl2R3RZLXdBdGdybVZJeVRqTFByX3NIeWRsS2FOdkcxVmZ6RjF5ZFNLdtIBeEFVX3lxTE9DQ0FmSEhMNmxWTEtTU2xfczRHM2RROHZZVGdmdTU1WG1vS1c1TjNoN0h5ckdZUkRpMHdIVFM2dDBaalloQktBNGNXd2tvMHRxMUZ3TS1YZXhLdFIxQ1cwYmVUMGhOM29kbnRGTUJFaEFGazB2cnZpMA?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      }
+    },
+    {
+      "title": "트럼프, 이라크 석유·무기 통제 강화 지지…공조 강화 나서",
+      "source": "동행미디어 시대",
+      "link": "https://www.sidae.com/article/2026112908121194758",
+      "date": "2026-11-28T23:15:39.000Z",
+      "lang": "ko",
+      "titleKo": "트럼프, 이라크 석유·무기 통제 강화 지지…공조 강화 나서",
+      "url": "https://www.sidae.com/article/2026112908121194758",
+      "body": "도널드 트럼프 미국 대통령이 이라크 중앙정부 석유 자원, 무기에 대한 통제권 강화 노력을 지지했다. 트럼프 대통령은 지난 27일(이하 현지시간) 자신의 SNS인 트루스소셜을 통해 \"우리는 알리 알자이디 이라크 총리가 이라크 전역에서 국가 권위를 확립하고 이라크산 석유 밀수를 중단시키며 부패를 근절하고 모든 무기를 국가 독점적인 통제 아래 두기 위해 기울이는 노력을 지지한다\"고 밝혔다. 이어 \"우리는 알자이디 총리가 스스로 정치적 결정을 내리는 통일되고 번영하며 강력한 이라크를 건설하기 위해 기울이는 노력을 지지한다\"고 전했다.",
+      "bodyKo": "도널드 트럼프 미국 대통령이 이라크 중앙정부 석유 자원, 무기에 대한 통제권 강화 노력을 지지했다. 트럼프 대통령은 지난 27일(이하 현지시간) 자신의 SNS인 트루스소셜을 통해 \"우리는 알리 알자이디 이라크 총리가 이라크 전역에서 국가 권위를 확립하고 이라크산 석유 밀수를 중단시키며 부패를 근절하고 모든 무기를 국가 독점적인 통제 아래 두기 위해 기울이는 노력을 지지한다\"고 밝혔다. 이어 \"우리는 알자이디 총리가 스스로 정치적 결정을 내리는 통일되고 번영하며 강력한 이라크를 건설하기 위해 기울이는 노력을 지지한다\"고 전했다.",
+      "tried": true,
+      "count": 4,
+      "sources": [
+        "동행미디어 시대",
+        "천지일보",
+        "KBC광주방송",
+        "아주경제"
+      ],
+      "related": [
+        {
+          "titleKo": "트럼프, 이라크 중앙정부 강화 지지… 美 정책 바뀌나",
+          "source": "천지일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PbGdxNU4wNDFEUmw5aXlMa1B2eTRhckxqcUFmMmNaZWRuT1BfQ0F5LU5YdjkwZkdMa29OdkRHUWdTSElvR2RoM2lwTzdqd1M1SXgzMnNIN2M5V0lfZjdyd2hjZm5CSy1tdWc?oc=5"
+        },
+        {
+          "titleKo": "트럼프, 이라크 중앙정부 지지 표명…쿠르드 자치지역과 갈등 고조",
+          "source": "KBC광주방송",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yU0pVSncydjJrTDM2ZUxUa1hhUVBvQnhSQk5PcVRHNmQ4akt1dERnN0VOa0owVDc4SEs0c0V5dUYxcjVHYWFEeVNnZTRMb1JpcGhlOWFBZGt2cDFOT1poeQ?oc=5"
+        },
+        {
+          "titleKo": "트럼프, 쿠르드·친이란과 대립한 이라크 중앙정부 공개지지",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVG1xeFU5MlltcWlYR3RmOE9BcjZhLVFESXVlaGxGS1VFQ3ZVM01kYXBscWhScTNhR3B4d0NRU3JyN2hNOXVLRWhIN1JDMGE5R2JuenYtdFkxd9IBWEFVX3lxTE1XRV94Mk9GWWtHbjd5WThyR2NjRlduYmdYb0NGS3VJWDBFbkNnUXBILS00UzJWamY5UmhCTElkUEw0RVVIR3NiY0pxVjNuTTB5dDFtajZZMWk?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      }
+    },
+    {
+      "title": "قاآني يؤجل انفجار الإطار إلى انتخابات 2027.. وكردستان تدفع ثمن تأويلات تغريدة ترامب",
+      "source": "جريدة المدى",
+      "link": "https://almadapaper.net/463066/",
+      "date": "2026-11-28T22:04:38.000Z",
+      "lang": "ar",
+      "titleKo": "카아니, 타이어 파열을 2027년 선거까지 연기하다... 쿠르디스탄은 트럼프의 트윗 해석으로 대가를 치르다",
+      "url": "https://almadapaper.net/463066/",
+      "body": "بغداد/ تميم الحسن نجح إسماعيل قاآني، الجنرال الإيراني الذي قاد مفاوضات جرف الصخر، في منح التحالف الشيعي وقتاً إضافياً لالتقاط أنفاسه. كانت الخلافات قد بلغت مرحلة تهدد بتفكيك التفاهمات داخل الإطار التنسيقي، قبل أن تأتي تسوية الجرف لتعيد ترتيب الأولويات وتفتح أمام القوى المتنازعة مساحة جديدة للمناورة.لكن الهدوء الذي أعقب تدخل قاآني قد لا يكون [&hellip;]",
+      "bodyKo": "바그다드/타밈 알-하산 자르프 알-사크르 협상을 이끈 이란의 이스마일 카아니 장군은 시아파 연합에 숨을 돌릴 시간을 더 주는 데 성공했다. 자르프 알-사크르 합의가 우선순위를 재정립하고 대립하는 세력들에게 새로운 협상 공간을 열어주기 전에, 갈등은 조정 체계 내의 합의를 해체할 위기에 처해 있었습니다. 그러나 카아니의 개입 이후 찾아온 평화는 […]",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "جريدة المدى"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      }
+    },
+    {
+      "title": "Iraq, France discuss boosting cooperation, regional developments",
+      "source": "سانا",
+      "link": "https://sana.sy/en/politics/2362580/",
+      "date": "2026-11-28T21:21:07.000Z",
+      "lang": "en",
+      "titleKo": "이라크와 프랑스, 협력 강화 및 지역 정세에 대해 논의",
+      "url": "https://sana.sy/en/politics/2362580/",
+      "body": "Baghdad, Nov. 28 (SANA) Iraqi Prime Minister Ali al-Zaidi discussed Saturday with French President Emmanuel Macron developments in the region and their\nThe Iraqi News Agency quoted al-Zaidi’s media office as saying in a statement that the two sides reviewed, during a phone call, bilateral relations between Iraq and France and prospects for strengthening joint cooperation across various fields, particularly economic, trade and investment.\nAl-Zaidi affirmed during the call the government’s continuation in implementing its reform programs, foremost among them combating corruption, preventing smuggling and restricting weapons to the state, along with continuing economic reforms aimed at enhancing financial and economic stability and creating an attractive investment environment.\nMacron expressed his country’s support for the Iraqi government’s efforts and reform programs, affirming France’s keenness to strengthen cooperation and partnership relations with Iraq across various fields.",
+      "bodyKo": "바그다드, 11월 28일(SANA) 이라크의 알리 알자이디 총리는 28일 프랑스의 에마뉘엘 마크롱 대통령과 중동 지역의 정세와 양국의\n이라크 통신(Iraqi News Agency)은 자이디 장관의 언론실이 성명을 통해 양측이 전화 통화에서 이라크와 프랑스 간의 양자 관계와 특히 경제, 무역, 투자 분야를 비롯한 다양한 분야에서 공동 협력을 강화할 수 있는 가능성을 논의했다고 전했다고 보도했다.\n알자이디 장관은 통화에서 정부가 부패 척결, 밀수 방지, 무기 소유 권한을 국가로 제한하는 것을 최우선으로 하는 개혁 프로그램을 지속적으로 시행하고 있으며, 재정 및 경제 안정성을 강화하고 매력적인 투자 환경을 조성하기 위한 경제 개혁도 지속하고 있다고 밝혔다.\n마크롱 대통령은 이라크 정부의 노력과 개혁 프로그램을 프랑스가 지지한다고 밝히며, 다양한 분야에서 이라크와의 협력 및 파트너십 관계를 강화하고자 하는 프랑스의 열의를 확인했다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "سانا",
+        "Fana News -"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 총리와 프랑스 마크롱 대통령, 최근 지역 정세에 대해 논의 - 파나 뉴스 -",
+          "source": "Fana News -",
+          "link": "https://www.fananews.com/language/en/iraq-pm-frances-macron-confer-on-latest-regional-developments/"
+        }
+      ],
+      "tag": "정치·선거",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -114,11 +311,17 @@
       "body": "Shafaq News- Tehran Iraq will not allow its airspace or territory to be used against Iran or other neighboring countries, National Security Adviser Qasim Al-Aboudi said during talks with Iranian secu\nAl-Aboudi added that Iraq would fully implement its security agreement with Iran.\nRezaei said foreign involvement should not undermine economic cooperation between Baghdad and Tehran, adding that a strong, independent, and developed Iraq could help establish a new regional security system.\nAl-Aboudi arrived in Tehran earlier on Saturday as an envoy of Iraqi Prime Minister Ali Al-Zaidi, according to Iraq's National Security Advisory. His visit followed Baghdad's decision to close all but two land border crossings with Iran for security reasons, drawing objections from Tehran.",
       "bodyKo": "샤파크 뉴스 - 테헤란 카심 알-아부디 국가안보보좌관은 이란 안보 대표단과의 회담에서 이라크는 자국의 영공이나 영토가 이란이나 다른 이웃 국가를 상대로 사용되는 것을 허용하지 않을 것이라고 밝혔다.\n알아부디 장관은 이라크가 이란과의 안보 협정을 전면적으로 이행할 것이라고 덧붙였다.\n레자이 의원은 외국 세력의 개입이 바그다드와 테헤란 간의 경제 협력을 약화시켜서는 안 된다고 말하며, 강력하고 독립적이며 발전된 이라크가 새로운 지역 안보 체제를 구축하는 데 도움이 될 수 있다고 덧붙였다.\n이라크 국가안보자문위원회에 따르면, 알-아부디는 이라크 총리 알리 알-자이디의 특사 자격으로 토요일 이른 시간에 테헤란에 도착했다. 그의 방문은 바그다드가 보안상의 이유로 이란과의 육로 국경 통행로 2곳을 제외한 모든 통행로를 폐쇄하기로 결정한 데 따른 것으로, 이에 대해 테헤란이 반발했다.",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
         "شفق نيوز"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "샤파크 뉴스.. 바그다드, 자국 영토가 이란 공격에 사용되는 것을 배제",
+          "source": "شفق نيوز",
+          "link": "https://shafaq.com/en/Iraq/Baghdad-rules-out-use-of-its-territory-against-Iran"
+        }
+      ],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -136,7 +339,7 @@
       "lang": "en",
       "titleKo": "Iraq: Truck Suspected of Transporting Smuggled Oil Seized in Kirkuk",
       "url": "https://yemenonline.info/middle-east/14660",
-      "body": "Baghdad &amp;ndash; Iraq&amp;rsquo;s Security Media Cell announced on Friday the seizure of a truck carrying hidden tanks containing a substance suspected to be smuggled oil in Kirkuk p\nBaghdad &ndash; Iraq&rsquo;s Security Media Cell announced on Friday the seizure of a truck carrying hidden tanks containing a substance suspected to be smuggled oil in Kirkuk province, northern Iraq, and the arrest of its driver.\nIn a statement published on its Facebook page, the cell said that security forces at the Sarkalan checkpoint, within the area of ​​responsibility of the 14th Division of the Nineveh Operations Command in Kirkuk province, seized a truck carrying a container of tools sealed with customs locks.\nThe statement added that suspicions about the truck&rsquo;s cargo prompted security forces to subject it to an inspection using a sonar device, which revealed the presence of tanks containing an unknown substance suspected to be smuggled oil.",
+      "body": "Baghdad &ndash; Iraq&rsquo;s Security Media Cell announced on Friday the seizure of a truck carrying hidden tanks containing a substance suspected to be smuggled oil in Kirkuk p\nBaghdad &ndash; Iraq&rsquo;s Security Media Cell announced on Friday the seizure of a truck carrying hidden tanks containing a substance suspected to be smuggled oil in Kirkuk province, northern Iraq, and the arrest of its driver.\nIn a statement published on its Facebook page, the cell said that security forces at the Sarkalan checkpoint, within the area of ​​responsibility of the 14th Division of the Nineveh Operations Command in Kirkuk province, seized a truck carrying a container of tools sealed with customs locks.\nThe statement added that suspicions about the truck&rsquo;s cargo prompted security forces to subject it to an inspection using a sonar device, which revealed the presence of tanks containing an unknown substance suspected to be smuggled oil.",
       "bodyKo": "바그다드 &ndash; 이라크 보안 미디어 셀(Security Media Cell)은 금요일 키르쿠크에서 밀수 석유로 의심되는 물질이 담긴 탱크가 숨겨진 채 실려 있던 트럭을 압수했다고 발표했다.\n바그다드 – 이라크 보안 미디어 셀(Security Media Cell)은 11일 이라크 북부 키르쿠크주에서 밀수 석유로 의심되는 물질이 담긴 탱크가 숨겨진 채 운반되던 트럭을 압수하고 운전자를 체포했다고 발표했다.\n이 조직은 페이스북 페이지에 게시한 성명에서 키르쿠크주 니네웨 작전사령부 제14사단 관할 지역 내 사르칼란 검문소의 보안군이 세관 봉인으로 밀봉된 공구 컨테이너를 실은 트럭을 압수했다고 밝혔다.\n성명은 트럭의 화물에 대한 의혹이 제기되면서 보안군이 소나 장치를 사용하여 트럭을 검사하게 되었고, 그 결과 정체불명의 물질이 든 탱크가 발견되었으며 이 물질이 밀수품인 석유로 의심된다고 덧붙였다.",
       "tried": true,
       "count": 1,
@@ -182,7 +385,7 @@
       "title": "التعادل الإيجابي يحسم مواجهة نوروز والكهرباء في دوري نجوم العراق » وكالة الانباء العراقية (واع)",
       "source": "وكالة الانباء العراقية (واع)",
       "link": "https://ina.iq/ar/sport/280923-.html",
-      "date": "2026-11-28T18:37:13.000Z",
+      "date": "2026-11-28T18:37:15.000Z",
       "lang": "ar",
       "titleKo": "이라크 스타리그에서 뉴로즈와 알케흐라바의 경기가 무승부로 끝남 » 이라크 통신사(INA)",
       "url": "https://ina.iq/ar/sport/280923-.html",
@@ -195,31 +398,6 @@
       ],
       "related": [],
       "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السفير الإيطالي لدى العراق.",
-      "source": "Facebook",
-      "link": "https://www.facebook.com/IraqiPMO/posts/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%B9%D8%B1/1658098289697457/",
-      "date": "2026-11-28T18:17:02.000Z",
-      "lang": "ar",
-      "titleKo": "동영상 / 알리 팔리흐 알자이디 총리가 이탈리아 주 이라크 대사를 접견했습니다.",
-      "url": "https://www.facebook.com/IraqiPMO/posts/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%B9%D8%B1/1658098289697457/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Facebook"
-      ],
-      "related": [],
-      "tag": "정치·선거",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -245,96 +423,6 @@
       ],
       "related": [],
       "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "Iraqi security delegation received by Maj. Gen. Rezaei",
-      "source": "Mehr News Agency",
-      "link": "https://en.mehrnews.com/news/249754/Iraqi-security-delegation-received-by-Maj-Gen-Rezaei",
-      "date": "2026-11-28T18:03:00.000Z",
-      "lang": "en",
-      "titleKo": "레자이 소장이 이라크 안보 대표단을 맞이하다",
-      "url": "https://en.mehrnews.com/news/249754/Iraqi-security-delegation-received-by-Maj-Gen-Rezaei",
-      "body": "TEHRAN, Nov. 28 (MNA) – An Iraqi delegation headed by Ghasim al-Aboudi, National Security Adviser met with Major General Mohsen Rezaei, Secretary of Iran’s Supreme National Security Council (SNSC), in Tehran on Saturday evening.\nMajor General Rezaei said in the meeting that \"Foreigners must not be allowed to negatively impact economic cooperation between Iran and Iraq.\"\nThe Iranian security chief added that \"An independent, powerful, and advanced Iraq can serve as one of the pillars of a new security architecture in the region. We emphasize the full implementation of the security agreement between the two nations and the establishment of security along the borders.\"\nal-Aboudi, for his part, said that \"We remain committed to the implementation of the security agreement between the two countries. It is our firm resolve to fully execute this security agreement; Iraq will not permit its territory or airspace to be used against Iran or any other neighbors.\"",
-      "bodyKo": "테헤란, 11월 28일(MNA) – 가심 알-아부디(Ghasim al-Aboudi) 이라크 국가안보보좌관이 이끄는 이라크 대표단이 28일 저녁 테헤란에서 모센 레자이(Mohsen Rezaei) 이란 최고국가안보회의(SNSC) 사무총장과 회담을 가졌다.\n레자이 소장은 회담에서 \"외국인들이 이란과 이라크 간의 경제 협력에 부정적인 영향을 미치는 것을 허용해서는 안 된다\"고 말했다.\n이란 안보 수장은 \"독립적이고 강력하며 선진적인 이라크는 이 지역의 새로운 안보 체제의 기둥 중 하나가 될 수 있다\"고 덧붙였다. 우리는 양국 간의 안보 협정을 완전히 이행하고 국경을 따라 안보를 확립할 것을 강조합니다.\"\n알아부디 장관은 \"우리는 양국 간의 안보 협정 이행에 여전히 전념하고 있다\"고 말했다. 이 보안 협정을 완전히 이행하겠다는 것이 우리의 확고한 결의입니다. 이라크는 자국 영토나 영공이 이란이나 다른 이웃 국가에 대해 사용되는 것을 허용하지 않을 것입니다.\"",
-      "tried": true,
-      "count": 7,
-      "sources": [
-        "Mehr News Agency",
-        "Business Upturn",
-        "Rudaw",
-        "Kurdistan24",
-        "WANA News Agency",
-        "ISNA News Agency"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 안보 대표단, 테헤란 방문",
-          "source": "Mehr News Agency",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1JsY2RDdVlnU1QwOHpkRVBCQ0RCQjR1U3lrSWV5VXV6eHYwRi10RVU2dExxMVZGM1Z2QXBHcXpyNTRUdTBlWXBNd0kzdVFrbTlyWUVyUzhxVGdnSGtxWlhYcEZVcjMxcEdBU1l2ZUtXelNvdHp1cUFWT3FFckYwZHczV0k3dw?oc=5"
-        },
-        {
-          "titleKo": "이라크, 국경 폐쇄 및 안보 협정이 논의의 중심이 되는 가운데 테헤란에 국가 안보 고문 파견",
-          "source": "Business Upturn",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc25rS1kzalBnVUZZbG9OeHhLbERPQWJhRjA1YkZjVV83YWxKSDhlc0QwWGM3NU8xXzR4THkzZ0pIalNIbXRNTm5RUHE4OWlEN0FydU9CMHowX09qUGtRekJrQ29RbndOZklXcGxCQ29XdVJaQnRLX011U1NkWXgtX3padDVIQTd5UEVtZFpyUG5ncDJMRUhWV0t3VVktdXRDdV9yTzNVdlVCTFRtVE1jNmstNEU0ekxaY2V6WEZqbnZDN0JNSXJyQk9GR2RhT0F4UWU0V0dMZ1RhUTNqVjRlZ0R6UGo3dDE0?oc=5"
-        },
-        {
-          "titleKo": "이란이 국경에 대한 경고를 내린 가운데 이라크 안보 고문이 테헤란에 도착했다.",
-          "source": "Rudaw",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ycUZueTM5aWZObVVnUm82TnlSM2puZkpoUllzNU0xblpCeHZOZ2prVm12WXFOMjZWLUM1MlBKcEpKbnZRNmFuUk1PSUhWVzducUdQczJhYUpVMFdWaG5WNGdldw?oc=5"
-        },
-        {
-          "titleKo": "이란과의 국경 분쟁 속 이라크 국가안보보좌관, 테헤란 도착",
-          "source": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXhZeFpXUHU3anpTeE1uTWVGV1NyRjVvdkVYd2xDOURtWnFGaU55ZlIwc3liOVIzLXZtZGhCZ1k1SGNUalZpVVBzWWhKTXpWbjVfSkNnY0ppUWdwdjAwRG9Pb2ZJajZ1MHNLall3ckpFTXo2eDBHSkc3NUdQVjgweXRUbWhFRV90eW1BTF9GYzRPdjFJVktuRm5lNjBfVzZ0SnZva3RhaGNmWS11dnZJV1lkd21lQ05LTnRvYWtJc3E?oc=5"
-        },
-        {
-          "titleKo": "이라크 국가안보보좌관, 테헤란 방문",
-          "source": "WANA News Agency",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yTTg3RFRwWGxnYzdiUGNZdExSZ041ampxWW5YbktoME04bDZLOUh2Z0hQR1ZsMnU4SFNzSHVxVWhaNC1Pel9YNllhVVZEcTVxSzVWZDlPck8yTlUyTkxXU0RyN3RaMkc3ZUNOeGZqaTQwT29NSWEtRA?oc=5"
-        }
-      ],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "이라크 국가안보보좌관, 총리 특사로 이란 방문",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xeFJkcEIteE0xTk5BR2VhSlZ3UHdWVHZnbEtKWEZITzZDQUVFQTVRV0pJcnJ6ODZPY3hoRmtIVEJwelhyaTlObWh0ZDNicUcxYzVScU85UUJmTjM2Y1IzdtIBeEFVX3lxTE9ldXNTak1FRFljaUhzcDA3VDBHVGVCUVpoT0FGMngza1JUeHVpbkpzSnVJZ0d0Z1FuLTRqcXRmSG1pYWN3U2U5WmtpdGxLVmNJU2NJRlgwLXRLelQwS01BRnFwN1RiZzJfWHB1OWduOHgxazhOc09wYw?oc=5",
-      "date": "2026-11-28T17:47:39.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 국가안보보좌관, 총리 특사로 이란 방문",
-      "count": 3,
-      "sources": [
-        "WANA News Agency",
-        "Middle East Monitor",
-        "뉴시스"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 국가안보보좌관, 테헤란에서 이란 최고국가안보회의(SNSC) 사무총장과 회담 -",
-          "source": "WANA News Agency",
-          "link": "https://wanaen.com/iraqi-national-security-adviser-meets-irans-snsc-secretary-in-tehran/"
-        },
-        {
-          "titleKo": "이라크 국가안보보좌관, 이란 고위 관계자들과의 회담을 위해 테헤란 도착",
-          "source": "Middle East Monitor",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOanJZUG1BRkxBTVRZVnp4bmlvbzFPQUpBZ0NIcUNWS0ZpTVZrdTdsdmJxakhNalcydmIzZGo3cHlBZ0kydWRFeFM1Y2k3dVJzdW52Um9UUWs5bDNOU0Vnc3RsYmlvMDFnb0JoTWlkbU5BMHFDQzRnbmNLd1hBSXhtN1ExYXJTQmp3TERKVHdwR0szaGcxVFc5SDQ4dnhtZzZHNUp2bDBTRlhwb0dZMUpxV3c3RFJfZmdlWks2VlBxUm9CeWNx0gHKAUFVX3lxTFBMd2pEVWxEQU91R3o1NzFZbzJLSmYwUlFTb25pRUV3UWVuX25JVEFYODNlbXdBLURIVG9HSnQ4NjMtdVNzSzVxNFZKODU3Z2lhdkhyMXFKTVZjOUxWTHpheEhlSEdQNVhWMVpuYkRaMmZWQTl3cG9EYzlLaGxWVFhFYXZhOE0wRlc3VWtQNDFqalAwY0xyVi13QUtKaHdVQlRqamNZRDkxZUl0LUg3MnMyS25RZDgxUHhjREtZcVVZZElEVGVQeHQ3M0E?oc=5"
-        }
-      ],
-      "tag": "정치·선거",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -404,51 +492,12 @@
       "body": "도널드 트럼프 미국 대통령은 알리 알 자이디 이라크 총리의 석유 밀수 단속 캠페인을 공개적으로 지지했습니다. 하지만 이러한 움직임 이면에는 더 큰 계산이 숨어 있습니다.\n11월 28일 카타르 언론 보도에 따르면, 트럼프 대통령은 11월 27일 소셜 미디어 플랫폼 트루스 소셜(Truth Social)에 올린 글에서 “우리는 알리 알 자이디 이라크 총리가 이라크 전역에 국가 권력을 확립하고, 이라크 석유 밀수를 근절하며, 부패를 척결하고, 모든 무기를 국가 통제하에 두려는 노력을 지지한다. 우리는 알 자이디 총리가 스스로 정치적 결정을 내릴 수 있는 통일되고 번영하며 강력한 이라크를 건설하려는 노력을 지지한다.”라고 썼다.\n이 글은 알자이디 총리가 11월 25일 쿠르디스탄 지역의 국경 검문소와 일부 유전을 연방군 통제하에 두는 조치를 시행한 후에 올라왔습니다. 11월 26일, 이라크 최고 법원은 정부가 쿠르디스탄 지역을 포함한 모든 국경에 연방군을 배치할 수 있다고 판결했습니다. 11월 27일, 이라크는 해당 지역의 시리아 및 이란 과의 국경 검문소 두 곳을 폐쇄했습니다.\n쿠르드 자치 지역의 두 라이벌 정당은 이례적으로 공동 성명을 발표하여 이라크의 유전 및 국경 검문소 장악 결정에 항의하고 이를 \"레드라인\"이라고 규정했습니다.\n헌법 및 정치 체제 전문가인 살림 자쿠르 연구원은 트럼프 대통령의 발언 시점이 중요하다고 평가하며 다음과 같이 말했다 . \"이는 무엇보다도 연방 정부에 대한 지지를 표명하는 분명한 메시지입니다. 하지만 더 중요한 메시지는 쿠르드 자치 정부와 쿠르디스탄 지도자들에게 보내는 것입니다. 이는 연방 정부가 시행하는 모든 조치에 대해 미국이 강력한 지지를 보내고 있음을 보여줍니다.\"",
       "bodyKo": "도널드 트럼프 미국 대통령은 알리 알 자이디 이라크 총리의 석유 밀수 단속 캠페인을 공개적으로 지지했습니다. 하지만 이러한 움직임 이면에는 더 큰 계산이 숨어 있습니다.\n11월 28일 카타르 언론 보도에 따르면, 트럼프 대통령은 11월 27일 소셜 미디어 플랫폼 트루스 소셜(Truth Social)에 올린 글에서 “우리는 알리 알 자이디 이라크 총리가 이라크 전역에 국가 권력을 확립하고, 이라크 석유 밀수를 근절하며, 부패를 척결하고, 모든 무기를 국가 통제하에 두려는 노력을 지지한다. 우리는 알 자이디 총리가 스스로 정치적 결정을 내릴 수 있는 통일되고 번영하며 강력한 이라크를 건설하려는 노력을 지지한다.”라고 썼다.\n이 글은 알자이디 총리가 11월 25일 쿠르디스탄 지역의 국경 검문소와 일부 유전을 연방군 통제하에 두는 조치를 시행한 후에 올라왔습니다. 11월 26일, 이라크 최고 법원은 정부가 쿠르디스탄 지역을 포함한 모든 국경에 연방군을 배치할 수 있다고 판결했습니다. 11월 27일, 이라크는 해당 지역의 시리아 및 이란 과의 국경 검문소 두 곳을 폐쇄했습니다.\n쿠르드 자치 지역의 두 라이벌 정당은 이례적으로 공동 성명을 발표하여 이라크의 유전 및 국경 검문소 장악 결정에 항의하고 이를 \"레드라인\"이라고 규정했습니다.\n헌법 및 정치 체제 전문가인 살림 자쿠르 연구원은 트럼프 대통령의 발언 시점이 중요하다고 평가하며 다음과 같이 말했다 . \"이는 무엇보다도 연방 정부에 대한 지지를 표명하는 분명한 메시지입니다. 하지만 더 중요한 메시지는 쿠르드 자치 정부와 쿠르디스탄 지도자들에게 보내는 것입니다. 이는 연방 정부가 시행하는 모든 조치에 대해 미국이 강력한 지지를 보내고 있음을 보여줍니다.\"",
       "tried": true,
-      "count": 4,
-      "sources": [
-        "Vietnam.vn",
-        "bdnews24.com",
-        "Rudaw"
-      ],
-      "related": [
-        {
-          "titleKo": "트럼프 대통령이 이라크의 석유 밀수 단속을 지지하는 이유는 무엇인가?",
-          "source": "bdnews24.com",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90UGRTX3gtNlcwWGo5ZjNqMG9XSnRGbVFvbGg4LUg4X1BsS25PSFVsRC13SnAwTFV1ejhVckZkS05rN3FQcGgwR2s4WEVqQQ?oc=5"
-        },
-        {
-          "titleKo": "트럼프 대통령이 이라크의 밀수 단속 캠페인을 지지하는 진짜 이유.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVl6UU8xRnRFeUtDZmZjaV80WEVmRWZ4VXAtNDY3T0YtakJuM1RuTGZfRUlaSHB3eXJzN3NPQnE2QjRYSWVMVmozSGhnNXpPbUNYejNxYWxpVVFtUFZaOHNtVHk3UG5RRGVadGFoT3kxNjgxTTRKNGRaRC1sNDBXRHpzR0ZLeTM3NU54bG5PcVJZRy0zRTRiNmlNaFNERkNxTGduNFFYSQ?oc=5"
-        },
-        {
-          "titleKo": "이라크 총리, 마크롱 대통령과의 통화에서 석유 밀수 단속에 대한 바그다드 정부의 의지 표명",
-          "source": "Rudaw",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zTUdyam1FcDVGaWVvb1hlYUNlcWVYNHhNa2h1RklYNE1FaEZ2aXgyZDFiX0JVQnFLcG5BczZXNzNkVmN4TkhoQWF0S3U3T1c5c3htOHdITlN5TWtZdUpvdFNsVQ?oc=5"
-        }
-      ],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "Iran leader's adviser warns Iraq against becoming 'tool' of US",
-      "source": "Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RQ05kcXJlT0xOT1ZtQmg1ZEJKSW0xcC1iMGpKaVgzalNMaFk2cUxMMjcybTYwR000R3FONHVqend0UzF4ckE0Xy1LTU9vdTJMZ2c?oc=5",
-      "date": "2026-11-28T16:21:44.000Z",
-      "lang": "en",
-      "titleKo": "이란 최고지도자 고문, 이라크에 '미국의 도구'가 되지 말라고 경고",
       "count": 1,
       "sources": [
-        "Iran International"
+        "Vietnam.vn"
       ],
       "related": [],
-      "tag": "기타",
+      "tag": "정치·선거",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -460,10 +509,14 @@
     {
       "title": "15 حالة وفاة و361 إصابة بالسحايا في العراق منذ بداية العام",
       "source": "جريدة الجريدة الكويتية",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9naTgwTlhMWmVOX0J2SGdJdHZhQU94NEVRX2tseFFKR1JVVzhrVWJrMHZOTEp0TWM3MWZpRVpQZ01GVHNpdGVUQWNKRlBsWm9i0gFWQVVfeXFMTnVFUFRLWDVfQjk5SmhrbWNmMW1LLU9kM2FKM0RHTUYyUW42RnRVQl9IckFHOUk3VEstTmVDa1hVX2l0TU80X3BKN2g0TlUtTExvV0hxMFE?oc=5",
+      "link": "https://www.aljarida.com/article/151854",
       "date": "2026-11-28T16:16:00.000Z",
       "lang": "ar",
       "titleKo": "올해 초부터 이라크에서 수막염으로 15명 사망, 361명 감염",
+      "url": "https://www.aljarida.com/article/151854",
+      "body": "أعلنت وزارة الصحة العراقية، اليوم السبت، تسجيل 15 حالة وفاة و361 إصابة بمرض السحايا منذ بداية العام الحالي. وذكر مراسل وكالة الانباء العراقية (واع) إن «وفداً وزارياً رفيع المستوى، برئاسة مدير دائرة...\nوأضاف أن «الاجتماع بحث الإجراءات الوقائية والاحترازية الواجب اتخاذها للحيلولة دون تفشي المرض، فضلاً عن تعزيز الاستجابة الصحية ومتابعة الحالات المصابة».\nوأشار إلى أن «وزارة الصحة أعدت خطة متكاملة للتعامل مع الأزمة، تتضمن جملة من التدابير والإجراءات الصحية للحد من انتشار المرض وحماية المواطنين»، منوها الى أن «الوفد اعلن عن تسجيل 15 حالة وفاة و361 إصابة بمرض السحايا منذ بداية العام الحالي».\nمن جانبه، أعلن محافظ واسط علي حسن سليمون، اليوم السبت، تعطيل الدوام الرسمي للمدارس يومي الأحد والاثنين لمواجهة السحايا.\nوذكر ديوان المحافظة في بيان تلقته وكالة الأنباء العراقية (واع)، أن «محافظ واسط علي حسن سليمون قرر تعطيل الدوام الرسمي للمدارس يومي الأحد والاثنين ضمن الإجراءات الاحترازية والوقائية المتخذة لمواجهة مرض السحايا وأيضاً لإتاحة المجال أمام الفرق المختصة لتنفيذ حملات التعفير والتعقيم الشاملة ل",
+      "bodyKo": "이라크 보건부는 오늘 토요일, 올해 초부터 수막염으로 인한 사망자 15명과 감염자 361명이 기록되었다고 발표했다. 이라크 통신사(INA) 기자는 \"부서 책임자가 이끄는 고위급 장관 대표단이...\n그는 \"회의에서 질병의 확산을 막기 위해 취해야 할 예방 및 예방 조치뿐만 아니라 보건 대응을 강화하고 감염된 사례를 추적하는 문제도 논의했다\"고 덧붙였습니다.\n그는 \"보건부가 질병의 확산을 막고 국민을 보호하기 위한 일련의 보건 조치와 절차를 포함한 위기 대응을 위한 종합 계획을 수립했다\"고 언급하며, \"대표단은 올해 초부터 15명의 사망자와 361명의 수막염 감염자가 발생했다고 발표했다\"고 덧붙였다.\n와싯 주지사 알리 하산 살리문은 오늘 토요일, 모래폭풍에 대비하기 위해 일요일과 월요일에 학교 휴업을 선포했습니다.\n이라크 통신사(INA)가 받은 성명에서 와싯 주지사 사무실은 \"와싯 주지사 알리 하산 살리문은 수막염에 대처하기 위해 취해진 예방 조치의 일환으로, 또한 전문 팀이 학교에 대한 포괄적인 소독 및 살균 캠페인을 실시할 수 있도록 일요일과 월요일에 학교의 공식 수업을 중단하기로 결정했습니다.",
+      "tried": true,
       "count": 1,
       "sources": [
         "جريدة الجريدة الكويتية"
@@ -474,8 +527,8 @@
         "lv": "g",
         "line": "현장 직접 영향 낮음",
         "act": "",
-        "place": "",
-        "km": null
+        "place": "쿠트(와싯)",
+        "km": 136
       }
     },
     {
@@ -500,59 +553,24 @@
       }
     },
     {
-      "title": "트럼프 \"강력한 이라크\" 지지‥친이란 무장세력 우회 압박",
-      "source": "MBC 뉴스",
-      "link": "https://imnews.imbc.com/news/2026/world/article/6869360_36925.html",
-      "date": "2026-11-28T16:00:00.000Z",
-      "lang": "ko",
-      "titleKo": "트럼프 \"강력한 이라크\" 지지‥친이란 무장세력 우회 압박",
-      "url": "https://imnews.imbc.com/news/2026/world/article/6869360_36925.html",
-      "body": "도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다. 트럼프 대통령은 현지시간 27일 소셜미디어...",
-      "bodyKo": "도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다. 트럼프 대통령은 현지시간 27일 소셜미디어...",
-      "tried": true,
-      "count": 12,
+      "title": "بغداد تفرض سيطرتها على المنافذ وحقول النفط.. وأربيل ترفض \"لغة التهديد\" وتتمسك بالدستور",
+      "source": "هذا اليوم",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0QmkwTXN1MFRpakpsY29sMTVKaUU4dG9VdTNCbFhuZnNoZjFyXzlMVXBzNGFjbUMwaDRqQVEybE40WVBwOUFzYmVIY3hhX25Y0gFKQVVfeXFMT1ZBbmE0dkdEdVB4QUFvOFh0ZnZ6R1JscEZQUzdqeTVWdG9PRlY3bDZGZy0tZ3JoTUhYX2FhSUFEZ1BWVk9FV3c5dHc?oc=5",
+      "date": "2026-11-28T15:29:00.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드가 국경 통과 지점과 유전 지대에 대한 통제권을 행사하고 있으며, 에르빌은 '위협의 언어'를 거부하고 헌법을 고수하고 있습니다.",
+      "count": 1,
       "sources": [
-        "천지일보",
-        "뉴시스",
-        "KBC광주방송",
-        "아주경제",
-        "경향신문",
-        "MyIndMakers"
+        "هذا اليوم"
       ],
-      "related": [
-        {
-          "titleKo": "트럼프, 이라크 중앙정부 강화 지지… 美 정책 바뀌나",
-          "source": "천지일보",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PbGdxNU4wNDFEUmw5aXlMa1B2eTRhckxqcUFmMmNaZWRuT1BfQ0F5LU5YdjkwZkdMa29OdkRHUWdTSElvR2RoM2lwTzdqd1M1SXgzMnNIN2M5V0lfZjdyd2hjZm5CSy1tdWc?oc=5"
-        },
-        {
-          "titleKo": "트럼프, 이라크 석유·무기 통제 강화 지지…친이란 세력 우회 압박",
-          "source": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nMmVaSER6M1VYd1JTRnpuNXFPel9NV1lBWC1qcFJwMHlqRldBUnkyTk03blFUdFl2R3RZLXdBdGdybVZJeVRqTFByX3NIeWRsS2FOdkcxVmZ6RjF5ZFNLdtIBeEFVX3lxTE9DQ0FmSEhMNmxWTEtTU2xfczRHM2RROHZZVGdmdTU1WG1vS1c1TjNoN0h5ckdZUkRpMHdIVFM2dDBaalloQktBNGNXd2tvMHRxMUZ3TS1YZXhLdFIxQ1cwYmVUMGhOM29kbnRGTUJFaEFGazB2cnZpMA?oc=5"
-        },
-        {
-          "titleKo": "트럼프, 이라크 중앙정부 지지 표명…쿠르드 자치지역과 갈등 고조",
-          "source": "KBC광주방송",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yU0pVSncydjJrTDM2ZUxUa1hhUVBvQnhSQk5PcVRHNmQ4akt1dERnN0VOa0owVDc4SEs0c0V5dUYxcjVHYWFEeVNnZTRMb1JpcGhlOWFBZGt2cDFOT1poeQ?oc=5"
-        },
-        {
-          "titleKo": "트럼프, 쿠르드·친이란과 대립한 이라크 중앙정부 공개지지",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVG1xeFU5MlltcWlYR3RmOE9BcjZhLVFESXVlaGxGS1VFQ3ZVM01kYXBscWhScTNhR3B4d0NRU3JyN2hNOXVLRWhIN1JDMGE5R2JuenYtdFkxd9IBWEFVX3lxTE1XRV94Mk9GWWtHbjd5WThyR2NjRlduYmdYb0NGS3VJWDBFbkNnUXBILS00UzJWamY5UmhCTElkUEw0RVVIR3NiY0pxVjNuTTB5dDFtajZZMWk?oc=5"
-        },
-        {
-          "titleKo": "트럼프, 이라크 정부의 석유·무기 통제 강화 지지…친이란 세력 압박",
-          "source": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTXljOWUzZW5OLTdKWlNWcTlnVWlaSVFsVWFSOVNuQUg0OVF3N2FlTnFLZzY5ZkIzMmY2NHdYSm5RM1ozQU5aWVJjM2RTWkJIeUdYcnJfdWh6d9IBX0FVX3lxTE83WVRPVDhMYjdmdV83c2xGQk1Dby1ZVDBrVk1ZMkxOdGFGaWx3UnRxTlJ3SGI5ckFSd212X1YxNy1HcVdHTEE2WjN3bW80VElRdGs0VDZRVmkzdnB4YXEw?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
+      "related": [],
+      "tag": "경제·유가",
       "impact": {
         "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
         "act": "",
-        "place": "",
-        "km": null
+        "place": "바그다드",
+        "km": 27
       }
     },
     {
@@ -581,31 +599,49 @@
       }
     },
     {
-      "title": "트럼프 \"강력한 이라크\" 공개 지지‥친이란 무장세력 우회 압박",
-      "source": "노컷뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQY0gwdTRIYVdWTS1fRWlrX3NWcTRTNGhNbVBKLVFTQ1ZSTDMzVHlyeTYweWQtNVFiNUFPd3diYzg5VThTbXlrN3B2cDgwcFJRX3c?oc=5",
-      "date": "2026-11-28T14:35:00.000Z",
-      "lang": "ko",
-      "titleKo": "트럼프 \"강력한 이라크\" 공개 지지‥친이란 무장세력 우회 압박",
-      "count": 2,
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يستقبل السفير الإيطالي لدى العراق.",
+      "source": "Facebook",
+      "link": "https://www.facebook.com/IraqiPMO/posts/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%B9%D8%B1/1658098289697457/",
+      "date": "2026-11-28T14:27:54.000Z",
+      "lang": "ar",
+      "titleKo": "동영상 / 알리 팔리흐 알자이디 총리가 이탈리아 주 이라크 대사를 접견했습니다.",
+      "url": "https://www.facebook.com/IraqiPMO/posts/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%B9%D8%B1/1658098289697457/",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
       "sources": [
-        "노컷뉴스",
-        "JTBC"
+        "Facebook"
       ],
-      "related": [
-        {
-          "titleKo": "트럼프 \"강력한 이라크\" 공개 지지 메시지…친이란 무장세력 우회 압박",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qOFNfS3B5eFpiZkF3eE5RRTlLejZHaS1vZWY1bkFSRzlNeEYwdnBrR3BacFptcnBmSDJRT0ZObDN4ano5SE9XWmUwdmc3MzYwdUE?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
+      "related": [],
+      "tag": "정치·선거",
       "impact": {
         "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "line": "현장 직접 영향 낮음",
         "act": "",
         "place": "",
         "km": null
+      }
+    },
+    {
+      "title": "KDP and PUK agree to go to Baghdad talks with one position",
+      "source": "964media",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4NERpNGFneVZGLU9Ua1YtM2pKWTlJanN0allLbnRzX1FXcmZEZnlXY1pjQTFwci1mQzl6V0ktdjItcVRE?oc=5",
+      "date": "2026-11-28T14:23:18.000Z",
+      "lang": "en",
+      "titleKo": "KDP와 PUK, 단일 입장으로 바그다드 회담에 참석하기로 합의",
+      "count": 1,
+      "sources": [
+        "964media"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
       }
     },
     {
@@ -769,7 +805,7 @@
       "title": "\"بسبب السحايا\"..التربية النيابية تتحدث عن تعطيل دوام المدارس بعموم العراق",
       "source": "المعلومة",
       "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPMUN1SWx0a0xjLVRTdVo2VTY3cWQ3aGNnQUpFY0JMaFVObUNnNEdhWkktYk1ydjVSODhLVTN6RTVwbUZOUHlxWW9IZV9iUEZwd3YtaEVhX196NkdLcjFfTUNpSDVkeUpjRGRpeEljak4yd2VNRWd3TGNwTVBIRmtUWU1qQXhMMGFha1VSaWk1YmFmZVpDSTYySE93aGdHeWxzQTNWMms5NGRSNVNTbFQzX0hSanhBMTZuU1A4T19LQmZaUDRtcWo5NTY2TGlzOHkyVC1XYTNRRkpYU0NsTGViSkViQUxLQmVmbUN3MEhkZkgzTWFVR0toRmVVa0N3Skk3cmNwQmtFaFNCcEZqRjMwQkZpN0NWcXdCQ0RjSl91MzllSU9UbGhXNVVGYzBRZVpHTW4zbzZlb0w2cUZiQnc0UmdEMG5zNl9yZ1lXQ2xFOTFOZjRiNHBlQnU5MnR4NkNzc0syai1LSi1tMTk1aFJzSk4zVFhPZFlUTGxQVTh3NGxsZ3h3WGRPb3pCRGpZTUJxMm9MZzMtaWpTQW0wZmpBSjkya2FBUjR5Z1dLeFI4M1c0Sk5odVdZeE5UQXJ5TnFFczZabTNrQTRFa2lZdDJ2VTlKM3NfaUtfOU5pZGgwWGNCeVdmaU5ITVZpd1dZSEdsUURSTnJmT0VzazRm?oc=5",
-      "date": "2026-11-28T13:19:39.000Z",
+      "date": "2026-11-28T13:19:20.000Z",
       "lang": "ar",
       "titleKo": "\"수막염 때문에\"... 의회 교육부가 이라크 전역의 학교 휴교에 대해 언급하다",
       "count": 1,
@@ -789,7 +825,7 @@
     {
       "title": "Kurdistan National Alliance Official: 'An Attack on Erbil Is an Attack on Us'",
       "source": "Kurdistan24",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXRIT1g2b2VXSERuUWs5dG5lbnRQT2NiV1hVQnV2Z3BLRXJvNVZXNjR2Vlk1N0FhM1VhWDhOQmhYVS1jLXRpdTV3S2xnM0VZYlBIcGpJOEl4YWxVZGJWdHpPbGRWNXVfeHZCOENxb0QyM3lwR0pITHVJTTFubEhKM0ltd0pFNmR1QjRGZzFjRjBLWnBNZ3lQRDZDdWJaRG1CUms5LWxSODh4dzdleXhrWUJDaVNFWjdpOHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwUXIxSl9WWlU5ZElUUDZxOFVud1RqVnpoY24wcmpGM0NJRU41SktsaTFtaXZwMGlaSl9RSW16a1JjVWRvZXpka0dHUkJBX1J4QjhjamxB?oc=5",
       "date": "2026-11-28T13:03:00.000Z",
       "lang": "en",
       "titleKo": "쿠르드스탄 국민연합 관계자: '에르빌에 대한 공격은 우리에 대한 공격이다'",
@@ -889,165 +925,6 @@
         "act": "",
         "place": "디얄라주",
         "km": 91
-      }
-    },
-    {
-      "title": "Iraq Dismantles Two Oil Smuggling Networks and Seizes Perforated Pipeline in Babylon",
-      "source": "Daily Beirut",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmVjX29RRmdJOUFjbFlCWWlFUXlUN1p0NmthVlJKd0tqczNyUnV1V2VZRFl5ZVhiT2NzTzVNamp3M2taazBEMm9TdjJ1RXdHV1NGVHY4Wm1HTUxldjBwZ0toZnRNT2ZLMGx6NEplTmg2TlVmS1hQTHpndXJObW1xSEd0Sk14TlNYYXYwWmtnVHRsbVpyUlE0LW1ZM1B3WDlndGs5QmFvb3JwUzNvUTRFVjNwdUc?oc=5",
-      "date": "2026-11-28T12:22:31.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 바빌론에서 석유 밀수 조직 2곳 적발 및 천공된 송유관 압수",
-      "count": 1,
-      "sources": [
-        "Daily Beirut"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "힐라(바빌)",
-        "km": 81
-      }
-    },
-    {
-      "title": "محافظ نينوى يتفقد أعمال التسويات الترابية في مدينة الدامرجي",
-      "source": "شبكة الساعة",
-      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNUnNVQUxGNmJYbmRWd0lPb1U1Vi0xSEtfajM0al9JNjhCQTlKdERFOWdUY3JqMTRvci1xek4wQ0xHVHAyWlVMX0JFSi1OeGxjeURYQ2tvNi1PVVlWb05rdnlfYmJmYUNFSlhzNkRPYU9ocHYyN3BjZTRnNzJWYmZfLU5kMHU3YjM4Z2NlUFU3WjVBU1I0UXBKdzJDY3RkM2MyWHlDWEMwc3M4YTR2UGxwMXVPMC10eTRpcTlxVWo1NExFd29fb05fWF8xN2JlYmF4LWpmWXVGcm5sbjh5bVB6VnVZMzBpelFNSy1zVkpOSUhielk1aDJSSWZYc1NNZ2U4bnNuSGhKQ1VJNm84cGdmREJRV0poUXFGTlFMNFVjSDNJVmJNZ05sSHNaQ2V0N25DS040dUxJbnBGZ3VuTjRDclBFYkZjWXBZLU9NNEd5Qkx2MWFrSzlrN09pem9NMkZ0ZUdEUEpPVmdCNUhWQXpQUDRKOEhSVUptZ29DT0ZTSU5KZlREVFRrQndSU3FhY0E3S3lIekJ1ZFRUSXZ5ak92WjllMkRNYU9tVkdLVVJzWk1qTXA3NzI5UVN4TWNVM3h2akZMY0xSMldLY0JzRzdWTE5qejVxVjdnTzlEdGVsNGRfNHR3NkRjaGpIOVkzQQ?oc=5",
-      "date": "2026-11-28T12:20:02.000Z",
-      "lang": "ar",
-      "titleKo": "니네웨 주지사가 다마르지시의 토지 정비 작업을 점검하다",
-      "count": 1,
-      "sources": [
-        "شبكة الساعة"
-      ],
-      "related": [],
-      "tag": "날씨·재난",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "모술",
-        "km": 375
-      }
-    },
-    {
-      "title": "صحة نينوى: تسجيل حالتين بالسحايا في المحافظة دون وفيات",
-      "source": "شبكة الساعة",
-      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQZUtzQ3lnWWJ1UzZTbjNfVUFGcmQ4OHY0RlN2SFlpWWpfa0NtSExrWlRLNDh1RENuVlozT2dvZUFhTlRYT05vWTE0YzN5a1ctNGhzNm9jTzBPa3Q2dHJ2S0RTc0hxczgya2xCblVZSWYxekMyOGlpb2NjcHpWcUNyQVRIQ0RBb2VVZ1lndEpOUGFPLXpiWEpYRE15VW5lVzBta21UaXdHS3Q5V2NkLW1KTGNyNzhIeEpvTlZRX01qaENfVnFraUR4NGQ2d0xaemVMNlZoSFNlSGVUM1FlMHQ0VDlDTUYtZTRHY2UyWDNORU5lXzlTa19Rb2VIT3docjJzYTExY25TSVlEQkJxZXY2a3QzWFNjX242M19pdE1UVXp6X2EwLUdoVVJjekFPblJRYWNUN084cVJtbGF1ME83eXNjaFhpRDdub19raGp0Z2xiWmZPMUZlNmxSamR5WjE5MEQ0NWVKTFlQSDdoMURjWmpDZlJ1SXdTc25sNUN6VkYxX3VIRW5vWE51elFDSExvOUY5U1NMYnB2Ul94THJLVkp6TGhjbl8wa0F1emdOZ0lWQ3RDNnVqdWw0bFN0Zw?oc=5",
-      "date": "2026-11-28T12:09:06.000Z",
-      "lang": "ar",
-      "titleKo": "니네베 보건당국: 주 내 수막염 확진자 2명 발생, 사망자 없음",
-      "count": 1,
-      "sources": [
-        "شبكة الساعة"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "모술",
-        "km": 375
-      }
-    },
-    {
-      "title": "트럼프 “이라크 모든 무기는 국가가 통제해야” : 국제",
-      "source": "재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fZmdxNVdQdEgtR290VnJOLUpJSTVuWWlPTkUwdzNsNTBJMHQxQ0lUT19JTjdENUZ2V1JreDd4NXlTbnZfcGladThGbw?oc=5",
-      "date": "2026-11-28T11:51:18.000Z",
-      "lang": "ko",
-      "titleKo": "트럼프 “이라크 모든 무기는 국가가 통제해야” : 국제",
-      "count": 1,
-      "sources": [
-        "재경일보"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "مستشار خامنئي للحكومة العراقية: لا تكونوا أداة لتنفيذ سياسات ترامب",
-      "source": "شبكة الساعة",
-      "link": "https://alssaa.com/post/show/70888-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%84%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D9%83%D9%88%D9%86%D9%88%D8%A7-%D8%A3%D8%AF%D8%A7%D8%A9-%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-      "date": "2026-11-28T11:35:34.000Z",
-      "lang": "ar",
-      "titleKo": "مستشار خامنئي للحكومة العراقية: لا تكونوا أداة لتنفيذ سياسات ترامب",
-      "url": "https://alssaa.com/post/show/70888-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%84%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D9%83%D9%88%D9%86%D9%88%D8%A7-%D8%A3%D8%AF%D8%A7%D8%A9-%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "شبكة الساعة"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      }
-    },
-    {
-      "title": "العراق يفكك شبكة لتهريب النفط في بابل ويحبط محاولة تهريب بديالى",
-      "source": "جريدة البلاد",
-      "link": "https://www.albiladpress.com/news/2026/6620/finance/1033608.html",
-      "date": "2026-11-28T11:26:15.000Z",
-      "lang": "ar",
-      "titleKo": "العراق يفكك شبكة لتهريب النفط في بابل ويحبط محاولة تهريب بديالى",
-      "url": "https://www.albiladpress.com/news/2026/6620/finance/1033608.html",
-      "body": "أفاد مراسل \"العربية\" بأن جهاز الأمن الوطني في محافظة بابل فكك شبكة لتهريب منتجات النفط في منطقة \"الحصوة\". وأوضح المراسل، أن الاستخبارات العسكرية العراقية تحبط محاولة لتهريب مشتقات نفطية في ديالى. وفي محافظة البصرة، بدأ الجيش العراقي حملة لإزالة التجاوزات قرب الحقول النفطية، بحسب مراسل القناة، التي حصلت على صور خاصة...\nاقتصاد السبت 28 نوفمبر 2026 الصفحات المصورة | السبت 28 نوفمبر 2026 - العدد 6619 الرئيسية آخر الأخبار فيديو بلادنا اقتصاد الاقتصاد البحريني الاقتصاد الخليجي الاقتصاد الدولي دولي مسافات تكنولوجيا وذكاء اصطناعي مشاهير رياضة الدراسات والبحوث ما هو أبعاد الشركاء الاستراتيجيين شبكة المتعاونين موضوعات وندوات. تحقيقات وقضايا مشاريع ومبادرات البلاد آراء مدونات سيارات جديد الألعاب كاريكاتير ملاحق خاص للبلاد الأرشيف الصفحات المصورة في الحدث 1 وزير\"البلديات\" يعلن انطلاق الموسم الرابع عشر لسوق المزارعين البحرينيين في 5 ديسمبر بمشاركة 39 مزارعاً 2 بريطانيا تلغي ترخيص قناة \"اللؤلؤة\" 3 ناصر بن حمد: المنافسات الدولية فرصة لصقل مواهب اللاعبين الشباب 4 ناصر بن حمد: أهمية تطوير القدرات في ال",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "جريدة البلاد"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "디얄라주",
-        "km": 91
-      }
-    },
-    {
-      "title": "محافظ واسط يعلن تعطيل الدوام في المدارس يومي الأحد والاثنين لمواجهة السحايا » وكالة الانباء العراقية (واع)",
-      "source": "وكالة الانباء العراقية (واع)",
-      "link": "https://ina.iq/ar/local/280880-.html",
-      "date": "2026-11-28T11:20:39.000Z",
-      "lang": "ar",
-      "titleKo": "محافظ واسط يعلن تعطيل الدوام في المدارس يومي الأحد والاثنين لمواجهة السحايا » وكالة الانباء العراقية (واع)",
-      "url": "https://ina.iq/ar/local/280880-.html",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "وكالة الانباء العراقية (واع)"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "쿠트(와싯) 지역 휴무 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "쿠트(와싯)",
-        "km": 136
       }
     }
   ],
