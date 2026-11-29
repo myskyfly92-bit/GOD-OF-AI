@@ -241,16 +241,16 @@
    "level": 4,
    "regions": [
     {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "수도 니아메 제외 전 지역"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
      "remark": "니아메"
+    },
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "수도 니아메 제외 전 지역"
     }
    ],
    "written": "",
@@ -960,16 +960,16 @@
    "level": 4,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "4단계, 특별여행주의보 지정 지역을 제외한 지역"
-    },
-    {
      "level": 4,
      "levelName": "여행금지",
      "region": "일부",
      "remark": "벨라루스 브레스트 고멜 지역 내 우크라이나 국경에서 30km"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "4단계, 특별여행주의보 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -1495,6 +1495,12 @@
    "level": 4,
    "regions": [
     {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "아르메니아 접경 5km 구간"
+    },
+    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -1505,12 +1511,6 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "3, 4단계 지정 지역을 제외한 지역"
-    },
-    {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "아르메니아 접경 5km 구간"
     }
    ],
    "written": "",
@@ -1912,16 +1912,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "카슈미르, 카르길 시"
-    },
-    {
      "level": 1,
      "levelName": "여행유의",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "카슈미르, 카르길 시"
     }
    ],
    "written": "",
@@ -2318,16 +2318,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
     }
    ],
    "written": "",
@@ -2863,5 +2863,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-11-28T09:29:38.563169+00:00"
+ "generatedAt": "2026-11-29T09:31:16.746484+00:00"
 }
