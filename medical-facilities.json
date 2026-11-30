@@ -5,7 +5,7 @@
   "lon": 44.618
  },
  "radiusKm": 45,
- "updatedAt": "2026-11-23T10:45:30.587772+00:00",
+ "updatedAt": "2026-11-30T11:34:19.930239+00:00",
  "items": [
   {
    "id": "node/9547504717",
@@ -4654,23 +4654,6 @@
    "spec": []
   },
   {
-   "id": "node/8913876254",
-   "name": "Baghdad Hospital Al Shab",
-   "nameEn": "Baghdad Hospital Al Shab",
-   "nameAr": "",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.349969,
-   "lon": 44.416464,
-   "km": 25.6,
-   "spec": []
-  },
-  {
    "id": "node/11316399469",
    "name": "الدكتورةگلاويژ احمد",
    "nameEn": "Dr. Galawezh Ahmed Clinic",
@@ -4723,6 +4706,24 @@
    "lat": 33.357176,
    "lon": 44.422278,
    "km": 25.8,
+   "spec": []
+  },
+  {
+   "id": "node/6799188389",
+   "name": "الدكتور ضياء عبدالقادر جدوع",
+   "nameEn": "Dr. Diaa Abdel Qader Jadoua",
+   "nameAr": "الدكتور ضياء عبدالقادر جدوع",
+   "kind": "hospital",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.350519,
+   "lon": 44.414021,
+   "km": 25.8,
+   "enAuto": true,
    "spec": []
   },
   {
@@ -6260,23 +6261,6 @@
    "lat": 33.359542,
    "lon": 44.310508,
    "km": 34.1,
-   "spec": []
-  },
-  {
-   "id": "node/5141147329",
-   "name": "دكتورة سعاد الطائي",
-   "nameEn": "twety market",
-   "nameAr": "دكتورة سعاد الطائي",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "شارع الدولعي الرئيسي",
-   "lat": 33.364239,
-   "lon": 44.309358,
-   "km": 34.4,
    "spec": []
   },
   {
