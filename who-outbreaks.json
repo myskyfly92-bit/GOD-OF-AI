@@ -9,6 +9,14 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "WHO calls for equitable access to HIV services and innovations to end AIDS",
+      "date": "2026-11-30T05:00:00Z",
+      "summary": "Ahead of World AIDS Day, WHO is calling for renewed political commitment and sustained investment to ensure everyone can access lifesaving HIV prevention, testing, treatment and care. The call comes as the first shipments of generic lenacapavir, a long-acting injectable for HIV prevention, reach African countries, demonstrating how global collaboration can help bring scientific advances within reach.",
+      "link": "https://www.who.int/news/item/30-11-2026-who-calls-for-equitable-access-to-hiv-services-and-innovations-to-end-aids",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "Historic low in measles deaths, but immunization gaps threaten progress",
       "date": "2026-11-27T17:00:00Z",
       "summary": "Worldwide measles deaths are at a historic low as more children are vaccinated, the World Health Organization (WHO) said in a report released today. In 2025, an estimated 72 000 people died from measles worldwide, a 91% reduction since 2000.",
@@ -144,14 +152,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO advances work on quality standards for herbal medicines at expert meeting in Hong Kong, China",
-      "date": "2026-11-19T13:00:00Z",
-      "summary": "Expert Meeting members on the development of international herbal pharmacopeia© WHOThe WHO Global Traditional Medicine Centre convened experts from all six WHO regions on 16–18 November 2026 in Hong Kong SAR (China) to advance the development of internationally harmonized quality standards for herbal medicines. The three-day meeting was the latest in a series of online and in-person meetings held by WHO since November 2024 to develop the first volume of international quality standards of traditi",
-      "link": "https://www.who.int/news/item/19-11-2026-who-advances-work-on-quality-standards-for-herbal-medicines-at-expert-meeting-in-hong-kong--china",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Chikungunya virus disease - Switzerland",
       "date": "2026-11-17T15:36:13Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON618"
     }
   ],
-  "generatedAt": "2026-11-30T17:43:06.560750+00:00"
+  "generatedAt": "2026-12-01T08:03:15.498995+00:00"
 }
