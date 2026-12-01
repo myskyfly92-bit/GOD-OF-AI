@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:43:05.796Z",
+  "generatedAt": "2026-12-01T09:56:14.212Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
@@ -7,49 +7,70 @@
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-11-30T00:03:52.000Z"
+      "date": "2026-12-01T06:24:32.000Z"
     },
     {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
+      "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
+      "source": "질병관리청 감염병포털",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNHh3VzNpUzNLNlIxZ1ViM3dzUk1rUnlqZXVyNXhoV3E1bnJ4WWdleXJrN05LQzk0ZDNVb1d6aVpnMzVRTlpwcDFtRnBobUxRMzJteFkteVlVeWlxOTdtckw4ZjVfVlVsNkYtd3BEakQ4c3JsaGhKYmFUMjFCQXU3VllWenBPWlliQmRr?oc=5",
-      "date": "2026-11-29T14:34:49.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQ1Y5MHcxX3FQYWVIZ0xzdEU0bTNablRqWTV6QzZsVWZWeFNmSGEtRG9HYkJXR2xYbFVqR3RaTEIySGR0dGlGd3RIbUVya1dnZUhfQ1NpdFpGQU0?oc=5",
+      "date": "2024-06-10T03:38:59.000Z"
     },
     {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
+      "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
+      "source": "질병관리청 감염병포털",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYnBfak5mdGg4YVNGS1JnX0QxR3ZreHp6TGNpMzBZTWY2SXJUOGtTUkxfcFY4c0k2TlVyQTZKM2JjNzl3VGh4QktHS1Y2bzRWc1JmZWZlV3pmcHhpTG5YUjVGLVFNbDMxZHdSNklpRFRtdThjX2VnZGpHaEtuTHZpLUtTZGtLM082cnc?oc=5",
-      "date": "2026-11-27T21:49:27.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNUZlS2tac19jbDlnTlhBX2dhZXFnalhnN0xtWW1pUGFXWW9SSGtiekRnY0xNOW56NEswakd6Q3FtcEpfUW1rc2w4T0I1cUU1TFltbXJ6SW8xVWJ0?oc=5",
+      "date": "2024-06-10T02:47:27.000Z"
     },
     {
-      "title": "12월부터 희귀·중증난치질환자 건강보험 본인부담률 10%→7% 인하",
-      "source": "보건복지부 대표홈페이지",
+      "title": "FAQ",
+      "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb1NqUmk4VnFuVEx2YzVpa05FOGdKdjBlU25IMXBUR1R3UDFIUTg1VjlGTHJKS2xlTURzaGR0aW1uZHBvX0c2ZzB4MkVzQ3BPTmU2eWpQOG05bTNvb3NTS01ZV2VzNktNMEIxMkhIYnhRSUNUS3I3MWNKQ1I1Q0ZNWmllT2RFY2lxU1RSR0hCTVJyQVRwZFBGbXQ2OA?oc=5",
-      "date": "2026-11-24T04:18:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nc2VoNm9tZ1VNNWM1d0VUdHVGcm40WkY3S0RTcGstZVRxWVZuUkM4RS0zdGpYYmlYUGVKNFN4YnA3Y00zLUpuOWhqS3h6aTZkWnhFUEkzZHlHd1NPcmJucU5oTld4aHJVbWJnMlNPOVA?oc=5",
+      "date": "2026-06-12T08:29:41.000Z"
     },
     {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
+      "title": "수인성·식품매개 감염병",
+      "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDV2RFJ1LW1fUXFJbXM5OU5uV203RGZiT2psUHFrRzVnY0pDd3FKVmlfbUEzRm9tZnBXZ3pCZENZTk01UEhEWTR1RVpEQXNGYlB0V18zU0hiY21jb0hocVJjSUhfVm4tYkcxNGwwODJYVno4VENINHFYOS1jdHVhaGxnV2tFaGZZWEVV?oc=5",
-      "date": "2026-11-26T18:46:55.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZQl9OTjlxM2NaZDY4dXZ1LU51dUNFTGZsYWstcjJpNG5GajVQa2N6OWozdk9RdHpSZi1USGVEUTRqX2J6YWRuUU40c3dvdmVndUZJVTln?oc=5",
+      "date": "2025-12-16T14:07:01.000Z"
     },
     {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
+      "title": "레지오넬라증",
+      "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeU8wQ2piZHlYbGlqTVhhVG14SU5rZGZwZVJwcEllTUNVaTBvOGVfQW41TTFKNlhQRi1teUhUTUhPcXA5czR3YVZqU19nWHpFLThnakRCY1h2NnZsT3hLNDlFTWJHWXpLWU1ZUHJJU3ItbWJlazBBWXgyUXdUOUNsX2k2OURaRzFoVnow?oc=5",
-      "date": "2026-11-25T21:18:32.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52SW9Ma2pUR1JIZ1AxZHJEQnhtaFh1N1A0b3VVWTByTHVyVG9qQWJ1VmtMOElGdzM4MnRNdkVBd2dUa1F6OU82Mk44UGppVFlKb0UwUGRn?oc=5",
+      "date": "2025-12-16T16:14:22.000Z"
     },
     {
-      "title": "생계급여 선정기준 2030년까지 35%로 인상 및 중증장애인 가구 부양의무자 기준 폐지 추진",
-      "source": "보건복지부 대표홈페이지",
+      "title": "성홍열",
+      "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTNONEFyVTcwRl9Pa2ItYkhNYnA4MmpGMldDczh3cEphSnBfbnFoQWlwc0hkOXRoRFE1THdkT3hvampVd3E4UU02REExYlRXQlltMERzS3loTkhDOFBCRFpiLUk4b0ZmR2Nrbl9lVDNzVmM1Q2hkcTVBUjFtcVk3QzJrSlNmV0tPMFdqM1JrTkRYM3NuS09jVm1xbw?oc=5",
-      "date": "2026-11-23T04:35:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tcC03OGpvaW1sNlE0MmxfMzZYUy1PaEI1UU5aTWxLUlI2am9pbzVGU2gwT3hobGFfQmNRN3RMVkN3X3V2NUhMWDRCUnl2SXV6OE0yRXd3?oc=5",
+      "date": "2025-12-16T16:07:49.000Z"
+    },
+    {
+      "title": "생명윤리법관련민원안내",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IMldCN1BaVVZ1VFl6UG5uQWZ1RkpzMGx5WVc2YjhTaEI0QnphSzhvMmdxel80cm9oRV9mLXJKVUY0ZHF2cDdjejBGNGtxYzhkX1NtQmhn?oc=5",
+      "date": "2026-08-27T08:50:18.000Z"
+    },
+    {
+      "title": "감염병 신고 대응 및 대국민 상담서비스",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RMks2dV85b3pBa2VRMXpYaXdEcDY3V25XUjJrVTdwNWhwS3NPZ1lMSlgyeEE2SnBKSEMxcE16UGdlSW44bElVd2tyQ0ZQdl9PbV9BZXhR?oc=5",
+      "date": "2026-08-23T18:26:23.000Z"
+    },
+    {
+      "title": "신고현황",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MbExBX0JEd0RiZmxBQ3djZnFIQjdYUGwycC1BdUlvMDFDV0VOLUFmbU5QSU00TmNINE5BdmE5NlRVSThkN0c3TVJDa3dHRFJJWlNKWkZ3?oc=5",
+      "date": "2025-12-16T16:42:42.000Z"
     },
     {
       "title": "건강교육 자료실",
@@ -64,27 +85,6 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFJpSGhlekhsQ3pEVkZRVHRrTTV5cW1Yb3RrU3QySnhZN1dFMkxzNlRyMnJQTTd3U1ZvYklmZnJ0ZURIUkFRcXN4NDlyZl9sazl5N2RBSFBGRmxPN1MwT0QzOEdhajlHYlV0UV9IenN2TDBnVko4MFM2MWNhUk9PVHhaLXFfZENiRHZLdUtTX3kzREx1dmdNLXh0ZmIwRjhfSk5WSEJzdmZlaHYwUFJNd2VwaEZ2ZTBkS2NmMEl3?oc=5",
       "date": "2026-11-25T09:05:43.000Z"
-    },
-    {
-      "title": "건강교육 자료실",
-      "source": "국가건강정보포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdjcxSVRIQ1BjR0lFaHlfNHhNQUc4QmNzajQ4bmQtNTRtb0VSakYySER5ZUE1T1A4STIzZXBWd2pCcG9JV2lWUHY2Unlpa2JWWkV2Zl9La1JacFhfZXozOGVLbG1tWmNsOFBSZnBGTUtkVy1ZR1NKRktSU01XWWZjeXBJYXBOUXoxZUt4QnZJMGIzZFZ3WlNZSlFPU1k2WTJOc0RPWS1NR2VJLUt1cU5vMXdFaWgzTURHX01uc2tB?oc=5",
-      "date": "2026-11-24T21:23:45.000Z"
-    },
-    {
-      "title": "건강교육 자료실",
-      "source": "국가건강정보포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZms1NDRBY0xyT0ZQSjhkdmo5U3lSMm5GbHVTQmR5T0tEM25laW5PS0xMMl8yVV9mam4ydUp1TTA4MC1oSHV6d1Z6UnRrSmcwUkl4QXk4TDVNTUdmOG41X2prUkhGQld2UTlFcU4yTU40akFvaExfczBsNFFVU0VXMldYZlJhbl9SRHNfemhQYWtQWXFhTENYbVUxQ3F0TlhvMFhvZlN2anlvNkVUeTdxcmMzN3AwSGViQVJBN013?oc=5",
-      "date": "2026-11-24T12:37:26.000Z"
-    },
-    {
-      "title": "알기쉬운 건강용어 상세보기(습관성 유산)",
-      "source": "국가건강정보포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmdDM2d6b1B4NUwwVllzWkpsSGNIQWhGcFVnUWFWVTdzd29jQXhzM2ZQdkFhZGxoRXBSdWlvb2t2S3k1YzI0V2FHSDY1bHBLTkl4TWItWXlzRGgzeHEwMGdab0JvejRVUGxNT2pzb3QyLUo4cVd6MTBSSWZqSTc5a3hISWZldXhOS1RiUkJNSTV0MllfdWViZ1Y4blZOLVB0VzBFX2pjbUF1YnIxdzZQc0xBMnB2WTE0TWc?oc=5",
-      "date": "2026-11-28T19:21:14.000Z"
     }
   ]
 }
