@@ -7,6 +7,7 @@
 // - 이전 파일에 있던 기사도 기간 안이면 남겨서, 검색에 잠깐 안 잡혀도 목록이 비지 않게 한다
 
 const fs = require("fs");
+const { badKo, stripAr, srcKo } = require("./ar-ko.js"); // 아랍어가 화면에 그대로 남지 않게
 // NEWS_CFG=health 로 돌리면 '보건 > 세계 보건 이슈' 용 (감염병 유행·페스트·에볼라 등)
 const CFGS = {
   bismayah: {
@@ -234,6 +235,7 @@ const CLAUDE_SYSTEM = [
   "- 질병명은 의학 용어로: plague → 페스트, cholera → 콜레라, haemorrhagic fever(Crimean-Congo) → 크림-콩고 출혈열.",
   "- 사람 이름은 현지 발음대로 한글로 적는다. 숫자·날짜·단위는 그대로 살린다.",
   "- 입력에 줄바꿈이 있으면 같은 줄 구조를 유지한다.",
+  "- 원문이 중간에 잘려 있거나 불완전해도 있는 부분까지만 번역한다. 사과·설명·질문을 쓰지 않고, 아랍어를 번역문에 그대로 남기지 않는다.",
 ].join("\n");
 async function translateClaude(text, from, kind) {
   if (!CLAUDE_KEY || claudeOff || claudeCalls >= CLAUDE_MAX_CALLS) return "";
@@ -325,9 +327,9 @@ async function extractHoliday(n) {
   } catch (e) { return null; }
 }
 async function translate(text, from, kind) {
-  try { const t = await translateClaude(text, from, kind || "title"); if (t) return t; } catch (e) { /* 아래로 */ }
-  try { const t = await translateGtx(text, from); if (t) return t; } catch (e) { /* 아래로 */ }
-  try { return await translateMyMemory(text, from); } catch (e) { return ""; }
+  try { const t = await translateClaude(text, from, kind || "title"); if (t && !badKo(t)) return t; } catch (e) { /* 아래로 */ }
+  try { const t = await translateGtx(text, from); if (t && !badKo(t)) return t; } catch (e) { /* 아래로 */ }
+  try { const t = await translateMyMemory(text, from); return t && !badKo(t) ? t : ""; } catch (e) { return ""; }
 }
 
 // 구글 뉴스 주소(news.google.com/rss/articles/…)를 실제 기사 주소로 바꾼다
@@ -384,14 +386,14 @@ async function articleText(url) {
 // 긴 글 번역: 문단별로 잘라서 번역 (주소 길이 제한 때문에)
 async function translateLong(text, from) {
   // AI 번역이 되면 본문을 한 번에 (문맥을 살려서)
-  if (CLAUDE_KEY && !claudeOff) { const t = await translateClaude(text, from, "body"); if (t) return t; }
+  if (CLAUDE_KEY && !claudeOff) { const t = await translateClaude(text, from, "body"); if (t && !badKo(stripAr(t))) return stripAr(t); }
   const out = [];
   for (const para of text.split("\n")) {
     if (!para.trim()) continue;
     out.push((await translate(para, from)) || "");
     await sleep(250);
   }
-  return out.filter(Boolean).join("\n");
+  return stripAr(out.filter(Boolean).join("\n"));
 }
 
 function loadPrev() {
@@ -400,7 +402,8 @@ function loadPrev() {
 
 async function main() {
   const prev = loadPrev();
-  const prevKo = new Map(prev.filter((n) => n.titleKo).map((n) => [n.link, n.titleKo]));
+  prev.forEach((n) => { if (n.sourceOrig) n.source = n.sourceOrig; }); // 판단(공식 출처 등)은 원래 이름으로
+  const prevKo = new Map(prev.filter((n) => n.titleKo && (n.lang === "ko" || !badKo(n.titleKo))).map((n) => [n.link, n.titleKo]));
   const found = [];
   let ok = 0;
   for (const s of SEARCHES) {
@@ -444,7 +447,8 @@ async function main() {
     const old = prevByLink.get(n.link) || prevByTitle.get(tkey(n.title)) || {};
     if (n.lang === "ko") n.titleKo = n.title;
     else {
-      n.titleKo = RETRANSLATE && CLAUDE_KEY ? "" : (n.titleKo || old.titleKo || prevKo.get(n.link) || "");
+      // 아랍어가 그대로 남은 '번역'(번역 실패 때 원문을 복사해 둔 것)은 없는 것으로 보고 다시 번역
+      n.titleKo = RETRANSLATE && CLAUDE_KEY ? "" : ([n.titleKo, old.titleKo, prevKo.get(n.link)].find((t) => t && !badKo(t)) || "");
       if (!n.titleKo) {
         n.titleKo = await translate(n.title, n.lang);
         if (n.titleKo) translated++;
@@ -455,7 +459,9 @@ async function main() {
     const tidy = (t) => decodeEntities(t || "").replace(/&#\d*;?/g, " ").replace(/[ \t]+/g, " ").trim();
     if (old.body !== undefined && old.tried) {
       n.url = old.url; n.body = tidy(old.body); n.bodyKo = tidy(old.bodyKo); n.tried = true;
-      if (RETRANSLATE && CLAUDE_KEY && n.body && n.lang !== "ko") { const t = await translateLong(n.body, n.lang); if (t) n.bodyKo = tidy(decodeEntities(t)); }
+      const redo = n.body && n.lang !== "ko" && ((RETRANSLATE && CLAUDE_KEY) || badKo(stripAr(n.bodyKo)));
+      if (redo) { const t = await translateLong(n.body, n.lang); n.bodyKo = t ? tidy(decodeEntities(t)) : ""; }
+      if (n.lang !== "ko") n.bodyKo = badKo(stripAr(n.bodyKo)) ? "" : stripAr(n.bodyKo);
       continue;
     }
     if (bodies >= BODY_PER_RUN) continue;
@@ -464,9 +470,18 @@ async function main() {
     n.body = n.url !== n.link || !/news\.google\.com/.test(n.url) ? await articleText(n.url) : "";
     n.bodyKo = n.body ? (n.lang === "ko" ? n.body : await translateLong(n.body, n.lang)) : "";
     n.bodyKo = decodeEntities(n.bodyKo).replace(/&#\d*;?/g, " ");
+    if (n.lang !== "ko") n.bodyKo = badKo(stripAr(n.bodyKo)) ? "" : stripAr(n.bodyKo);
     n.tried = true;
     console.log(`  본문 ${n.body ? n.body.length + "자" : "못 가져옴"} · ${n.url.slice(0, 80)}`);
     await sleep(500);
+  }
+  // 제목 번역이 끝내 안 된 외국어 기사는 이번에는 싣지 않는다 (다음 실행에 다시 번역 시도)
+  for (let i = list.length - 1; i >= 0; i--) {
+    const n = list[i];
+    if (n.lang === "ko" || !badKo(n.titleKo)) continue;
+    const t = await translate(n.title, n.lang); await sleep(300);
+    if (t && !badKo(t)) { n.titleKo = t; translated++; }
+    else { console.log("번역 실패로 제외:", String(n.title).slice(0, 60)); list.splice(i, 1); }
   }
   try {
     const seenK = new Set();
@@ -513,7 +528,7 @@ async function main() {
   // 제목 앞뒤에 붙은 매체 이름 떼기 ('샤팍뉴스..', 'INA / ', ' - Al-Monitor')
   if (CFG.GROUP) list.forEach((n) => {
     const cl = (t) => String(t || "").replace(/^(샤[팍팩파]\s?뉴스|샤파크나|트와일라잇\s?뉴스|황혼\s?뉴스|Shafaq News|شفق نيوز|السومرية نيوز|INA|이나|IQ News|Rudaw|루다우|Kurdistan24|쿠르디스탄24)\s*(\.\.|\/|:|-|·|…)\s*/i, "").replace(/\s[-–|]\s[^-–|]{2,40}$/, "").replace(/\s+/g, " ").trim();
-    n.titleKo = cl(n.titleKo || n.title); if (n.lang !== "ko") n.title = cl(n.title);
+    n.titleKo = cl(n.titleKo || (n.lang === "ko" ? n.title : "")); if (n.lang !== "ko") n.title = cl(n.title);
   });
   // 같은 사건을 여러 매체가 쓴 기사 묶기 (제목 낱말이 많이 겹치고 3일 안이면 같은 사건)
   if (CFG.GROUP) {
@@ -642,6 +657,19 @@ async function main() {
     const c = { r: 0, y: 0, g: 0 }; list.forEach((n) => { c[n.impact.lv]++; });
     console.log(`현장 영향: 즉시 주의 ${c.r} · 지켜볼 것 ${c.y} · 참고 ${c.g} · 브리핑 ${out.brief.length}건`);
   }
+  // 같은 소식 다른 보도 중 번역 안 된 줄은 빼고, 언론사 이름은 한국어로 (사전 → 영문 병기 → 번역)
+  const srcCacheFile = "cache/src-ko.json";
+  let srcCache = {}; try { srcCache = JSON.parse(fs.readFileSync(srcCacheFile, "utf-8")); } catch (e) { srcCache = {}; }
+  const trSrc = (t) => translate(t, "ar", "title");
+  const ko = async (x) => (x ? srcKo(x, trSrc, srcCache) : x);
+  for (const n of list) {
+    if (n.related) n.related = n.related.filter((r) => r.titleKo && !badKo(r.titleKo));
+    if (n.source) { n.sourceOrig = n.source; n.source = await ko(n.source); }
+    if (n.sources) n.sources = await Promise.all(n.sources.map(ko));
+    for (const r of n.related || []) if (r.source) r.source = await ko(r.source);
+  }
+  for (const a of out.alerts || []) if (a.source) a.source = await ko(a.source);
+  try { fs.mkdirSync("cache", { recursive: true }); fs.writeFileSync(srcCacheFile, JSON.stringify(srcCache, null, 1)); } catch (e) { /* 다음에 */ }
   fs.writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n", "utf-8");
   const by = (l) => list.filter((n) => n.lang === l).length;
   console.log(`::notice::번역: AI ${claudeCalls}회${CLAUDE_KEY ? (claudeOff ? " (AI 막힘 → 구글로 대체)" : "") : " (키 없음 → 구글)"} · 새 제목 ${translated}건`);

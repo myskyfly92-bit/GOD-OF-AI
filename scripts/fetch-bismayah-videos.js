@@ -76,6 +76,8 @@ const relevant = (v) => {
 };
 const langOf = (s) => /[؀-ۿ]/.test(s) ? "ar" : /[가-힣]/.test(s) ? "ko" : "en";
 
+const { badKo, srcKo } = require("./ar-ko.js"); // 아랍어 제목·채널명이 그대로 나오지 않게
+let srcCache = {}; try { srcCache = JSON.parse(require("fs").readFileSync("cache/src-ko.json", "utf-8")); } catch (e) { srcCache = {}; }
 async function translate(text, from) {
   try {
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${from}&tl=ko&dt=t&q=${encodeURIComponent(text.slice(0, 500))}`;
@@ -131,9 +133,12 @@ async function main() {
   let tr = 0;
   for (const v of items) {
     v.lang = langOf(v.title);
-    if (v.lang !== "ko" && !v.titleKo) { v.titleKo = await translate(v.title, v.lang); if (v.titleKo) tr++; await new Promise((r) => setTimeout(r, 300)); }
+    if (v.lang !== "ko" && badKo(v.titleKo)) v.titleKo = "";
+    if (v.lang !== "ko" && !v.titleKo) { v.titleKo = await translate(v.title, v.lang); if (badKo(v.titleKo)) v.titleKo = ""; if (v.titleKo) tr++; await new Promise((r) => setTimeout(r, 300)); }
+    if (v.channel) { v.channelOrig = v.channelOrig || v.channel; v.channel = await srcKo(v.channelOrig, (t) => translate(t, "ar"), srcCache); }
     if (v.lang === "ko") delete v.titleKo;
   }
+  try { fs.mkdirSync("cache", { recursive: true }); fs.writeFileSync("cache/src-ko.json", JSON.stringify(srcCache, null, 1)); } catch (e) { /* 다음에 */ }
   fs.writeFileSync(OUT, JSON.stringify({ updated: new Date(now).toISOString(), count: items.length, items }, null, 1));
   console.log(`저장 완료: ${items.length}개 (이번 검색에서 ${got}개 확인 · 새로 번역 ${tr}개)`);
 }

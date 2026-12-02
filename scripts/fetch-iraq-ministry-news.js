@@ -56,6 +56,8 @@ async function searchNews({ lang, q, hl, gl, ceid }) {
 }
 
 // 무료 번역 (MyMemory). 하루 무료 한도가 있어서 제목만, 짧게 번역한다.
+const { badKo, srcKo } = require("./ar-ko.js"); // 아랍어 제목·출처가 그대로 나오지 않게
+let srcCache = {}; try { srcCache = JSON.parse(require("fs").readFileSync("cache/src-ko.json", "utf-8")); } catch (e) { srcCache = {}; }
 async function translate(text, from) {
   try {
     const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 480))}&langpair=${from}|ko`;
@@ -110,19 +112,23 @@ async function main() {
 
     for (const n of list) {
       n.titleKo = prevKo.get(n.link) || "";
+      if (n.lang !== "ko" && badKo(n.titleKo)) n.titleKo = "";
       if (!n.titleKo) {
         n.titleKo = await translate(n.title, n.lang);
+        if (n.titleKo && n.lang !== "ko" && badKo(n.titleKo)) n.titleKo = "";
         if (n.titleKo) translated++;
         await sleep(400);
       }
+      if (n.source) n.source = await srcKo(n.source, (t) => translate(t, "ar"), srcCache);
     }
-    out[topic] = list;
+    out[topic] = list.filter((n) => n.lang === "ko" || n.titleKo); // 번역 안 된 아랍어 제목은 싣지 않음
   }
 
   if (!ok) {
     console.error("[오류] 모든 검색에 실패했습니다. 기존 파일을 유지합니다.");
     process.exit(1);
   }
+  try { require("fs").mkdirSync("cache", { recursive: true }); require("fs").writeFileSync("cache/src-ko.json", JSON.stringify(srcCache, null, 1)); } catch (e) { /* 다음에 */ }
   require("fs").writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n", "utf-8");
   console.log(`저장 완료: 보건부 ${out.health.length}건 · 환경부 ${out.environment.length}건 · 새로 번역 ${translated}건`);
 }

@@ -3,7 +3,7 @@
   "items": [
     {
       "title": "Baghdad and Erbil agree on oil, gas and budget disputes",
-      "source": "شفق نيوز",
+      "source": "샤팍뉴스",
       "link": "https://shafaq.com/en/Iraq/Baghdad-and-Erbil-agree-on-oil-gas-and-budget-disputes",
       "date": "2026-12-01T21:20:21.000Z",
       "lang": "en",
@@ -14,22 +14,22 @@
       "tried": true,
       "count": 4,
       "sources": [
-        "شفق نيوز"
+        "샤팍뉴스"
       ],
       "related": [
         {
           "titleKo": "샤파크 뉴스.. 바그다드, 에르빌 시장에서 달러 가치 하락",
-          "source": "شفق نيوز",
+          "source": "샤팍뉴스",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbUxmdldVNjlybDR0V0V2RkdUa2RQMW1VOHluOFhEWVl3dXBSaVNCdGYtMWdBNk9vRy12MFR5RF84TFlpTFEteW1OMER4Ym10aVJjSzBtWFBBWEo4MEQtSjkwbEpmZjJQYUdXc19LYkdnRDN4MXI2aUtxWQ?oc=5"
         },
         {
           "titleKo": "샤파크 뉴스..출처: 바그다드-에르빌 회담, 국경 보안에서 미국의 역할 검토",
-          "source": "شفق نيوز",
+          "source": "샤팍뉴스",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzQzUFQwcHhvOWFhY0ZkU3JIUXhhRm95UHVXNjlRdUpRMU1jeG5Sb2JTRmZMU1ZrRWt3LVVrdDBfTXRfR01BWlZ0VnJ4bU5SeGlsMVVBc2lqaGdBdnFsLUFjSnIwM2FkcjlXVnl2ZkVLcjc5LWNuUktfUjA4eHQxMTFzTjc1Q1drQWs3S1lhMUwxVkJLZnc?oc=5"
         },
         {
           "titleKo": "샤파크 뉴스.. 이라크, 2026년 석유 밀수 단속으로 용의자 134명 검거",
-          "source": "شفق نيوز",
+          "source": "샤팍뉴스",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGNIRmlYWXdGNzg2NE9tQnRSeGlaTkVxRXZlY3prLTdlUV9yYkdNal9GSk4waVNLd0ZPbzZmdUVxN0VXeFFOR3FocHpIWDF5R0VrRHA5S2daSjQ1ZVB3MHVpMjlPRTdvc3ZTRnNRU00wZVdmblVUU0tNejFuVnh6eDJ0RGZna0Y4dEt4WQ?oc=5"
         }
       ],
@@ -40,11 +40,12 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "بغداد وأربيل من التصعيد إلى التهدئة.. 3 تفاهمات ولجنة للملفات العالقة",
-      "source": "شبكة تواصل الإخبارية",
+      "source": "타와술 뉴스",
       "link": "https://twaslnews1.twaslnews.com/8637588/",
       "date": "2026-12-01T21:02:54.000Z",
       "lang": "ar",
@@ -55,7 +56,7 @@
       "tried": true,
       "count": 1,
       "sources": [
-        "شبكة تواصل الإخبارية"
+        "타와술 뉴스"
       ],
       "related": [],
       "tag": "휴일·행사",
@@ -65,7 +66,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "شبكة تواصل الإخبارية"
     },
     {
       "title": "Iraq, Kurdistan Region Agree on Three Disputed Issues at Baghdad National Dialogue Conference",
@@ -109,11 +111,12 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "قطع الطريق الحولي في طوزخورماتو بسبب السيول - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم",
-      "source": "شفقنا العراق",
+      "source": "샤파크나 이라크",
       "link": "https://iraq.shafaqna.com/AR/677579/",
       "date": "2026-12-01T20:40:42.000Z",
       "lang": "ar",
@@ -124,7 +127,7 @@
       "tried": true,
       "count": 1,
       "sources": [
-        "شفقنا العراق"
+        "샤파크나 이라크"
       ],
       "related": [],
       "tag": "날씨·재난",
@@ -134,7 +137,8 @@
         "act": "",
         "place": "카르발라",
         "km": 86
-      }
+      },
+      "sourceOrig": "شفقنا العراق"
     },
     {
       "title": "Iraqi crude: Egypt gets first 2mn barrels in $200mn deal",
@@ -159,7 +163,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "DNE Africa"
     },
     {
       "title": "مجلس القضاء الأعلى: اتفاق على حل 3 ملفات خلافية بين بغداد وأربيل",
@@ -174,13 +179,13 @@
       "tried": true,
       "count": 2,
       "sources": [
-        "قناة المملكة",
+        "알맘라카 TV",
         "Kurdistan TV"
       ],
       "related": [
         {
           "titleKo": "바그다드와 에르빌 간 3가지 쟁점 사안에 대한 합의 및 이행을 위한 후속 조치 위원회 구성",
-          "source": "قناة المملكة",
+          "source": "알맘라카 TV",
           "link": "https://almamlakatv.com/ar/news/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-3-%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%81%D9%8A%D8%A9-%D9%88%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D9%84%D8%AC%D9%86%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0"
         }
       ],
@@ -191,11 +196,12 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan TV"
     },
     {
       "title": "اتفاق على تسوية قضايا خلافية بين حكومتي بغداد وإقليم كردستان",
-      "source": "هذا اليوم",
+      "source": "하다 알야움",
       "link": "https://hathalyoum.net/articles/4274127",
       "date": "2026-12-01T20:33:57.000Z",
       "lang": "ar",
@@ -206,7 +212,7 @@
       "tried": true,
       "count": 1,
       "sources": [
-        "هذا اليوم"
+        "하다 알야움"
       ],
       "related": [],
       "tag": "정치·선거",
@@ -216,7 +222,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "هذا اليوم"
     },
     {
       "title": "Positive Meeting Between Top Kurdistan Region and Iraqi Leaders at Baghdad National Dialogue Conference",
@@ -241,7 +248,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "Canadian parliamentary group calls for preserving Kurdistan Region’s autonomy",
@@ -266,11 +274,12 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "The New Region"
     },
     {
       "title": "توترات بغداد وأربيل تتصاعد.. حظر نقل الذهب والهواتف جواً إلى مطاري الإقليم",
-      "source": "تركيا عاجل",
+      "source": "튀르키예 속보",
       "link": "https://turkey-breaking.com/news/2026/12/01/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AD%D8%B8%D8%B1/",
       "date": "2026-12-01T19:06:02.000Z",
       "lang": "ar",
@@ -281,7 +290,7 @@
       "tried": true,
       "count": 1,
       "sources": [
-        "تركيا عاجل"
+        "튀르키예 속보"
       ],
       "related": [],
       "tag": "기타",
@@ -291,7 +300,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "تركيا عاجل"
     },
     {
       "title": "Trump backs Iraq’s Al-Zaidi as Baghdad and Erbil hold crucial talks",
@@ -309,7 +319,7 @@
         "IraqiNews",
         "Rudaw",
         "The New Region",
-        "شبكة تواصل الإخبارية",
+        "타와술 뉴스",
         "PUKmedia",
         "Report.az"
       ],
@@ -326,7 +336,7 @@
         },
         {
           "titleKo": "이라크 총리, 트럼프 대통령과 이라크 정세 논의",
-          "source": "شبكة تواصل الإخبارية",
+          "source": "타와술 뉴스",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ja2NtSGVRWVQ3dTZjbHFLN1h5d3dWMWZqOWU1TFVXcnlGTGtzRUJBYi1hZjlHRk5LYlladE5pRk1VWjlfOW5KVkJkWHNad2pDR3h3?oc=5"
         },
         {
@@ -347,7 +357,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "IraqiNews"
     },
     {
       "title": "Baghdad and Erbil hold high-level talks over Iraq’s federal authority",
@@ -372,11 +383,12 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "IraqiNews"
     },
     {
       "title": "أربيل تؤكد عدم تعطيل الدوام الرسمي غداً الأربعاء",
-      "source": "موقع كلمة الإخباري",
+      "source": "칼리마 뉴스",
       "link": "https://kalimaiq.com/news/details/74836",
       "date": "2026-12-01T18:54:36.000Z",
       "lang": "ar",
@@ -387,7 +399,7 @@
       "tried": true,
       "count": 2,
       "sources": [
-        "موقع كلمة الإخباري",
+        "칼리마 뉴스",
         "Kurdistan TV"
       ],
       "related": [
@@ -404,18 +416,19 @@
         "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
         "place": "에르빌",
         "km": 338
-      }
+      },
+      "sourceOrig": "موقع كلمة الإخباري"
     },
     {
       "title": "العراق: اجتماع برعاية أمريكية لحل أزمة منافذ وحقول نفط كردستان",
-      "source": "القدس العربي",
+      "source": "알쿠드스 알아라비",
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdlYzV2lYN0dTWDBYMWt1cHFmTlM3ODd1R19qaTZWand3TUZHMTE3OVlzM0VETXNYVzdPTGx0TXZ1QTJuaXBWeElCX0JpOGFFZ1lKazZRYkRLRTFURFBKazJ6alhqSmNCeW8xUXJyVlhSMzJocFh4UEh3RG1aYk04TTNhWV9IZm5mNEdkTkMzME1vQzJkWDkzRUhaQnAxY2VlelQzbjY5R0dKYnJvQjhOeGxHM2RQZlZuMWtzLWtNNTYybzR4RG9UR08xSmZPcUZxWTVfUjZ1UkdjaWdudnJzUjZTM25fdTNQVEdobW0wM3VGOTJ4RkZwTTNtclp2c3lWZ2pVWVgzQ3d3dkNRSVZYQmtTRFhNdnBxVE9KMHV3TklHTC0yRy1nOEJOUDFGTGZobFkyMm9XVUNqRDJVajZDQTBXSTd4dw?oc=5",
       "date": "2026-12-01T18:45:19.000Z",
       "lang": "ar",
       "titleKo": "이라크: 쿠르드 유전 및 수출항 위기 해결을 위한 미국 주최 회의",
       "count": 1,
       "sources": [
-        "القدس العربي"
+        "알쿠드스 알아라비"
       ],
       "related": [],
       "tag": "경제·유가",
@@ -425,7 +438,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "القدس العربي"
     },
     {
       "title": "Iraqi Prime Minister, US President Discuss Developments in Iraq, Region - Fana News -",
@@ -446,7 +460,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Fana News -"
     },
     {
       "title": "Trump backs Iraqi premier’s reforms, push to extend state authority across Iraq",
@@ -467,7 +482,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Anadolu Ajansı"
     },
     {
       "title": "이라크는 사우디아라비아와의 의견 차이로 OPEC 탈퇴를 고려하고 있다는 보도를 부인했습니다.",
@@ -488,7 +504,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Vietnam.vn"
     },
     {
       "title": "엑슨, 일일 100만 배럴 생산 규모의 유전을 통해 이라크 사업 확대 추진 - 블룸버그 뉴스",
@@ -509,7 +526,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "TradingView"
     },
     {
       "title": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat",
@@ -530,18 +548,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Bloomberg"
     },
     {
       "title": "محافظ أربيل لـ(واع): لا تعطيل للدوام غداً والأمطار بلغت 72 ملم بغزارة ستستمر حتى الليلة",
-      "source": "وكالة الانباء العراقية (واع)",
+      "source": "이라크 국영통신(INA)",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aMTNzOFdjMl9GS2Y0bTVOc0RrTlRiWkFpQkF1Y2ZZRE9tQndLYVNzQ2pkc0RCTDY5cFlkMnRaNXhsbHktbjYwejRVeVUwbm8?oc=5",
       "date": "2026-12-01T16:57:32.000Z",
       "lang": "ar",
       "titleKo": "에르빌 주지사, 이라크 통신(INA)에: 내일 업무 중단 없음. 강우량 72mm로 폭우가 오늘 밤까지 계속될 예정.",
       "count": 1,
       "sources": [
-        "وكالة الانباء العراقية (واع)"
+        "이라크 국영통신(INA)"
       ],
       "related": [],
       "tag": "휴일·행사",
@@ -551,18 +570,19 @@
         "act": "상황실 날씨·모래폭풍 예보 확인 후 작업 조정",
         "place": "에르빌",
         "km": 338
-      }
+      },
+      "sourceOrig": "وكالة الانباء العراقية (واع)"
     },
     {
       "title": "انطلاق أعمال الدورة الـ31 للجنة الأردنية العراقية المشتركة في بغداد الأربعاء",
-      "source": "الحقيقة الدولية",
+      "source": "알하키카 알두왈리야",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HTkowMFY1SC1DbGFHMW5rc1VIdlNreDZONGg0dVhldmx4UUc1SHVSdTItbTdmSlhLdXZJeUpfbXMxMFlG?oc=5",
       "date": "2026-12-01T16:13:00.000Z",
       "lang": "ar",
       "titleKo": "수요일 바그다드에서 제31차 요르단-이라크 합동위원회 회의 개막",
       "count": 1,
       "sources": [
-        "الحقيقة الدولية"
+        "알하키카 알두왈리야"
       ],
       "related": [],
       "tag": "기타",
@@ -572,18 +592,19 @@
         "act": "",
         "place": "도라",
         "km": 22
-      }
+      },
+      "sourceOrig": "الحقيقة الدولية"
     },
     {
       "title": "Interior Ministers of Iraq and Bahrain Affirm Regional Security Is Interconnected and Indivisible » Iraqi News Agency",
-      "source": "وكالة الانباء العراقية (واع)",
+      "source": "이라크 국영통신(INA)",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWW5CRTROd3RBSzQ3c0lwU3FwQW01bmtWbnFzaUlUZ3Y2VTJOd3BEVUhHLVQtWFQ0ZVF1Y2QtN0ZOTHktdU5GZWpXMUpjM085QmdremVjRk9vRTBONF8zODhHd1FKdjBIal9HakZGVTVfRnRKZmc0VDVtd2Q2aGpoWXZkM0U5NC1CREN3a1E2ZDN0OEdWT085TzZkN203ajRDdnh6VnNpMFIzbm5sSnJmT21tRkZSRWRxZlJ2bmZuaHVPSDVMU1A0eVJsYU92dDlB?oc=5",
       "date": "2026-12-01T15:59:18.000Z",
       "lang": "en",
       "titleKo": "이라크와 바레인의 내무부 장관, 지역 안보가 상호 연관되어 있으며 분리될 수 없음을 확인 » 이라크 뉴스 통신",
       "count": 1,
       "sources": [
-        "وكالة الانباء العراقية (واع)"
+        "이라크 국영통신(INA)"
       ],
       "related": [],
       "tag": "치안·테러",
@@ -593,18 +614,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "وكالة الانباء العراقية (واع)"
     },
     {
       "title": "Iraqi FM urges counterterrorism beyond military measures",
-      "source": "شفق نيوز",
+      "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGV6Y3ByQVdtd0J3R1piRGVoVEd0VEFsN3hVZURYaVMxdUsyamgtZFlHeHhCekNMSzh3TUNfNVdMRzlNT2FpUE5BWmFkNjBOemVmS3labTNleUVKYU5za2xvWmJGaXF0NEFTdFRJbmRlbF8tYWlKNll2Ml91eEtidXZoazFjTHQtU2xHcVN0QXU?oc=5",
       "date": "2026-12-01T15:37:43.000Z",
       "lang": "en",
       "titleKo": "샤파크 뉴스.. 이라크 외무장관, 군사적 조치를 넘어선 대테러 대응 촉구",
       "count": 1,
       "sources": [
-        "شفق نيوز"
+        "샤팍뉴스"
       ],
       "related": [],
       "tag": "치안·테러",
@@ -614,18 +636,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "انطلاق اجتماع \"الحوار الوطني\" لاحتواء خلاف بغداد واربيل",
-      "source": "شفق نيوز",
+      "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQSGNnLVQyRFhBTEp3TWtocHpyUHNBRVVlZWpWWFFsRWh3MFhrWXFIci1ZeHpvOEZsNjFhbW1iMmlTZXoxaW9QS2lBeU1rTzBUZlFNX3RmMU5qT3BFM3RkUElmQWE5cndwVFdKVFpNdnI0SnpVcHUwa3NLbjVYZkM3ellYRWdrX3pKakVuV3lrZDRXZDZrT2dTWHBkaDhBRnNJYW5PSjEzSHQ0d1I0amJkSXRCbnFMSVJ6QklhUUF3bGdxbTFBUm5PWWdmbkZZcGU4TWVtUW9nOGZSQWpZbW1yUVRKVzNESzlab1BqaTdXYzV0a3NXOExwYlpFdWU2bXdmeFJhOUhaRFlMcHdGRWZNV3VtQUZVa0dzY282OGJ2eUN1LW1UTGRXNm0yd1F6ekJkSU03N2tYOGd4MFY5NkQxQk1uYWF5RXZua1Zfank1ejU4cmJXckE1emRERlM3WEtQQzgxSEZLSl9TVTdjOHA3eVVPdy1hOENkMlJWa2RybjVsSjAxcTFXVElPY1d6ekJKQUNpbFh5bG1Yby0tcnlfMzJiU2E1SWZPWG4zT1Z5TTFiaXBDTlhQUEp3c2MxY3RPMGd3dDQtTlJYSjMxZWFfVC00YnVzaGFza0E?oc=5",
       "date": "2026-12-01T15:29:05.000Z",
       "lang": "ar",
       "titleKo": ". 바그다드와 에르빌 간 분쟁을 해결하기 위한 '국민 대화' 회의 시작",
       "count": 1,
       "sources": [
-        "شفق نيوز"
+        "샤팍뉴스"
       ],
       "related": [],
       "tag": "기타",
@@ -635,7 +658,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "Al-Zaidi, Talabani discuss political, Economic Developments in Iraq",
@@ -656,7 +680,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "ANHA"
     },
     {
       "title": "PUK Parliamentary Bloc Delegation Meets Iraq's Higher Education Minister",
@@ -677,18 +702,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "PUKmedia"
     },
     {
       "title": "Iraq's official security convoys: The cost of an enduring privilege",
-      "source": "شفق نيوز",
+      "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGhkNlRzR3VFNGxlRlpXeUFaaEFncDZwTVgwU1ZtMzY1V1NEdDI1VURfT0YxOGZnb3dDVTV1V0xHbWFNZlM3cC10QzFEdHMwRGZNcjBKZm42N29ldHVkcGZYMkhad0VfR1JFZ05sNGMyelFsZFJVS0Jsam5RT3dicDNUb2gtUnJTM2FYRFpwaUFleUdpb1YtUkxkNA?oc=5",
       "date": "2026-12-01T14:58:52.000Z",
       "lang": "en",
       "titleKo": "샤파크 뉴스.. 이라크의 공식 경호 차량 행렬: 지속되는 특권의 대가",
       "count": 1,
       "sources": [
-        "شفق نيوز"
+        "샤팍뉴스"
       ],
       "related": [],
       "tag": "기타",
@@ -698,7 +724,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "Iraq Opens 600 Mmscf/d Gas Pipeline to Boost Power, Installs Cameras to Secure Network",
@@ -719,7 +746,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Pipeline Technology Journal"
     },
     {
       "title": "사우디, OPEC 붕괴설 진화…“이라크 탈퇴 의사 들은 적 없다”",
@@ -747,7 +775,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "https://www.sisaworld.kr/"
     },
     {
       "title": "Former Iraqi industry minister among Zaidi backers implicated in corruption cases",
@@ -768,7 +797,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Rudaw"
     },
     {
       "title": "أمطار غزيرة تدفع أربيل لتقليص الدوام وتعطيل المدارس المسائية",
@@ -789,7 +819,8 @@
         "act": "상황실 날씨·모래폭풍 예보 확인 후 작업 조정",
         "place": "에르빌",
         "km": 338
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "العراق \"مضيق هرمز البرّ\" بالنسبة الى إيران وخلافات بغداد",
@@ -810,7 +841,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "https://www.akhbaralyawm.com/"
     },
     {
       "title": "Iraq’s top leaders and US Envoy convene in Baghdad to settle border and oil disputes",
@@ -831,7 +863,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "IraqiNews"
     },
     {
       "title": "Iraq denies considering OPEC exit after production quota dispute",
@@ -852,7 +885,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Muslim Network TV"
     },
     {
       "title": "Iraq’s oil smuggling crackdown puts federalism and Kurdish unity on trial",
@@ -873,7 +907,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Al Jazeera"
     },
     {
       "title": "US dollar stabilizes near 167,000 dinars across Baghdad, Erbil, and Basra",
@@ -894,7 +929,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "IraqiNews"
     },
     {
       "title": "Iraq Launches EU-Backed Initiative to Bring Safe Reliable Water to 1.8 Million People",
@@ -915,18 +951,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Unicef"
     },
     {
       "title": "فيديو | بغداد تنفي الخلاف مع السعودية وتفاوض لرفع حصتها بأوبك",
-      "source": "هذا اليوم",
+      "source": "하다 알야움",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DSC1GeWVhbldWeXFTY0FTZmFZMTRJSmk0ZW5IeFNMeWZnYlpFcjVuRlpxNHNZeTc5VUt3WlFKVHdOdnpRTmZPb3QwWdIBSkFVX3lxTE9WZ0RBa1JBVl9DSXRtY3YwNjQ2a0NkOWFIem45ZEQ0TmhndktYZFlRN19feThrWkVrTVFHTGdSc0xmc01iYXh2V1pn?oc=5",
       "date": "2026-12-01T12:12:59.000Z",
       "lang": "ar",
       "titleKo": "동영상",
       "count": 1,
       "sources": [
-        "هذا اليوم"
+        "하다 알야움"
       ],
       "related": [],
       "tag": "기타",
@@ -936,7 +973,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "هذا اليوم"
     },
     {
       "title": "Why Did the US Invade Iraq in 2003? Was the War Legal?",
@@ -957,18 +995,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "Diplomacy and Law"
     },
     {
       "title": "‏قائمة محدثة بأسعار الدولار في العراق.. لحظة بلحظة",
-      "source": "موقع كلمة الإخباري",
+      "source": "칼리마 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VcnR6UnBLWkdPQkI3TkxGaHNVY1g2RFhLNGpHVU5acTZSVkJHNFFncXh5eGZZNDQ2U29ObjlNUE9KMTBYNmZiR2xxWmdmUGY5?oc=5",
       "date": "2026-12-01T11:59:17.000Z",
       "lang": "ar",
       "titleKo": "이라크 달러 환율 실시간 업데이트 목록",
       "count": 1,
       "sources": [
-        "موقع كلمة الإخباري"
+        "칼리마 뉴스"
       ],
       "related": [],
       "tag": "경제·유가",
@@ -978,7 +1017,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "موقع كلمة الإخباري"
     },
     {
       "title": "Iraq PM Vows to Press Ahead with Fight Against Corruption, Weapons Outside State Control - ASHARQ AL-AWSAT English",
@@ -999,18 +1039,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "ASHARQ AL-AWSAT English"
     },
     {
       "title": "بالتزامن مع زيارة الزيدي ...تعطيل الدوام الرسمي لموظفي ديوان محافظة البصرة غدا الاربعاء",
-      "source": "وكالة المرسى نيوز",
+      "source": "알마르사 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZEdjbXk3VXZjSEU0N0JOR2lNNTh5eUVWVEgtYWNfdHBGYnAtTUtUWDlvUXhaZDZ0T05aYXBnVTlSSWNEQjhjTUE4MjVvR3UtTWc?oc=5",
       "date": "2026-12-01T11:42:38.000Z",
       "lang": "ar",
       "titleKo": "자이디 총재의 방문과 맞물려 내일 수요일 바스라 주청사 직원들의 근무가 중단됩니다.",
       "count": 1,
       "sources": [
-        "وكالة المرسى نيوز"
+        "알마르사 뉴스"
       ],
       "related": [],
       "tag": "휴일·행사",
@@ -1020,7 +1061,8 @@
         "act": "",
         "place": "바스라",
         "km": 422
-      }
+      },
+      "sourceOrig": "وكالة المرسى نيوز"
     },
     {
       "title": "Baghdad's Expanding Powers Risk Eroding Kurdish Autonomy: Analyst",
@@ -1041,7 +1083,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "Iraq arrests former industry minister over alleged oil smuggling",
@@ -1062,7 +1105,8 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "The National"
     },
     {
       "title": "Iraq's Federalism at Risk as Baghdad Tightens Control: Expert",
@@ -1083,7 +1127,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "PM Barzani, PUK leader Talabani to meet ahead of Baghdad dialogue with Iraqi gov't",
@@ -1104,7 +1149,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "The New Region"
     },
     {
       "title": "KRG: Prime Minister Barzani to Hold 'Frank Talks' in Baghdad Today",
@@ -1125,7 +1171,8 @@
         "act": "",
         "place": "바그다드",
         "km": 27
-      }
+      },
+      "sourceOrig": "Kurdistan24"
     },
     {
       "title": "Hardline Iranian newspaper apologizes for Iraqi PM graphic, stands by accusations",
@@ -1146,39 +1193,19 @@
         "act": "",
         "place": "",
         "km": null
-      }
-    },
-    {
-      "title": "وزير الصحة لـ\"المعلومة\": إصابات السحايا في العراق دون المعدلات العالمية ولا داعي لتعطيل الدوام",
-      "source": "المعلومة",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNOEFWN2IxV2lDOTVSdTRKRWFxcnpOYy1UOHFTaFoya0lMSGRSTXNKbnk5aW5yVGtSdHpJMmtOWUpVRldVQjdZN2lsM3FObmJlMnRGdEhzMWEzYVZiUzR5UjdDNzllNk1zTm9TTU9hcDREX1RZQjNpZDVMTlF0Yl9DTE1DNV8xeG9uSGU0RWdHZUdYTXdxNkxMQ2YwTXMxTEVkaksteTVzUEJaSk1wNlhEbUhNVGpMZWpUV0tSelhNUUMxTk5Bd0xIUGNHSnFLdjlHYkFYVmp2VUtic3JkVUFXRlM0MnpCNTN2VzlDTTRmZWUyYWxmeVVpSmJvV1pNcGFoU0dqVTNnbFFURWxyaTVWenhIYXRZQ25xQ1U4YnpHd0loVXZleFFBNWc0Mnpob1dHcHROcHU1bmtVMjg0SGhNYUVtZFZaM3ZEcjBIcWp4VXJ1dTZ2ZWtCN1R2NFVnQ2dYeEJpbUxfRUhsSEozUUVSUk1UcFZ2Z0NDUHh2ZVJiZmMwVXRaeG5PNzU1WDJ3MUZHcm9Ea0NIaThzemFlUFkzM0JoVTRFQ3k2a0Q5OElkZjh1bU5kdU9CUTJIT3BJcTJfbmhIdndsMWdreFFvRklYNmV1eWtZR1VubUhjd3NZajlWekxLRVlqTmRleWFLNnRsV3lJalh3?oc=5",
-      "date": "2026-12-01T09:06:40.000Z",
-      "lang": "ar",
-      "titleKo": "وزير الصحة لـ\"المعلومة\": إصابات السحايا في العراق دون المعدلات العالمية ولا داعي لتعطيل الدوام",
-      "count": 1,
-      "sources": [
-        "المعلومة"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "y",
-        "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-        "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-        "place": "",
-        "km": null
-      }
+      },
+      "sourceOrig": "Rudaw"
     },
     {
       "title": "Sources: Up to 12 Iraqi MPs face arrest",
-      "source": "شفق نيوز",
+      "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CdVdNQWc3SG03d0tfUGtWVWFRajdzb1JNUzZoa0d5WWtXUzVXVlRQel9uYW90TWlmdEJDUEg5WEdxcVQwQzh2V3BZaTAxbkVDRGJRUHZWdDJpWExqbHNpYnphako1OW1pYlI4OXRfcVg4bUk?oc=5",
       "date": "2026-12-01T08:58:52.000Z",
       "lang": "en",
       "titleKo": "Sources: Up to 12 Iraqi MPs face arrest",
       "count": 1,
       "sources": [
-        "شفق نيوز"
+        "샤팍뉴스"
       ],
       "related": [],
       "tag": "치안·테러",
@@ -1188,21 +1215,11 @@
         "act": "",
         "place": "",
         "km": null
-      }
+      },
+      "sourceOrig": "شفق نيوز"
     }
   ],
-  "alerts": [
-    {
-      "kind": "holiday",
-      "titleKo": "وزير الصحة لـ\"المعلومة\": إصابات السحايا في العراق دون المعدلات العالمية ولا داعي لتعطيل الدوام",
-      "title": "وزير الصحة لـ\"المعلومة\": إصابات السحايا في العراق دون المعدلات العالمية ولا داعي لتعطيل الدوام",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNOEFWN2IxV2lDOTVSdTRKRWFxcnpOYy1UOHFTaFoya0lMSGRSTXNKbnk5aW5yVGtSdHpJMmtOWUpVRldVQjdZN2lsM3FObmJlMnRGdEhzMWEzYVZiUzR5UjdDNzllNk1zTm9TTU9hcDREX1RZQjNpZDVMTlF0Yl9DTE1DNV8xeG9uSGU0RWdHZUdYTXdxNkxMQ2YwTXMxTEVkaksteTVzUEJaSk1wNlhEbUhNVGpMZWpUV0tSelhNUUMxTk5Bd0xIUGNHSnFLdjlHYkFYVmp2VUtic3JkVUFXRlM0MnpCNTN2VzlDTTRmZWUyYWxmeVVpSmJvV1pNcGFoU0dqVTNnbFFURWxyaTVWenhIYXRZQ25xQ1U4YnpHd0loVXZleFFBNWc0Mnpob1dHcHROcHU1bmtVMjg0SGhNYUVtZFZaM3ZEcjBIcWp4VXJ1dTZ2ZWtCN1R2NFVnQ2dYeEJpbUxfRUhsSEozUUVSUk1UcFZ2Z0NDUHh2ZVJiZmMwVXRaeG5PNzU1WDJ3MUZHcm9Ea0NIaThzemFlUFkzM0JoVTRFQ3k2a0Q5OElkZjh1bU5kdU9CUTJIT3BJcTJfbmhIdndsMWdreFFvRklYNmV1eWtZR1VubUhjd3NZajlWekxLRVlqTmRleWFLNnRsV3lJalh3?oc=5",
-      "source": "المعلومة",
-      "date": "2026-12-01T09:06:40.000Z",
-      "count": 1,
-      "hol": null
-    }
-  ],
+  "alerts": [],
   "announcedHolidays": [],
   "holLog": [
     {

@@ -1,3 +1,7 @@
+// 아랍어가 그대로 남은 '번역'은 번역 안 된 것으로 본다 (화면에 아랍어 제목·본문이 쏟아지지 않게)
+function arHeavy(t) { const s = String(t || ""), a = (s.match(/[\u0600-\u06FF]/g) || []).length, l = (s.match(/[A-Za-z\u0600-\u06FF\uAC00-\uD7A3]/g) || []).length; return l > 0 && a / l > 0.25; }
+function koReady(n) { return !n || n.lang === "ko" || (n.titleKo && !arHeavy(n.titleKo)); }
+function koBody(n) { return n.lang === "ko" ? (n.body || n.bodyKo || "") : (n.bodyKo && !arHeavy(n.bodyKo) ? n.bodyKo : ""); }
 /* 작업구역(안전 › 작업구역) 잠시 숨김 — 다시 보이려면 false 로 */
 window.WZ_OFF = false;
 /* ==========================================================
@@ -5077,7 +5081,7 @@ async function loadIraqNews(force) {
 function renderIraqNews(data) {
   const fmt = (d) => (d || "").slice(0, 16).replace("T", " ");
   document.querySelectorAll(".inews-list").forEach((list) => {
-    const items = (data.items || []).filter((n) => n.topic === list.dataset.topic);
+    const items = (data.items || []).filter((n) => n.topic === list.dataset.topic && koReady(n));
     if (!items.length) {
       list.innerHTML = `<p class="skeleton">아직 모은 기사가 없습니다. Apps Script에서 setupNewsTrigger를 한 번 실행하면 6시간마다 모입니다.</p>`;
       return;
@@ -8635,16 +8639,15 @@ function makeNewsView(o) {
   // 기사 카드: 누르면 그 자리에서 본문 미리보기가 펼쳐진다 (원문 링크는 맨 아래 작게)
   const paras = (t) => String(t || "").split("\n").filter(Boolean).map((p) => `<p>${escapeHtml(p)}</p>`).join("");
   const card = (n) => {
-    const orig = n.titleKo && n.titleKo !== n.title;
+    const orig = n.lang !== "ko" && n.titleKo && n.titleKo !== n.title;
     const ar = n.lang === "ar" ? 'dir="rtl" lang="ar"' : "";
-    const body = n.bodyKo || n.body;
+    const body = koBody(n);
     return `<div class="bnews-item" tabindex="0" role="button" aria-expanded="false">
       <div class="bnews-meta">${n.tag ? `<span class="bnews-tag t-${escapeHtml(TAGC[n.tag] || "etc")}">${escapeHtml(n.tag)}</span>` : ""}${LANG[n.lang] ? `<span class="bnews-lang l-${escapeHtml(n.lang)}">${LANG[n.lang]}</span>` : ""}<span class="bnews-date">${escapeHtml(fmt(n.date))}</span><span class="bnews-src">${escapeHtml(n.source || "")}</span><span class="bnews-caret">▾</span></div>
       <div class="bnews-title">${escapeHtml(n.titleKo || n.title)}</div>
-      ${orig ? `<div class="bnews-orig" ${ar}>${escapeHtml(n.title)}</div>` : ""}
       <div class="bnews-body">
         ${body ? `<div class="bnews-text">${paras(body)}</div>` : `<p class="bnews-none">본문 미리보기를 가져오지 못한 기사예요.</p>`}
-        ${n.lang !== "ko" && n.body && n.bodyKo ? `<details class="bnews-src-text"><summary>원문(${LANG[n.lang]}) 보기</summary><div ${ar}>${paras(n.body)}</div></details>` : ""}
+        ${orig ? `<details class="bnews-src-text"><summary>원문(${LANG[n.lang] || "외국어"}) 보기</summary><div ${ar}><p><b>${escapeHtml(n.title)}</b></p>${paras(n.body)}</div></details>` : ""}
         <a class="bnews-link" href="${escapeHtml(n.link)}" target="_blank" rel="noopener noreferrer">${body ? "기사 전체 보기" : "원문 기사 열기"} ↗</a>
       </div>
     </div>`;
@@ -8664,7 +8667,7 @@ function makeNewsView(o) {
     return `<div class="imp imp-${m.lv}"><span class="imp-lv">${IMP[m.lv][0]} ${IMP[m.lv][1]}</span><span class="imp-t">🏗 ${escapeHtml(m.line)}</span>${m.km != null && m.lv !== "g" ? `<span class="imp-km">📍 ${m.km}km</span>` : ""}</div>`;
   };
   const row = (n) => {
-    const body = n.bodyKo || n.body, rel = n.related || [];
+    const body = koBody(n), rel = (n.related || []).filter((r) => r.titleKo && !arHeavy(r.titleKo));
     return `<div class="inews-row bnews-item" tabindex="0" role="button" aria-expanded="false">
       <div class="inews-line"><span class="bnews-tag t-${escapeHtml(TAGC[n.tag] || "etc")}">${escapeHtml(n.tag || "기타")}</span>
         <span class="inews-title">${escapeHtml(n.titleKo || n.title)}</span>
@@ -8672,14 +8675,15 @@ function makeNewsView(o) {
       ${impLine(n)}
       <div class="bnews-body">
         ${n.impact && n.impact.act && o.impact ? `<p class="imp-act">▶ 권장: ${escapeHtml(n.impact.act)}</p>` : ""}
-        ${n.titleKo && n.titleKo !== n.title ? `<p class="bnews-orig" ${n.lang === "ar" ? 'dir="rtl" lang="ar"' : ""}>${escapeHtml(n.title)}</p>` : ""}
         ${body ? `<div class="bnews-text">${paras(body)}</div>` : ""}
+        ${n.lang !== "ko" && n.titleKo && n.titleKo !== n.title ? `<details class="bnews-src-text"><summary>원문(${LANG[n.lang] || "외국어"}) 보기</summary><div ${n.lang === "ar" ? 'dir="rtl" lang="ar"' : ""}><p><b>${escapeHtml(n.title)}</b></p>${paras(n.body)}</div></details>` : ""}
         ${rel.length ? `<div class="inews-rel"><b>같은 소식 다른 보도</b>${rel.map((r) => `<a href="${escapeHtml(r.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.titleKo)} <small>${escapeHtml(r.source || "")}</small></a>`).join("")}</div>` : ""}
         <a class="bnews-link" href="${escapeHtml(n.link)}" target="_blank" rel="noopener noreferrer">원문 기사 열기 ↗</a>
       </div>
     </div>`;
   };
   function fill(box, countEl, L) {
+    L = L.filter(koReady);
     document.getElementById(countEl).textContent = `${L.length}건`;
     if (!L.length) { box.innerHTML = `<p class="skeleton">최근 ${o.days}일 동안 기사가 없어요</p>`; return; }
     if (!o.compact) { box.innerHTML = L.map(card).join(""); return; }
@@ -8761,12 +8765,12 @@ makeNewsView({ view: "view-bismayah", json: "bismayah-news.json", days: 60, subN
     return `<a class="bvid" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(v.title)}">
       <span class="bvid-th"><img loading="lazy" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="" onerror="this.parentNode.classList.add('noimg')"><i class="bvid-play" aria-hidden="true">▶</i>${v.length ? `<b class="bvid-len">${escapeHtml(v.length)}</b>` : ""}</span>
       <span class="bvid-t">${escapeHtml(v.titleKo || v.title)}</span>
-      ${v.titleKo && v.titleKo !== v.title ? `<span class="bvid-o"${ar}>${escapeHtml(v.title)}</span>` : ""}
+
       <span class="bvid-m">${v.lang !== "ko" ? `<em class="bnews-lang l-${escapeHtml(v.lang || "en")}">${LANG[v.lang] || "영어"}</em>` : ""}${escapeHtml(v.channel || "")}${v.date ? ` · ${ago(v.date)}` : ""}</span>
     </a>`;
   };
   const render = () => {
-    const list = (items || []).filter((v) => f === "전체" || (f === "한국어" ? v.lang === "ko" : v.lang !== "ko"));
+    const list = (items || []).filter((v) => koReady(v) && (f === "전체" || (f === "한국어" ? v.lang === "ko" : v.lang !== "ko")));
     if (sub !== "video") return;   // 영상 탭이 열려 있을 때만 썸네일을 그린다
     grid.innerHTML = list.length ? list.slice(0, shown).map(card).join("") : `<p class="bnews-empty">아직 모인 영상이 없어요.</p>`;
     more.hidden = list.length <= shown;
@@ -8847,7 +8851,7 @@ makeNewsView({ view: "view-bismayah", json: "bismayah-news.json", days: 60, subN
   const ago = (iso) => { const m = Math.round((Date.now() - Date.parse(iso)) / 60000); return m < 60 ? `${Math.max(1, m)}분 전` : m < 1440 ? `${Math.round(m / 60)}시간 전` : `${Math.round(m / 1440)}일 전`; };
   let L = [];
   const render = () => {
-    const hol = L.map((a, i) => `<div class="iq-al k-${a.kind}" data-i="${i}">
+    const hol = L.map((a, i) => !koReady(a) ? "" : `<div class="iq-al k-${a.kind}" data-i="${i}">
       <span class="iq-ic">🗓️</span><span class="iq-k">이라크 공휴일·휴무 발표</span>
       <a class="iq-t" href="${escapeHtml(a.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.titleKo || a.title)}</a>
       <span class="iq-m">${escapeHtml(a.source || "")}${a.count > 1 ? ` 외 ${a.count - 1}곳` : ""} · ${ago(a.date)}</span>
