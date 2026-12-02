@@ -9,6 +9,38 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis",
+      "date": "2026-12-01T18:00:00Z",
+      "summary": "Guyana has eliminated mother-to-child transmission of HIV and syphilis as a public health problem, the World Health Organization (WHO) announced today on World AIDS Day. Guyana joins 14 other countries and territories in the Region of the Americas validated by WHO for achieving this public health milestone.",
+      "link": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+      "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Financing medical countermeasures during health emergencies: WHO convenes high-level roundtable in Bangkok",
+      "date": "2026-12-01T13:00:00Z",
+      "summary": "On 14 October 2026, the World Health Organization (WHO), together with the Governments of France, South Africa, Thailand and the United Kingdom of Great Britain and Northern Ireland, convened a high-level breakfast roundtable on financing for medical countermeasures (MCMs) on the margins of the Annual Meetings of the World Bank Group and the International Monetary Fund in Bangkok, Thailand.",
+      "link": "https://www.who.int/news/item/01-12-2026-financing-medical-countermeasures-during-health-emergencies--who-convenes-high-level-roundtable-in-bangkok",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "From readiness to response: The 4th Annual i-MCM-Net Global Partners Forum",
+      "date": "2026-11-30T13:00:00Z",
+      "summary": "The World Health Organization convened its 4th annual global partners forum of the interim Medical Countermeasures Network (i-MCM-Net) in Seoul, Republic of Korea, from 29 October – 1 November 2026. The meeting was hosted by WHO, with support from the Republic of Korea and the Coalition for Epidemic Preparedness Innovations (CEPI). Seventy-four participants from 35 organizations attended the forum, including representatives from regional bodies, UN agencies, international development partners, d",
+      "link": "https://www.who.int/news/item/30-11-2026-from-readiness-to-response--the-4th-annual-i-mcm-net-global-partners-forum",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO updates the global dashboard on antimicrobial resistance and use",
+      "date": "2026-11-30T11:00:00Z",
+      "summary": "The World Health Organization (WHO) today launched the updated dashboard of the Global Antimicrobial Resistance and Use Surveillance System (GLASS), providing expanded access to global, regional and national data on antimicrobial resistance (AMR) and antimicrobial use (AMU). The dashboard covers 150 countries, territories and areas for 2016–2024. Surveillance data help countries identify gaps in reporting and inform efforts to promote responsible antibiotic use and improve access to essential me",
+      "link": "https://www.who.int/news/item/30-11-2026-who-updates-the-global-dashboard-on-antimicrobial-resistance-and-use",
+      "newsType": "News"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "WHO calls for equitable access to HIV services and innovations to end AIDS",
       "date": "2026-11-30T05:00:00Z",
       "summary": "Ahead of World AIDS Day, WHO is calling for renewed political commitment and sustained investment to ensure everyone can access lifesaving HIV prevention, testing, treatment and care. The call comes as the first shipments of generic lenacapavir, a long-acting injectable for HIV prevention, reach African countries, demonstrating how global collaboration can help bring scientific advances within reach.",
@@ -104,14 +136,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO and China’s National Institutes for Drug Control sign agreement to strengthen access to quality-assured in vitro diagnostics",
-      "date": "2026-11-23T23:00:00Z",
-      "summary": "On 2 September 2026, the World Health Organization (WHO) and the National Institutes for Drug Control (NIDC) of the People’s Republic of China formally exchanged a signed Memorandum of Understanding (MoU) on collaboration towards strengthening access to safe, quality-assured in vitro diagnostic medical devices.The signing marks an important step in WHO’s work to support countries in improving access to reliable diagnostics, particularly in low- and middle-income countries. Under the MoU, WHO and",
-      "link": "https://www.who.int/news/item/23-11-2026-who-and-china-s-national-institutes-for-drug-control-sign-agreement-to-strengthen-access-to-quality-assured-in-vitro-diagnostics",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
       "date": "2026-11-23T15:53:09Z",
@@ -120,36 +144,12 @@
       "donId": "2026-DON628"
     },
     {
-      "kind": "WHO 소식",
-      "title": "Traditional medicine at the 2026 Global Wellness Summit in Thailand",
-      "date": "2026-11-23T12:00:00Z",
-      "summary": "The WHO Global Traditional Medicine Centre (GTMC) participated in the 20th Global Wellness Summit in Phuket, Thailand, from 10 to 13 November 2026. Under the theme \"The Science, Art and Soul of Wellness\", leaders from health, research, tourism and the wellness sector discussed prevention, healthy longevity and well-being.Thailand’s Department of Thai Traditional and Alternative Medicine (DTAM) was a host sponsor. In his closing address, Minister of Public Health Pattana Promphat highlighted univ",
-      "link": "https://www.who.int/news/item/23-11-2026-traditional-medicine-at-the-2026-global-wellness-summit-in-thailand",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
       "date": "2026-11-20T22:38:46Z",
       "summary": "Since the publication of the previous Disease Outbreak News on 6 November 2026, additional confirmed cases and deaths have been reported in the Democratic Republic of the Congo. While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the country. As of 17 November 2026, a total of 11 613 confirmed cases, including 5678 deaths (crude case fatality ratio: 48.9%), have been reported across 68 health zones in eight provinces, with active transmis",
       "link": "https://www.who.int/2026-DON630",
       "donId": "2026-DON630"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Better medicines for every child: GAP-f partners accelerate action on World Children’s Day",
-      "date": "2026-11-20T19:00:00Z",
-      "summary": "On World Children’s Day, the Global Accelerator for Paediatric Formulations Network (GAP-f) recognizes the progress being made towards ensuring that children benefit from medicines that are safe, effective and appropriate for their needs. Across the global health community, partners are working together to strengthen clinical research, advance the development of paediatric formulations and accelerate access to medicines. Yet, important gaps remain. Turning scientific advances and promising innov",
-      "link": "https://www.who.int/news/item/20-11-2026-better-medicines-for-every-child--gap-f-partners-accelerate-action-on-world-children-s-day",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Every child deserves a healthy start and a healthy future",
-      "date": "2026-11-20T05:00:00Z",
-      "summary": "Every child has the right to the highest attainable standard of health. Yet too many children are still being left behind. HIV, tuberculosis, viral hepatitis and syphilis continue to affect children worldwide, particularly where access to essential health services is limited.",
-      "link": "https://www.who.int/news/item/20-11-2026-every-child-deserves-a-healthy-start-and-a-healthy-future",
-      "newsType": "Departmental update"
     },
     {
       "kind": "감염병 발생",
@@ -208,5 +208,5 @@
       "donId": "2026-DON618"
     }
   ],
-  "generatedAt": "2026-12-01T08:03:15.498995+00:00"
+  "generatedAt": "2026-12-02T09:43:22.807913+00:00"
 }
