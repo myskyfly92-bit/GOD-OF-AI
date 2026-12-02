@@ -1,79 +1,100 @@
 {
-  "generatedAt": "2026-12-02T07:50:11.371Z",
+  "generatedAt": "2026-12-02T17:35:27.302Z",
   "items": [
     {
-      "title": "وزير الصحة: إصابات السحايا في العراق ضمن المعدلات المقبولة دولياً ولا مبرر لتعطيل الدوام#",
-      "source": "이라크 옵서버",
-      "link": "https://observeriraq.net/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D9%85/",
-      "date": "2026-12-02T07:31:19.000Z",
+      "title": "لغزارة الأمطار وسوء الأحوال الجوية.. تعطيل الدوام الرسمي في مدارس ديالى غداً",
+      "source": "964 네트워크",
+      "link": "https://964media.com/742785/",
+      "date": "2026-12-02T16:47:43.000Z",
       "lang": "ar",
-      "titleKo": "보건부 장관: 이라크의 수막염 감염률은 국제적으로 허용되는 수준이며, 휴교 조치에는 정당한 이유가 없습니다.#",
-      "url": "https://observeriraq.net/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D9%85/",
+      "titleKo": "폭우와 악천후로 인해 내일 디얄라주 학교들의 정규 수업이 중단됩니다.",
+      "url": "https://964media.com/742785/",
+      "body": "964 أعلن محافظ ديالى، عدنان الشمري، اليوم الأربعاء (2 كانون الأول 2026)، تعطيل الدوام الرسمي في مدارس المحافظة\nانضموا إلى أسرع منصاتنا وذكر بيان صادر عن المحافظة، تلقت شبكة 964 نسخة منه، أن القرار جاء “حرصاً على سلامة أبنائنا الطلبة والملاكات التربوية”، داعياً الجميع إلى أخذ الحيطة والحذر.",
+      "bodyKo": "964 디얄라 주지사 아드난 알-샴마리는 오늘 수요일(2026년 12월 2일) 주 내 학교들의 휴교를 발표했습니다.\n저희 가장 빠른 플랫폼에 가입하세요. 964 네트워크가 입수한 도 당국의 성명에 따르면, 이 결정은 \"학생들과 교육 관계자들의 안전을 위한 것\"이라고 밝혔으며, 모두에게 주의와 경계를 당부했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "964 네트워크"
+      ],
+      "related": [],
+      "tag": "휴일·행사",
+      "impact": {
+        "lv": "g",
+        "line": "디얄라주 지역 휴무 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "디얄라주",
+        "km": 91
+      },
+      "sourceOrig": "شبكة 964"
+    },
+    {
+      "title": "Iraq’s Khor Mor Gas Field Seen Restarting in Days After Attack",
+      "source": "Bloomberg.com",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
+      "date": "2026-12-02T16:45:41.000Z",
+      "lang": "en",
+      "titleKo": "이라크 코르 모르 가스전, 공격 후 며칠 만에 재가동 전망",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
       "body": "",
       "bodyKo": "",
       "tried": true,
       "count": 1,
       "sources": [
-        "이라크 옵서버"
+        "Bloomberg.com"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Bloomberg.com"
+    },
+    {
+      "title": "ديالى تعلن تعطيل الدوام الرسمي في المدارس",
+      "source": "알마알루마",
+      "link": "https://almaalomah.me/news/151962/local/%D8%AF%D9%8A%D8%A7%D9%84%D9%89-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+      "date": "2026-12-02T16:29:47.000Z",
+      "lang": "ar",
+      "titleKo": "디얄라주, 학교 휴교령 발표",
+      "url": "https://almaalomah.me/news/151962/local/%D8%AF%D9%8A%D8%A7%D9%84%D9%89-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+      "body": "المعلومة/ بغداد.. أعلن مجلس ديالى، اليوم الأربعاء، تعطيل الدوام الرسمي في مدارس المحافظة ليوم غد الخميس بسبب سوء الأحوال الجوية. وذكرت المحافظة في بيان تلقته وكالة /المعلومة/: \" بسبب غزارة الأمطار وسوء الأحوال الجوية التي تشهدها محافظة ديالى، وجّه محافظ ديالى بتعطيل الدوام الرسمي في المدارس فقط في عموم المحافظة، وذلك حرصاً على سلامة أبنائنا الطلبة والملاكات التربوية\". وكانت محافظة واسط قد اعلنت تعطيل الدوام الرسمي في المحافظة، يوم غد الخميس، باستثناء الدوائر الخدمية والأمنية بسبب الأمطار الغزيرة.انتهى 25",
+      "bodyKo": "알-마알루마/ 바그다드.. 디얄라 지방의회는 오늘 수요일, 악천후로 인해 내일 목요일에 지방 내 학교들의 공식 수업을 중단한다고 발표했다. 알-마알루마 통신사가 입수한 성명에서 주 당국은 \"디얄라 주에 내리는 폭우와 악천후로 인해 디얄라 주지사는 학생들과 교직원의 안전을 위해 주 전역의 학교에 한해 공식 수업을 중단하도록 지시했다\"고 밝혔다. 와싯 주 당국은 서비스 및 보안 부서를 제외하고 내일 목요일 주 내 공공기관의 업무를 중단한다고 발표했다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알마알루마"
       ],
       "related": [],
       "tag": "휴일·행사",
       "impact": {
-        "lv": "y",
-        "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-        "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-        "place": "",
-        "km": null
+        "lv": "g",
+        "line": "디얄라주 지역 휴무 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "디얄라주",
+        "km": 91
       },
-      "sourceOrig": "عراق اوبزيرفر"
+      "sourceOrig": "المعلومة"
     },
     {
-      "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
-      "date": "2026-12-02T07:18:45.000Z",
-      "lang": "en",
-      "titleKo": "바그다드와 에르빌, 4가지 장기 현안 중 3가지에 대해 합의 도출",
-      "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
-      "body": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By AFP Published On 2 Dec 2026 2 Dec 2026 The Iraqi government and the Kurdistan region have reached an agreement to settle three out of four issues, in a key meeting aimed at defusing tensions in the north of the country.\nTuesday’s agreement between Baghdad and Erbil comes amid efforts by Iraq’s Prime Minister Ali al-Zaidi to extend greater control over the autonomous region.\nThere have been longstanding tensions between the autonomous region and the federal government, with recurring disputes over territory, oil exports and budgets.\nThe meeting was brokered by Faiq Zaidan, the head of Iraq’s judicial council. He said on Tuesday night that participants had reached “an agreement to settle three of the four issues on the agenda”, without elaborating on what had and had not been resolved.",
-      "bodyKo": "공동 위원회가 협정의 이행을 감독하고 해결되지 않은 문제에 대한 후속 조치를 취할 것입니다.\nx whatsapp-stroke copylink google Google에 알자지라 추가 정보 AFP 작성 게시일: 2026년 12월 2일 2026년 12월 2일 이라크 정부와 쿠르드 자치구는 이라크 북부의 긴장을 완화하기 위한 핵심 회담에서 4가지 쟁점 중 3가지를 해결하는 데 합의했습니다.\n바그다드와 에르빌 간의 화요일 합의는 이라크의 알리 알자이디(Ali al-Zaidi) 총리가 자치 지역에 대한 통제권을 확대하려는 노력의 일환으로 이루어졌다.\n자치구와 연방 정부 간에는 영토, 석유 수출, 예산 문제를 놓고 반복되는 분쟁이 발생하며 오랫동안 긴장 관계가 지속되어 왔다.\n이번 회의는 이라크 사법위원회 위원장인 파이크 자이단이 중재했다. 그는 화요일 밤에 참가자들이 \"의제에 오른 4가지 사안 중 3가지를 해결하기로 합의\"했다고 밝혔으나, 어떤 사안이 해결되었고 어떤 사안이 해결되지 않았는지는 구체적으로 설명하지 않았다.",
+      "title": "بغداد وأربيل تقتربان من التسوية.. اتفاق على ثلاث ملفات والخلاف الأمني مستمر",
+      "source": "France 24",
+      "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D9%82%D8%AA%D8%B1%D8%A8%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%85%D8%B3%D8%AA%D9%85%D8%B1",
+      "date": "2026-12-02T15:52:33.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드와 에르빌이 타협에 가까워지고 있습니다. 세 가지 사안에 대한 합의가 이루어졌으며, 안보 문제에 대한 이견은 여전히 남아 있습니다.",
+      "url": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D9%82%D8%AA%D8%B1%D8%A8%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%AB%D9%84%D8%A7%D8%AB-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%85%D8%B3%D8%AA%D9%85%D8%B1",
+      "body": "",
+      "bodyKo": "",
       "tried": true,
-      "count": 15,
+      "count": 1,
       "sources": [
-        "Al Jazeera",
-        "The National",
-        "Kurdistan24",
-        "Anadolu Ajansı",
-        "인디펜던트 아라빅",
-        "Sacramento Bee"
+        "France 24"
       ],
-      "related": [
-        {
-          "titleKo": "이라크와 쿠르드 지도자들이 중요한 바그다드 회담에서 '4가지 사안 중 3가지'에 대해 합의에 도달했습니다.",
-          "source": "The National",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaHlQNkpVblJyZWhiV0pVb3JXT1ZRbV9XY3VZcldTMUw4ZmF3RjJNWGQtUmRxU1gtRXpmUVBSVEctNE9tU0VyTVlESHhKRzN3U1h2UUYxNE5QYUFxR1drazd6TVU3QkJEd3VMT1JJRWdqVU1ZNkNWNktGZS14OWVSQ3Brd3RaUWYxM0ZvNlhQeW9meUZ6c1VHWFlhYkhWb0ZUTjlac3RwLTgxTF91Sk83M0hSeVl4WHA1dHA1N2RXWV9iTHJiVW11TEJ1QXA1SEd0anEzd05SYW1HNDlKVHR1dnBKbXNCY1U?oc=5"
-        },
-        {
-          "titleKo": "바그다드 대화, 4가지 쟁점 중 3가지에 대해 합의 도출",
-          "source": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KaEliNGhsVGpyZHloLWJIZjc1OW0wd3R5bXJ1cWdZQmZkMnFTZFBQenBXNDBpSldZVV81bTUySzVWWENIdjNlUVVCLXBfMkEzUTdEVExn?oc=5"
-        },
-        {
-          "titleKo": "이라크 지도부, KRG와의 회담에서 4가지 미해결 사안 중 3가지 해결",
-          "source": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjRKcmFkSWNJM0s5NW82N3N4bTVzbFgyNTBBLTYtY0s5MnBTZHlpMGxwNHRkLVlmeUZCZkxqa3dIR0Jza0ZZZExwX0tLZXdaMUFINHpEeFJ2anc1VFlncEo2VGpISWJZRDdobWNFZHo2aTVSeDRhLTM4Ql9EMWlUSzhGTVNCQk16VzhVUTMybWRtMUJ0aHZObFBrOE14Y3VxZzNjVGlLOFZ5NGdXdlE?oc=5"
-        },
-        {
-          "titleKo": "바그다드와 쿠르디스탄, 논의 중인 4가지 사안 중 3가지에 대해 합의에 도달",
-          "source": "인디펜던트 아라빅",
-          "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOOWtzUl9tZlpiWmZvdUhzSzNZbTRCcVJJUWlpWVlWVGppRmhoWklkLWE5OXVscVJsbFpDblJ3bWlKQ0VYN1hGMHBRa0NVM2FuSlNJTVpOYllheUQ3LXE4ZmZBMXU0TjhBSDRiV0JXeFd2cGxMWTZfYkVNNjN2WENJQ0VOZWluZXE3aVlVU0hRVktWRVE3QzVIMGF5Vm1Pd3pDaThQWkcyY1Y1cGJTeDI2YnJTWlpKQVJMeVAwZW84UkYycnZETkRZRDZoLXNHTkZKell5THBESjVjb1FybnBSdVNLeVlLeWtJckJHT3ZPUkp6bUQtdWl3TkI1b19vM01QOFpUMUZmS1pKR3VILVlVN3JJWndfdUI3b2thSlVFM1dLcW5seW1lWHVxZGVRZmg0YlJtem51aXVCZTU4ZUhOWGtDNTVQSHVEalBDWGNaTmlySl9ZTW04X0RYQjluUlJwY1JNXzBrTDVRLVlHaDFZaWJ4UV9WUGJPeWdZZTF4c3oyYnZrWWlqdnVwVlhuZmpzWWdsV2JWMjNjdEVQODJWU2MybmZ4MG52V1gyQnc3cXFIQkdzSmJMT3NjSTFuOFQ3eVpiVXNrbmxCVU1rVjYzbW12OVlwX0tUN21rMEdTUGtZWUNQZkxIQm1xUHI5Qk9TejZNWVhvdEg0ZjA?oc=5"
-        },
-        {
-          "titleKo": "바그다드와 쿠르디스탄, 논의 중인 4가지 사안 중 3가지에 대해 합의에 도달",
-          "source": "인디펜던트 아라빅",
-          "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOQVpKWEJsaDlmekJqSUFGSGhEWWNUaUg4dnJNa1dHSFItZjdadzh5TEVvUUE2V3c2TUZWUjJNTUt5aDhQZGJBNV9VZTlzWUdLSFk1dnBPdEVGZjVDbXZiY00zRXFlVjYyNHVtXzhhU2FQRUdObklDYTVKTVdWczQtdUkzU2tjWGdzUkg3cmVmVWhlV3lBVkFGbTVLbnU0alFXc2JRbERSaHMzQXNtUkE5aHJta0c4LURuN0NWVlFwQWd3QmVIblNIdnRkZ3BmOWUtQXRDV181MkJ4VWdiZy1Ob21qalo5Ml9KSVR6TE96dnZ1Qm16UWZFT0VUMkpMY05kemN3UDFxV2hTcnY4TXhkZGhlbjVFZjBrbG1YQlZSRGZ1WHA2WWZQYndnOEd5TzNPZzFzWm9pQ1ZoemtPcXRmc1haTXpTUHl2akI1cEM3R29mN1FxMllibXlUUFpOZDhzTXJ6enlYbXUweEN5Ri04OEFDMU5PanhlOXozYjFFdmI2dmhCRzVkX2VfUXVjemhyclJaLU9RRFFIbXJaeXhndzJWNThlblppUkNoaGFULXlIQWFNTWZSVjNUanUtSmxsQTJHLWN2X29sdkZqTTBhVkF3cU1iUnNnMnBhamFFaHBQMm45OWRDNU1MUDRUNUs4MkNWMGxqUUo0MzQ2dzRwV3ZxRQ?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "기타",
       "impact": {
         "lv": "g",
@@ -82,53 +103,394 @@
         "place": "바그다드",
         "km": 27
       },
-      "sourceOrig": "Al Jazeera"
+      "sourceOrig": "France 24"
     },
     {
-      "title": "Iran supreme leader-linked daily lambasts Iraqi PM amid renewed Trump backing",
-      "source": "Rudaw",
-      "link": "https://www.rudaw.net/english/categories/iran/1080418",
-      "date": "2026-12-02T07:16:08.000Z",
-      "lang": "en",
-      "titleKo": "이란 최고지도자와 연계된 일간지, 트럼프의 지지 재개 속 이라크 총리 비난",
-      "url": "https://www.rudaw.net/english/categories/iran/1080418",
-      "body": "Iran’s influential hardline newspaper Kayhan, whose editor is appointed by the supreme leader, launched a scathing attack on Iraqi Prime Minister Ali al-Zaidi on Tuesday, attributing his rise to power",
-      "bodyKo": "이란의 영향력 있는 강경파 신문인 카이한(Kayhan)은 화요일 이라크의 알리 알자이디(Ali al-Zaidi) 총리를 강하게 비난하며 그의 집권이",
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يفتتح المرحلة الأولى لمستشفى الهارثة العام في محافظة البصرة.",
+      "source": "Facebook",
+      "link": "https://www.facebook.com/IraqiPMO/videos/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84/1486899333369275/",
+      "date": "2026-12-02T15:44:39.000Z",
+      "lang": "ar",
+      "titleKo": "동영상 / 알리 팔리흐 알자이디 총리가 바스라 주 알하르사 종합병원의 1단계 개원을 선포했습니다.",
+      "url": "https://www.facebook.com/IraqiPMO/videos/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%84%D9%8A-%D9%81%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84/1486899333369275/",
+      "body": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يفتتح المرحلة الأولى لمستشفى الهارثة العام في محافظة البصرة.",
+      "bodyKo": "동영상 / 알리 팔리흐 알자이디 총리가 바스라 주 알하르사 종합병원의 1단계 개원을 선포했습니다.",
       "tried": true,
-      "count": 8,
+      "count": 2,
       "sources": [
-        "Rudaw",
-        "Українські Національні Новини (УНН)",
-        "ASHARQ AL-AWSAT English",
-        "Middle East Eye",
-        "Anadolu Ajansı",
-        "Forex Factory"
+        "Facebook"
       ],
       "related": [
+        {
+          "titleKo": "이라크 총리실 홍보실. . 비디오그래픽: 바스라 주에서 총리 알리 팔리흐 알자이디의 주재로 열린 제30차 정기 각료회의 결정 사항. ••••• 총리실 홍보실 2026년 12월 2일",
+          "source": "Facebook",
+          "link": "https://www.facebook.com/IraqiPMO/videos/%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%8A-%D8%B9%D9%82%D8%AF%D8%AA-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3/1129089060039427/"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "Facebook"
+    },
+    {
+      "title": "Basra education workers injured as police use tear gas",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/en/Security/Basra-education-workers-injured-as-police-use-tear-gas",
+      "date": "2026-12-02T15:16:58.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 경찰이 최루탄을 사용하면서 바스라 교육 노동자들이 부상을 입었다",
+      "url": "https://shafaq.com/en/Security/Basra-education-workers-injured-as-police-use-tear-gas",
+      "body": "Shafaq News- Basra Several contracted education workers were injured in Iraq's southern Basra province on Wednesday evening after security forces used tear gas to disperse a protest over unpaid salar\nThe demonstrators belong to three groups of contracted education workers, but the Iraqi Cabinet approved salary payments for only one group &mdash;comprising 10,000 employees&mdash; prompting protesters to escalate their demonstrations.\nHundreds of contracted education workers in Basra have been protesting for a second week, demanding salaries unpaid for more than five months despite continuing to work in schools.\nEarlier on Wednesday, Prime Minister Ali Faleh Al-Zaidi chaired the Cabinet's 30th regular session in Basra, where ministers directed the Finance Ministry to review and fund the approved salary payments.",
+      "bodyKo": "샤파크 뉴스 - 바스라 이라크 남부 바스라주에서 지난 10일 저녁, 보안군이 미지급 임금에 항의하는 시위를 해산하기 위해 최루탄을 발사하면서 교육부 소속 계약직 근로자 여러 명이 부상을 입었다.\n시위대는 계약직 교육 노동자 3개 단체에 속해 있지만, 이라크 내각은 1만 명의 직원으로 구성된 한 단체에 대해서만 급여 지급을 승인하여 시위대가 시위를 격화시키게 되었습니다.\n바스라의 계약직 교육 노동자 수백 명이 2주째 시위를 벌이며 5개월 이상 밀린 임금을 요구하고 있습니다. 이들은 학교에서 계속 근무하고 있음에도 불구하고 임금을 받지 못하고 있습니다.\n앞서 수요일, 알리 팔레흐 알자이디 총리는 바스라에서 열린 내각 제30차 정기 회의를 주재했으며, 이 자리에서 장관들은 재무부에 승인된 급여 지급을 검토하고 자금을 지원하도록 지시했다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Iraq monitors arrest of consular employee in Texas",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/amp/en/Iraq/Iraq-monitors-arrest-of-consular-employee-in-Texas",
+      "date": "2026-12-02T15:11:16.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 이라크, 텍사스 주재 영사관 직원 체포 감시",
+      "url": "https://shafaq.com/amp/en/Iraq/Iraq-monitors-arrest-of-consular-employee-in-Texas",
+      "body": "Shafaq News- Baghdad Iraq's Foreign Ministry said on Wednesday that it is following the case of an employee at the country's consulate general in Houston, Texas, who was arrested over alleged legal v\nIn a statement, the ministry said that compliance with the law, integrity, and professional and ethical conduct are obligations for all state employees, particularly those representing Iraq abroad. It stressed that official status does not exempt any employee from accountability.\nThe ministry noted that it respects judicial procedures in the United States and rejects prejudging the outcome of the investigations. It added that any individual misconduct, if established, does not represent the Iraqi state or its institutions, emphasizing the importance of transparency and ensuring justice.\nEarlier, the Brazoria County Sheriff's Office in southeastern Texas announced the arrest of an Iraqi diplomat as part of a law enforcement operation targeting individuals accused of attempting to lure minor",
+      "bodyKo": "샤파크 뉴스 - 바그다드 이라크 외교부는 13일 미국 텍사스주 휴스턴에 있는 이라크 총영사관의 한 직원이 법적 위반 혐의로 체포된 사건을 주시하고 있다고 밝혔다.\n외교부는 성명을 통해 법률 준수, 청렴성, 직업적·윤리적 행동은 모든 공무원, 특히 해외에서 이라크를 대표하는 공무원에게 의무라고 밝혔다. 공식적인 지위가 있다고 해서 어떤 직원도 책임을 면할 수 없다는 점을 강조했다.\n외교부는 미국의 사법 절차를 존중하며 수사 결과를 미리 단정하는 것을 거부한다고 밝혔다. 또한, 개인의 비위 행위가 입증되더라도 이는 이라크 국가나 그 기관을 대표하는 것이 아니며, 투명성의 중요성과 정의 실현의 중요성을 강조했다.\n앞서 텍사스주 남동부 브라조리아 카운티 보안관 사무소는 미성년자를 유인하려 한 혐의를 받는 인물들을 대상으로 한 사법기관의 단속의 일환으로 이라크 외교관을 체포했다고 발표했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Kurdish leaders optimistic of avoiding crisis following increased pressure from Baghdad",
+      "source": "The Jerusalem Post",
+      "link": "https://www.jpost.com/middle-east/article-916871",
+      "date": "2026-12-02T14:53:01.000Z",
+      "lang": "en",
+      "titleKo": "바그다드의 압박이 거세지면서 쿠르드 지도자들이 위기 극복에 대해 낙관적인 전망을 내놓고 있다",
+      "url": "https://www.jpost.com/middle-east/article-916871",
+      "body": "Avoiding the new potential crisis is important because it comes amid efforts by Iraqi Prime Minister Ali al-Zaidi to increase the authority of the federal government throughout Iraq.",
+      "bodyKo": "이라크 전역에서 연방 정부의 권한을 강화하려는 알리 알자이디 이라크 총리의 노력 속에서 발생한 새로운 잠재적 위기를 피하는 것이 중요합니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "The Jerusalem Post"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "The Jerusalem Post"
+    },
+    {
+      "title": "Preparatory meetings for Jordanian-Iraqi Joint Committee begin in Baghdad",
+      "source": "요르단 통신사",
+      "link": "https://petra.gov.jo/en/news/preparatory-meetings-for-jordanian-iraqi-joint-committee-begin-in-baghdad",
+      "date": "2026-12-02T14:50:30.000Z",
+      "lang": "en",
+      "titleKo": "요르단-이라크 합동위원회 준비 회의가 바그다드에서 시작",
+      "url": "https://petra.gov.jo/en/news/preparatory-meetings-for-jordanian-iraqi-joint-committee-begin-in-baghdad",
+      "body": "Amman, Dec. 2 (Petra) -- Preparatory meetings for the 31st session of the Jordanian-Iraqi Joint Committee began Wednesday in the Iraqi capital, Baghdad. The mee...\nLower House Finance Committee Reviews Election Commission's JD5.3 Million Budget for 2027\nThe meetings are co-chaired by Dana Zoubi, Secretary-General of Jordan's Ministry of Industry, Trade and Supply and Sattar Jabbar Al-Jabri, Iraq’s Deputy Minister of Trade for Administrative Affairs, with the participation of representatives from relevant ministries and institutions in both countries.\nAccording to a ministry statement, the meetings aim to reach consensus and formulate final recommendations on a range of key economic issues, which will be submitted for approval at the High-Level Committee meetings scheduled for Thursday.\nThe latter will be co-chaired by Jordanian Minister of Industry, Trade and Supply Yarub Qudah and his Iraqi counterpart.",
+      "bodyKo": "암만, 12월 2일(페트라) -- 제31차 요르단-이라크 합동위원회 회의를 위한 준비 회의가 수요일 이라크 수도 바그다드에서 시작되었다. 회의는...\n하원 재정위원회, 2027년 선거관리위원회 예산 530만 요르단 디나르 검토\n이번 회의는 요르단 산업통상공급부 장관인 다나 주비(Dana Zoubi)와 이라크 통상부 행정차관인 사타르 자바르 알자브리(Sattar Jabbar Al-Jabri)가 공동 의장을 맡았으며, 양국의 관련 부처 및 기관 대표들이 참석했습니다.\n장관실 성명에 따르면, 이번 회의는 다양한 핵심 경제 현안에 대해 합의를 도출하고 최종 권고안을 마련하는 것을 목표로 하며, 이 권고안은 목요일로 예정된 고위급 위원회 회의에서 승인을 받기 위해 제출될 예정이다.\n후자는 요르단의 야룹 쿠다(Yarub Qudah) 산업통상공급부 장관과 이라크의 해당 부처 장관이 공동 의장을 맡게 된다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "요르단 통신사"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "وكالة الانباء الاردنية"
+    },
+    {
+      "title": "'Little Saddam': Tehran on defensive after newspaper sparks Iraqi fury",
+      "source": "Iran International",
+      "link": "https://www.iranintl.com/en/202612020055",
+      "date": "2026-12-02T14:44:59.000Z",
+      "lang": "en",
+      "titleKo": "'리틀 사담': 신문 보도로 이라크의 분노를 촉발한 후 방어적 태도를 보이는 테헤란",
+      "url": "https://www.iranintl.com/en/202612020055",
+      "body": "An Iranian newspaper's comparison of Iraq's prime minister to Saddam Hussein has sparked a diplomatic backlash in Baghdad, prompting Iranian officials and commentators to distance themselves from the attack as tensions grow over Iraq's response to US pressure on Tehran.",
+      "bodyKo": "이라크 총리를 사담 후세인에 비유한 이란 신문의 기사가 바그다드에서 외교적 반발을 불러일으키면서 이란 관료들과 논평가들이 이 공격과 거리를 두게 되었고, 테헤란에 대한 미국의 압력에 대한 이라크의 대응을 둘러싼 긴장이 고조되고 있다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Iran International"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Iran International"
+    },
+    {
+      "title": "Jordan, Iraq discuss parliamentary cooperation",
+      "source": "요르단 통신사",
+      "link": "https://petra.gov.jo/en/news/jordan-iraq-discuss-parliamentary-cooperation",
+      "date": "2026-12-02T14:36:19.000Z",
+      "lang": "en",
+      "titleKo": "요르단과 이라크, 의회 협력 논의",
+      "url": "https://petra.gov.jo/en/news/jordan-iraq-discuss-parliamentary-cooperation",
+      "body": "Amman, Dec. 2 (Petra)-MP Hala Jarrah, Head of the Jordanian parliamentary delegation participating in Parliamentary Assembly of the Mediterranean (PAM) meetings...\nLower House Finance Committee Reviews Election Commission's JD5.3 Million Budget for 2027\nDuring talks attended by the delegation member MP Rakeen Abu Hanieh, both sides underscored the \"deep-rooted, brotherly and historic\" relations between Jordan and Iraq.\nThe two sides called for pushing progress already achieved to further develop these ties and expand them across political, economic, and parliamentary spheres, in a bid to fulfill the aspirations of both brotherly peoples.\nMP Jarrah highlighted the Jordanian House of Representatives' commitment to leveraging parliamentary diplomacy as a \"key pillar\" for strengthening bilateral cooperation, referring to intensifying ongoing coordination and consultation on various issues of common interest.",
+      "bodyKo": "암만, 12월 2일(페트라)-지중해 의회총회(PAM) 회의에 참석하는 요르단 의회 대표단의 단장인 할라 자라(Hala Jarrah) 의원이...\n하원 재정위원회, 2027년 선거관리위원회 예산 530만 요르단 디나르 검토\n라킨 아부 하니에하 국회의원(Rakeen Abu Hanieh)이 참석한 회담에서 양측은 요르단과 이라크 간의 \"뿌리 깊은, 형제적이고 역사적인\" 관계를 강조했다.\n양측은 두 형제 국가의 국민들의 열망을 실현하기 위해 이미 달성한 성과를 바탕으로 이러한 관계를 더욱 발전시키고 정치, 경제, 의회 분야 전반에 걸쳐 확대할 것을 촉구했다.\n자라 의원은 양국이 공동의 이익이 걸린 다양한 사안에 대해 지속적으로 협력하고 협의하는 것을 언급하며, 요르단 하원이 의회 외교를 양국 협력 강화를 위한 \"핵심 축\"으로 활용하고자 하는 의지를 강조했다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "요르단 통신사"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة الانباء الاردنية"
+    },
+    {
+      "title": "Baghdad, Erbil Close to Resolving Dispute over Oil, Borders - ASHARQ AL-AWSAT English",
+      "source": "ASHARQ AL-AWSAT English",
+      "link": "https://english.aawsat.com/arab-world/5348036-baghdad-erbil-close-resolving-dispute-over-oil-borders",
+      "date": "2026-12-02T14:04:14.000Z",
+      "lang": "en",
+      "titleKo": "바그다드, 에르빌 석유 및 국경 분쟁 해결 임박",
+      "url": "https://english.aawsat.com/arab-world/5348036-baghdad-erbil-close-resolving-dispute-over-oil-borders",
+      "body": "Iraq's federal government and the northern Kurdistan Regional Government reached an agreement to resolve three of four issues under discussion to help ease longstanding disputes between the sides, Iraq's Supreme Judicial Council said on Tuesday. The agreement between Baghdad and Erbil comes amid efforts by Iraq's Prime Minister Ali al-Zaidi to extend state authority across Iraq and address issues including alleged oil smuggling, control of border crossings and disputes ‌over oil ‌management and revenues.\nIn a meeting hosted by ‌Faiq ⁠Zidan, the head ⁠of Iraq's Supreme Judicial Council, the two sides also agreed to form a committee, appointed by al-Zaidi and including representatives of the two main Kurdish parties, to follow up on the remaining issues and ensure the agreements are implemented, the council said.",
+      "bodyKo": "이라크 연방 정부와 북부 쿠르드 자치 정부가 양측 간의 오랜 분쟁을 완화하기 위해 논의 중인 4가지 사안 중 3가지를 해결하는 데 합의했다고 이라크 최고 사법위원회가 화요일 밝혔다. 바그다드와 에르빌 간의 합의는 이라크 전역에 국가 권한을 확대하고 석유 밀수 의혹, 국경 통제, ~에 대한 분쟁 등 문제를 해결하려는 이라크의 알리 알자이디 총리의 노력 속에서 이루어졌다.\n이날 회의는 이라크 최고사법위원회 위원장인 파이크 지단(Faiq Zidan)이 주재했으며, 양측은 또한 알자이디가 임명하고 두 주요 쿠르드 정당의 대표가 포함된 위원회를 구성하여 남은 사안을 후속 조치하고 합의가 이행되도록 할 것에 합의했다고 최고사법위원회가 밝혔다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "France 24",
+        "The New Arab",
+        "ASHARQ AL-AWSAT English"
+      ],
+      "related": [
+        {
+          "titleKo": "바그다드와 에르빌의 합의.. 위기 해소인가, 석유 문제 해결을 기다리는 휴전인가?",
+          "source": "France 24",
+          "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261202-%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AC-%D9%84%D9%84%D8%A3%D8%B2%D9%85%D8%A9-%D8%A3%D9%85-%D9%87%D8%AF%D9%86%D8%A9-%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AD%D8%B3%D9%85-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D9%86%D9%81%D8%B7"
+        },
+        {
+          "titleKo": "바그다드와 에르빌, 석유 문제에 합의했지만 군 배치 문제로 충돌",
+          "source": "The New Arab",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUZ4NC1UVkNlVXlaQ1N3MWFhcjEtRXhnZFFUN3ZOOEtab2ZuMnRKR194dGJZS3BUU0haQ256djlpMUxGWGRwWk96Q0VGay0tcFhrS1VVTzVDOU5qV2czMmthWm5KZHRFcjlOcjNXZXIwdlBOTWNXZ0tXUWJtaGxmZHRrTzNtTENrNFHSAYoBQVVfeXFMUFVGeDQtVFZDZVV5WkNTdzFhYXIxLUV4Z2RRVDd2TjhLWm9mbjJ0SkdfeHRiWUtwVFNIWkNuenY5aTFMRlhkcFpPekNFRmstLXBYa0tVVU81QzlOaldnMzJrYVpuSmR0RXI5TnIzV2VyMHZQTk1jV2dLV1FibWhsZmR0a08zbUxDazRR?oc=5"
+        }
+      ],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "ASHARQ AL-AWSAT English"
+    },
+    {
+      "title": "فيديوغرافيك: مقررات جلسة مجلس الوزراء الاعتيادية الثلاثين، والتي عقدت برئاسة رئيس مجلس الوزراء السيد علي فالح الزيدي في محافظة البصرة. ••••• المكتب الإعلامي لرئيس مجلس الوزراء 2- كانون الأول-2026",
+      "source": "Facebook",
+      "link": "https://www.facebook.com/IraqiPMO/posts/%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%8A-%D8%B9%D9%82%D8%AF%D8%AA-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-/1662552489252037/",
+      "date": "2026-12-02T13:39:29.000Z",
+      "lang": "ar",
+      "titleKo": "비디오그래픽: 바스라 주에서 총리 알리 파리흐 자이디의 주재로 열린 제30차 정기 각료회의 결정 사항. ••••• 총리실 홍보실",
+      "url": "https://www.facebook.com/IraqiPMO/posts/%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D9%85%D9%82%D8%B1%D8%B1%D8%A7%D8%AA-%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%8A-%D8%B9%D9%82%D8%AF%D8%AA-%D8%A8%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-/1662552489252037/",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Facebook"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "Facebook"
+    },
+    {
+      "title": "US dollar drops to 166,000 dinar range across Baghdad, Erbil, and Basra",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGFtb1Nfek1tQkUxNWh1bElYX3hNcnlWckt0UjhqUEhTdjMtR1pnZ0tZU0lJUDNKZTc1NlFxY09pSWhKQ3NBbkZBQzN1Y2YxLUZ4YnBTN2dINERQd2dldGhDejZWbURmeERFZklWTHZEV2p2X1JKRkc2Tnp4U01GaDRYSEY1QUhNRzEwWE9hNjhOVThlaGh3dHdXSGFWcEV4Y3RrQy10WWx1WHlsdmhz?oc=5",
+      "date": "2026-12-02T13:34:24.000Z",
+      "lang": "en",
+      "titleKo": "미국 달러화가 바그다드, 에르빌, 바스라 전역에서 166,000디나르대로 하락",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Dollar falls against Iraqi dinar in Baghdad, Erbil",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3U5S0tiY0NBOTB6ZmtESTB1YnlHWjc3NEJGbWJ6T0pPT1VXc2dWcHZodDU3eDh5SlB1QnVzQ3FhS2xhMnp6MXhFTUY1Q2hWbGVGWXBKZ3M4d2FBeUdyTk91TWxtT1o2b1VaaUdIVWkyMG5XU0NDaTlvc0wtcWpkV3hLbXdjZw?oc=5",
+      "date": "2026-12-02T13:32:06.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 바그다드, 에르빌에서 이라크 디나르 대비 달러 가치 하락",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "بغداد وأربيل تتوصلان لاتفاق مبدئي بشأن الإدارة المشتركة للمنافذ الحدودية وآبار النفط",
+      "source": "https://inews.ma/",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1GZHZsVmprOUdUNElzUUNCM1NsSzJFbE9wT3FWZEhnSzE5RmF3T1dOS1V6VWVWbXdvaFd3OVFLajFKMlU?oc=5",
+      "date": "2026-12-02T12:54:56.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드와 에르빌, 국경 검문소 및 유전 공동 관리에 대한 원칙적 합의 도출",
+      "count": 1,
+      "sources": [
+        "https://inews.ma/"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "https://inews.ma/"
+    },
+    {
+      "title": "إقليم كردستان يعلن التوصل إلى اتفاق لحل الخلافات مع بغداد",
+      "source": "Alkalima Online",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHeGFrdXRwRGZsUmdDT2gxVGc1SFNUOHZFeGJfUHUzeDlfNkY2amZoSkZjUFJ1bFgwZEJMT2J3cEI2NS0xZEx2aTRoRWRYRC1scXVXaDdLN0RRSURfbFh3?oc=5",
+      "date": "2026-12-02T12:42:46.000Z",
+      "lang": "ar",
+      "titleKo": "쿠르드스탄 지역이 바그다드와의 분쟁 해결을 위한 합의 도달을 선언했습니다.",
+      "count": 1,
+      "sources": [
+        "Alkalima Online"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Alkalima Online"
+    },
+    {
+      "title": "Iraqi Security Forces Announce Continued Crackdown on Oil Smuggling - ASHARQ AL-AWSAT English",
+      "source": "ASHARQ AL-AWSAT English",
+      "link": "https://english.aawsat.com/arab-world/5348022-iraqi-security-forces-announce-continued-crackdown-oil-smuggling",
+      "date": "2026-12-02T12:42:16.000Z",
+      "lang": "en",
+      "titleKo": "이라크 보안군, 석유 밀수 단속 지속 발표",
+      "url": "https://english.aawsat.com/arab-world/5348022-iraqi-security-forces-announce-continued-crackdown-oil-smuggling",
+      "body": "Iraqi authorities are intensifying their crackdown on oil smuggling networks, a scandal that erupted with the arrest of former Deputy Oil Minister Adnan al-Jumaili in late May. Dozens of officials, lawmakers and officers implicated in the case have since been arrested, amid reports that further arrest warrants could target officials in the Kurdistan Region.\nInformed sources told the state-run Iraqi News Agency (INA) on Tuesday that former Industry Minister Khaled Battal had been arrested on suspicion of corruption linked to licenses granted to establish naphtha and oxidation plants. The sources said the facilities were used to smuggle oil.\nBattal served as planning minister under former Prime Minister Mustafa al-Kadhimi and industry minister under former Prime Minister Mohammed Shia al-Sudani. He is a leading figure in the Taqaddum Party, headed by former parliament speaker Mohammed al-Halbousi.",
+      "bodyKo": "이라크 당국이 석유 밀수 조직에 대한 단속을 강화하고 있다. 이 스캔들은 지난 5월 말 아드난 알주마일리 전 석유부 차관의 체포와 함께 불거졌다. 이후 이 사건에 연루된 수십 명의 공무원, 국회의원 및 경찰관이 체포되었으며, 쿠르드 지역의 공무원을 대상으로 한 추가 체포영장이 발부될 수 있다는 보도가 나오고 있다.\n정보에 정통한 소식통은 화요일 국영 이라크 통신(INA)에 전 산업부 장관인 칼레드 바탈이 나프타 및 산화 공장 설립을 위한 허가와 관련된 부패 혐의로 체포되었다고 전했다. 소식통은 이 시설들이 석유 밀수를 위해 사용되었다고 전했다.\n바탈은 무스타파 알카디미 전 총리 재임 당시 기획부 장관을, 모하메드 시아 알수다니 전 총리 재임 당시 산업부 장관을 역임했습니다. 그는 전 국회의장인 모하메드 알할부시가 이끄는 타카둠당의 주요 인물이다.",
+      "tried": true,
+      "count": 7,
+      "sources": [
+        "IraqiNews",
+        "샤팍뉴스",
+        "ASHARQ AL-AWSAT English",
+        "Iran International",
+        "Українські Національні Новини (УНН)",
+        "Nepalnews.com"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 전 장관 칼레드 바탈 체포로 석유 밀수 단속 강화",
+          "source": "IraqiNews",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWk5xdmh0WnhXcWxhRnVjTE1xT0MtVzVxZHF2QUlGRXlRYnFqVnAyeFlvOWZ2R3JfcG95eExoOVRYQUpfMTY2VkdjOFh0UDhQYl82cUk1WW9kVjgzcVdYdDhnTkZYZDFBbTNfU0c5M2NOT2ZwRlJHT0p3QUhsczZiWjFKQ2VxMWpaSEM3ejJ1dWV2S0NMSzlvaGZ5cWhVSnJzWjBram1vbVFhMTJBUDA2b1poTE03RlEtbEd3aDhTbFQ?oc=5"
+        },
+        {
+          "titleKo": "샤파크 뉴스.. 이라크, 일주일간의 석유 밀수 단속에서 21명 체포",
+          "source": "샤팍뉴스",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlRDcGFYWDRHNHczMGlfSFBhZi02OGRpMjdyU2dqbW1VZ0JfY1NKRnVaTmZ6M01hazJvTzF4bm56ZEY4Y01VR0l5QzRwN0w4NmpZTUh2cWU0VV8yVjRDZVZfUjgxQ3hWNjVHM0tsMXpFU2w0RjRZOG1FLTdmVXJsbFF0eFJCV0hJVm05cmlBaw?oc=5"
+        },
+        {
+          "titleKo": "트럼프 대통령, 바그다드의 석유 밀수 단속 지지, 이란은 이라크로의 석유 수출 지속",
+          "source": "Iran International",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2WF9hQnV5MTNmcDRpUkhyWGJzUEd6MjZvRkI3V2xSeDF2bU1sSF9qaFVIZDJpRnJiZjlGTzN2ZGNXQjJjalk4T1J5dTZidUh5OGc?oc=5"
+        },
         {
           "titleKo": "트럼프 대통령, 이라크 총리와의 대화 후 이라크의 중요한 변화를 지지",
           "source": "Українські Національні Новини (УНН)",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLUpTYlpRWGJ2SV9DY0JOTWdjZ0R0WXJtUnRGa3V3YjBZb01IQ2tkdnVZVjlSWHByeWdKOUVUeUQ0WmhnNzc4cTY1RGNDMEMydWZ6SldheWtqR25JN2pNYjB0T0JJOVBzYktIZFRIeDBtRTF0UXhoVGNYR0xCb01nYXRIU1JSNERERDI4ZWhmZHdWYkJCVWFyNjRrdXBSc19PS3B3cW53bDU3aURVNzhkQzgwWThpUmlsZ2szU3N0M1ZNUnFIQ2NUSmxkNEhIdmViZmdQWlNSWlR6S3lxYklvWEJMVjJjQ3FaamN0cDZn0gHsAUFVX3lxTFAwenNrX1hMRjNQcVhaWnRqYVhLN2ZXMEdZdzROR3F3MFpVSU1MU0FoQ0RnTkx4cGcwUlRyWWZTNkM1WE8tY2gxX2I5dDZGSS1ubGNxM0dTRWNMdjUxcXBFX1hvOV82Mkx6REpzZTZhekZPZEtpUWtTbmxzSlJ4azBBNFJtejFuOFBjM0dCa3A3R2lMa1AtSy1YRGY2NGNYQ1Y5NjBMYmxqM2pkX2JzOHBzZmxzVGNiQkpuTmxrV0t4ZW1SclkxbE9zeTlnRm9DVTVmYlIwSWx2QlR6WWMwejlyS19WUlBUaVJJeWdD?oc=5"
         },
         {
-          "titleKo": "이라크 총리, 트럼프 대통령과 이라크 정세 논의",
-          "source": "ASHARQ AL-AWSAT English",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckhncmh5eDNGaHFWd2kyUkFCSE5oT1d6MFhXRGp5VXhHbTEwTF8xdllPTUd6X0t0WTBGcU1yejdrcUxUWmFrV2xRWmE4dE5RM2hvNFZjclZ1RURDZU9UNW9zSTNCZGJ4c0NNbUg2ZWZBd3VFV0NDUWZVNVVZVldSaHA1UmpZWFlXQnlqWGxwdndHZC1HX3RNS1lDMF84aHViLXc?oc=5"
-        },
-        {
-          "titleKo": "트럼프 대통령, 이라크 총리의 무장 해제 조치 지지",
-          "source": "Middle East Eye",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzJxNlBidllCWDdNR19BbjIzaGowU21FYXRaVFpMOHkwRTJOZzhzVFZJQUF0aWh2V2l1aG5JWGNWbWZmN0pTRnRPN2tGaTNQdi1XbmlCa2FpdTFYa29OeERmNlVJTEhwcmQ4bEZCSlAxQWo0TzlGdF96QWl4QlJUelozcXBLTG52UXJ6d1lZZTB1bkVNa3NmLQ?oc=5"
-        },
-        {
-          "titleKo": "이라크 총리, 트럼프 대통령의 지지 선언에 힘입어 개혁 추진 약속",
-          "source": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVVqdzhLRHMwUWFhcDYyWVJIb0R3NnJBRGtJMF84b3AwUEJCV1R0SElGMEY4TDBMYlYwTTN0eUkwaFYyVVJ3RUFQRkVjVGxDVi12SlRIc0FJdUpqR3V2bFVqR0U4cG5jSDRXZW9saHBtQWNSQ0JpWjRuNG5YWmx6X3NaejFQSEJZcDgwWWdzcjdPUHZrYXJwdVZ1VkhTaDliQXhWS3hPM0tzWXQ0cGFLNzBZd2lNbFJMZlJ5X0NjWHdKUQ?oc=5"
-        },
-        {
-          "titleKo": "트럼프: 우리는 이라크 전역에 국가 권위를 확립하고, 이라크 석유 밀수를 중단시키며, 부패를 종식시키기 위한 알리 알자이디 이라크 총리의 노력을 지지합니다.",
-          "source": "Forex Factory",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzBPU1k4b1MyZ1JCUnR5d2V0MmxWTFJWci1uN1J3NVdDZ1E5enpSVHZPUkJmbVdEc1c0cVJkX21MOGt0NE1ScWFvXzBnZFJld3Q2bTZJWVA4LTk4SVdoUDRjbFFsN1RtTVZ4TEZYZUR1c3lIZ2pjXzJSR2JDT01ob18zX1Y1TE9QTTExZFJZcUJzcUYzdWVGSdIBngFBVV95cUxOeE9TRGRIcENOS0xVVVVxbDJ0a2JjVmVpOGd0ZjNMRUFLb0c0SldVcDU4aXZjaEVXNUFUSFZMeGtuMXRRem5zSTdDbVpxUFBUdEY3LTlpZFhlNWlsUEgxWFJIdzAtaWdDQW1xRFY5TE1laGFCQl9QakQyOHh6eG8ycmJVbUZnRkpoTzc3amlkc2g4TTVVSks3bzlxSmlrdw?oc=5"
+          "titleKo": "트럼프 대통령, 이라크 총리의 무장 해제 및 밀수 단속 노력 지지",
+          "source": "Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXl0UG0yX2R6TVM0dHd4clV6WkJJV2dkd2JYcEl6WWR1a3c1c1I4LWdpd29lNmtQSXZxQ2FDbVY2cFBrRkdvcHVmQkdBa0tsZzJlN1ZIT2F2VzRldHJoTUlWNlUyTVJiYnFNM0pfV0RQRWh6TmNyZEdXTlFmSUkxcjdINk92RVNVNm5xNC0xV05YSHU4VnBudnZmRWd0c3A0SzNnNTZn?oc=5"
         }
       ],
       "tag": "치안·테러",
@@ -139,7 +501,574 @@
         "place": "",
         "km": null
       },
+      "sourceOrig": "ASHARQ AL-AWSAT English"
+    },
+    {
+      "title": "الصين: العراق يمتلك مقوّمات واعدة للتعاون طويل الأمد » وكالة الانباء العراقية (واع)",
+      "source": "이라크 국영통신(INA)",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wYVNHczNqM19Qa1pfMVUwQkt6VzZrWmh2TU1kVkVzLVQwNXo3LWpReVhYZUJZM09tNWNFNnhJTU41RXR0S1BmRjk0dzE?oc=5",
+      "date": "2026-12-02T12:20:49.000Z",
+      "lang": "ar",
+      "titleKo": "중국: 이라크는 장기적인 협력을 위한 유망한 요소를 갖추고 있습니다. » 이라크 통신(INA)",
+      "count": 1,
+      "sources": [
+        "이라크 국영통신(INA)"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة الانباء العراقية (واع)"
+    },
+    {
+      "title": "The Kurdish Dilemma in Iraq",
+      "source": "여성 통신사",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4Z2ZwcWZrSkFoVG16aFZldk5BRldPWmZyNF81cjVkc0tWeTNQX04ya29wd2ZnMWFySDY1cldZTnJTbFlvSUFRWE81RDJpdmNLc3pVUVhaMC1zbEhQWTV2c2hVaGtvUTdaeURzYWNrMlB3X0ttZmVvNnNiOA?oc=5",
+      "date": "2026-12-02T11:56:00.000Z",
+      "lang": "en",
+      "titleKo": "이라크의 쿠르드족 딜레마",
+      "count": 1,
+      "sources": [
+        "여성 통신사"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة أنباء المرأة"
+    },
+    {
+      "title": "أمين بغداد يعلن الاستنفار التام ويدخل خطة الطوارئ حيز التنفيذ لمواجهة موجة الأمطار",
+      "source": "오벨리스크 사건이 발생한 그대로",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0Z1hDMXptNk5rX3FRNzJOTWd6dWNOYkgyUC1NVk9rQ2paUUpSdGZQeTI2dU1MLW9OSUhUTzRuYTVtZDllUDJ2XzZqQmtrZw?oc=5",
+      "date": "2026-12-02T11:43:35.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드 시장이 비상사태를 선포하고 폭우에 대비한 비상 계획을 시행합니다.",
+      "count": 1,
+      "sources": [
+        "오벨리스크 사건이 발생한 그대로"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "المسلة الحدث كما حدث"
+    },
+    {
+      "title": "이라크는 OPEC 탈퇴 보도를 부인했다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MMTBuc3Y2QXRqc1RNb0NobHBnSUZoWGYtSGtwU0ZmSk8tWExtV2gta1NyenNWZWtyeDV5ckFEdEdYdHpJRmFKaXdtVGZDQkRaWk9TSlp5NGw3eWxOeXNyYXBiVWx1QVZ0Ym9RQWZBNXc?oc=5",
+      "date": "2026-12-02T11:37:58.000Z",
+      "lang": "ko",
+      "titleKo": "이라크는 OPEC 탈퇴 보도를 부인했다.",
+      "count": 1,
+      "sources": [
+        "Vietnam.vn"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Vietnam.vn"
+    },
+    {
+      "title": "Nechirvan Barzani: Kurdistan’s Internal Unity Is the Foundation of Every Success",
+      "source": "Kurdistan TV",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCamlnXy1SMzlhMENlY3R2Y0llVFY2ZDVRRDcyY3E0cU9mMUk4ZmwyQ3loN25takxORWxOMXh6cXNIMFFkTllobjgzNHFKRUxkQVhhMUlJdTdYRXRj?oc=5",
+      "date": "2026-12-02T11:36:51.000Z",
+      "lang": "en",
+      "titleKo": "네치르반 바르자니: 쿠르디스탄의 내부 단합은 모든 성공의 토대입니다",
+      "count": 1,
+      "sources": [
+        "Kurdistan TV"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Kurdistan TV"
+    },
+    {
+      "title": "Iraq tells Iran future belongs to state, not armed factions: national security adviser",
+      "source": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdnIxdzRTY2hVRElTWDhwbmo5S1dQa2tIejV5YTZPWUdXUHhQRUNod2NxRXF2U2xwTlZYeGJzakNLeHlkbXFieE45ZXJCdzVfZmVDYkIyUFJRWVdyLWtCVW95OVctMW1FUFJTazhyNFBpRlpjZ2pwNFJ5dDZOT0Fxa1BtcWdpMFVkb3NxSHFwSU8zMi0zRXU5UkVZMkFzRnotb0x2WnNJWVZvUTZrQU9JWDlEcmVVUVBuTkI3UzJUYk9lNWprTEtndw?oc=5",
+      "date": "2026-12-02T11:26:06.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 이란에 \"미래는 무장 세력이 아닌 국가에 달려 있다\"고 밝혀: 국가안보보좌관",
+      "count": 1,
+      "sources": [
+        "Anadolu Ajansı"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Anadolu Ajansı"
+    },
+    {
+      "title": "Canadian parliamentary group calls for preserving Kurdistan Region’s autonomy",
+      "source": "The New Region",
+      "link": "https://thenewregion.com/posts/7272",
+      "date": "2026-12-02T11:24:06.000Z",
+      "lang": "en",
+      "titleKo": "캐나다 의회 그룹, 쿠르드 자치구의 자치권 보존 촉구",
+      "url": "https://thenewregion.com/posts/7272",
+      "body": "\"We call for de-escalation, dialogue and cooperation between the two governments,\" the Canada–Kurdistan Parliamentary Friendship Group said in a statement.\nERBIL, Kurdistan Region of Iraq &ndash; A pro-Kurdish Canadian parliamentary group on Tuesday called for deescalation between Erbil and Baghdad amid mounting tensions, expressing support for &ldquo;the continued success and autonomy&rdquo; of the Kurdistan Region.\n&ldquo;We are following recent tensions between Baghdad and Erbil with concern. We call for de-escalation, dialogue and cooperation between the two governments,&rdquo; the Canada&ndash;Kurdistan Parliamentary Friendship Group said in a statement, adding: &ldquo;We believe that a strong and federal Iraq needs a strong, autonomous Kurdistan Region.&rdquo;\nThe statement comes amid mounting tensions between the Kurdistan Regional Government (KRG) and the Iraqi federal government, following a directive by Iraqi Prime Minister Ali al-Zaidi in late November, aiming to take contro",
+      "bodyKo": "캐나다-쿠르디스탄 의회 우호 그룹은 성명에서 \"양국 정부 간의 긴장 완화, 대화 및 협력을 촉구한다\"고 밝혔다.\n이라크 쿠르드 자치구 에르빌 – 쿠르드 지지 성향의 캐나다 의회 의원 단체가 11일(화) 에르빌과 바그다드 간 긴장이 고조되는 가운데 양측의 긴장 완화를 촉구하며 쿠르드 자치구의 \"지속적인 성공과 자치\"를 지지한다고 밝혔다.\n\"우리는 최근 바그다드와 에르빌 간의 긴장을 우려하며 지켜보고 있습니다. 양국 정부 간 긴장 완화, 대화 및 협력을 촉구한다\"라고 캐나다-쿠르디스탄 의회 우호 그룹이 성명에서 밝혔으며, \"강력하고 연방제를 갖춘 이라크에는 강력하고 자치권을 가진 쿠르디스탄 지역이 필요하다고 생각한다\"라고 덧붙였습니다.\n이 성명은 지난 11월 말 이라크의 알리 알자이디 총리가 쿠르드 자치정부(KRG)의 키르쿠크 유전 지분을 인수하여 통제권을 확보하겠다는 지침을 내린 이후 쿠르드 자치정부와 이라크 연방 정부 간의 긴장이 고조되는 가운데 나온 것이다.",
+      "tried": true,
+      "count": 5,
+      "sources": [
+        "아랍 TV",
+        "Khaama Press",
+        "The New Region",
+        "The National",
+        "Kurdistan24"
+      ],
+      "related": [
+        {
+          "titleKo": "긴장 완화를 위한 조치... 바그다드와 에르빌 간 3가지 쟁점 해결 합의 | 알-아라비 TV",
+          "source": "아랍 TV",
+          "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQVXg2UFdFTGlZNHU3LWhrX0pWdHdOa1lfbHVTYlZubWUyaFJ0QTRMMGZVRHk1SFYwekcxZWNlWTN0cE1fbHlDME0zVnM1bXlmak4zSVNKYzE0Y1BUYjhGSUZhUEZvRVlvaTB1bVFBU3lEQWZqX0tteUdoWFRWNnlIOG1YTnMyWkpra2NQQlRtcDJ6elJPMk52UkJzVHVRREcybU5vOUdCTkhybDllRjhGck1BRWM5TDFhbHZrdDRpYjE1bjlWa3BXS0tya3lnVFlOMXJXaWZvazNBUk9PZWR3MjdnbzExaWQ4Z3h6ei1FVlp1NEI5ZDJtWTctWEF0UGFOS3ZtMUhqRkliQWVTdTY2UGlramJFREpoVEY4MVF4UnQ1MlRvejBHME10YS1mRmVvSEhCS3hMMHVTdS04M2I3VmZDMEtod1NTRlBWMmR4TEJ5ZzFyVHFwVGlReXk5ZzU2TzJ5MTJadGRoUzdJb2hZXzhNY3BGZ3Vna3hXU0NTXzJUQnlEdC1ZVnNESWpGWmt2TTRqaFZpb251MWxERVdKN2ZoX1hTRnM0SlRtMUFNS1RncnE4bnVvSDJ6Q2JzVnJhTnhxTzhBZUdidlJfNVJXbjUySnBSa2ROWXhqTi1LdTNvYUpTc1JPNU9rRmdQaUtReVpR0gH4A0FVX3lxTFBwN2FwREJzTlRuUTdfYjBHYURsT241QXhjTnppelNFTjJwajZJVWh4TmY1VmVBV0daNVM3QnM2YnR1el9Sc1VFM2ltMGt5SFJQaXRZcHZ0MkZHUGVwUFkwS3lFLU5QazFiTUZzcHFEMlhHelNWWll3UktYQkdWcVltWmstaFd4aklaeUozX251aDZNbjYwN3ZmcUhzMnlsVE9WdW9WZHV6aHdvWXZWTXdtNHcwWGZadVdleHVTS09sbGs4STc1NlN6alV2SEtaOFFuRlZjT1JRN3B1b3hrSGlUU29Fa1AwVnNfcFlvaDNGZjJlVEYtRXhpUXZ6UGhvM1U0Wk1IVkhtR0xiNWZ0RGExRTdxelY3MDBiclFpRnFRbF9KcEc3MWM1Ujl2S19fbVBNQTNRc1Q3ejAyZDRyX3VsVFpKY2xZcjRMQm1iQ3JVd2RzbHFfUkJvMjFJWDdya01OeTdMUFNDdklTeDJObXljcGZfS0JYMkdLT1lDOGttdjR3U2ZFQ0JFYzI3aEF5S2J0NmZFM0tHTDBFV2JmZF82cnBuM1pEQTF4N3hqQ0lfUHlGdjZ1N1FOTVh1RGZUZG9lNmVub29ENlBDWmhLUXN3cXZpYW9LekF4anZDdloybFladmdPSmw4M25TWW9RdldaMnZwQ3RPUA?oc=5"
+        },
+        {
+          "titleKo": "이라크와 쿠르드 자치구, 긴장 속에서 3가지 분쟁에 합의",
+          "source": "Khaama Press",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2MFhIVnVnS0VWRzI5Y29lYWliSFB5elNSNzllcFp2dXItQUhKUVg4TU1aTmItU1Q1SW1ka3BLN09UZWhrOS1DeDN4QTJfRmZySHRhdER2cllCbW5ZX0lUMy1ESmsyTEY3X2UycHBUZG50QQ?oc=5"
+        },
+        {
+          "titleKo": "이라크와 쿠르드 지도자들이 중요한 바그다드 회담에서 '4가지 사안 중 3가지'에 대해 합의에 도달했습니다.",
+          "source": "The National",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaHlQNkpVblJyZWhiV0pVb3JXT1ZRbV9XY3VZcldTMUw4ZmF3RjJNWGQtUmRxU1gtRXpmUVBSVEctNE9tU0VyTVlESHhKRzN3U1h2UUYxNE5QYUFxR1drazd6TVU3QkJEd3VMT1JJRWdqVU1ZNkNWNktGZS14OWVSQ3Brd3RaUWYxM0ZvNlhQeW9meUZ6c1VHWFlhYkhWb0ZUTjlac3RwLTgxTF91Sk83M0hSeVl4WHA1dHA1N2RXWV9iTHJiVW11TEJ1QXA1SEd0anEzd05SYW1HNDlKVHR1dnBKbXNCY1U?oc=5"
+        },
+        {
+          "titleKo": "바그다드 대화, 4가지 쟁점 중 3가지에 대해 합의 도출",
+          "source": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KaEliNGhsVGpyZHloLWJIZjc1OW0wd3R5bXJ1cWdZQmZkMnFTZFBQenBXNDBpSldZVV81bTUySzVWWENIdjNlUVVCLXBfMkEzUTdEVExn?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "Iraq declares readiness to use force against pro-Iranian groups in the country",
+      "source": "1News.az",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2ZHZHZBb1U4UkZRenNkU0ZmWFFWd1lZUVYwMnQxYmFMN1ZRdnBiQ0tWNTlBV09yelZzRm5Cbjc1RjhtOGY2WFBRc1Uzd0gyRmJTVHM0Tm5NRGI1Wmc3WFN5TmdRWDhQWUNjbmRzZGE3ei1rYVgyWHlaUXoxMzdRdWhsd0hGY1JEVVBOTG5pTDRWNG1oTmhCME9xWEh2SFhvS0hvV0hBem8yeHRTZFpjeUwtVkFHVi00S1JKWEZ3?oc=5",
+      "date": "2026-12-02T11:20:00.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 국내 친이란 세력에 대한 무력 사용 준비 태세 선언",
+      "count": 1,
+      "sources": [
+        "1News.az"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "1News.az"
+    },
+    {
+      "title": "Kurdish leader says agreement reached with Baghdad to protect Kurdish rights",
+      "source": "Bangladesh Sangbad Sangstha (BSS)",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UR0ZuZWlfM1h1ajNzR0RidnBKcFp0TG9LaVpkbzZ0U1h6UENWUU41cGlLOEdQY0cyQnl1ek5NSFVkRXJaZTBxeEQ0S0FDclc1Qk5FSlhuNA?oc=5",
+      "date": "2026-12-02T11:07:42.000Z",
+      "lang": "en",
+      "titleKo": "쿠르드 지도자, 바그다드와 쿠르드인 권리 보호를 위한 합의 도출했다고 밝혀",
+      "count": 2,
+      "sources": [
+        "Bangladesh Sangbad Sangstha (BSS)",
+        "Euronews.com"
+      ],
+      "related": [
+        {
+          "titleKo": "쿠르드 자치정부 총리가 쿠르드인의 권리를 보호하기 위한 바그다드와의 합의를 발표했습니다.",
+          "source": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOS1QNXloLTFxM1hIeFlPSUFxdU04clZBNy1zckg3V0NVOXhGODdRMXROTElPYkowWjNPM3NtcFE2MkRkRjgyMmYwRE1OaXl6Q1BpUm5LbW5FWDlPdzNNZzRhTlEwYWhIMXB3QWFIUHgxSFpyckxHNEpDTnZCcXk2d0kzMjJjcGFSQUJBWUJVaV9tZW5XY21XSGZHejM3Z1dQZXlBdW5NeGlfYzFOMVg2UmtzVTZWWTlHR2ZFcmluQ1M3akpseGhJ?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Bangladesh Sangbad Sangstha (BSS)"
+    },
+    {
+      "title": "Iraq begins Bin Umar gas field project’s execution",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzlaM3o4MFllNnZ0M1puRVhqMnR0ZERhYkVkanE1b0NqRGpHdk9QdzdMYXlWOFpUeTc3UVc2bXpueDF5eE5tSlJnNlVKRUdBbFdHcnRETUZKSE9oam85YW13bDBLRlp0WWlKY1JnOFVoQVJkY0dVMktndmY3ZVN6cUtVai1BOVhW?oc=5",
+      "date": "2026-12-02T10:44:47.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 빈 우마르 가스전 프로젝트 착수",
+      "count": 2,
+      "sources": [
+        "IraqiNews",
+        "알사아 네트워크"
+      ],
+      "related": [
+        {
+          "titleKo": "자이디 장관, 바스라의 빈 오마르 가스전 프로젝트 집행 작업 개시",
+          "source": "알사아 네트워크",
+          "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxON2JLM1c4QzBxU3N1YlphMVpjSzBhYTUzNmFWZ1VWMy1FSk5DcnRQOUhMM1dKcURaSVczRjdVMUpkOWVTZDVEdDJjVmZYU0N6cVZCN0lMekFPN1h6QVdQOENoRTludk9qWXFadExvTTB3UEM2RFI5MGUyUlRXM3dXaVhfSXdWNWtlRHNCRnctdEExOVdLZk9jcmpYLXdZZjRHUFFfSFhJV01nNU9rZlZYLVdTeVk4VUpaOGluenpzMVYtZ3I5ZVpsQ1k3eDZyVXhUdGUzU2dGU251N05kTXBKU2ZZeWRIMXZUX19yOGo3b2RXRVNkZF9pUEZnT2xKM2h0Zk9hWUdOWE9hMVhpaGhRdHM2WUkzYVhTaHhYaGU0UE1CM0xHVTJsNHF3S3NaTTE4UE9MblhZVENnRTFkV0xLNEN4ampNNk9OZWFUS2JsRXVhN05iTXhpdHJHUzQ4YXFrYzktWVBKVDMwQU1oT1RHRUhDdVBjRmkyZWVtSmtycTBkeTVNTkwzbWFUdTVJRlBKMEJDaXNsUS1LUWxjbWdBZS0yajFoYi0wYTZwZkJva0YxUE1mTG1xMl9HZlQ4MnVGdXQtT2NaVmR4X05BWkdNZTJ2al83MDNy?oc=5"
+        }
+      ],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "رئيس حكومة إقليم كردستان يعلن التوصل إلى اتفاق مع بغداد",
+      "source": "Azzaman",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNenVjSUI4enk2czJmQ3F3QUQwMDJ2WS10ZEV5ZDlFQ0paQUhHdW1GajJSS1VSdTZTQms5ZlJ0NUJSUDFTRVlYWC1JTWZKNjBUd3I0NjNWY1B1OTEyMVAzeTdDY1RlbFBZajkxeDhPejUwV2puVkN6NWpOWUJkNnl5UG5ZVmR4ekFpWjdWMldUYWZMQU9BS042VjBYanh6NDZNUHF4bHJpRzduLXJGQ1FDMDFUVnVyNGdFZk80R3dsbExqY0tGVHU0RGpVaF9WaFlXRkxEaVBWWnZpeDllXzktZ1NLWFp1aDJDMHM0V0VrRE1pM1l4X2ZINUVMejNnTUl6ak1kb0xhXzE5Uy1TRTNLZnkyRy12VldHNWstTEkyT01pOHRaMUZ6c0NSdGV3dTVmRnRmVE5tRlhUVEx6NlRVMXoyN1ZiQQ?oc=5",
+      "date": "2026-12-02T10:19:07.000Z",
+      "lang": "ar",
+      "titleKo": "쿠르드 자치정부 총리가 바그다드와의 합의를 발표했습니다.",
+      "count": 1,
+      "sources": [
+        "Azzaman"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Azzaman"
+    },
+    {
+      "title": "Iraqi leaders resolve three of four outstanding disputes with IKRG",
+      "source": "TRT World",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQzRJallNS0xsVmRUTHB3ZXN6ZEVqVjRLYlBhSWE1NGNUZzdTUHNod0Zod3ZHcHAyY2wwTVdTdzhPNXpJYUJMcWpiZEV4MFNsX081TXFETjk?oc=5",
+      "date": "2026-12-02T10:11:53.000Z",
+      "lang": "en",
+      "titleKo": "이라크 지도자들이 IKRG와 미해결 분쟁 4건 중 3건을 해결하다",
+      "count": 1,
+      "sources": [
+        "TRT World"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "TRT World"
+    },
+    {
+      "title": "President Barzani calls for full implementation of Iraq’s Constitution",
+      "source": "The New Region",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BTGctaEMyOFJxZ1V4YlFfR1dnSVZ0M2FhUU01dXI3cnlPYURqSXpMNzlxam90MGxocmhuNERaQVY3cWxMSy1PUHpocw?oc=5",
+      "date": "2026-12-02T10:11:28.000Z",
+      "lang": "en",
+      "titleKo": "바르자니 대통령, 이라크 헌법의 완전한 이행 촉구",
+      "count": 1,
+      "sources": [
+        "The New Region"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "Iraq, Kurds agree on three issues but remain divided over borders",
+      "source": "The Arab Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEthdlFORXpwcWhwRHJDYUtjcnN5eHFOa0UyUks3NnM2N3BETDFDaGFrUDFqNGFucDNfaUhoRU53YUoyNGxnQ2xYMkI4N3k5cTN2YVQtd2duZFFuN2lKemoxUm9qb0pzeklGal9URXpEdC12UXFVQ0tXVThnNk5STzg4Z044Z29YMlVN?oc=5",
+      "date": "2026-12-02T09:38:56.000Z",
+      "lang": "en",
+      "titleKo": "이라크와 쿠르드족, 3가지 사안에 합의했지만 국경 문제에 대해서는 여전히 의견 차이",
+      "count": 1,
+      "sources": [
+        "The Arab Weekly"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The Arab Weekly"
+    },
+    {
+      "title": "مصر تدرس تدعيم شبكة الكهرباء في جنوب سيناء لتعزيز الربط مع الأردن والعراق",
+      "source": "이스트 블룸버그",
+      "link": "https://asharqbusiness.com/power/158706/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/",
+      "date": "2026-12-02T09:32:36.000Z",
+      "lang": "ar",
+      "titleKo": "이집트, 요르단 및 이라크와의 연결 강화 위해 남시나이 전력망 보강 검토",
+      "url": "https://asharqbusiness.com/power/158706/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/",
+      "body": "تدرس مصر تنفيذ تدعيمات جديدة لشبكة نقل الكهرباء في جنوب سيناء، تشمل توسعة محطة محولات بغداد بتكلفة استثمارية تقدر بنحو 1.5 مليار جنيه. الشرق بلومبرغ\nأعمال توسعة محطة محولات بغداد تتضمن زيادة سعتها وإضافة محولات جديدة، إلى جانب رفع جهدها من 220 إلى 500 كيلوفولت، وربطها بمحطة محولات طابا بجهد 500 كيلوفولت، بما يعزز قدرة شبكة النقل على استيعاب الأحمال الإضافية ويدعم التوسعات المستهدفة في قدرات الربط الكهربائي الإقليمي، بحسب المسؤول.\nوأوضح المسؤول أن تكلفة التوسعة الخاصة بمحطة محولات بغداد وحدها تبلغ نحو 1.5 مليار جنيه، فيما تتحمل كل دولة تكلفة أعمال التطوير والتوسعات المطلوبة داخل شبكتها، وفقاً لاحتياجات البنية التحتية لديها.\nتأتي هذه التدعيمات في إطار الاستعدادات الفنية لزيادة قدرات الربط الكهربائي بين مصر و الأردن إلى 2000 ميغاواط، بما يتيح تعزيز تبادل الطاقة بين البلدين ويدعم إمكانية نقل الكهرباء إلى العراق عبر الشبكة الأردنية.",
+      "bodyKo": "이집트는 약 15억 이집트 파운드의 투자 비용이 소요되는 바그다드 변전소 확장을 포함하여 사우스 시나이의 전력 전송망에 대한 새로운 보강 조치 시행을 검토하고 있습니다. 샤르크 블룸버그\n관계자에 따르면 바그다드 변전소 확장 공사에는 용량 증대, 신규 변압기 추가, 전압 220kV에서 500kV로 상향, 500kV 전압의 타바 변전소와의 연계 등이 포함되어 있어 송전망의 추가 부하 수용 능력을 강화하고 지역 전력 연계 능력의 목표 확장을 지원합니다.\n이 관계자는 바그다드 변전소 확충 비용만 약 15억 이집트 파운드에 달하며, 각국은 자국의 인프라 필요에 따라 자국 전력망 내에서 필요한 개발 및 확충 비용을 부담한다고 설명했습니다.\n이러한 지원은 이집트와 요르단 간의 전력 연계 용량을 2,000MW로 증대하기 위한 기술적 준비의 일환으로, 양국 간의 전력 교류를 강화하고 요르단 전력망을 통해 이라크로 전력을 전송할 수 있는 가능성을 뒷받침합니다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "블룸 게이트",
+        "이스트 블룸버그"
+      ],
+      "related": [
+        {
+          "titleKo": "이집트, 이라크와 요르단으로 전력망 수출 확대 검토",
+          "source": "블룸 게이트",
+          "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxObTh0RnBxb3ZpU1ZNLTd5Q2p2Q1lYMkVpRm03cjM2bXNaZjlKQnh5VHJONGloaEZNRDZWNklIaWgyZ2lQVkZOckxuVlJnOVlCdUVBcHhodDJqTkUyWGZyTmswUjQ2YzdqUnN5cTNIRlZKUFBvZDcxaHp0ckc5M0RzZUgtWHFmY25pY0NtSC1HYm5kaFZ0c1lNaGZDNjJNMFM5VUE3VndETjV2dzV3ZFRJSlZlclR4RjRidGR2UTdqZGcwcU5sbFlZV0g3bGdrSGg1S2pmY0R5el83NERsbzhMTmxiNWo5TUQxSkVBdzVERlNLT2c4UUFUMVJRaVctakY3UjNYanRiY1J1MXJxcGZvY2RoTVFnUHA1MFAyUzV6cjAwc2RIVFdoSUtxX1VYdmlyWXlnZkluYkJ0c3A5WnhNVVo5Zi1CV29Nb0dFTnFIY3l1QjZTSWFMSmhwNHg4TFo3c2hyN3R4TjRkZEl3SmRnR2ZXdnR1UnJZLXdV?oc=5"
+        }
+      ],
+      "tag": "전력·생활",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "الشرق بلومبرغ"
+    },
+    {
+      "title": "وزير الصحة: معدل الإصابات بالسحايا في العراق يبلغ 9 حالات لكل 100 ألف نسمة ولا يشكل وباءً",
+      "source": "모와진 뉴스 통신사",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RQVRyQWE0czgtTDUtUDNmSjNBVGtYTFMzN1l2RjVQT1RMU2x6N3lDTmZfNmdTVjBhZWVpRGxZWUg2R0hWMUNnUXZnNS1pRlpGNVU4S1lkYVVIbE1kWUg4?oc=5",
+      "date": "2026-12-02T09:15:30.000Z",
+      "lang": "ar",
+      "titleKo": "보건부 장관: 이라크의 수막염 감염률은 인구 10만 명당 9명으로 유행병이 아닙니다.",
+      "count": 2,
+      "sources": [
+        "모와진 뉴스 통신사",
+        "이라크 옵서버"
+      ],
+      "related": [
+        {
+          "titleKo": "보건부 장관: 이라크의 수막염 감염률은 국제적으로 허용되는 수준이며, 휴교 조치에는 정당한 이유가 없습니다.#",
+          "source": "이라크 옵서버",
+          "link": "https://observeriraq.net/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D9%85/"
+        }
+      ],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة موازين نيوز"
+    },
+    {
+      "title": "MEPS 2026: Al-Abadi calls for constitutional solutions to Baghdad-Erbil disputes",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTZrZzBxVGdvaDMzSW1EUjhWbEEwX212ZVJmc21UU0dMOEpOQUllbFVCaGM5cFZNTERCWGh6WWRMWkR2ZGd0cENtS1psR1F2OXh0UTlhMklJemtFeFhnZ0VXclFteDhKdWF3MzYySUxocnVnNlZTc2FscmVlZXpCcjZKaVM1QktlOG5IZVdXb3FEanhGNlBVdlZKeGlPbU1SbzM2M3E0TEJOUQ?oc=5",
+      "date": "2026-12-02T08:52:11.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스..MEPS 2026: 알-아바디, 바그다드-에르빌 분쟁에 대한 헌법적 해결책 촉구",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "سعر صرف الدولار في العراق اليوم الأربعاء 2/12/2026 مقابل الدينار العراقي.. الفارق بين البورصات يتقلص إلى دينارين",
+      "source": "오늘의 세계 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijgZBVV95cUxOS3g2aTBUUXE1VlFmU29ZamFRZGQyb1Jub2tmcElUS0Qxd1VtaER4UFN5MEMzSkpjWUpzcXJuY3JBN1NtUFZwREtic2haNmVBZk4zWnBxYVJZdmNiMGJJN3NSNWtKcWNNbEJ2b2NnVVVHWlo1c0hDbi1JaDNKVFAwLXhwTmJ6ZXZUZ1BPdzgyTjRPX2JoaEJVR0doNE9Yb0hrVDM0Rm96b3N0TXhTMGNJTTVEbnFQd1lkUjhQbjg3cVNMS3dVcnhueF9vRDkySUc2Z2Q4WmVjWFlsUkJzb3pZd3dOMjBDbW13d3E4NlNYVGhfZS00b2l2Z2t4VlRFMjJrVFRqck1DOVBuWURaMllhcHlHNllqcWVZc25HQVFKbEhuaTBrTV9EdjR4NEtQazNSSU5OWlFQaFhvcWQ2Y25xQUlsTWhINFpTNXBkM2ZJTHNtdllZV0hGdGxOUDRELXJuT20zU1RHQVY2NkRFLTF1WEFJQjd2cC1DR25kS0tkcjFqakhxSnpXVno0emJVckNsb1B1dE0yaXNwWE14My1tMnFCQ1d4Ujl6a1c3akF6QWc0QUF3TWtzczRrMk1taGJlZVZQQUc0VkJjOGZsT0o0VUtFR0EwYUwyQ0E5c1BqT2dJT3hXb3pvQjcweFFYNEtNc01mNzVLOFI5aVhUeFRaMDdVUXItTzkyYk94LWhMUkNBYjNkNmdhWFhjT0tiTzN2VUdNc0JUckp4T2NYU1lMemJCaVFQSjBuTkYzUGZvbVVZOHhRTm5wY05La0Rwd0sySHd1R3ZtcHAwSUN0UWdRSTNaSDFDelotYlh5UEk1dGtoSFAyRFhTcmZZdWJlbDdFQVhvV2hrV3dYRkc2NDNGTlJPM25BZEw2V0U5aU1JMVJhTlVZcHJ1MW1ZS05leURqQ2tiZHdwTVFLT0JSNjYyVDN2Y0R6amtQNS14Y2FCNTZoSzJCRkRFSm5Kb3lJY2k3SDJtcnloWEhER2R2VFlHYUFtdGVvbGM4QmQ5OEh6VVMwZnlFaGlrTEtVTEl4Z9IBkwZBVV95cUxNcjNMQUVRN2lVdGVsZTZXdjA2ckd5TDRrVV92c0FUcUNlNWIxZ3lGNjVVZVlQUEtSZ0U3N21VckJmR0h3TmE2RGJwSElES0QxNzVnUjBLZ2NPNkU4TFo4bS1yM1VQNGhiRVJ4SlFkejdjb0lvMTdPSDAzOWZZaVZpeFhpSEhWVWNxS1h3eHRDUGx6Yi1ieVk2cW9VREI0dEhDM3BPb2N0cmtsejdnckJTcWFLeGN1ZmpDNmJ3cXlOU3hkeDNKV1Y5c0FyaHN0eWVKRWY5c1JVX0g1MnVYUGlNbjc0WXA5TWFiemZyMko3Y0dFd3pneFZFQjBhd3VNa0VqNVJHd19RNFZtUGJWR0xOd2Qwa3ZURExnWFdpd1NyYTJPd1kzOV9PSG5EMGdaQmxGM0hLYWc5Y2hJSmphX1dUVjhOVEIwQWhGYzFEV0ZaVEZFMnA1RWtJaXRvUGM4bUNzUnJLc19EX3drUWJtOTFpemRHRFl0QzZrQzJtdlFkc2NJV1Z4NUJaUWtrelFSMnl6MVRRZkZGWml5Q1ZMVDRERkNoaXBMa192U0k4YlFsbUY4eElkZkFTamxEMkZLZ3V2X09VWUQ2emhlTjY4SVExOUpEdC1RYlh2Y0lfdVVDcnlBZmNqd0dVTlA5a2Ixc1JvQ2VtVGU1T2ZvT0h5YWRMeGFRbHdLQ2ZsVXBYY09QdVlucGJBUW9lNlNOOHRvM0ZpNXZoRy1qTThWYkJHTG45M0JFc3NfSFVsTEdNck9QUHE3Uk9kSktSVldQam1oWDVRZ096TXBUdm9WRk10Z09pVFdVS2phdHdXSDJPZW5VbUM4cWo0bmVJemVGOWg4ZS1vNk1TbVhUVVUtNnpuUG5FbExFbk52N3VyQld3aURMRW9zTlg4dXVwZ0k0aTB6UllLeEtRX2daMzRqS2VyaFBLOUxmWVR3TnZrNk1IUHZEQzJxYmFyS0dLcS12TjhySVNwdUp1bEE3VExFdGdZdm9lQm9DQzR6b0loT2JBT2FNYzUxaEl4cnFTVFRLZVd0QTJzMS13?oc=5",
+      "date": "2026-12-02T08:27:51.000Z",
+      "lang": "ar",
+      "titleKo": "오늘 수요일(2026년 12월 2일) 이라크 디나르 대비 달러 환율... 환전소 간 차액이 2디나르로 축소",
+      "count": 1,
+      "sources": [
+        "오늘의 세계 뉴스"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "أخبار العالم اليوم"
+    },
+    {
+      "title": "Iran supreme leader-linked daily lambasts Iraqi PM amid renewed Trump backing",
+      "source": "Rudaw",
+      "link": "https://www.rudaw.net/english/categories/iran/1080418",
+      "date": "2026-12-02T08:16:08.000Z",
+      "lang": "en",
+      "titleKo": "이란 최고지도자와 연계된 일간지, 트럼프의 지지 재개 속 이라크 총리 비난",
+      "url": "https://www.rudaw.net/english/categories/iran/1080418",
+      "body": "Iran’s influential hardline newspaper Kayhan, whose editor is appointed by the supreme leader, launched a scathing attack on Iraqi Prime Minister Ali al-Zaidi on Tuesday, attributing his rise to power",
+      "bodyKo": "이란의 영향력 있는 강경파 신문인 카이한(Kayhan)은 화요일 이라크의 알리 알자이디(Ali al-Zaidi) 총리를 강하게 비난하며 그의 집권이",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Rudaw"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
       "sourceOrig": "Rudaw"
+    },
+    {
+      "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
+      "date": "2026-12-02T07:49:35.000Z",
+      "lang": "en",
+      "titleKo": "바그다드와 에르빌, 4가지 장기 현안 중 3가지에 대해 합의 도출",
+      "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues",
+      "body": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By AFP Published On 2 Dec 2026 2 Dec 2026 The Iraqi government and the Kurdistan region have reached an agreement to settle three out of four issues, in a key meeting aimed at defusing tensions in the north of the country.\nTuesday’s agreement between Baghdad and Erbil comes amid efforts by Iraq’s Prime Minister Ali al-Zaidi to extend greater control over the autonomous region.\nThere have been longstanding tensions between the autonomous region and the federal government, with recurring disputes over territory, oil exports and budgets.\nThe meeting was brokered by Faiq Zaidan, the head of Iraq’s judicial council. He said on Tuesday night that participants had reached “an agreement to settle three of the four issues on the agenda”, without elaborating on what had and had not been resolved.",
+      "bodyKo": "공동 위원회가 협정의 이행을 감독하고 해결되지 않은 문제에 대한 후속 조치를 취할 것입니다.\nx whatsapp-stroke copylink google Google에 알자지라 추가 정보 AFP 작성 게시일: 2026년 12월 2일 2026년 12월 2일 이라크 정부와 쿠르드 자치구는 이라크 북부의 긴장을 완화하기 위한 핵심 회담에서 4가지 쟁점 중 3가지를 해결하는 데 합의했습니다.\n바그다드와 에르빌 간의 화요일 합의는 이라크의 알리 알자이디(Ali al-Zaidi) 총리가 자치 지역에 대한 통제권을 확대하려는 노력의 일환으로 이루어졌다.\n자치구와 연방 정부 간에는 영토, 석유 수출, 예산 문제를 놓고 반복되는 분쟁이 발생하며 오랫동안 긴장 관계가 지속되어 왔다.\n이번 회의는 이라크 사법위원회 위원장인 파이크 자이단이 중재했다. 그는 화요일 밤에 참가자들이 \"의제에 오른 4가지 사안 중 3가지를 해결하기로 합의\"했다고 밝혔으나, 어떤 사안이 해결되었고 어떤 사안이 해결되지 않았는지는 구체적으로 설명하지 않았다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "Howl.Link",
+        "Al Jazeera"
+      ],
+      "related": [
+        {
+          "titleKo": "바그다드 정부와 쿠르드스탄 정부가 4가지 사안 중 3가지에 대해 합의에 도달했습니다 | 알마다",
+          "source": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sd2JRWGx3c2pOVlBLczFHczlWUFR2emRJTjdXWVdwLUlTempoOEhXNEtzdFp1QnljR1o4?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Al Jazeera"
+    },
+    {
+      "title": "تمهيداً لنقل الطاقة إلى العراق.. مصر توسّع شبكة الكهرباء في سيناء",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOeVNiZFlQOGlCVnJicGpBLTZDWlBCT0d4T2hZZWx4NVc1cmtWYUw5TDhxWHQtVUREeVBJMGdraVF2X1R4Y0lhRG1sTWxMNGJ2SFFZU3FsZzMtSE9laFV1N2k1NlhGb1A4SnltejdwbERtSDJiN2ZrUVNBRnE2OXhaRnVrWmQ0UjEwTE9zMmVlRExWc3Z2c2Q0c1Z3WHFGMGt5NWFveVNxVGNRYkxZUVYwQm11Mi1LcXUxcjBobUd5VHNwQU9MZjFVMGREaXREcnlQMG9QSVhUSlhNbm84V2F6eWFaUFkyNGQwSU14bWFOMk9TZnBXbllRcnBIY2daTUROX1pXX3J4OU5aYVRhSWdvZUZVbmJxTFZXUVV2Ql9weUVtcEl0NWt3dWVLZEdydkFZemw2clR4Y3l2cENCa0hNSUhlcV82R3pYa3oyektGZm1oQTJXaV9KS2V4bDNNQjliRzA0UnVKU2RKOHpwMy0waFIwVXYyeHJEcnk3cy1odUNuMVB6M2owakE0SzZONGdCN1B1VC1hUU5kZnVPWXhDZ1VjR0VNeGhLTldMVkYzZ0kyWlYwSGRrRG9Sdms5d0ljV0NzTW5hUFVob05QNm13RGtnUmt4MkNfNHdYSENfWk9oVktoeHhkRFVfRnoyU2VwZGNKeUNmM1pXRXpqck5uaGtn?oc=5",
+      "date": "2026-12-02T07:47:15.000Z",
+      "lang": "ar",
+      "titleKo": "이라크로의 전력 송전을 위한 준비로 이집트가 시나이 반도의 전력망을 확장합니다.",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "전력·생활",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Trump backs Iraqi premier’s reforms and push to extend state authority",
+      "source": "Yeni Şafak English",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2dsRXp4U1lDN0w0V2FNMFUzSzBGdndBbUE2RWRiaS03TlRsVnVwbm1fMmRqYUJaNnZwMW1DODBlRDJZUHFmQ3Q4TUdhLXBUVURMMVIxY3A2bTBmTVBrbC00U1hYWUZBa2N5MXJrNUcyZXM2MzBMZmVFMW5CdkZrQlBTOE9kenhnZ2Vua2pPT0taT2dxRDJ5OVpQb0RDZ0pqQU42Vm94YUlRUjdK?oc=5",
+      "date": "2026-12-02T07:36:15.000Z",
+      "lang": "en",
+      "titleKo": "트럼프 대통령, 이라크 총리의 개혁 및 국가 권한 확대 추진 지지",
+      "count": 2,
+      "sources": [
+        "Yeni Şafak English",
+        "Rudaw"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 총리, 국가 권력 통합을 위한 트럼프 대통령의 두 번째 지지 메시지에 감사",
+          "source": "Rudaw",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeWY3eTZ4cXI2NGpRV2o4STg0V3Jrc2xnSjFlRG5xZWFnT0ZuMFN4aWxNbEowMXdTc2tVVzJHU1hNZ0VKRS12UXFZRC1DMXBBWVdKU2tzVmItamhxOTVxOE1Bdw?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Yeni Şafak English"
     },
     {
       "title": "طهران تعترف بـ “الوضع الجديد” في العراق.. وملف الكهرباء والنفط يعيد ترتيب الأوراق",
@@ -166,62 +1095,6 @@
         "km": null
       },
       "sourceOrig": "المسلة الحدث كما حدث"
-    },
-    {
-      "title": "Baghdad, Erbil Close to Resolving Dispute over Oil, Borders - ASHARQ AL-AWSAT English",
-      "source": "ASHARQ AL-AWSAT English",
-      "link": "https://english.aawsat.com/arab-world/5348036-baghdad-erbil-close-resolving-dispute-over-oil-borders",
-      "date": "2026-12-02T07:00:49.000Z",
-      "lang": "en",
-      "titleKo": "바그다드, 에르빌 석유 및 국경 분쟁 해결 임박",
-      "url": "https://english.aawsat.com/arab-world/5348036-baghdad-erbil-close-resolving-dispute-over-oil-borders",
-      "body": "Iraq's federal government and the northern Kurdistan Regional Government reached an agreement to resolve three of four issues under discussion to help ease longstanding disputes between the sides, Iraq's Supreme Judicial Council said on Tuesday. The agreement between Baghdad and Erbil comes amid efforts by Iraq's Prime Minister Ali al-Zaidi to extend state authority across Iraq and address issues including alleged oil smuggling, control of border crossings and disputes ‌over oil ‌management and revenues.\nIn a meeting hosted by ‌Faiq ⁠Zidan, the head ⁠of Iraq's Supreme Judicial Council, the two sides also agreed to form a committee, appointed by al-Zaidi and including representatives of the two main Kurdish parties, to follow up on the remaining issues and ensure the agreements are implemented, the council said.",
-      "bodyKo": "이라크 연방 정부와 북부 쿠르드 자치 정부가 양측 간의 오랜 분쟁을 완화하기 위해 논의 중인 4가지 사안 중 3가지를 해결하는 데 합의했다고 이라크 최고 사법위원회가 화요일 밝혔다. 바그다드와 에르빌 간의 합의는 이라크 전역에 국가 권한을 확대하고 석유 밀수 의혹, 국경 통제, ~에 대한 분쟁 등 문제를 해결하려는 이라크의 알리 알자이디 총리의 노력 속에서 이루어졌다.\n이날 회의는 이라크 최고사법위원회 위원장인 파이크 지단(Faiq Zidan)이 주재했으며, 양측은 또한 알자이디가 임명하고 두 주요 쿠르드 정당의 대표가 포함된 위원회를 구성하여 남은 사안을 후속 조치하고 합의가 이행되도록 할 것에 합의했다고 최고사법위원회가 밝혔다.",
-      "tried": true,
-      "count": 6,
-      "sources": [
-        "ASHARQ AL-AWSAT English",
-        "IraqiNews",
-        "샤팍뉴스",
-        "하다 알야움",
-        "아크바르 알가드"
-      ],
-      "related": [
-        {
-          "titleKo": "바그다드와 에르빌, 전국 대화에서 분쟁 사안 해결",
-          "source": "IraqiNews",
-          "link": "https://www.iraqinews.com/iraq/baghdad-erbil-resolve-disputed-issues-during-national-dialogue/"
-        },
-        {
-          "titleKo": "샤파크 뉴스.. 바그다드와 에르빌, 석유, 가스 및 예산 분쟁에 합의",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/Baghdad-and-Erbil-agree-on-oil-gas-and-budget-disputes"
-        },
-        {
-          "titleKo": "샤파크 뉴스.. 바그다드와 에르빌, 석유, 가스 및 예산 분쟁에 합의",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/Baghdad-and-Erbil-agree-on-oil-gas-and-budget-disputes"
-        },
-        {
-          "titleKo": "바그다드 정부와 쿠르드 자치구 간의 분쟁 사안 해결 합의",
-          "source": "하다 알야움",
-          "link": "https://hathalyoum.net/articles/4274127"
-        },
-        {
-          "titleKo": "바그다드와 에르빌 회담, 석유 분쟁 해결을 위한 헌법적 경로를 제시하다",
-          "source": "아크바르 알가드",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNbmwwT2hCbl9aU2dPMEk5RlNnX3dWWHpTZzFmMERMOTdHMzZsVTg2VGgydnZQZEp1RTVydEVaMTd1aWx5dzVDWjRhM0xHb3ZGMkVNTV9MRUpOU0l1N01ES0VBZGVSQVN4Sm1vdlNVRDJJVWQxUWh2N0VDbUxrYS1qdHVieEVvRzlaZi1CWEtFMW1IYnJ6TjctaVM2NEMzWDV6d19mMnRhdmhUNGp5T3BFSDJaMmtrbFRIUFo5Ni1ocFFYOVdJVXVtLW1CVFduelotWG1tSkREYXV0SjlUbUFqOUhveTlaRjFzQTI5T1FMU3p1MUZvZnJTWXRXN0QxRDlPMXdqSFotQmtNRHc4Zy1jQWV3ME1OVnFJTXQ4aDlmMlNUOGptd1lTVVJJSi1UdWEwZHgwTzliY2kyajJHaVo2UDlubk9waUxIWklkX3p5OFBzYjdV?oc=5"
-        }
-      ],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "ASHARQ AL-AWSAT English"
     },
     {
       "title": "عناق بغداد.. حين اجتمعت القلوب وابتسمت كوردستان",
@@ -274,65 +1147,6 @@
         "km": 27
       },
       "sourceOrig": "ANHA"
-    },
-    {
-      "title": "مصر تدرس تدعيم شبكة الكهرباء في جنوب سيناء لتعزيز الربط مع الأردن والعراق",
-      "source": "이스트 블룸버그",
-      "link": "https://asharqbusiness.com/power/158706/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/",
-      "date": "2026-12-02T06:45:11.000Z",
-      "lang": "ar",
-      "titleKo": "이집트, 요르단 및 이라크와의 연결 강화 위해 남시나이 전력망 보강 검토",
-      "url": "https://asharqbusiness.com/power/158706/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%AA%D8%AF%D8%B9%D9%8A%D9%85-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%84%D8%AA%D9%85%D8%B1%D9%8A%D8%B1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/",
-      "body": "تدرس مصر تنفيذ تدعيمات جديدة لشبكة نقل الكهرباء في جنوب سيناء، تشمل توسعة محطة محولات بغداد بتكلفة استثمارية تقدر بنحو 1.5 مليار جنيه. الشرق بلومبرغ\nأعمال توسعة محطة محولات بغداد تتضمن زيادة سعتها وإضافة محولات جديدة، إلى جانب رفع جهدها من 220 إلى 500 كيلوفولت، وربطها بمحطة محولات طابا بجهد 500 كيلوفولت، بما يعزز قدرة شبكة النقل على استيعاب الأحمال الإضافية ويدعم التوسعات المستهدفة في قدرات الربط الكهربائي الإقليمي، بحسب المسؤول.\nوأوضح المسؤول أن تكلفة التوسعة الخاصة بمحطة محولات بغداد وحدها تبلغ نحو 1.5 مليار جنيه، فيما تتحمل كل دولة تكلفة أعمال التطوير والتوسعات المطلوبة داخل شبكتها، وفقاً لاحتياجات البنية التحتية لديها.\nتأتي هذه التدعيمات في إطار الاستعدادات الفنية لزيادة قدرات الربط الكهربائي بين مصر و الأردن إلى 2000 ميغاواط، بما يتيح تعزيز تبادل الطاقة بين البلدين ويدعم إمكانية نقل الكهرباء إلى العراق عبر الشبكة الأردنية.",
-      "bodyKo": "이집트는 약 15억 이집트 파운드의 투자 비용이 소요되는 바그다드 변전소 확장을 포함하여 사우스 시나이의 전력 전송망에 대한 새로운 보강 조치 시행을 검토하고 있습니다. 샤르크 블룸버그\n관계자에 따르면 바그다드 변전소 확장 공사에는 용량 증대, 신규 변압기 추가, 전압 220kV에서 500kV로 상향, 500kV 전압의 타바 변전소와의 연계 등이 포함되어 있어 송전망의 추가 부하 수용 능력을 강화하고 지역 전력 연계 능력의 목표 확장을 지원합니다.\n이 관계자는 바그다드 변전소 확충 비용만 약 15억 이집트 파운드에 달하며, 각국은 자국의 인프라 필요에 따라 자국 전력망 내에서 필요한 개발 및 확충 비용을 부담한다고 설명했습니다.\n이러한 지원은 이집트와 요르단 간의 전력 연계 용량을 2,000MW로 증대하기 위한 기술적 준비의 일환으로, 양국 간의 전력 교류를 강화하고 요르단 전력망을 통해 이라크로 전력을 전송할 수 있는 가능성을 뒷받침합니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이스트 블룸버그"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "الشرق بلومبرغ"
-    },
-    {
-      "title": "Iraqi Security Forces Announce Continued Crackdown on Oil Smuggling - ASHARQ AL-AWSAT English",
-      "source": "ASHARQ AL-AWSAT English",
-      "link": "https://english.aawsat.com/arab-world/5348022-iraqi-security-forces-announce-continued-crackdown-oil-smuggling",
-      "date": "2026-12-02T06:45:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 보안군, 석유 밀수 단속 지속 발표",
-      "url": "https://english.aawsat.com/arab-world/5348022-iraqi-security-forces-announce-continued-crackdown-oil-smuggling",
-      "body": "Iraqi authorities are intensifying their crackdown on oil smuggling networks, a scandal that erupted with the arrest of former Deputy Oil Minister Adnan al-Jumaili in late May. Dozens of officials, lawmakers and officers implicated in the case have since been arrested, amid reports that further arrest warrants could target officials in the Kurdistan Region.\nInformed sources told the state-run Iraqi News Agency (INA) on Tuesday that former Industry Minister Khaled Battal had been arrested on suspicion of corruption linked to licenses granted to establish naphtha and oxidation plants. The sources said the facilities were used to smuggle oil.\nBattal served as planning minister under former Prime Minister Mustafa al-Kadhimi and industry minister under former Prime Minister Mohammed Shia al-Sudani. He is a leading figure in the Taqaddum Party, headed by former parliament speaker Mohammed al-Halbousi.",
-      "bodyKo": "이라크 당국이 석유 밀수 조직에 대한 단속을 강화하고 있다. 이 스캔들은 지난 5월 말 아드난 알주마일리 전 석유부 차관의 체포와 함께 불거졌다. 이후 이 사건에 연루된 수십 명의 공무원, 국회의원 및 경찰관이 체포되었으며, 쿠르드 지역의 공무원을 대상으로 한 추가 체포영장이 발부될 수 있다는 보도가 나오고 있다.\n정보에 정통한 소식통은 화요일 국영 이라크 통신(INA)에 전 산업부 장관인 칼레드 바탈이 나프타 및 산화 공장 설립을 위한 허가와 관련된 부패 혐의로 체포되었다고 전했다. 소식통은 이 시설들이 석유 밀수를 위해 사용되었다고 전했다.\n바탈은 무스타파 알카디미 전 총리 재임 당시 기획부 장관을, 모하메드 시아 알수다니 전 총리 재임 당시 산업부 장관을 역임했습니다. 그는 전 국회의장인 모하메드 알할부시가 이끄는 타카둠당의 주요 인물이다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "ASHARQ AL-AWSAT English",
-        "Iran International"
-      ],
-      "related": [
-        {
-          "titleKo": "트럼프 대통령, 바그다드의 석유 밀수 단속 지지, 이란은 이라크로의 석유 수출 지속",
-          "source": "Iran International",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2WF9hQnV5MTNmcDRpUkhyWGJzUEd6MjZvRkI3V2xSeDF2bU1sSF9qaFVIZDJpRnJiZjlGTzN2ZGNXQjJjalk4T1J5dTZidUh5OGc?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "ASHARQ AL-AWSAT English"
     },
     {
       "title": "السحايا في العراق.. توضيحات حكومية وطبية لـ “روج نيوز” وسط مخاوف الأهالي",
@@ -413,32 +1227,6 @@
       "sourceOrig": "헬로티"
     },
     {
-      "title": "“We want to make the country great again”",
-      "source": "TodayPress.tv",
-      "link": "https://todaypress.tv/en/world/we-want-to-make-the-country-great-again-trump-sets-ambitious-goal-for-iraq",
-      "date": "2026-12-02T06:14:08.000Z",
-      "lang": "en",
-      "titleKo": "\"우리는 이라크를 다시 위대한 나라로 만들고 싶습니다\"",
-      "url": "https://todaypress.tv/en/world/we-want-to-make-the-country-great-again-trump-sets-ambitious-goal-for-iraq",
-      "body": "US President Donald Trump has expressed support for Iraqi Prime Minister Ali al-Zaidi and his work. TodayPress TV\nTodayPress TV reports that Trump made the statement in a post on his Trust Social account.\nHe said Washington supports the Prime Minister’s efforts to ensure the authority of the state across Iraqi territory, prevent oil smuggling, eradicate corruption and place all weapons under the exclusive control of the state.\nTrump noted that the United States wants to see a united, strong and prosperous Iraq capable of making its own independent political decisions.\n“The Prime Minister is working very hard to make Iraq great again!” the US leader stressed.",
-      "bodyKo": "도널드 트럼프 미국 대통령이 알리 알자이디 이라크 총리와 그의 업무를 지지한다고 밝혔습니다. TodayPress TV\n투데이프레스 TV는 트럼프 전 대통령이 자신의 트러스트 소셜 계정에 올린 게시물에서 이와 같은 발언을 했다고 보도했습니다.\n그는 워싱턴이 이라크 전역에서 국가의 권위를 확보하고, 석유 밀수를 방지하며, 부패를 근절하고, 모든 무기를 국가의 전적인 통제하에 두려는 총리의 노력을 지지한다고 말했다.\n트럼프 대통령은 미국이 독립적인 정치적 결정을 내릴 수 있는 단합되고 강력하며 번영하는 이라크를 보고 싶어 한다고 밝혔다.\n\"총리는 이라크를 다시 위대하게 만들기 위해 매우 열심히 노력하고 있습니다!\"라고 미국 대통령은 강조했습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "TodayPress.tv"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "TodayPress.tv"
-    },
-    {
       "title": "الوعي الصحي خط الدفاع الأول » وكالة الانباء العراقية (واع)",
       "source": "이라크 국영통신(INA)",
       "link": "https://ina.iq/ar/articles/281276-.html",
@@ -449,11 +1237,17 @@
       "body": "",
       "bodyKo": "",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
         "이라크 국영통신(INA)"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "건강 의식, 최전방 방어선 » 이라크 통신사(INA)",
+          "source": "이라크 국영통신(INA)",
+          "link": "https://ina.iq/ar/articles/281276-.html"
+        }
+      ],
       "tag": "기타",
       "impact": {
         "lv": "g",
@@ -463,84 +1257,6 @@
         "km": null
       },
       "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "Iraqi PM thanks Trump after second support message to consolidate state authority",
-      "source": "Rudaw",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBeWY3eTZ4cXI2NGpRV2o4STg0V3Jrc2xnSjFlRG5xZWFnT0ZuMFN4aWxNbEowMXdTc2tVVzJHU1hNZ0VKRS12UXFZRC1DMXBBWVdKU2tzVmItamhxOTVxOE1Bdw?oc=5",
-      "date": "2026-12-02T05:46:03.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리, 국가 권력 통합을 위한 트럼프 대통령의 두 번째 지지 메시지에 감사",
-      "count": 1,
-      "sources": [
-        "Rudaw"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Rudaw"
-    },
-    {
-      "title": "Canadian parliamentary group calls for preserving Kurdistan Region’s autonomy",
-      "source": "The New Region",
-      "link": "https://thenewregion.com/posts/7272",
-      "date": "2026-12-02T05:33:52.000Z",
-      "lang": "en",
-      "titleKo": "캐나다 의회 그룹, 쿠르드 자치구의 자치권 보존 촉구",
-      "url": "https://thenewregion.com/posts/7272",
-      "body": "\"We call for de-escalation, dialogue and cooperation between the two governments,\" the Canada–Kurdistan Parliamentary Friendship Group said in a statement.\nERBIL, Kurdistan Region of Iraq &ndash; A pro-Kurdish Canadian parliamentary group on Tuesday called for deescalation between Erbil and Baghdad amid mounting tensions, expressing support for &ldquo;the continued success and autonomy&rdquo; of the Kurdistan Region.\n&ldquo;We are following recent tensions between Baghdad and Erbil with concern. We call for de-escalation, dialogue and cooperation between the two governments,&rdquo; the Canada&ndash;Kurdistan Parliamentary Friendship Group said in a statement, adding: &ldquo;We believe that a strong and federal Iraq needs a strong, autonomous Kurdistan Region.&rdquo;\nThe statement comes amid mounting tensions between the Kurdistan Regional Government (KRG) and the Iraqi federal government, following a directive by Iraqi Prime Minister Ali al-Zaidi in late November, aiming to take contro",
-      "bodyKo": "캐나다-쿠르디스탄 의회 우호 그룹은 성명에서 \"양국 정부 간의 긴장 완화, 대화 및 협력을 촉구한다\"고 밝혔다.\n이라크 쿠르드 자치구 에르빌 – 쿠르드 지지 성향의 캐나다 의회 의원 단체가 11일(화) 에르빌과 바그다드 간 긴장이 고조되는 가운데 양측의 긴장 완화를 촉구하며 쿠르드 자치구의 \"지속적인 성공과 자치\"를 지지한다고 밝혔다.\n\"우리는 최근 바그다드와 에르빌 간의 긴장을 우려하며 지켜보고 있습니다. 양국 정부 간 긴장 완화, 대화 및 협력을 촉구한다\"라고 캐나다-쿠르디스탄 의회 우호 그룹이 성명에서 밝혔으며, \"강력하고 연방제를 갖춘 이라크에는 강력하고 자치권을 가진 쿠르디스탄 지역이 필요하다고 생각한다\"라고 덧붙였습니다.\n이 성명은 지난 11월 말 이라크의 알리 알자이디 총리가 쿠르드 자치정부(KRG)의 키르쿠크 유전 지분을 인수하여 통제권을 확보하겠다는 지침을 내린 이후 쿠르드 자치정부와 이라크 연방 정부 간의 긴장이 고조되는 가운데 나온 것이다.",
-      "tried": true,
-      "count": 6,
-      "sources": [
-        "Khaama Press",
-        "하다 알야움",
-        "Voice of America English News",
-        "The New Region",
-        "튀르키예 속보"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크와 쿠르드 자치구, 긴장 속에서 3가지 분쟁에 합의",
-          "source": "Khaama Press",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2MFhIVnVnS0VWRzI5Y29lYWliSFB5elNSNzllcFp2dXItQUhKUVg4TU1aTmItU1Q1SW1ka3BLN09UZWhrOS1DeDN4QTJfRmZySHRhdER2cllCbW5ZX0lUMy1ESmsyTEY3X2UycHBUZG50QQ?oc=5"
-        },
-        {
-          "titleKo": "동영상 | 알-바하달리: 석유 및 가스법 통과로 쿠르드 자치구와 바그다드 간의 많은 분쟁이 해결될 수 있습니다.",
-          "source": "하다 알야움",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zYjI0LWhRcTlDdGZmUGZWNEFCWXNmZzlhblh6ZVF3X05oenY4U1RMU1gwUm1UaUFmVUZMR1VHcXZSeHdZUFN2bjJXTQ?oc=5"
-        },
-        {
-          "titleKo": "동영상 | 무사위: 오늘 회의는 바그다드와 쿠르드 자치구 간에 발생한 갈등을 해소하기 위한 것입니다.",
-          "source": "하다 알야움",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mZWJqQUgwYlJfZkM1dW1jdnd2NEhLTXlJSHU4MFRPeEJvV0JwRDVEVkpldEljc1FZYXdwUWVibHlKeU1aSExqZkJqSdIBSkFVX3lxTE93eGEzbFBZWEx5Z0dyYjI0M25NWmRYRWtiVkNkdXZfLWlvRnNZUVRPY051S3k0VURkRlM5bXhpc21RMDllM0NVakhn?oc=5"
-        },
-        {
-          "titleKo": "연방 권한 분쟁 속 바그다드에서 만난 이라크, 쿠르드 지도자들",
-          "source": "Voice of America English News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY3R4eHloWC1fcmw5bnR4dlg2bEhVd3JqSFZBQVgxLVo0cTJJMDByX0l2RlJ2cTJlUE1zT2FLTUJtaTBDcjZ6UDFaSzhSQXkwMTJmVGdaVi1HRExqXy1qWk12S2pmWUtrM2N1ai1ldTduT2NhUENhbnQ3UlA1Rmc5c1NzZndsV0lVcWRmWHhnWFBuWFE0VUFVV3pBdnpqUWZsTjhqOVdB0gGoAUFVX3lxTFBsQzBmTzZtLVgtRFdqcUZlbEpQXzlqTGdIemdnUDNzbDk2dWFNTnY3ZkN1MEFESnRHdjNXZ0p3Q2pZMnFuOWtjYjVDQ1FBQkdNM0lCa0Y0aG9NbGp4UWluZktONFBZUWNKWWJ2ZzR5dUpXLVZTNW9SWEFzNTlaUTdOTDBlclBoWXpZY2c0QU5TWmRLZk4tSWZUWjZ1Yi1seVVDRlJBUWtacg?oc=5"
-        },
-        {
-          "titleKo": "바그다드와 에르빌 간 긴장이 고조되고 있습니다. 쿠르드 자치구 공항으로의 금과 휴대전화 항공 운송이 금지되었습니다.",
-          "source": "튀르키예 속보",
-          "link": "https://turkey-breaking.com/news/2026/12/01/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AD%D8%B8%D8%B1/"
-        }
-      ],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The New Region"
     },
     {
       "title": "Iraq envoy in Tehran condemns Iranian newspaper's comparison of Al Zaidi to Saddam",
@@ -585,465 +1301,9 @@
         "km": null
       },
       "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "Interview: can Iraq's Yazidis win a say over Sinjar?",
-      "source": "Amwaj.media",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdEtfNVM4WTk2T3ZqY19YbWwtLVBQTUNuUGhKYlhBTW1EZ3IwUE4wZi1iRm9YRDlTWTlwZkdKUzV1RTd2eFpGNm1EZmM3Tm4ydFFJMnRyZ2dtMzJkUHI4c0M2RTJ0VXk5YUZ0UEZCUTJjQzk4OUlncGkzUkxvU3M5WEVQSFRXUHNXWUw5Xw?oc=5",
-      "date": "2026-12-02T02:28:57.000Z",
-      "lang": "en",
-      "titleKo": "인터뷰: 이라크의 야지디족이 신자르에 대한 발언권을 얻을 수 있을까?",
-      "count": 1,
-      "sources": [
-        "Amwaj.media"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "신자르",
-        "km": 429
-      },
-      "sourceOrig": "Amwaj.media"
-    },
-    {
-      "title": "Statement",
-      "source": "이라크 하원",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90LVJJZmE5bjhwcWJNcFhQTng4VmJzRWVEWFdDQU8wbVQwN1RSYUs2ZjRxUWhfZk1qbU1sNDBGdXJZdHlsT2ZXT1VYR2NyRkxCbEFSUlZCc2szTFMwT01GUFZB?oc=5",
-      "date": "2026-12-02T01:48:59.000Z",
-      "lang": "en",
-      "titleKo": "성명",
-      "count": 1,
-      "sources": [
-        "이라크 하원"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "مجلس النواب العراقي"
-    },
-    {
-      "title": "وزير الاستثمار: شركات مصرية تبحث فرص المشاركة في تطوير قطاع الكهرباء والطاقة بالعراق",
-      "source": "타와술 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UNFd1VzdBcllkWExjaXNoV3EzOUNaeC02VldzcFAzSWo5T0RYN2hjeUpBbW9SX3FLaDAxeEdJMGVJZzBXYXVqUVZhNFN4ZVR2N3pj?oc=5",
-      "date": "2026-12-02T00:51:10.000Z",
-      "lang": "ar",
-      "titleKo": "투자부 장관: 이집트 기업들이 이라크의 전력 및 에너지 부문 개발에 참여할 기회를 모색하고 있습니다.",
-      "count": 1,
-      "sources": [
-        "타와술 뉴스"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شبكة تواصل الإخبارية"
-    },
-    {
-      "title": "Why Iraq Is Headed for Another Kurdish Crisis",
-      "source": "The National Interest",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR08yVHQ1bHJPQlRGcmVLeTR3QnR0NFV5ZVJSWkZ6dzN0WWZsSy00MGFSaWc1bVRnS2dxYS1saHJJanhldjdMeE9wQXRaM19ObC0zVFc5Y1dGd2dwbUlwWFNOUTZMU194QWVKTFR2d2gtRVd4MGY1YlJPdXNWMFgtQmh4RzBiY1M0cnFVWjRYeVJWNFUtSVNlejJZSjJVUQ?oc=5",
-      "date": "2026-12-01T23:10:54.000Z",
-      "lang": "en",
-      "titleKo": "이라크가 또 다른 쿠르드족 위기를 맞이하는 이유",
-      "count": 1,
-      "sources": [
-        "The National Interest"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The National Interest"
-    },
-    {
-      "title": "Iraqi crude: Egypt gets first 2mn barrels in $200mn deal",
-      "source": "DNE Africa",
-      "link": "https://africa.dailynewsegypt.com/egypt-iraqi-crude-cargoes/",
-      "date": "2026-12-01T22:25:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 원유: 이집트, 2억 달러 규모의 계약으로 첫 2백만 배럴 수입",
-      "url": "https://africa.dailynewsegypt.com/egypt-iraqi-crude-cargoes/",
-      "body": "Egypt will receive 2mn barrels of Iraqi crude worth about $200mn this week and next, the first batch of a 10mn-barrel deal, an official told Asharq Business.\nEgypt will take delivery of its first 2mn barrels of Iraqi crude this week and next, worth about $200mn, under a deal for some 10mn barrels, a government official told Asharq Business .\nThe shipments give Egypt’s refineries another source of feedstock as the country’s fuel import bill climbs and attacks on shipping in the Gulf keep oil prices high. They also give Iraq a buyer for crude at a time when it is looking for export routes away from the Strait of Hormuz.\nThe first cargo of 1mn barrels is due on Wednesday and a second of the same size the following week, the official said, speaking on condition of anonymity. The two shipments are the first batch of the quantities agreed between the two governments. Delivery of the rest depends on Egypt securing the necessary financing, the official added.",
-      "bodyKo": "한 관계자가 아샤르크 비즈니스(Asharq Business)에 밝힌 바에 따르면, 이집트는 이번 주와 다음 주에 약 2억 달러 상당의 이라크 원유 2백만 배럴을 수령할 예정이며, 이는 1천만 배럴 규모의 계약 중 첫 번째 물량이라고 합니다.\n한 정부 관계자가 아샤르크 비즈니스(Asharq Business) 에 밝힌 바에 따르면, 이집트는 약 1천만 배럴 규모의 계약에 따라 이번 주와 다음 주에 약 2억 달러 상당의 이라크 원유 2백만 배럴을 처음으로 수입할 예정이다.\n이집트의 연료 수입 비용이 증가하고 걸프 지역의 선박에 대한 공격으로 유가가 높은 수준을 유지하는 가운데, 이 석유 수송은 이집트 정유사에 또 다른 원료 공급원을 제공한다. 또한, 이라크가 호르무즈 해협을 벗어난 수출 경로를 모색하고 있는 시기에 원유 구매자를 확보할 수 있게 해준다.\n익명을 조건으로 한 이 관계자는 100만 배럴의 첫 번째 선적이 수요일에 예정되어 있으며, 같은 규모의 두 번째 선적은 다음 주에 예정되어 있다고 밝혔다. 이 두 건의 선적은 양국 정부가 합의한 물량의 첫 번째 분량이다. 이 관계자는 나머지 물량의 인도 여부는 이집트가 필요한 자금을 확보하는 데 달려 있다고 덧붙였다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "DNE Africa"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "DNE Africa"
-    },
-    {
-      "title": "ترامب يؤكد دعم الولايات المتحدة لجعل العراق عظيمة مرة أخرى",
-      "source": "스포츠 스타디움",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZTBsdHAwTk50dnE4MjY4WmRFcXhuVFlNWlZCbE5sTURKTEd0RWE1QzFySkU5bDRqM0FTQndpR1RlQ2VxRTN2MlpPQ0hWS1IwN3d2SkJSNDNlak94dkE0aTVwZE5MMjd3RGhoelFvNEhYRGJXd2lvX0tsNmctZS1HMEN6ckJkUUc2WFFRN1l3X0todXpVeDVxVjk2NV84U1FVZTJYN2twa1l6X2ZIRDdvRDdxeTVPQ2hpVXEybmdBZ2YyTXlndnR3MW9TdEpjeVNTTHY5VU9ERWd2cWZCZWloLWZTYnFlUHIwUFZnaDZwdHpGT3NaYVhYamJzRmFPQzkwMzhMQ3c1ZVozQ3M0MkR1bjFBNEpKZ0N6YTU5OXBLRDF0TUVfcTJibFdqMElpZkdReXFFeGtFM2hmMWhrem9uTXE1RHhHeG83LXdyWWM5WQ?oc=5",
-      "date": "2026-12-01T22:21:09.000Z",
-      "lang": "ar",
-      "titleKo": "트럼프, 이라크를 다시 위대하게 만드는 미국의 지원을 확인",
-      "count": 1,
-      "sources": [
-        "스포츠 스타디움"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "الاستاد الرياضي"
-    },
-    {
-      "title": "فيديو | توقف حقل كورمور يفاقم أزمة الكهرباء في إقليم كردستان العراق",
-      "source": "하다 알야움",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ES2Z5U0h2YVp2djlOTW9mbVl2RXFPMk1NZXczZ21xY18wdmhfSkVHWUxUTnB3MkdUVzVaYkVqenV5YnEyRTloUzJhc1VQbk1j0gFKQVVfeXFMTU1YOTZzYXdxRFUzdUczVXRYYXhrendVdHg4ZzdES09uOGljaGZlcmd4OXdLV3NWVTBRZ2FWZXh4bUg2Z09JUnRUNUE?oc=5",
-      "date": "2026-12-01T22:15:07.000Z",
-      "lang": "ar",
-      "titleKo": "동영상",
-      "count": 1,
-      "sources": [
-        "하다 알야움"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "y",
-        "line": "전력·물·연료 공급 차질 — 숙소·현장 발전기와 비상 급수 영향 가능",
-        "act": "발전기 연료·비상 급수 재고 점검",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "هذا اليوم"
-    },
-    {
-      "title": "Trump: We Support Al-Zaidi’s Efforts to Assert State Authority throughout Iraq » Iraqi News Agency",
-      "source": "이라크 국영통신(INA)",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWkphblFBUzlEa3Nxb1Z4eGlOZThpcGhTQ1NzbEpHYlY4RlE1djhvTklNclRhTUNqeHNIVnV5cklnYXBtMmpmUGFsOEVkVUw4cVRrNGpMWUtTM1hYZHM4ejM0TU9rRy16VG5rYTU2bE9UREhfV1NScGtzaEo0QVIwcm1sNXlXa244SEhFR2M1cUhNOHE4RDBScTV1SzVPamFFSkk4Ri0takhrU010dDRoaUl2NXE?oc=5",
-      "date": "2026-12-01T22:08:12.000Z",
-      "lang": "en",
-      "titleKo": "트럼프: 우리는 이라크 전역에서 국가 권위를 확립하려는 알자이디의 노력을 지지한다 » 이라크 뉴스 통신사",
-      "count": 1,
-      "sources": [
-        "이라크 국영통신(INA)"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "رئيس حكومة إقليم كردستان: كيان الإقليم الدستوري سيبقى قوياً وموحداً",
-      "source": "Kurdistan TV",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wMlRJeTdjRjFFTzNiYjQtYU8zSmRtWG4ya1lqZ2tZRHI5VkZodmx6RUlZTFdmcjJWY2dfWVU5STV3YjhuZC15VjVPV0NpNlNhdEY2TXBtUTgwWkllWEE?oc=5",
-      "date": "2026-12-01T21:16:17.000Z",
-      "lang": "ar",
-      "titleKo": "쿠르드스탄 지역 정부 수반: 쿠르드스탄 지역의 헌법적 실체는 강력하고 단합된 상태로 유지될 것입니다.",
-      "count": 1,
-      "sources": [
-        "Kurdistan TV"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Kurdistan TV"
-    },
-    {
-      "title": "이라크·쿠르드자치정부 총리, 4개 쟁점 중 3개 합의",
-      "source": "토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QSExNUWU1OVg0OWM2SUlneWdxUnVLMDdIak9lU1doTmFwOW5aTGZDZjRISU1YSEdJelE4Sm9iWkEwMlppdENxMFVEVGFrVnBBa0ZOdHR6NWN6LUdDVlHSAV5BVV95cUxOUEhMTVFlNTlYNDljNklJZ3lncVJ1SzA3SGpPZVNXaE5hcDluWkxmQ2Y0SElNWEhHSXpROEpvYlpBMDJaaXRDcTBVRFRha1ZwQWtGTnR0ejVjei1HQ1ZR?oc=5",
-      "date": "2026-12-01T21:04:01.000Z",
-      "lang": "ko",
-      "titleKo": "이라크·쿠르드자치정부 총리, 4개 쟁점 중 3개 합의",
-      "count": 1,
-      "sources": [
-        "토큰포스트"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "토큰포스트"
-    },
-    {
-      "title": "بالصور.. أمطار غزيرة تغمر شوارع أربيل بكردستان العراق",
-      "source": "아랍 TV",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNODlvejFoV3pNb1FuUy1aXzhyOUtFRHpBSlNkYmt0TVRkMkljTTVrWTlKeVhlcWh6TlhQMUdhSEtNLUR3WDNrTTVDQWR1eW05TVM5aGZVeXdUUnRuSjRlbndOc1ZyU3JQU3BCOERNek1tUGExYmpIdmhhUldqVDFSWE1wTkxjLUtwU1B3RTFtclBBVWZBa2ltc3YxNE5aUm40dWpzNHU3WExMUGQ5WDBtYlNIVlZ2MHF6N3FtX2txQld6ZndrX3NLekl5ZmNkVkVOYUpuT0RvcHBDQzdWYjVNYXI0TzhwRDU0dk5jdWt0cXZPakYwTEJhMnpyaUFNTmNDLXBPamZTYkVSOG1kX1lzaGRYU1gyZFU5dldGR3dFMG1tUlpNMWdXWEluOVpCYURhRDZtUVMyTklPWW9kZTZqclJ6TWUxSXV5VVZnLWNHR2w4WE50NFZuWlluUDl5U1o2c2x0SVhEUXRxRTdnNzhBWGYyRks3eEd3ajdtdnd2QmMzQXhZMGxoamdXLVhWX0IyTkY5RXJmb09kVVVKVkpYa21ZbXI4a3BhcmdsNTFTaml6OXUxNWfSAbYDQVVfeXFMTTg5b3oxaFd6TW9RblMtWl84cjlLRUR6QUpTZGJrdE1UZDJJY001a1k5SnlYZXFoek5YUDFHYUhLTS1Ed1gza001Q0FkdXltOU1TOWhmVXl3VFJ0bko0ZW53TnNWclNyUFNwQjhETXpNbVBhMWJqSHZoYVJXalQxUlhNcE5MYy1LcFNQd0UxbXJQQVVmQWtpbXN2MTROWlJuNHVqczR1N1hMTFBkOVgwbWJTSFZWdjBxejdxbV9rcUJXemZ3a19zS3pJeWZjZFZFTmFKbk9Eb3BwQ0M3VmI1TWFyNE84cEQ1NHZOY3VrdHF2T2pGMExCYTJ6cmlBTU5jQy1wT2pmU2JFUjhtZF9Zc2hkWFNYMmRVOXZXRkd3RTBtbVJaTTFnV1hJbjlaQmFEYUQ2bVFTMk5JT1lvZGU2anJSek1lMUl1eVVWZy1jR0dsOFhOdDRWblpZblA5eVNaNnNsdElYRFF0cUU3Zzc4QVhmMkZLN3hHd2o3bXZ3dkJjM0F4WTBsaGpnVy1YVl9CMk5GOUVyZm9PZFVVSlZKWGttWW1yOGtwYXJnbDUxU2ppejl1MTVn?oc=5",
-      "date": "2026-12-01T20:47:37.000Z",
-      "lang": "ar",
-      "titleKo": "사진으로 보는 이라크 쿠르드스탄 에르빌 거리의 폭우 | 알-아라비 TV",
-      "count": 1,
-      "sources": [
-        "아랍 TV"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "y",
-        "line": "기상 악화 소식 — 옥외·고소·양중 작업 영향 가능",
-        "act": "상황실 날씨·모래폭풍 예보 확인 후 작업 조정",
-        "place": "에르빌",
-        "km": 338
-      },
-      "sourceOrig": "التلفزيون العربي"
-    },
-    {
-      "title": "قطع الطريق الحولي في طوزخورماتو بسبب السيول - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم",
-      "source": "샤파크나 이라크",
-      "link": "https://iraq.shafaqna.com/AR/677579/",
-      "date": "2026-12-01T20:40:42.000Z",
-      "lang": "ar",
-      "titleKo": "홍수로 인해 투즈쿠르마투 우회 도로가 차단됨",
-      "url": "https://iraq.shafaqna.com/AR/677579/",
-      "body": "بسبب السيول قطعت مديرية المرور العامة الطريق الحولي في قضاء طوزخورماتو بمحافظة صلاح الدين أمام المركبات الثقيلة.وذكرت المديرية في\nشفقنا العراق – بسبب السيول قطعت مديرية المرور العامة الطريق الحولي في قضاء طوزخورماتو بمحافظة صلاح الدين أمام المركبات الثقيلة.\nوذكرت المديرية في بيان اطلع عليه (شفقنا العراق)أنه “بسبب السيول والأمطار الغزيرة ، تقرر قطع الطريق الحولي في قضاء طوزخورماتو بمحافظة صلاح الدين، فيما يُسمح بمرور المركبات التي لا تتجاوز حمولتها (4) أطنان حصراً، نظراً لعدم قدرة الجسر داخل القضاء على تحمّل المركبات ذات الحمولات الثقيلة”.\nوأضافت: “نهيب بسائقي الشاحنات الكبيرة والمركبات ذات المقطورات الالتزام بسلوك الطرق البديلة، عبر طريق بغداد – تكريت – كركوك، أو طريق ديالى – ناحية جلولاء، حفاظاً على سلامتهم وسلامة الآخرين، وضمان انسيابية حركة السير”، داعية إلى “الالتزام بالتوجيهات المرورية وعدم المجازفة بعبور الطرق أو الجسور المتأثرة بالسيول”.",
-      "bodyKo": "홍수로 인해 살라헤딘 주 투즈쿠르마투 지구의 순환 도로가 대형 차량의 통행을 막았습니다.\n샤파크나 이라크 - 홍수로 인해 살라딘 주 투즈쿠르마투 지구의 공공 교통국이 대형 차량의 통행을 위해 순환 도로를 차단했습니다.\n교통국은 (샤파크나 이라크)가 입수한 성명에서 \"홍수와 폭우로 인해 살라딘 주 투즈후르마투 지구의 우회 도로가 폐쇄되었으며, 지구 내 다리가 중량 화물을 실은 차량을 견딜 수 없기 때문에 적재량이 4톤을 초과하지 않는 차량만 통행이 허용된다\"고 밝혔습니다.\n그녀는 \"대형 트럭과 트레일러 차량 운전자들이 자신과 타인의 안전을 지키고 원활한 교통 흐름을 보장하기 위해 바그다드-티크리트-키르쿠크 도로 또는 디얄라-잘라우라 지역 도로를 경유하는 우회 도로를 이용할 것을 촉구한다\"고 덧붙이며, \"교통 지침을 준수하고 홍수로 인해 피해를 입은 도로나 교량을 무리하게 통행하지 말 것\"을 당부했습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤파크나 이라크",
-        "이라크 국영통신(INA)"
-      ],
-      "related": [
-        {
-          "titleKo": "교통: 홍수로 인해 투즈쿠르마투 순환 도로가 대형 차량 통행에 차단됨 » 이라크 통신사(INA)",
-          "source": "이라크 국영통신(INA)",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9veTNPYzB6Uk8yYWVvNEZPZmxVWUtfd3dwX1ljakR6b3AxODA4c3ZCUm5mdWhwa0ZrMEdDYnNmaWRVc1VMbXB3TVlIQVg?oc=5"
-        }
-      ],
-      "tag": "날씨·재난",
-      "impact": {
-        "lv": "g",
-        "line": "다른 지역 도로 통제 (카르발라) — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "카르발라",
-        "km": 86
-      },
-      "sourceOrig": "شفقنا العراق"
-    },
-    {
-      "title": "Iraq recovers 3,284 stolen vehicles in 2026",
-      "source": "샤팍뉴스",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nbC1ITVE5eC01Z3J1Wmh3V0VvdC1fbWtaVERPa3RUUWhBZFI4WHE5QjVtSEp0VVk5Y3R0UlM0dFNxdkNkZWw0bTJkYm8wY1VRVmxVNHdZYVQ2MXFRc2szVlJnTmZoM3hRMnZtYTZqeFk0QmNJWEdtRHR1MkR6Tms?oc=5",
-      "date": "2026-12-01T20:21:59.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스.. 이라크, 2026년 도난 차량 3,284대 회수",
-      "count": 1,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Positive Meeting Between Top Kurdistan Region and Iraqi Leaders at Baghdad National Dialogue Conference",
-      "source": "Kurdistan24",
-      "link": "https://www.kurdistan24.net/en/story/957065/positive-meeting-between-top-kurdistan-region-and-iraqi-leaders-at-baghdad-national-dialogue-conference",
-      "date": "2026-12-01T20:07:44.000Z",
-      "lang": "en",
-      "titleKo": "바그다드 국민 대화 회의에서 쿠르드 자치정부 고위층과 이라크 지도자들 간의 긍정적인 회담",
-      "url": "https://www.kurdistan24.net/en/story/957065/positive-meeting-between-top-kurdistan-region-and-iraqi-leaders-at-baghdad-national-dialogue-conference",
-      "body": "The two sides reached agreements on several key issues, and the KRG and the Iraqi federal government are expected to issue separate statements outlining the agreed points and providing further details.\nERBIL (Kurdistan24) &ndash; The National Dialogue Conference in Baghdad concluded positively on Tuesday evening, after nearly three hours of discussions, with agreements reached on several outstanding issues between the Kurdistan Regional Government (KRG) and the Iraqi federal government.\nAccording to Kurdistan24 correspondent Dilan Barzan in Baghdad, the meeting was described as very successful and attended by Kurdistan Region Prime Minister Masrour Barzani and Patriotic Union of Kurdistan (PUK) President Bafel Talabani.\nAlthough the final details have not yet been made public, the discussions focused on several important issues, including revenues from border crossings, the management of oil fields, oil exports from the Kurdistan Region, and the protection of the Kurdistan Region's bor",
-      "bodyKo": "양측은 여러 핵심 사안에 대해 합의에 도달했으며, KRG와 이라크 연방 정부는 합의된 사항을 요약하고 추가 세부 사항을 제공하는 별도의 성명을 발표할 것으로 예상된다.\n에르빌(쿠르디스탄24) – 바그다드에서 열린 전국 대화 회의가 약 3시간에 걸친 논의 끝에 화요일 저녁 긍정적인 성과를 거두며 마무리되었으며, 쿠르디스탄 지역 정부(KRG)와 이라크 연방 정부 간의 여러 미해결 사안에 대한 합의가 도출되었습니다.\n바그다드에 있는 쿠르디스탄24 특파원 딜란 바르잔(Dilan Barzan)에 따르면, 이번 회담은 매우 성공적이었으며 쿠르디스탄 지역 총리 마스루르 바르자니(Masrour Barzani)와 쿠르디스탄 애국연합(PUK) 대표 바펠 탈라바니(Bafel Talabani)가 참석했다고 합니다.\n최종 세부 사항이 아직 공개되지는 않았지만, 논의는 국경 통과에 따른 수입, 유전 관리, 쿠르드 지역의 석유 수출, 쿠르드 지역 국경 보호 등 여러 가지 중요한 사안에 초점을 맞췄다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Kurdistan24"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "Kurdistan24"
-    },
-    {
-      "title": "أسرار الزقورات المعمارية من بلاد الرافدين تظهر في مآذن العراق",
-      "source": "샤팍뉴스",
-      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNd2JvWFZWYmVsTHo0SXNTcHNDeUZYU2sxUXBJX1NzRl9tSlpMQkx2WGY0bTFVVnRTUGxxZGtnWWgtVGM2QjZ4RDdiQlp4RnNqdFMtT3F4Z0dkNlctZkxEWk9mUk5nenVNN1h0QkdoMXRqZ2NJTXVJTzFwX25xOTd3bGo2UUN4eVJ3cEx1RUhLWm1BNkw5OFJpclhrX3pLV0lnVkVhV05TeUduUUJQMEI2VXhoT2xRZGpxenpPam9GQ0VkRVJPWXBiRmw2MTctamozSmt5QU1EUjJBR1pJOXVaMnlUSUtmQ3VyYy1qazdkbUFycFF3VXp3WldWWTA5WmZFRmRKVnpfdHJOcExJdy1mdUtyc0QzMWVKbUJkb1Foemx5SFZzX2p0TjZVc1RwUHhDcGZacURqZ1ZUb0xma213U1NBR3RMSGVXNkdXNlF0Y29Cc09GYWlXSWpsU1FraUNRMjd1TDFnMDVHZ2Zwcld6a1laZGs0VHdDelJ6RXFXUzZmMk8wZ3BhMzNJcHdPbVBIeEVMLS1xaXN0NzN6c1FzOHRGbHhNajNNeEJYbS1Rcjg0emVzbXpQbGJiWXhFV1RhWDBJUHRSVklLVndYYWNOa3NQejE2YkZHUVl3Rnh6S3Q0SVgzUVhzTlJmc1NVbTNzSVNrdkh0eHYwTXI5d2NMYnBpYk5KdmlUbFY3Rjhn?oc=5",
-      "date": "2026-12-01T19:42:33.000Z",
-      "lang": "ar",
-      "titleKo": "메소포타미아의 건축학적 지그urat의 비밀이 이라크의 미나렛에 나타납니다.",
-      "count": 1,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "أربيل تعلن استمرار الدوام الرسمي يوم غدٍ الأربعاء دون تعطيل",
-      "source": "이라크 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxObTRWZHRJQjFxWllxSWhkMVVVUGI4ZEN1SXhTOUhJdldmUU5hdGozVVEyR1dicUR4eUxEWG13ZHlEVEl2MkwxdWg2U2xmelphZml0bFc4MGFDRGpDRlJONGpfT0dhMVRIRVoxZVEtbS1DemZ4Zk13el9OYjVJWFg5WlUzeFJCU2ZSanE5QzJ2by1jcmFFaEowTEFRVVFINlB6dFlWWWhSRXh5VnFsOERtTVIxb01tdlFTZFhJeDVLWkF6cjdVcUFfWTZyTWVsREJZVHMtUm1EVHF1MkozUmN1VWY5amJCVC1RZXdOdHVwQmNGenlRRmVvbGtiY05GNWtBYVFpaUhmWS16bGdiX21RR1pXc3ktM0VUTFJGaEQ0djU0YUtyRDVXUzIzVUc5VlkycU12cnFDeGZ1N2p6OHR3WFJ1WFhxemx6MElJblBOVC1EOF9J?oc=5",
-      "date": "2026-12-01T19:18:16.000Z",
-      "lang": "ar",
-      "titleKo": "에르빌은 내일 수요일에도 정상적으로 업무를 계속한다고 발표했습니다.",
-      "count": 1,
-      "sources": [
-        "이라크 뉴스"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "에르빌",
-        "km": 338
-      },
-      "sourceOrig": "العراق نيوز"
-    },
-    {
-      "title": "Baghdad and Erbil hold high-level talks over Iraq’s federal authority",
-      "source": "IraqiNews",
-      "link": "https://www.iraqinews.com/iraq/baghdad-and-erbil-hold-high-level-talks-over-iraqs-federal-authority/",
-      "date": "2026-12-01T19:03:58.000Z",
-      "lang": "en",
-      "titleKo": "바그다드와 에르빌, 이라크 연방 정부에 대한 고위급 회담 개최",
-      "url": "https://www.iraqinews.com/iraq/baghdad-and-erbil-hold-high-level-talks-over-iraqs-federal-authority/",
-      "body": "Baghdad and Erbil hold high-level talks over Iraq’s federal authority\nSenior Iraqi leaders attend a high-level meeting in Baghdad on December 1 convened by Supreme Judicial Council President Faiq Zaidan.\nBaghdad (IraqiNews.com) — Senior Iraqi federal and Iraqi Kurdish officials convened in Baghdad on Tuesday evening for a critical meeting to resolve lingering issues between Iraq’s Federal Government and Iraq’s Kurdistan Regional Government (KRG).\nThe meeting, arranged by Supreme Judicial Council President Faiq Zaidan, included Prime Minister Ali Falih Al-Zaidi, President Nizar Amedi, Parliament Speaker Haibat Al-Halbousi, KRG Prime Minister Masrour Barzani, Patriotic Union of Kurdistan leader Bafel Talabani, Hikma Movement leader Ammar al-Hakim, and Badr Organization Secretary-General Hadi al-Amiri.",
-      "bodyKo": "바그다드와 에르빌, 이라크 연방 정부에 대한 고위급 회담 개최\n이라크 고위 지도자들이 12월 1일 파이크 자이단(Faiq Zaidan) 최고사법위원회 위원장이 소집한 바그다드 고위급 회의에 참석했다.\n바그다드(IraqiNews.com) — 이라크 연방 정부와 이라크 쿠르드 자치정부(KRG) 간의 오랜 현안을 해결하기 위한 중요한 회의를 위해 이라크 연방 고위 관계자와 이라크 쿠르드 고위 관계자들이 화요일 저녁 바그다드에 모였다.\n최고사법위원회 위원장 파이크 자이단(Faiq Zaidan)이 주최한 이번 회의에는 알리 팔리흐 알자이디(Ali Falih Al-Zaidi) 총리, 니자르 아메디(Nizar Amedi) 대통령, 하이바트 알할부시(Haibat Al-Halbousi) 국회의장, 마수르 바르자니(Masrour Barzani) 쿠르드 자치정부 총리, 바펠 탈라바니(Bafel Talabani) 쿠르드스탄 애국연합(Patriotic Union of Kurdistan) 지도자, 아마르 알하킴(Ammar al-Hakim) 히크마 운동(Hikma Movement) 지도자, 하디 알아미리(Hadi al-Amiri) 바드르 조직(Badr Organization) 사무총장이 참석했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "أربيل تؤكد عدم تعطيل الدوام الرسمي غداً الأربعاء",
-      "source": "칼리마 뉴스",
-      "link": "https://kalimaiq.com/news/details/74836",
-      "date": "2026-12-01T18:54:36.000Z",
-      "lang": "ar",
-      "titleKo": "에르빌은 내일 수요일에 정상 근무가 중단되지 않을 것이라고 확인했습니다.",
-      "url": "https://kalimaiq.com/news/details/74836",
-      "body": "أربيل تؤكد عدم تعطيل الدوام الرسمي غداً الأربعاء\nأكد محافظ أربيل، أوميد خوشناو، اليوم الثلاثاء، عدم تعطيل الدوام الرسمي يوم غد الأربعاء في جميع دوائر المحافظة، مشيراً إلى استمرار هطول الأمطار الغزيرة حتى وقت متأخر من الليلة، من دون تسجيل مشكلات كبيرة باستثناء بعض الازدحامات المرورية.\nوأوضح خوشناو في تصريح تابعه كلمة الإخباري أن \"معدل هطول الأمطار بلغ 72 ملم، ووفقاً لتقديرات المديرية العامة للأرصاد الجوية، فإن الأمطار الغزيرة ستستمر حتى وقت متأخر من الليلة، على أن تعود إلى معدلاتها الاعتيادية بحلول يوم الجمعة المقبل\".\nوأضاف المحافظ أن \"الدوام الرسمي سيستمر غداً في جميع دوائر محافظة أربيل كالمعتاد، ولن يتم الإعلان عن تعطيله\"، مبيناً أن \"المحافظة لم تشهد مشكلات كبيرة جراء الأمطار الغزيرة، باستثناء بعض الازدحامات المرورية\".\nوأجرى محافظ أربيل جولة ميدانية شملت مواقع انتشار فرق الطوارئ والخدمات، برفقة رئيس بلدية أربيل كارزان عبد الهادي، ومدير مجاري أربيل زردشت عبد الخالق، لمتابعة مستوى الجاهزية والاستجابة الميدانية لموجة الأمطار، مشيداً بجهود ملاكات الدفاع المدني والصحة والبلديات والمجاري وا",
-      "bodyKo": "에르빌은 내일 수요일에 정상 근무가 중단되지 않을 것이라고 확인했습니다.\n오늘(화요일) 에르빌 주지사 오미드 쿠슈나우는 내일(수요일) 모든 주정부 부서의 근무가 중단되지 않을 것이라고 확인하며, 오늘 밤 늦게까지 폭우가 계속 내렸지만 일부 교통 체증을 제외하고는 큰 문제가 발생하지 않았다고 밝혔습니다.\n쿠슈나우는 켈리마 뉴스에 \"강우량은 72mm에 달했으며 기상청의 예측에 따르면 폭우는 오늘 밤 늦게까지 계속되다가 다음 주 금요일까지 평상시 수준으로 돌아갈 것\"이라고 설명했습니다.\n그는 \"내일은 에르빌 주 모든 부서에서 평소와 같이 정상 근무가 계속될 것이며, 휴무 공지는 없을 것\"이라며 \"교통 체증을 제외하고는 폭우로 인한 큰 피해가 없었다\"고 덧붙였습니다.\n아르빌 주지사는 아르빌 시장 카르잔 압둘 하디와 아르빌 하수도 관리자 자르다슈트 압둘 칼릭과 함께 비상 및 서비스 팀의 배치 현장을 둘러보며 폭우에 대한 준비 태세와 현장 대응 수준을 점검하고, 민방위, 보건, 지자체, 하수도 등 관계 기관의 노고를 치하했습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "칼리마 뉴스"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "y",
-        "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-        "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-        "place": "에르빌",
-        "km": 338
-      },
-      "sourceOrig": "موقع كلمة الإخباري"
-    },
-    {
-      "title": "العراق: اجتماع برعاية أمريكية لحل أزمة منافذ وحقول نفط كردستان",
-      "source": "알쿠드스 알아라비",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdlYzV2lYN0dTWDBYMWt1cHFmTlM3ODd1R19qaTZWand3TUZHMTE3OVlzM0VETXNYVzdPTGx0TXZ1QTJuaXBWeElCX0JpOGFFZ1lKazZRYkRLRTFURFBKazJ6alhqSmNCeW8xUXJyVlhSMzJocFh4UEh3RG1aYk04TTNhWV9IZm5mNEdkTkMzME1vQzJkWDkzRUhaQnAxY2VlelQzbjY5R0dKYnJvQjhOeGxHM2RQZlZuMWtzLWtNNTYybzR4RG9UR08xSmZPcUZxWTVfUjZ1UkdjaWdudnJzUjZTM25fdTNQVEdobW0wM3VGOTJ4RkZwTTNtclp2c3lWZ2pVWVgzQ3d3dkNRSVZYQmtTRFhNdnBxVE9KMHV3TklHTC0yRy1nOEJOUDFGTGZobFkyMm9XVUNqRDJVajZDQTBXSTd4dw?oc=5",
-      "date": "2026-12-01T18:45:19.000Z",
-      "lang": "ar",
-      "titleKo": "이라크: 쿠르드 유전 및 수출항 위기 해결을 위한 미국 주최 회의",
-      "count": 1,
-      "sources": [
-        "알쿠드스 알아라비"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "القدس العربي"
     }
   ],
-  "alerts": [
-    {
-      "kind": "holiday",
-      "titleKo": "보건부 장관: 이라크의 수막염 감염률은 국제적으로 허용되는 수준이며, 휴교 조치에는 정당한 이유가 없습니다.#",
-      "title": "وزير الصحة: إصابات السحايا في العراق ضمن المعدلات المقبولة دولياً ولا مبرر لتعطيل الدوام#",
-      "link": "https://observeriraq.net/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D9%85/",
-      "source": "이라크 옵서버",
-      "date": "2026-12-02T07:31:19.000Z",
-      "count": 1,
-      "hol": null
-    }
-  ],
+  "alerts": [],
   "announcedHolidays": [],
   "holLog": [
     {
@@ -1057,36 +1317,5 @@
       "link": "https://altaakhi.net/2026/09/287088/"
     }
   ],
-  "brief": [
-    {
-      "lv": "y",
-      "titleKo": "보건부 장관: 이라크의 수막염 감염률은 국제적으로 허용되는 수준이며, 휴교 조치에는 정당한 이유가 없습니다.#",
-      "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-      "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-      "km": null,
-      "link": "https://observeriraq.net/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B6%D9%85/",
-      "date": "2026-12-02T07:31:19.000Z",
-      "more": 1
-    },
-    {
-      "lv": "y",
-      "titleKo": "동영상",
-      "line": "전력·물·연료 공급 차질 — 숙소·현장 발전기와 비상 급수 영향 가능",
-      "act": "발전기 연료·비상 급수 재고 점검",
-      "km": null,
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ES2Z5U0h2YVp2djlOTW9mbVl2RXFPMk1NZXczZ21xY18wdmhfSkVHWUxUTnB3MkdUVzVaYkVqenV5YnEyRTloUzJhc1VQbk1j0gFKQVVfeXFMTU1YOTZzYXdxRFUzdUczVXRYYXhrendVdHg4ZzdES09uOGljaGZlcmd4OXdLV3NWVTBRZ2FWZXh4bUg2Z09JUnRUNUE?oc=5",
-      "date": "2026-12-01T22:15:07.000Z",
-      "more": 0
-    },
-    {
-      "lv": "y",
-      "titleKo": "사진으로 보는 이라크 쿠르드스탄 에르빌 거리의 폭우 | 알-아라비 TV",
-      "line": "기상 악화 소식 — 옥외·고소·양중 작업 영향 가능",
-      "act": "상황실 날씨·모래폭풍 예보 확인 후 작업 조정",
-      "km": 338,
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNODlvejFoV3pNb1FuUy1aXzhyOUtFRHpBSlNkYmt0TVRkMkljTTVrWTlKeVhlcWh6TlhQMUdhSEtNLUR3WDNrTTVDQWR1eW05TVM5aGZVeXdUUnRuSjRlbndOc1ZyU3JQU3BCOERNek1tUGExYmpIdmhhUldqVDFSWE1wTkxjLUtwU1B3RTFtclBBVWZBa2ltc3YxNE5aUm40dWpzNHU3WExMUGQ5WDBtYlNIVlZ2MHF6N3FtX2txQld6ZndrX3NLekl5ZmNkVkVOYUpuT0RvcHBDQzdWYjVNYXI0TzhwRDU0dk5jdWt0cXZPakYwTEJhMnpyaUFNTmNDLXBPamZTYkVSOG1kX1lzaGRYU1gyZFU5dldGR3dFMG1tUlpNMWdXWEluOVpCYURhRDZtUVMyTklPWW9kZTZqclJ6TWUxSXV5VVZnLWNHR2w4WE50NFZuWlluUDl5U1o2c2x0SVhEUXRxRTdnNzhBWGYyRks3eEd3ajdtdnd2QmMzQXhZMGxoamdXLVhWX0IyTkY5RXJmb09kVVVKVkpYa21ZbXI4a3BhcmdsNTFTaml6OXUxNWfSAbYDQVVfeXFMTTg5b3oxaFd6TW9RblMtWl84cjlLRUR6QUpTZGJrdE1UZDJJY001a1k5SnlYZXFoek5YUDFHYUhLTS1Ed1gza001Q0FkdXltOU1TOWhmVXl3VFJ0bko0ZW53TnNWclNyUFNwQjhETXpNbVBhMWJqSHZoYVJXalQxUlhNcE5MYy1LcFNQd0UxbXJQQVVmQWtpbXN2MTROWlJuNHVqczR1N1hMTFBkOVgwbWJTSFZWdjBxejdxbV9rcUJXemZ3a19zS3pJeWZjZFZFTmFKbk9Eb3BwQ0M3VmI1TWFyNE84cEQ1NHZOY3VrdHF2T2pGMExCYTJ6cmlBTU5jQy1wT2pmU2JFUjhtZF9Zc2hkWFNYMmRVOXZXRkd3RTBtbVJaTTFnV1hJbjlaQmFEYUQ2bVFTMk5JT1lvZGU2anJSek1lMUl1eVVWZy1jR0dsOFhOdDRWblpZblA5eVNaNnNsdElYRFF0cUU3Zzc4QVhmMkZLN3hHd2o3bXZ3dkJjM0F4WTBsaGpnVy1YVl9CMk5GOUVyZm9PZFVVSlZKWGttWW1yOGtwYXJnbDUxU2ppejl1MTVn?oc=5",
-      "date": "2026-12-01T20:47:37.000Z",
-      "more": 0
-    }
-  ]
+  "brief": []
 }
