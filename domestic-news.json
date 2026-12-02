@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-01T09:49:10.371Z",
+  "generatedAt": "2026-12-02T16:42:08.661Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "씨어스, 아이알엠과 의료데이터 플랫폼 개발…병원 AI 사업 확대",
-      "source": "팜이데일리",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKamV4Z2gxWXFhZGFzRnhka185T0lvNU5MRU9EanVjRm5ybmNfa1RFWVlGbWhfaUhXMWUzbXdBWVU1U0NQdnRzdWNoaFh2YUxweWpsemhsYXpqT3FmTFFKOXhOWW9QYmFTWG1CVERR?oc=5",
-      "date": "2026-12-01T07:47:05.000Z",
-      "summary": "팜이데일리"
+      "title": "AI 시대, 의료데이터 더 안전하게",
+      "source": "치의신보",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkdlUtTlIzR0xSNDM5SU5UVXJLem03UDM1dzlmTkp0V1BiQ2podDEtb2p4R000alprdk54NGR0UE9QdXVYTzVPcVl2UUlVZHNxdGhBMUVqc19kQTdOMDBtS2J5OHYxTkpR?oc=5",
+      "date": "2026-12-02T12:16:00.000Z",
+      "summary": "치의신보"
     },
     {
-      "title": "12월 3일부터 안전사고 피해자, 국가·기업에 사고정보 요청 가능",
+      "title": "[보도설명자료][12.2.수 중앙일보 등] 필수의료 살린다더니... 이달 전공의 수련수당 40% 삭감 관련",
       "source": "대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlBbXN1WFlZRmpreWhLX1hDMUhZa2hvTWZIdmpuaFo3QUhkSVk4SHdUSWJCNVBwbUZJMGVZeFNud0x0OWtCMm9qNFB1MkdEd1hOZzVYR1RkaFZrb1NOd0NQWTRSc0tJZTVSWGh5MUsyR3J3QkR6ekJ5VUp0Y1ZkYzdNbnVLQllwS3c?oc=5",
-      "date": "2026-12-01T05:01:48.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHVFWXdWNFBXeFd6Y1VnaU1kRVdYQXRFenotNDg5SEFHNHUxa0czOENrSzRRRzVGWmZ3OGpLRGUzMWxnTE9zVDJ5ZGJBREtRaDIxOTEzdjR4cTdVVXpIczdqaG5mUnpNTE9MTlM4c1Zhd3NlOWRrZFN1bXVJR0JBdkQwdmY1YVJT?oc=5",
+      "date": "2026-12-02T09:11:15.000Z",
       "summary": "대한민국 정책브리핑"
     },
     {
-      "title": "급성 호흡기감염병 ‘RSV’입원환자 10명 중 9명이 영유아",
-      "source": "중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40WU84ZHVaQzVGbFZrRG1jRmJmWWRmVjA5OFJTenFRbHFKZ0g2UFVtUzBFMWRBSDBtRDd0ZXh4WkJqU2ViMUcwWlZZSlVrbmRPRlZtVjF3?oc=5",
-      "date": "2026-12-01T07:58:45.000Z",
-      "summary": "중앙일보"
-    },
-    {
-      "title": "베트남에 희망을 'H PLUS 브릿지케어 2026' 성료",
-      "source": "의협신문",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaC1DX1NNSEg2TW9zQ0x4aVN3NmxhaDhrUGNOQ1FQLWxNYnpjUTAtZHBIMEp5WFpZR0tCanRobFB5R1o1d2U2c3REclFpWjN6UGtYTjE0dzRsM0VjVm5iNWZwbEpZUE1FMWFTbmtzTVFvaDlMQXdrczVITE1oekRJVlJZZmdBNjJyR3Y4?oc=5",
-      "date": "2026-12-01T09:17:18.000Z",
-      "summary": "의협신문"
-    },
-    {
-      "title": "순식간에 와르르...'천장 붕괴 사고' 건물주 등 송치",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUS3Y0M0plUTJhVDFwN01RRDZTMXdzX2tMS1J1OUE4ci02Sl9TdVhrdTlHcU55TllFRlhxYm80MDMzUDVjX0tQTjVDZkN2WldIZ1BMeU5scGdsRmkwTGc?oc=5",
-      "date": "2026-12-01T08:12:00.000Z",
-      "summary": "YTN"
-    },
-    {
-      "title": "‘진료회신서 초안’ 작성해주는 의료 AI 등장",
-      "source": "데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIRTllN3ByRmNRUDdfOXJOWlpqYlp3aDNReTJMeXVWOHFsY1M1SEk4bmxOa3NJdGVuMlRFbkRjTnFIQllDVDYzQ0FVaGZ6akt0LUplXzNUOFhFX3F0QXgySjZUNA?oc=5",
-      "date": "2026-12-01T07:35:00.000Z",
-      "summary": "데일리메디"
-    },
-    {
-      "title": "[게시판] 질병청 '말라리아 조기진단', 정부혁신 정책으로 국무총리상",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoS0ZBcmF5YWtzUnNmLWg5MGM2N3lZczNLcFZQQ1YzWnVIZnZjMjdkN2sya3EwTzRlWXFJVVl6dElZcnJvSV92NHRZQk1VektlTThlV2k4Q3dpYm_SAWBBVV95cUxPczFqRDRmY0FNUVcxZGx3R0QzNFk3OV9DSmd4dkEyVVE3dnh1dTlIQ2gteTdfZGJaaE0xYmN1MWZja1lfY1ZOM21pNXQ4N0w0eGRzVzJJc3dzMHY3UVZDaXk?oc=5",
-      "date": "2026-12-01T05:09:22.000Z",
-      "summary": "연합뉴스"
-    },
-    {
-      "title": "청송군보건의료원, 기생충 예방관리 성과 질병관리청장 표창",
-      "source": "경북일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBodkNYTGowX2FFaEQySHRSOHItWWZkU1FiU3NPaEhhR2Q4cmVhTFE4TGZ4cThrRWJiaTRUVTF3blBzN1hxSzd4UlkwZVl0MlY2MU9jYmRzZ09kNDlDQjVvbTlHUVB6Ylh6Sk00QkF2aw?oc=5",
-      "date": "2026-12-01T08:39:39.000Z",
-      "summary": "경북일보"
-    },
-    {
-      "title": "아주대의대, 해외 유수 대학과 AI 기반 정밀의료 공동 연구 나선다",
-      "source": "헬스경향",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13dkdXVklhblQzZVVHdU1URTdGblN1YjVvemd0ejcwcERCSS1PWFlFVFo2MnF3N0pEWWI1T3NucHlDTFN3bC1uaDRlYTduSzd3MHVfRmMtTWpCRmhhMFFjOENtcDF4TWZiZ1lN?oc=5",
-      "date": "2026-12-01T08:21:23.000Z",
-      "summary": "헬스경향"
-    },
-    {
-      "title": "[의학바이오게시판] 서울대, 알츠하이머병서 뇌 면역세포 기능 저하 원리 규명",
-      "source": "DongA Science",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5acEdUMzRPTzg3OUM0dnVqeG9QRU5jQXJrUXF2TGltV2xPMnVTa2ZYRU9pdUJSQzFvR01jd2dmY2VVdUxlQmdEa2lFZkdwX0ZObmpLMA?oc=5",
-      "date": "2026-12-01T09:12:00.000Z",
-      "summary": "DongA Science"
-    },
-    {
-      "title": "필수보건의료 원내·원외 대표협의체 성료",
+      "title": "“의료 AI, 임상적 가치 반영한 적정 수가 필요”",
       "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBseVZmY2dCUHpMNks5ZWxfTHFSOFRHS2c1U0pQX3dYd2I0M0lZQkt5RlBrSDdOTVFlUC16VlBxZVpSVjRHMFdORnBYNDNQVkVfUUpiRUVjTWFmSlhIV1FIMmR0WUNBbnduWlE?oc=5",
-      "date": "2026-12-01T07:17:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oR29oZkhCWV9TbXRjMWpaYXVXRDRNSjgwcllCNUJ4RG1TdE1za1pDSGNneC16NDUwQWR5c19nbGhnT2p1a0hUU2dxZmFlU2hfdGlHSk5Rd0lTbzFFVGYzSjN0a094aWU4X1E?oc=5",
+      "date": "2026-12-02T12:38:31.000Z",
       "summary": "병원신문"
     },
     {
-      "title": "원주 의료기기인 한뜻⋯첨단의료복합단지 유치·AI 대전환 다짐",
+      "title": "의료AI 기업들 “합리적 평가·적정 수가 보상 촉구”",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jTEsyUVJITzQ4eWh6RFJHY1l2YWlIcTg5RGc3TDkyQ3BOUFZ1SW1lWlUwTU5hNFAzNkU5ZTgxX2pwUklYUThCYkQtdjRRaTJJcjNfdU1Fc3pmNFBpNWJKTUh3WQ?oc=5",
+      "date": "2026-12-02T09:19:00.000Z",
+      "summary": "데일리메디"
+    },
+    {
+      "title": "부경양돈농협, 질병에 흔들리지 않는 농장 만들기 나섰다",
+      "source": "돼지와사람",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HSjhEVVRDeWhucWVDQVQ5YS01WGhqa0h6aWxxZ1l3Ql9HOWRMMVVSMFltcVBlX3l2UFhadkFXS01ZWU5jcldKZWVOZUtTWURWWlI5UGpfY0lmZk5TV3NfZVlpU0M?oc=5",
+      "date": "2026-12-02T11:56:06.000Z",
+      "summary": "돼지와사람"
+    },
+    {
+      "title": "[강원의 내일을 키우는 기업들]의료 데이터분석부터 심정지 예측까지…AI로 연결된 사람과 헬스케어 실현",
       "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92Q2xXZ3dBZU1KTFd3VW9aRnJ6WWlFZFhFZFJESWtMOVdkemJGX0NrSEllQ1RRTGRwd0xKQXJzdmNOZHBWb1NuZGFES2MxbGtzU1dLcXRxT2c1Qzg?oc=5",
-      "date": "2026-12-01T08:33:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jVnJqVHI4ZENTQ2lkSGN0TVNKblNOTmhwUnF0bWM4OHhjazlRaTN1c3lObG9lR1JJS3JDVWVuT3VyREhYMENhVGVONEpqNGtMUW94MkppeHFRdE0?oc=5",
+      "date": "2026-12-02T15:00:00.000Z",
       "summary": "강원일보"
+    },
+    {
+      "title": "서울시醫, \"정부, 필수의료 지원 약속 뒤집어\" 규탄",
+      "source": "의협신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00b3NyTHdWVzRDV1dub0lZeFRIdzZOekpOZUFQbEVScTd4WXcwSmtzUTFSVEg1WGtSUF9CT3JSS01wdnZJYjMzVHUwUUtwdjZCOVg3eVdWUTJFNDVsdzU4TW9ac09YRWhzalVBdHl6UWJ0UQ?oc=5",
+      "date": "2026-12-02T07:59:00.000Z",
+      "summary": "의협신문"
+    },
+    {
+      "title": "의료AI 기업 61곳 호소…\"원가 이하 수가로는 산업 발전 어려워\"",
+      "source": "MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZENfQTV5QjFqSFg5cHFLSWNic3VCbkdVOEJuQ2g4TG82QzhRTDBoLWNPajVKNXBZLUNrbWx5SFNPd28yeXZDZElTQlV6RzlDZGZvQUhB?oc=5",
+      "date": "2026-12-02T10:40:00.000Z",
+      "summary": "MEDI:GATE NEWS"
+    },
+    {
+      "title": "국가 방역 최전선 인천…감염병 전문병원 시급",
+      "source": "인천일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVlBfNGpudWdEM1E0ZVRJRlJvUUdTWjVqb3FKSFhLeGJBZFI3Z1p3Z1lXb1VtdmMybXlsRDhYYWI1MXpYSmw1UWZiWk9tQnUwV0FWNXZsTFRBRUNISjRmSWFwSmUwVDY5TWJZbGFpaXc?oc=5",
+      "date": "2026-12-02T11:05:00.000Z",
+      "summary": "인천일보"
+    },
+    {
+      "title": "국제성모병원, 대한민국 존경받는 의료대상 의료협력 부문 수상",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POUl2aDBQM2hQSXMzSk5uWGFCRWFHNm9kaGxVczRNU0M3WGlBQ01JaGdPZEFoNmNwbHZVMVkxdGZwS3lrU0MwbnZWSVlsR0Z2TExOem8yZHNMRXJFRnlCQUZROFE?oc=5",
+      "date": "2026-12-02T15:08:51.000Z",
+      "summary": "메디포뉴스"
+    },
+    {
+      "title": "\"10억 내라\" 소송‥사고 합의금도 하청업체에",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbG41UG1NeV9KWXJLMGhYc2JMVTlCYVNwZEpianZVOGR1LVhYWDlUR21rTVpzQVBFUG40N2dKbThPUlNuWVFJMzlUck1OemMwcEtXc3g3cG9YWEttUGZSQ0ZGOUM4MXlreENsQUFnSG5sTkNyS3BqZdIBeEFVX3lxTE9tbWllMDdYWkNlenBfeDlSRERfSmtPN25fYk5nWjNGOEpkZTJRemZYUjRaNFlkeFZhZ0swTVVsTXVYckJPUXVqbWxyS0NobUY4RGZoX21BcGVIYURRb1Rkd1dCM3NBY3I5cjBZRmFTNGVndEVXVTRYWg?oc=5",
+      "date": "2026-12-02T16:15:35.000Z",
+      "summary": "MBC 뉴스"
+    },
+    {
+      "title": "고속도로서 갑자기 마주 온 승용차…80대 부부 숨진 역주행 사고 [제보]",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saUZoSmZab2NNYnNTWHBNV1l2bVBMOW5hbUhZRkk4U09Od3dISm5DMDNzdk9RbFp6SEZzQ2h2UjBmSEhjMGVnSHdxa2JtNnVZWXBpZUtyeFgwcWM?oc=5",
+      "date": "2026-12-02T06:13:00.000Z",
+      "summary": "KBS 뉴스"
     }
   ]
 }
