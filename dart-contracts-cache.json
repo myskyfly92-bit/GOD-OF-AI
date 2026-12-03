@@ -11888,5 +11888,35 @@
 "start": "2025-09-30",
 "end": "2028-09-15",
 "contractDate": "2025-09-11"
+},
+"20261203800117": {
+"kind": "공사수주",
+"name": "",
+"amount": "3,637,592,966,291",
+"counterparty": "",
+"region": "",
+"start": "2026-03-29",
+"end": "2032-03-31",
+"contractDate": "2026-12-02"
+},
+"20261203800803": {
+"kind": "공사수주",
+"name": "이라크 Al Faw Immersed Tunnel",
+"amount": "693,088,800,000",
+"counterparty": "The General Company for Ports of Iraq (이라크 교통부 산하 항만공사)",
+"region": "이라크 남부 바스라 지역",
+"start": "",
+"end": "- 2026-10-31",
+"contractDate": "2020-12-30"
+},
+"20261203800490": {
+"kind": "공사수주",
+"name": "Merck S. Korea Bio.P Project",
+"amount": "278,991,547,000",
+"counterparty": "머크(Merck) 주식회사",
+"region": "대전 유성구 구룡동 557",
+"start": "2024-03-18",
+"end": "2027-03-31",
+"contractDate": "2024-03-18"
 }
 }
