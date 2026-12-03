@@ -9,11 +9,59 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "WHO teams come together to strengthen One Health coordination",
+      "date": "2026-12-03T09:38:50Z",
+      "summary": "On 24–25 November 2026, the One Health Initiative organized a WHO One Health Coordination Meeting in Geneva, bringing together colleagues from 20 technical units across WHO headquarters and One Health focal points from regional offices.",
+      "link": "https://www.who.int/news/item/03-12-2026-who-teams-come-together-to-strengthen-one-health-coordination",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO releases Self-Care Wheel to bring evidence-based health guidance closer to people.",
+      "date": "2026-12-02T23:00:00Z",
+      "summary": "The Self-care Wheel is a new tool published that translates the 2022 WHO Guideline on self-care interventions for health and well-being into a simple, visual format. It helps health and care workers and end-users to navigate WHO's evidence-based recommendations.",
+      "link": "https://www.who.int/news/item/02-12-2026-who-releases-self-care-wheel-to-bring-evidence-based-health-guidance-closer-to-people",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Ending violence against women means including women with disabilities",
+      "date": "2026-12-02T23:00:00Z",
+      "summary": "As part of ongoing conversations on advancing evidence-informed approaches in sexual and reproductive health and rights, HRP (the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction) spoke with Dr. Jane Ndungu.",
+      "link": "https://www.who.int/news/item/02-12-2026-ending-violence-against-women-means-including-women-with-disabilities",
+      "newsType": "Feature story"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Namibia eliminates trachoma as a public health problem",
+      "date": "2026-12-02T08:00:57Z",
+      "summary": "The World Health Organization (WHO) has validated Namibia as having eliminated trachoma as a public health problem, protecting current and future generations from the world’s leading infectious cause of blindness. Namibia is the 12th country in the WHO African Region and the 35th country globally to achieve this milestone.",
+      "link": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+      "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Global review identifies what is needed to strengthen traditional medicine research",
+      "date": "2026-12-02T06:00:00Z",
+      "summary": "A major international review identifies the structural, cultural, methodological and skills-related factors that determine whether research in traditional, complementary and integrative medicine can be produced and used.Commissioned by WHO and published in BMJ Open, a new mixed-methods systematic review brings together experts from around the globe and provides the most comprehensive global synthesis to date of barriers and enablers affecting research in traditional, complementary and integrativ",
+      "link": "https://www.who.int/news/item/02-12-2026-global-review-identifies-what-is-needed-to-strengthen-traditional-medicine-research",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis",
       "date": "2026-12-01T18:00:00Z",
       "summary": "Guyana has eliminated mother-to-child transmission of HIV and syphilis as a public health problem, the World Health Organization (WHO) announced today on World AIDS Day. Guyana joins 14 other countries and territories in the Region of the Americas validated by WHO for achieving this public health milestone.",
       "link": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
       "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO launches new learning programme on heat and other environmental risks for health",
+      "date": "2026-12-01T15:27:13Z",
+      "summary": "The WHO is launching a new learning programme to strengthen global capacity to prevent and manage health risks associated with extreme heat and other environmental hazards. As climate change drives more frequent, intense and prolonged heat events, the programme responds to a growing and urgent need for practical, evidence-based guidance to protect health.",
+      "link": "https://www.who.int/news/item/01-12-2026-who-launches-new-learning-programme-on-heat-and-other-environmental-risks-for-health",
+      "newsType": "Departmental update"
     },
     {
       "kind": "WHO 소식",
@@ -80,60 +128,12 @@
       "newsType": "News release"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO recommends new oral treatment option for gonorrhoea and reports new data on antimicrobial resistance",
-      "date": "2026-11-25T06:00:00Z",
-      "summary": "WHO has conditionally recommended a new oral antibiotic, zoliflodacin, as an additional single-dose treatment option for gonorrhoea, marking an important step in expanding treatment. WHO also released today its 2026 Enhanced Gonococcal Antimicrobial Surveillance Programme (EGASP) report, presenting new data from10 countries across five WHO regions to inform public health action.",
-      "link": "https://www.who.int/news/item/25-11-2026-who-recommends-new-oral-treatment-option-for-gonorrhoea-and-reports-new-data-on-antimicrobial-resistance",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "WHO calls for stronger parliamentary leadership for global health at the 153rd Inter-Parliamentary Union Assembly",
-      "date": "2026-11-24T15:24:03Z",
-      "summary": "WHO participated in the 153rd Inter-Parliamentary Union (IPU) Assembly in Arusha, Tanzania, calling for stronger parliamentary leadership to advance global health priorities. WHO engaged parliamentarians on universal health coverage (UHC), sustainable health financing, health taxes, the WHO Pandemic Agreement, sexual and reproductive health and rights (SRHR), HIV and AIDS, immunization and vaccination, youth engagement, and AI and digital technologies in health. The discussions highlighted the r",
-      "link": "https://www.who.int/news/item/24-11-2026-who-calls-for-stronger-parliamentary-leadership-for-global-health-at-the-153rd-inter-parliamentary-union-assembly",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Advancing the timely and ethical inclusion of pregnant and lactating women in clinical trials",
-      "date": "2026-11-24T15:04:24Z",
-      "summary": "A new knowledge portal provides resources to support inclusive clinical research and improve health outcomes for women and their babies Historically, pregnant and breastfeeding women have often been excluded from clinical research, resulting in significant evidence gaps that affect clinical practice, policy development and access to appropriate health interventions.",
-      "link": "https://www.who.int/news/item/24-11-2026-advancing-the-timely-and-ethical-inclusion-of-pregnant-and-lactating-women-in-clinical-trials",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "WHO Director-General announces support for vaccines, medical equipment during official visit to Cuba",
-      "date": "2026-11-24T14:52:41Z",
-      "summary": "Today, World Health Organization (WHO) Director-General Dr Tedros Adhanom Ghebreyesus announced US$2 million to help strengthen Cuba’s national immunization activities and provided essential medical equipment to health facilities.",
-      "link": "https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba",
-      "newsType": "News release"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Call for consultant expressions of interest: ICHI Traditional Medicine code set development",
-      "date": "2026-11-24T13:00:00Z",
-      "summary": "WHO is seeking a consultant for 11 months to develop the Traditional Medicine (TM) code set of the International Classification of Health Interventions (ICHI), within the Classifications and Terminologies team, Department of Data, Digital Health, Analytics and AI. The consultant will produce the Alpha and Beta drafts of the ICHI TM code set, covering interventions from Ayurveda, Siddha, Unani and Traditional Chinese Medicine. They will also coordinate the external expert and stakeholder country ",
-      "link": "https://www.who.int/news/item/24-11-2026-call-for-consultant-expressions-of-interest--ichi-traditional-medicine-code-set-development",
-      "newsType": "Employment"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Influenza A(H5N1) - United States of America",
       "date": "2026-11-24T10:52:39Z",
       "summary": "Between 16 October and 4 November 2026, the United States of America, through its International Health Regulations (IHR) National Focal Point, notified WHO of three laboratory-confirmed human infections with influenza A(H5) virus in Washington State. These included one fatal case, the first reported death following exposure to infected dairy cattle or a related contaminated environment. All three cases were adults who worked on dairy cattle farms in Yakima County, Washington State, where the hig",
       "link": "https://www.who.int/2026-DON629",
       "donId": "2026-DON629"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Countries face critical gaps in health inequality monitoring systems",
-      "date": "2026-11-24T08:00:00Z",
-      "summary": "Health inequalities exist in every country. Yet millions of people at risk of being left behind may remain invisible in national health statistics. A new World Health Organization (WHO) report reveals that despite strong commitments, countries still face significant gaps in their ability to identify, measure and monitor health inequalities. The Health inequality monitoring atlas: a global mapping of country capacities, resources, policies and practices provides the first comprehensive global pic",
-      "link": "https://www.who.int/news/item/24-11-2026-countries-face-critical-gaps-in-health-inequality-monitoring-systems",
-      "newsType": "Departmental update"
     },
     {
       "kind": "감염병 발생",
@@ -208,5 +208,5 @@
       "donId": "2026-DON618"
     }
   ],
-  "generatedAt": "2026-12-02T09:43:22.807913+00:00"
+  "generatedAt": "2026-12-03T14:05:20.022148+00:00"
 }
