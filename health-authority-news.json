@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-03T21:00:14.327Z",
+  "generatedAt": "2026-12-04T10:39:32.652Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
+    {
+      "title": "이달의 건강정보",
+      "source": "질병관리청 국가건강정보포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVlUzX0VCaFgzb2JNME0tN0JQLVdCZmV6WFoyNXpzNTFHeTR5WFF2TzdzZkc1QTV6bWk0TVA1UnJOUzd0MkZ3ZkFsYVFrMURzeGdsMGdLcnhHNF8tU09GTDlPcDE0THhpOEpTeEZwaEZGU3hkVXU3TXVUdlRiTlZndHVJdURJNXlqdS1WaG8tSEVWM0I0OGpaY1pLQjlzQTd6Vk1DSDFqeVAyTlBBWGZHdzlBV2xneTRReEZ2Ry1weHFUd0tRSDZqX2pPalVFNEZ4a214MlZ4WHpzREFCUnhRd3VwcVhidFVLUmc?oc=5",
+      "date": "2026-11-30T00:34:40.000Z"
+    },
     {
       "title": "오늘부터 136만명 희귀·중증난치질환자와 4.7만명 중증당뇨병환자 의료비 확 낮아진다",
       "source": "보건복지부 대표홈페이지",
@@ -10,25 +17,11 @@
       "date": "2026-11-30T03:05:00.000Z"
     },
     {
-      "title": "맹장 수술 등 7개 질병군 포괄수가 개정으로 환자 의료비 부담 완화",
-      "source": "보건복지부 대표홈페이지",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVFVPRmtFX2k1anBGbmJFcU5aRzdPRExUV2k4SXFOOVgwWDBPSzlMc0lHQ0pBdVE3akI2LTdpaFhSTDIyRjdLeGF6OENUZktybC1rcElBeUNtR3ZkNFdXajNtMzhqNlh5N3BMNU5xWEY2T1Z1U2NKenVlWXJGRHpibDFlMzdEXzBldlJUTHZyZkpxdmcwdVV6RWpXVQ?oc=5",
-      "date": "2026-11-27T07:27:00.000Z"
-    },
-    {
       "title": "질병관리청 희귀질환 헬프라인",
       "source": "질병관리청 희귀질환 헬프라인",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNqZC1pb2FRbF9WR0phWi02ZFNwTS1Ma2gzaF9weXJyamlLaUJ2V3F3QmhTUDRJWGkzY3JYNTlpOEtZdzB4RFZNRXZhaHRVMGZCWk5KdkhjMEltU0owWXl5QjQzWURtLUFPeGlEaXR6VHNyUTVZeDJ6d2IxTThyM3dFa2RqTEstdlRuSEdQSzlWamRHQnFJeVVINmFTQWxYVjhOc0s5ZndESWpnSDd3UUdlNHBUZw?oc=5",
       "date": "2026-12-02T00:13:00.000Z"
-    },
-    {
-      "title": "이달의 건강정보",
-      "source": "질병관리청 국가건강정보포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVlUzX0VCaFgzb2JNME0tN0JQLVdCZmV6WFoyNXpzNTFHeTR5WFF2TzdzZkc1QTV6bWk0TVA1UnJOUzd0MkZ3ZkFsYVFrMURzeGdsMGdLcnhHNF8tU09GTDlPcDE0THhpOEpTeEZwaEZGU3hkVXU3TXVUdlRiTlZndHVJdURJNXlqdS1WaG8tSEVWM0I0OGpaY1pLQjlzQTd6Vk1DSDFqeVAyTlBBWGZHdzlBV2xneTRReEZ2Ry1weHFUd0tRSDZqX2pPalVFNEZ4a214MlZ4WHpzREFCUnhRd3VwcVhidFVLUmc?oc=5",
-      "date": "2026-11-30T00:34:40.000Z"
     },
     {
       "title": "알기쉬운 건강용어",
@@ -56,7 +49,7 @@
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-12-03T09:11:09.000Z"
+      "date": "2026-12-04T09:18:17.000Z"
     },
     {
       "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
@@ -73,18 +66,25 @@
       "date": "2026-02-10T05:30:11.000Z"
     },
     {
-      "title": "전자검역을 통한 감염병 대응체계 고도화",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2OW5lNTJXaTNUTmM3eVhNa0F3d2NHQTU4ZWhiTnlRZXJ1M0kwTnBxMFlnUnQwd1UwaGlEeFQwX1hCRl9YRlViN0dGU1R4ZjIyMnBHREln?oc=5",
-      "date": "2025-12-16T14:41:54.000Z"
-    },
-    {
-      "title": "행사일정",
+      "title": "희귀질환정보",
       "source": "질병관리청 희귀질환 헬프라인",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNG9jeUxWR1hKb0tLWEFNTGZjUkFIeWZLd3FaR05zamlCUDQ0RmFsQXV3Y3JETTJrc0FYRTBZQ1Z6NFFScnFjMEJpTjRoNE1KRVNaWGRmeTR4MHFEbDJycHhGMHRGUDZZejhiczIyajR3cFA0VVZTdnBXN0p6eEVmYmVWVmpITjUzczVNZTlONnpnYTJpSjBvSW4wckxZanRwdmZDeHZrZ2FTNUNVTGZvb0FveElfSXhtTnlqLXF2V2doVU1BNks1NzV6bFRERzVaclVJYzJPUGJieXk0ZmcyelFRdkNITUE4ZlZzWnF3?oc=5",
-      "date": "2026-12-01T22:16:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWZNWHhnajZ0RE4tNDNhcDVRRmxqbWc4ZVRicldZMW1BVEdpQW5vT0xkSDdVYVZ2MnN3Y2tCR2J3Nm5JNzdmM2dESG4yWG9zQTA4MDlBbkl0Ykp2OWV3QWNPMVFsWUFJMzZVX3E4cTBETUJGMU9Sdzl2WTM1YWFMdHRzU3ZMZw?oc=5",
+      "date": "2026-12-02T08:44:11.000Z"
+    },
+    {
+      "title": "희귀질환정보",
+      "source": "질병관리청 희귀질환 헬프라인",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmo0dHJMdldyY3hMLWdrNXJLQVpCMFBmazVRVG4xc3NqZHJHTlN5dzJnYzRiTW9TZGNWOUhRWWV5ZC02Nnl2eWxPWnN0Rjh3MnloWVFENzM4M01hOC1hRmdnUmI1VVRsbVMzaHJiNTZXeVB0dDBVajZxWGtVVGJDbzY2a2dNUkp5aTVfaDdR?oc=5",
+      "date": "2026-12-02T12:09:01.000Z"
+    },
+    {
+      "title": "질병관리청 희귀질환 헬프라인",
+      "source": "질병관리청 희귀질환 헬프라인",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWdaakJJWDB6dkRMOUxDRjdDTm1qU0tSZGdkUFBPbWVRdFlxME5Bbi1NSFhMWTFsUmdDV3dIZlViVzdQT2taMVdwSmVrYlZGMVNTX2dZRG1iOWE0Z01zRzc5c3NQUEt2dHJ4ZUtkVWx0ai01MWxtUVliRFF2VWozZFJuY2VzZw?oc=5",
+      "date": "2026-12-02T11:13:04.000Z"
     }
   ]
 }
