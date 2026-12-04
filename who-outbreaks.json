@@ -8,6 +8,22 @@
   "errors": {},
   "items": [
     {
+      "kind": "감염병 발생",
+      "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+      "date": "2026-12-03T16:27:07Z",
+      "summary": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In ",
+      "link": "https://www.who.int/2026-DON631",
+      "donId": "2026-DON631"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies",
+      "date": "2026-12-03T16:00:12Z",
+      "summary": "On 25 November 2026, the World Health Organization (WHO), the World Intellectual Property Organization (WIPO) and the World Trade Organization (WTO) held the 13th Trilateral Technical Symposium titled “Enabling Ecosystems for Local and Regional Health Products Manufacturing: Considering the Role of Trade, Intellectual Property, Artificial Intelligence and Digital Innovation.”The Symposium was hosted by WHO at the International Conference Centre Geneva, and co-organized with WIPO and WTO. WHO Ass",
+      "link": "https://www.who.int/news/item/03-12-2026-who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies",
+      "newsType": "Departmental update"
+    },
+    {
       "kind": "WHO 소식",
       "title": "WHO teams come together to strengthen One Health coordination",
       "date": "2026-12-03T09:38:50Z",
@@ -120,14 +136,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment",
-      "date": "2026-11-26T14:29:16Z",
-      "summary": "World Health Organization (WHO) Director-General, Dr Tedros Adhanom Ghebreyesus, today announced US$ 1 million in support for critical medical equipment in Haiti.",
-      "link": "https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment",
-      "newsType": "News release"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Influenza A(H5N1) - United States of America",
       "date": "2026-11-24T10:52:39Z",
@@ -198,15 +206,7 @@
       "summary": "Since the publication of the previous Disease Outbreak News on 8 October 2026, the Bundibugyo virus disease (BVD) outbreak has expanded geographically in the Democratic Republic of the Congo, as well as in the African Region, with Kenya and Nigeria reporting imported cases. Sustained, high-level transmission continues in the Democratic Republic of the Congo. As of 20 October 2026, a total of 9704 confirmed cases, including 4687 deaths (crude case fatality ratio: 48.3%), have been reported across",
       "link": "https://www.who.int/2026-DON622",
       "donId": "2026-DON622"
-    },
-    {
-      "kind": "감염병 발생",
-      "title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia",
-      "date": "2026-10-15T16:22:00Z",
-      "summary": "Between 1 January and 5 October 2026, the Kingdom of Saudi Arabia reported eight laboratory-confirmed cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) infection, including one death. Cases were detected across six locations: Al Jouf (1), Arar (1), Hafr Al-Batin (1), Riyadh (2), Tabuk (1) and Taif (2). No epidemiological links were identified between any of the cases. All eight cases were symptomatic, most commonly presenting with fever (6/8), dyspnea (5/8), and cough (4/8). None ",
-      "link": "https://www.who.int/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia",
-      "donId": "2026-DON618"
     }
   ],
-  "generatedAt": "2026-12-03T14:05:20.022148+00:00"
+  "generatedAt": "2026-12-04T09:22:59.134040+00:00"
 }
