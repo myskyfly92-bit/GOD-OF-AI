@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-05T08:32:17.041Z",
+  "generatedAt": "2026-12-05T18:29:29.428Z",
   "items": [
+    {
+      "title": "샤니 제빵공장 화재…직원 330여명 대피",
+      "source": "SR타임스",
+      "link": "https://www.srtimes.kr/news/articleView.html?idxno=219429",
+      "date": "2026-12-05T14:44:38.000Z",
+      "lang": "ko",
+      "titleKo": "샤니 제빵공장 화재…직원 330여명 대피",
+      "url": "https://www.srtimes.kr/news/articleView.html?idxno=219429",
+      "body": "1시간여만 화재 진압, 인명피해 없어…오븐실 천장불 추정·합동 감식 착수[SRT(에스알 타임스) 박현주 기자] 상미당홀딩스 계열사 샤니 제빵공장 건물에서 화재가 발생해 근로자 330여명이 대피했다.3일 오전 11시 20분께 경기 성남 중원구 상대원동에 위치한 샤니 제빵공장 건물 2층\n소방 당국은 장비 10여대와 인력 40여명을 동원해 1시간여 만인 낮 12시 20분께 화재를 진압했다.\n경찰과 소방 당국은 오븐실 천장에서 불이 시작된 것으로 보고 합동 감식을 통해 자세한 경위를 조사할 방침이다.",
+      "bodyKo": "1시간여만 화재 진압, 인명피해 없어…오븐실 천장불 추정·합동 감식 착수[SRT(에스알 타임스) 박현주 기자] 상미당홀딩스 계열사 샤니 제빵공장 건물에서 화재가 발생해 근로자 330여명이 대피했다.3일 오전 11시 20분께 경기 성남 중원구 상대원동에 위치한 샤니 제빵공장 건물 2층\n소방 당국은 장비 10여대와 인력 40여명을 동원해 1시간여 만인 낮 12시 20분께 화재를 진압했다.\n경찰과 소방 당국은 오븐실 천장에서 불이 시작된 것으로 보고 합동 감식을 통해 자세한 경위를 조사할 방침이다.",
+      "tried": true,
+      "count": 22,
+      "sources": [
+        "알칼리즈 신문",
+        "Gulf Today",
+        "Khaleej Times",
+        "연합뉴스",
+        "에미리트 투데이",
+        "Gulf News"
+      ],
+      "related": [
+        {
+          "titleKo": "아부다비 경찰: 무사파 지역 공장 화재 대응",
+          "source": "알칼리즈 신문",
+          "link": "https://www.alkhaleej.ae/2026-12-05/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D9%86%D8%B9-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%85%D8%B5%D9%81%D8%AD"
+        },
+        {
+          "titleKo": "아부다비 경찰, 무사파 공장 트럭 화재에 대응",
+          "source": "Gulf Today",
+          "link": "https://www.gulftoday.ae/news/2026/12/05/abu-dhabi-police-respond-to-truck-fire-at-musaffah-factory"
+        },
+        {
+          "titleKo": "아부다비 무사파 공장에서 발생한 화재 진압",
+          "source": "Khaleej Times",
+          "link": "https://www.khaleejtimes.com/uae/fire-factory-abu-dhabi-mussafah"
+        },
+        {
+          "titleKo": "아부다비 무사파 지역의 공장에서 화재 발생",
+          "source": "Khaleej Times",
+          "link": "https://www.khaleejtimes.com/uae/fire-factory-abu-dhabi-mussafah?amp=1"
+        },
+        {
+          "titleKo": "아부다비 경찰: 무사파 지역 공장 화재 대응",
+          "source": "연합뉴스",
+          "link": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4710424/%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A--%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D9%86%D8%B9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%85%D8%B5%D9%81%D8%AD"
+        }
+      ],
+      "tag": "공장·플랜트",
+      "sourceOrig": "SR타임스"
+    },
     {
       "title": "연천소방서, 전기차 폐배터리 취급시설화재예방 현장 안전지도 실시",
       "source": "경기일보",
@@ -31,17 +81,11 @@
       "body": "[대구=뉴시스]송종욱 기자 = 대구 달성군의 한 자재 창고에서 불이 났다.5일 대구소방본부에 따르면 이날 오전 2시8분께 대구 달성군 하빈면의 한 자재 창고에서 불이 났다.신고를 받고 출동한 소방당국은 장비 24대와 인력 68명을 동원해 4시간여 만에 큰 불길을 잡고 잔불 정리를 하고 있다.이 불로 인명피해는 발생하지 않았다.창고에 원사와 폐자재 등이 많아..",
       "bodyKo": "[대구=뉴시스]송종욱 기자 = 대구 달성군의 한 자재 창고에서 불이 났다.5일 대구소방본부에 따르면 이날 오전 2시8분께 대구 달성군 하빈면의 한 자재 창고에서 불이 났다.신고를 받고 출동한 소방당국은 장비 24대와 인력 68명을 동원해 4시간여 만에 큰 불길을 잡고 잔불 정리를 하고 있다.이 불로 인명피해는 발생하지 않았다.창고에 원사와 폐자재 등이 많아..",
       "tried": true,
-      "count": 2,
+      "count": 1,
       "sources": [
         "뉴시스"
       ],
-      "related": [
-        {
-          "titleKo": "여의도 파크원 빌딩 화재 30분 만에 초진…인명피해 없어",
-          "source": "뉴시스",
-          "link": "https://www.newsis.com/view/NISX20261202_0003893300"
-        }
-      ],
+      "related": [],
       "tag": "단열재·자재",
       "sourceOrig": "뉴시스"
     },
@@ -138,20 +182,25 @@
       "body": "11월 29일 새벽에 발생한 화재로 닌빈성 남민면 남쭉 성당의 성소가 심각한 피해를 입었습니다.\n0 부이추 교구에 속한 남쭉 교회는 남민 면 남쭉 마을에 위치해 있습니다. 1913년에 건축된 이 건물은 1999년에 대대적인 보수 공사를 거쳤으며, 현재 1,200명이 넘는 신도들의 예배 장소로 사용되고 있습니다.\n11월 29일, 남쭉 성당에 있던 기자들이 목격한 바에 따르면, 같은 날 새벽에 발생한 화재로 인해 중요한 예식이 거행되는 성당 내부가 심하게 손상되었고, 많은 내부 시설물이 파손되었습니다.\n교인들의 증언에 따르면, 같은 날 새벽, 교회 부근에서 갑자기 짙은 연기와 타는 냄새가 났다고 합니다. 밖으로 뛰쳐나가 보니 불길이 치솟고 있었고, 이에 교인들은 즉시 교회 종을 울려 화재를 알렸다고 합니다.\n화재를 발견한 지역 주민들은 불을 끄려고 애썼고, 피해를 최소화하기 위해 급히 소지품들을 밖으로 옮겼습니다.\n“어젯밤에 교회 종소리가 들렸지만 교회에 불이 난 줄은 몰랐어요. 오늘 아침에 뉴스를 듣고 너무 걱정돼서 나가 봤는데, 예배당이 불타 없어진 모습을 보니 너무나 슬프고 가슴이 아픕니다.”라고 남민 면에 사는 85세의 부 티 나이 여사가 말했다.\nVietNamNet의 보도에 따르면, 11월 29일 오전 0시 30분경, 주민들은 남쭉 성당에서 화재가 발생한 것을 발견했습니다.\n신고를 접수한 닌빈성 소방방재경찰은 특수 소방차 2대와 수십 명의 경찰관을 현장에 출동시켜 지역 경찰 및 주민들과 협력하여 화재를 진압했습니다. 오전 2시경 화재는 완전히 진압되었으며, 인명 피해는 없었습니다.",
       "bodyKo": "11월 29일 새벽에 발생한 화재로 닌빈성 남민면 남쭉 성당의 성소가 심각한 피해를 입었습니다.\n0 부이추 교구에 속한 남쭉 교회는 남민 면 남쭉 마을에 위치해 있습니다. 1913년에 건축된 이 건물은 1999년에 대대적인 보수 공사를 거쳤으며, 현재 1,200명이 넘는 신도들의 예배 장소로 사용되고 있습니다.\n11월 29일, 남쭉 성당에 있던 기자들이 목격한 바에 따르면, 같은 날 새벽에 발생한 화재로 인해 중요한 예식이 거행되는 성당 내부가 심하게 손상되었고, 많은 내부 시설물이 파손되었습니다.\n교인들의 증언에 따르면, 같은 날 새벽, 교회 부근에서 갑자기 짙은 연기와 타는 냄새가 났다고 합니다. 밖으로 뛰쳐나가 보니 불길이 치솟고 있었고, 이에 교인들은 즉시 교회 종을 울려 화재를 알렸다고 합니다.\n화재를 발견한 지역 주민들은 불을 끄려고 애썼고, 피해를 최소화하기 위해 급히 소지품들을 밖으로 옮겼습니다.\n“어젯밤에 교회 종소리가 들렸지만 교회에 불이 난 줄은 몰랐어요. 오늘 아침에 뉴스를 듣고 너무 걱정돼서 나가 봤는데, 예배당이 불타 없어진 모습을 보니 너무나 슬프고 가슴이 아픕니다.”라고 남민 면에 사는 85세의 부 티 나이 여사가 말했다.\nVietNamNet의 보도에 따르면, 11월 29일 오전 0시 30분경, 주민들은 남쭉 성당에서 화재가 발생한 것을 발견했습니다.\n신고를 접수한 닌빈성 소방방재경찰은 특수 소방차 2대와 수십 명의 경찰관을 현장에 출동시켜 지역 경찰 및 주민들과 협력하여 화재를 진압했습니다. 오전 2시경 화재는 완전히 진압되었으며, 인명 피해는 없었습니다.",
       "tried": true,
-      "count": 7,
+      "count": 9,
       "sources": [
         "Vietnam.vn",
+        "뉴시스",
         "여주신문",
         "경남포스트",
         "세종충청뉴스",
-        "프라임경제",
-        "뉴스1"
+        "프라임경제"
       ],
       "related": [
         {
           "titleKo": "시 당위원회 조직부 부장은 꽝민 산업단지 화재 현장을 직접 시찰하고 진압을 지휘했다.",
           "source": "Vietnam.vn",
           "link": "https://www.vietnam.vn/ko/truong-ban-to-chuc-thanh-uy-truc-tiep-kiem-tra-chi-dao-xu-ly-vu-chay-tai-khu-cong-nghiep-quang-minh"
+        },
+        {
+          "titleKo": "어린이 2명 숨진 화재 현장 지나는 소녀",
+          "source": "뉴시스",
+          "link": "https://www.newsis.com/view/NISI20261204_0002310805"
         },
         {
           "titleKo": "“210여 명이 일하는 물류센터, 겨울철 화재 대비는?”…여주소방서장 현장 방문",
@@ -167,65 +216,10 @@
           "titleKo": "대전소방본부, 전기차 화재 대비 ‘컨테이너 수조차’ 현장 검증 시연회 열어",
           "source": "세종충청뉴스",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44REJSNmlhWW9yVGlaQ3NoSXFTSlVEdW12cjNpRDFwTm9WQlNWSzJqNkd3Zk0zbGNYXzFyc01uS1plMkVPYlExRVl1dGhib2VPNnNQYS1mUHQ3OWk2UTk4bVFaM0owRTZRc0R2REU1ONIBb0FVX3lxTE44REJSNmlhWW9yVGlaQ3NoSXFTSlVEdW12cjNpRDFwTm9WQlNWSzJqNkd3Zk0zbGNYXzFyc01uS1plMkVPYlExRVl1dGhib2VPNnNQYS1mUHQ3OWk2UTk4bVFaM0owRTZRc0R2REU1OA?oc=5"
-        },
-        {
-          "titleKo": "대전소방, 전기차 화재 대응 컨테이너 수조차 현장 검증",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMTmx0a2pYSzRKZXBvaDA3NVItSjA2ZnhwdXNud0kxVndVZVJoMzRaMjdQSnVVVEJyRVFxcldKN0xvS25TdklCblM0MVdRNWVZWG41ZUJacUhXVU9za1Q5b0dxQkJ4ZTl0YkVMTzVYaXhSdw?oc=5"
         }
       ],
       "tag": "전기·배터리",
       "sourceOrig": "Vietnam.vn"
-    },
-    {
-      "title": "샤니 제빵공장 화재…직원 330여명 대피",
-      "source": "SR타임스",
-      "link": "https://www.srtimes.kr/news/articleView.html?idxno=219429",
-      "date": "2026-12-04T07:39:24.000Z",
-      "lang": "ko",
-      "titleKo": "샤니 제빵공장 화재…직원 330여명 대피",
-      "url": "https://www.srtimes.kr/news/articleView.html?idxno=219429",
-      "body": "1시간여만 화재 진압, 인명피해 없어…오븐실 천장불 추정·합동 감식 착수[SRT(에스알 타임스) 박현주 기자] 상미당홀딩스 계열사 샤니 제빵공장 건물에서 화재가 발생해 근로자 330여명이 대피했다.3일 오전 11시 20분께 경기 성남 중원구 상대원동에 위치한 샤니 제빵공장 건물 2층\n소방 당국은 장비 10여대와 인력 40여명을 동원해 1시간여 만인 낮 12시 20분께 화재를 진압했다.\n경찰과 소방 당국은 오븐실 천장에서 불이 시작된 것으로 보고 합동 감식을 통해 자세한 경위를 조사할 방침이다.",
-      "bodyKo": "1시간여만 화재 진압, 인명피해 없어…오븐실 천장불 추정·합동 감식 착수[SRT(에스알 타임스) 박현주 기자] 상미당홀딩스 계열사 샤니 제빵공장 건물에서 화재가 발생해 근로자 330여명이 대피했다.3일 오전 11시 20분께 경기 성남 중원구 상대원동에 위치한 샤니 제빵공장 건물 2층\n소방 당국은 장비 10여대와 인력 40여명을 동원해 1시간여 만인 낮 12시 20분께 화재를 진압했다.\n경찰과 소방 당국은 오븐실 천장에서 불이 시작된 것으로 보고 합동 감식을 통해 자세한 경위를 조사할 방침이다.",
-      "tried": true,
-      "count": 16,
-      "sources": [
-        "Euronews",
-        "Egypt Today",
-        "Laodong.vn",
-        "뉴스토마토",
-        "강원도민일보",
-        "아주경제"
-      ],
-      "related": [
-        {
-          "titleKo": "동영상. 아르헨티나 파타고니아의 화학 공장을 파괴한 대규모 화재 및 폭발",
-          "source": "Euronews",
-          "link": "https://arabic.euronews.com/video/2026/12/04/argentina-massive-fire-and-explosions-devastate-chemical-plant-in-patagonia"
-        },
-        {
-          "titleKo": "아르헨티나 화학 공장에서 화재 및 폭발 발생, 근로자 부상 없이 대피",
-          "source": "Egypt Today",
-          "link": "https://www.alsaudiatoday.com/1154/065717-%D8%AD%D8%B1%D9%8A%D9%82-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D9%86%D8%B9-%D9%84%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A3%D8%B1%D8%AC%D9%86%D8%AA%D9%8A%D9%86-%D9%88%D8%A5%D8%AC%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D8%AF%D9%88%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA"
-        },
-        {
-          "titleKo": "호치민시 투언자오동 공장 화재",
-          "source": "Laodong.vn",
-          "link": "https://ko.laodong.vn/xa-hoi/chay-nha-xuong-o-phuong-thuan-giao-tphcm-1811149.ldo"
-        },
-        {
-          "titleKo": "성남 샤니 제빵공장 오븐실 화재…공장 근로자 대피",
-          "source": "뉴스토마토",
-          "link": "https://www.newstomato.com/ReadNews.aspx?no=1322989"
-        },
-        {
-          "titleKo": "샤니 제빵공장서 화재…근로자 330여명 대피·인명피해 없어",
-          "source": "강원도민일보",
-          "link": "https://www.kado.net/news/articleView.html?idxno=2089073"
-        }
-      ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "SR타임스"
     },
     {
       "title": "송파소방서, 대형 건설현장 책임자 화재안전 간담회 - FPN-소방방재신문",
@@ -333,11 +327,24 @@
       "body": "أخمدت فرق الدفاع المدني السوري حريقًا كبيرًا اندلع في مستودع للمفروشات بمدينة جرمانا في ريف دمشق، وامتدت نيرانه إلى خمس شقق سكنية، ما استدعى تدخل خمسة مراكز...\nالوكيل الإخباري- أخمدت فرق الدفاع المدني السوري حريقًا كبيرًا اندلع في مستودع للمفروشات بمدينة جرمانا في ريف دمشق، وامتدت نيرانه إلى خمس شقق سكنية، ما استدعى تدخل خمسة مراكز إطفاء وإخلاء الشقق حفاظًا على سلامة السكان.\nوأوضح الدفاع المدني أن الحريق أسفر عن إصابة أربعة مدنيين بحالات اختناق نُقلوا إلى المستشفى، وإصابة عنصرين من فرق الإطفاء، فيما أسعفت فرق الهلال الأحمر ستة مدنيين آخرين تعرضوا للاختناق والهلع.\nوأكد الدفاع المدني انتهاء عمليات الإخماد والتبريد، والتأكد من عدم وجود بؤر قد تؤدي إلى تجدد اشتعال النيران.\nوفي سياق متصل، استجابت فرق الدفاع المدني الثلاثاء لـ27 حريقًا في مناطق مختلفة، شملت منازل ومحال تجارية وأعشابًا وأشجارًا ونفايات وأسلاكًا كهربائية، وأسفرت عن إصابة اثنين من عناصر الإطفاء وأضرار مادية.",
       "bodyKo": "시리아 민방위대가 다마스쿠스 시골 지역의 자르마나 시에 있는 가구 창고에서 발생한 대형 화재를 진압했습니다. 불길이 아파트 5채로 번져 5개 소방서의 출동이 필요했습니다...\n통신사 - 시리아 민방위대가 다마스쿠스 시골 지역의 자르마나시에 있는 가구 창고에서 발생한 대형 화재를 진압했습니다. 불길이 5채의 아파트로 번져 5개의 소방서가 출동했고 주민들의 안전을 위해 아파트를 대피시켰습니다.\n민방위 당국은 화재로 인해 민간인 4명이 질식하여 병원으로 이송되었으며 소방대원 2명이 부상을 입었다고 밝혔습니다. 한편 적신월사 구조대는 질식하고 공황 상태에 빠진 민간인 6명을 추가로 구조했습니다.\n민방위대는 진화 및 냉각 작업이 완료되었으며 화재가 재발할 수 있는 발화점이 없음을 확인했다고 밝혔습니다.\n이와 관련하여 민방위대는 화요일에 주택, 상점, 풀, 나무, 쓰레기, 전선 등 다양한 지역에서 발생한 27건의 화재에 대응했으며, 이로 인해 소방관 2명이 부상을 입고 물적 피해가 발생했습니다.",
       "tried": true,
-      "count": 1,
+      "count": 3,
       "sources": [
-        "통신사"
+        "통신사",
+        "사나",
+        "이크라 뉴스"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "민방위대가 자르마나시 가구 창고 화재를 진압했습니다. 화재는 5채의 아파트로 번졌으며 12명이 부상을 입었습니다.",
+          "source": "사나",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02YVZDLURpMDlYTGxDSUg5SUQ1c3pXdlVjZnhibmNMcXBDTXlYSF9ZdkdSMXRhQW80aEVuWm1FYmh0b0t0NEE?oc=5"
+        },
+        {
+          "titleKo": "소방차 6대... 메누피야 민방위대가 무사일하의 창고 화재를 진압했습니다.",
+          "source": "이크라 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNQlZSXzVPQXJQdTdjZ0tDUnpiemJMVldjeVUxeV81SlpPZ043UDRzQ2lLSGtuRHhtSmdDa2lvbzJaLXZSSDgxd3ZhZGFScVNLei1lNEthSTI0Zjl5bDlqU0hmTU1CYkVDSzRJUVJ1cEozWmVQN1d2SVRXTW9heVZ5RkVVZG05TDVaR3hITWg0VFBkTTFDMzNYM3NqMndPQjI2bldwZGtYb0NuUDc4R3VqRkV4LWRwcHlXRnM0RFNodkVwOUU3OEJfVVhDY2J5UFVsNW9JNzloS2R3NjM5TGR5Si1DVXpyZGhVM2doRFpJUkR0QzJvM1J5RUc3MTJRRWF5OHctUTdKcVRMMldIdmxaU0hJSkNTT2E3eVJ5eHBhSWFCSmpOTHo1aHlrelc3a2FMVUxRREVUVVhVQ1hha3FTOF9TTFExcDlDWm9FRjZn?oc=5"
+        }
+      ],
       "tag": "숙소·창고",
       "sourceOrig": "الوكيل الإخباري"
     },
@@ -368,19 +375,19 @@
       "sourceOrig": "الاستاد الرياضي"
     },
     {
-      "title": "용산소방서, 용접 불티 화재 주의 당부:FPN Daily",
-      "source": "소방방재신문",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNejlaMkxxTnhnRmVhSnFRMU5kbU9LbTJyeC1yZ1ZVM1U3bGpGakJENHlkNDUyTE9ObG13eE01TDlJMkhHTWRaelB1ZHYwUWN2NDBwOVdKc2p5TXRlLWJEZmJQM05wazVWWXJzdXRFLTMzc2JBYUN6Nm1heHBfTWFOcEJMR3RIWWFadUdsSzVvb2xCclMzelRraGo1UGZpODFOeXo0VFhzOTBRRkV0NzlwUVBnQ0JOZ2lLZVdfbWNBT1ZJN0d3ZnRTSGhPeVU?oc=5",
-      "date": "2026-12-03T05:29:35.000Z",
+      "title": "포천소방서, 화재취약 병원시설 현장안전지도 실시",
+      "source": "포천매일뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9sT1hBRkpKOWxSV0FYQ25xbTFTNjBEZFVMcXRYaFZYVkVqaEE2Nnl1R1BYdEpqQ05tUEk1bQ?oc=5",
+      "date": "2026-12-03T06:12:00.000Z",
       "lang": "ko",
-      "titleKo": "용산소방서, 용접 불티 화재 주의 당부:FPN Daily",
+      "titleKo": "포천소방서, 화재취약 병원시설 현장안전지도 실시",
       "count": 1,
       "sources": [
-        "소방방재신문"
+        "포천매일뉴스"
       ],
       "related": [],
-      "tag": "용접·불티",
-      "sourceOrig": "소방방재신문"
+      "tag": "기타",
+      "sourceOrig": "포천매일뉴스"
     },
     {
       "title": "군포소방서, 겨울철 대형공사장 화재 위험 현장서 잡는다!",
@@ -461,18 +468,25 @@
       "title": "الأهلي يزور مصابي حريق الوراق في مستشفى أهل مصر",
       "source": "모멘츠 뉴스",
       "link": "https://nl7za.com/sports-news/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A3%D9%87%D9%84-%D9%85%D8%B5%D8%B1",
-      "date": "2026-12-02T18:00:00.000Z",
+      "date": "2026-12-02T18:23:00.000Z",
       "lang": "ar",
       "titleKo": "알아흘리가 아흘 미스르 병원에서 와라크 화재 부상자들을 방문했습니다.",
       "url": "https://nl7za.com/sports-news/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A3%D9%87%D9%84-%D9%85%D8%B5%D8%B1",
       "body": "حرص وفد من النادي الأهلي، مساء اليوم الأربعاء، على زيارة مصابي حريق الوراق في مستشفى «أهل مصر» بالتجمع الخامس، للاطمئنان على حالتهم الصحية ومساندتهم في رحلة…\nوضم الوفد سامي قمصان المدير الفني للفريق الأول، ووائل جمعة مدير الكرة، إلى جانب عدد من اللاعبين، على رأسهم محمد الشناوي ومحمد هاني ومصطفى شوبير وأكرم توفيق وحسين الشحات ومحمود صلاح، حيث التقى الجميع المصابين داخل المستشفى وتابعوا مع الأطقم الطبية تفاصيل الحالة الصحية لكل منهم.\nوتأتي الزيارة في وقت تتواصل فيه جهود علاج المصابين وتعويض أسر ضحايا الحريق الذي وقع على الطريق الدائري بنطاق الوراق وأسفر عن خسائر بشرية ومادية.\nوكانت وزارة التضامن الاجتماعي قد شكلت فريقًا قانونيًا استقبل أسر الضحايا والمصابين لإنهاء إجراءات حصولهم على الدعم، وتسليم سيارات بديلة لمن احترقت سياراتهم في الحادث، إلى جانب زيارات ميدانية للمصابين في المستشفيات لتيسير الإجراءات.",
       "bodyKo": "알 아흘리 클럽 대표단은 오늘 수요일 저녁, 5차 집회에서 '아흘 미스르' 병원에 입원한 와라크 화재 부상자들을 방문하여 그들의 건강 상태를 확인하고 그들의 여정을 지원했습니다...\n대표단에는 1군 팀의 기술 감독인 사미 쿰산, 축구 감독인 와엘 주마를 비롯해 모하메드 엘-슈나위, 모하메드 하니, 무스타파 슈바이어, 아크람 토우피크, 후세인 엘-샤하트, 마흐무드 살라 등 여러 선수가 포함되었으며, 모두 병원 내 부상자들을 만나 의료진과 함께 각자의 건강 상태에 대한 세부 사항을 확인했습니다.\n이번 방문은 부상자 치료 및 와라크 지역 순환 도로에서 발생하여 인명 및 재산 피해를 입힌 화재 희생자 유가족에 대한 보상 노력이 계속되고 있는 시점에 이루어졌습니다.\n사회연대부는 피해자 및 부상자 가족들을 맞아 지원 절차를 마무리하고 사고로 차량이 소실된 사람들에게 대체 차량을 제공하는 한편, 부상자들이 입원한 병원을 직접 방문하여 절차를 지원하는 법률팀을 구성했습니다.",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
+        "사다 알-발라드",
         "모멘츠 뉴스"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "알아흘리 대표단이 아흘 미스르 병원에서 와라크 순환도로 화재 부상자들을 방문했습니다.",
+          "source": "사다 알-발라드",
+          "link": "https://www.elbalad.news/7203211"
+        }
+      ],
       "tag": "기타",
       "sourceOrig": "لحظات نيوز"
     },
@@ -615,25 +629,6 @@
       "related": [],
       "tag": "용접·불티",
       "sourceOrig": "뉴스1"
-    },
-    {
-      "title": "6 سيارات إطفاء.. الحماية المدنية بالمنوفية تسيطر على حريق مخزن في المصيلحة",
-      "source": "이크라 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNQlZSXzVPQXJQdTdjZ0tDUnpiemJMVldjeVUxeV81SlpPZ043UDRzQ2lLSGtuRHhtSmdDa2lvbzJaLXZSSDgxd3ZhZGFScVNLei1lNEthSTI0Zjl5bDlqU0hmTU1CYkVDSzRJUVJ1cEozWmVQN1d2SVRXTW9heVZ5RkVVZG05TDVaR3hITWg0VFBkTTFDMzNYM3NqMndPQjI2bldwZGtYb0NuUDc4R3VqRkV4LWRwcHlXRnM0RFNodkVwOUU3OEJfVVhDY2J5UFVsNW9JNzloS2R3NjM5TGR5Si1DVXpyZGhVM2doRFpJUkR0QzJvM1J5RUc3MTJRRWF5OHctUTdKcVRMMldIdmxaU0hJSkNTT2E3eVJ5eHBhSWFCSmpOTHo1aHlrelc3a2FMVUxRREVUVVhVQ1hha3FTOF9TTFExcDlDWm9FRjZn?oc=5",
-      "date": "2026-12-01T16:23:12.000Z",
-      "lang": "ar",
-      "titleKo": "소방차 6대... 메누피야 민방위대가 무사일하의 창고 화재를 진압했습니다.",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNQlZSXzVPQXJQdTdjZ0tDUnpiemJMVldjeVUxeV81SlpPZ043UDRzQ2lLSGtuRHhtSmdDa2lvbzJaLXZSSDgxd3ZhZGFScVNLei1lNEthSTI0Zjl5bDlqU0hmTU1CYkVDSzRJUVJ1cEozWmVQN1d2SVRXTW9heVZ5RkVVZG05TDVaR3hITWg0VFBkTTFDMzNYM3NqMndPQjI2bldwZGtYb0NuUDc4R3VqRkV4LWRwcHlXRnM0RFNodkVwOUU3OEJfVVhDY2J5UFVsNW9JNzloS2R3NjM5TGR5Si1DVXpyZGhVM2doRFpJUkR0QzJvM1J5RUc3MTJRRWF5OHctUTdKcVRMMldIdmxaU0hJSkNTT2E3eVJ5eHBhSWFCSmpOTHo1aHlrelc3a2FMVUxRREVUVVhVQ1hha3FTOF9TTFExcDlDWm9FRjZn?oc=5",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이크라 뉴스"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "إقرأ نيوز"
     },
     {
       "title": "اندلاع حريق بالنصب التذكاري أمام محطة قطارات بنها والحماية المدنية تسيطر على النيران",
@@ -795,29 +790,22 @@
       "sourceOrig": "الموعد اليومي"
     },
     {
-      "title": "تقصي الحقيقة: فيديو لحريق بمستودع للوقود بإيران وليس مطار جدة",
+      "title": "تقصي الحقيقة: فيديو لحريق بمبنى حكومي في الكويت وليس برجا بالمركز المالي بالرياض",
       "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTURKY2JXQ3RWWjVac2JSSWNYaVdPZi0tbW9kZ0h3UEc4VWdXX1lJM0VaaWVkcGtYcmFucUNJVWs3SkJZY084NURWdE5Cb0l3anNpaXdDRzNTaFlzUXB0TTJ4eUVnXzlnNk9TSnVIRUhHRkNxYmtiMHQ3SlZmdzdXMUhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0tlaTNQejBvZm50ejFjbWtlU19MZXJPdllyaVFPTDZncDUxQ0JCQVdpWFZlYUo5RFEtTUczMldodEFXa3Y2cS14WFg0SjhYWVlkd0MtZzRxeTIxWEFrLXRKSW5FLXA0dUxrT2VtU3huY2RiOUJnMmNxTzZHNHV5aHpn?oc=5",
       "date": "2026-11-30T14:28:08.000Z",
       "lang": "ar",
-      "titleKo": "팩트 체크: 이란의 연료 창고 화재 동영상, 제다 공항이 아님",
-      "count": 3,
+      "titleKo": "팩트 체크: 쿠웨이트 정부 청사 화재 동영상, 리야드 금융 센터 타워가 아님",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0tlaTNQejBvZm50ejFjbWtlU19MZXJPdllyaVFPTDZncDUxQ0JCQVdpWFZlYUo5RFEtTUczMldodEFXa3Y2cS14WFg0SjhYWVlkd0MtZzRxeTIxWEFrLXRKSW5FLXA0dUxrT2VtU3huY2RiOUJnMmNxTzZHNHV5aHpn?oc=5",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
       "sources": [
         "Reuters"
       ],
-      "related": [
-        {
-          "titleKo": "팩트 체크: 쿠웨이트 정부 청사 화재 동영상, 리야드 금융 센터 타워가 아님",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0tlaTNQejBvZm50ejFjbWtlU19MZXJPdllyaVFPTDZncDUxQ0JCQVdpWFZlYUo5RFEtTUczMldodEFXa3Y2cS14WFg0SjhYWVlkd0MtZzRxeTIxWEFrLXRKSW5FLXA0dUxrT2VtU3huY2RiOUJnMmNxTzZHNHV5aHpn?oc=5"
-        },
-        {
-          "titleKo": "팩트 체크: 제다(Jeddah)가 아닌 뉴욕의 건물 화재 동영상",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/ar/fact-check/MC3BW4XZABOEPHVFVUYTN5XBGY-2026-11-29/"
-        }
-      ],
-      "tag": "숙소·창고",
+      "related": [],
+      "tag": "고층·건물",
       "sourceOrig": "Reuters"
     },
     {
@@ -850,19 +838,12 @@
       "body": "(서울=연합뉴스) 장보인 기자 = 포스코청암재단은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용(37) 씨를 ...\n박씨는 지난 1일 오토바이로 봉천동 일대를 지나다 3층 숙박업소 창문에서 검은 연기와 불길이 치솟는 것을 발견했다.\n곧바로 119에 신고한 박씨는 건물 비상계단으로 뛰어올라 객실 문을 하나하나 두드리며 화재 사실을 알렸다.\n이후 현장에 도착한 소방대원들에게 비상계단의 위치와 대피자들이 모여 있는 장소를 알려 인명 수색과 진화를 도왔다.\n박씨는 \"화재 현장에 있던 외국인 관광객 16명이 모두 안전하게 대피했다는 사실만으로도 이미 큰 상을 받은 기분인데 포스코히어로즈로 선정되어 감사하다\"며 \"앞으로도 도움이 필요한 이웃에게 기꺼이 손을 내밀 수 있는 사람이 되도록 노력하겠다\"고 말했다.\n포스코히어로즈는 국가와 사회정의를 위해 자신을 희생한 의인이나 의인의 자녀가 안정적으로 학업을 이어갈 수 있도록 지원하는 사업이다.",
       "bodyKo": "(서울=연합뉴스) 장보인 기자 = 포스코청암재단은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용(37) 씨를 ...\n박씨는 지난 1일 오토바이로 봉천동 일대를 지나다 3층 숙박업소 창문에서 검은 연기와 불길이 치솟는 것을 발견했다.\n곧바로 119에 신고한 박씨는 건물 비상계단으로 뛰어올라 객실 문을 하나하나 두드리며 화재 사실을 알렸다.\n이후 현장에 도착한 소방대원들에게 비상계단의 위치와 대피자들이 모여 있는 장소를 알려 인명 수색과 진화를 도왔다.\n박씨는 \"화재 현장에 있던 외국인 관광객 16명이 모두 안전하게 대피했다는 사실만으로도 이미 큰 상을 받은 기분인데 포스코히어로즈로 선정되어 감사하다\"며 \"앞으로도 도움이 필요한 이웃에게 기꺼이 손을 내밀 수 있는 사람이 되도록 노력하겠다\"고 말했다.\n포스코히어로즈는 국가와 사회정의를 위해 자신을 희생한 의인이나 의인의 자녀가 안정적으로 학업을 이어갈 수 있도록 지원하는 사업이다.",
       "tried": true,
-      "count": 2,
+      "count": 1,
       "sources": [
-        "연합뉴스",
-        "시장경제신문"
+        "연합뉴스"
       ],
-      "related": [
-        {
-          "titleKo": "포스코청암재단, 화재 현장서 16명 대피시킨 시민 포상... HD하이드로젠, 국민성장펀드 수소 1호 선정 외 [시경Today-소재·배터리·항공]",
-          "source": "시장경제신문",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82ZVFHU2p3RktlcmxnYWZFRlBGMUU1eEVYN1FVbEtkQ2tXVlFWMFcwQ3dvWElzQ1VwNGZqbUh6aFowMG1Ia1FWTDcyVVdDRmFtTjFad2h4V2NEQU5KSGxQSVpjOEdKdktzQ0lfVWhpeEM?oc=5"
-        }
-      ],
-      "tag": "전기·배터리",
+      "related": [],
+      "tag": "기타",
       "sourceOrig": "연합뉴스"
     },
     {
@@ -883,97 +864,6 @@
       "related": [],
       "tag": "시장·상가",
       "sourceOrig": "IndexBox"
-    },
-    {
-      "title": "전기차 화재 대응의 변화…대전소방 배터리 열폭주 대응 장비 실증",
-      "source": "충청일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVDdoQ0YzWlU1VFhsSnE3WGNYSjBPcmZwQmd5NWdEQU1mRFV3NHIyYUlNRUwydFpqb0pVU21scnZkLTMxTmg2OEcyQ2Y3S2g1c0hSeVVwLTMxU21UYnQ5QkZkWmR6V1RIblFCLTRKcWc?oc=5",
-      "date": "2026-11-30T08:00:00.000Z",
-      "lang": "ko",
-      "titleKo": "전기차 화재 대응의 변화…대전소방 배터리 열폭주 대응 장비 실증",
-      "count": 1,
-      "sources": [
-        "충청일보"
-      ],
-      "related": [],
-      "tag": "전기·배터리",
-      "sourceOrig": "충청일보"
-    },
-    {
-      "title": "김보식 부평구의원, 공공공사 계약 분쟁 예방 주문…공장·창고 화재안전 조사 기준 요구",
-      "source": "자치의정브리핑",
-      "link": "https://www.jachiuijeong.co.kr/ko-kr/articles/7107",
-      "date": "2026-11-30T06:34:34.000Z",
-      "lang": "ko",
-      "titleKo": "김보식 부평구의원, 공공공사 계약 분쟁 예방 주문…공장·창고 화재안전 조사 기준 요구",
-      "url": "https://www.jachiuijeong.co.kr/ko-kr/articles/7107",
-      "body": "부평구의회에서 공공공사 종료 이후 발생하는 간접공사비 청구에 대비해 도급계약 단계부터 분쟁 가능성을 줄여야 한다는 지적이 나왔다. 김보식 부평구의원은 문화의 거리 연장 조성공사의 배상금 예산을 점검하는 한편 공장·창고 화재안전 실태조사의 대상 시설을 선정하는 구체적인 기준도...\n김 의원은 30일 제279회 부평구의회 정례회 제2차 도시환경위원회에서 도시재생과와 건축과 소관 2026년도 제2회 추가경정예산안을 심사했다.\n도시재생과의 추경안에는 문화의 거리 연장 조성공사와 관련한 배상금 1억 8,900만 원이 신규 반영됐다. 김 의원은 예산 항목에 간접공사비 중재 사건과 관련한 비용이라는 사실이 보다 명확하게 드러나도록 사업명을 구체화할 것을 제안했다.\n도시재생과는 지중화공사 등의 영향으로 해당 공사에 약 516일간의 중지 기간이 있었고 도급사가 이 기간 발생한 현장대리인 급여 등 간접공사비를 공사 종료 약 2년 뒤 청구했다고 설명했다. 현재 양측은 중재 절차를 진행하고 있으며 지급해야 할 금액은 결정되지 않았다.\n김 의원은 도급계약서 등 관련 자료를 별도로 요청하겠다고 밝혔다. 공사 중지나 공사기간 변경이 발생할 경우 비용 부담을 둘러싼 분쟁이 이어지지 않도록 계약서 작성과 공사 관리 과정에서 관련 내용을 면밀하게 검토해 달라고 당부했다.\n구가 중재에서 유리한 결과를 얻더라도 분쟁이 추가 소송 등으로 이어질 가능성이 있는 만큼 사후 대응보다 사전 예방에 중점을 둬야 한다는 의견도 제시했다. 도시재생과는 이에 동의했다.\n건축과의 공장·창고 화재안전 실태조사에는 이번 추경안에서 6,200만 원이 추가 반영됐다. 김 의원은 조사 주체와 관계기관의 역할, 예산 산출에 적용된 조사 대상의 선정 기준을 물었다.",
-      "bodyKo": "부평구의회에서 공공공사 종료 이후 발생하는 간접공사비 청구에 대비해 도급계약 단계부터 분쟁 가능성을 줄여야 한다는 지적이 나왔다. 김보식 부평구의원은 문화의 거리 연장 조성공사의 배상금 예산을 점검하는 한편 공장·창고 화재안전 실태조사의 대상 시설을 선정하는 구체적인 기준도...\n김 의원은 30일 제279회 부평구의회 정례회 제2차 도시환경위원회에서 도시재생과와 건축과 소관 2026년도 제2회 추가경정예산안을 심사했다.\n도시재생과의 추경안에는 문화의 거리 연장 조성공사와 관련한 배상금 1억 8,900만 원이 신규 반영됐다. 김 의원은 예산 항목에 간접공사비 중재 사건과 관련한 비용이라는 사실이 보다 명확하게 드러나도록 사업명을 구체화할 것을 제안했다.\n도시재생과는 지중화공사 등의 영향으로 해당 공사에 약 516일간의 중지 기간이 있었고 도급사가 이 기간 발생한 현장대리인 급여 등 간접공사비를 공사 종료 약 2년 뒤 청구했다고 설명했다. 현재 양측은 중재 절차를 진행하고 있으며 지급해야 할 금액은 결정되지 않았다.\n김 의원은 도급계약서 등 관련 자료를 별도로 요청하겠다고 밝혔다. 공사 중지나 공사기간 변경이 발생할 경우 비용 부담을 둘러싼 분쟁이 이어지지 않도록 계약서 작성과 공사 관리 과정에서 관련 내용을 면밀하게 검토해 달라고 당부했다.\n구가 중재에서 유리한 결과를 얻더라도 분쟁이 추가 소송 등으로 이어질 가능성이 있는 만큼 사후 대응보다 사전 예방에 중점을 둬야 한다는 의견도 제시했다. 도시재생과는 이에 동의했다.\n건축과의 공장·창고 화재안전 실태조사에는 이번 추경안에서 6,200만 원이 추가 반영됐다. 김 의원은 조사 주체와 관계기관의 역할, 예산 산출에 적용된 조사 대상의 선정 기준을 물었다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "자치의정브리핑"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "자치의정브리핑"
-    },
-    {
-      "title": "تقصي الحقيقة: فيديو لحريق في برج بالمنامة وليس بالرياض جراء هجوم",
-      "source": "Reuters",
-      "link": "https://www.reuters.com/ar/fact-check/BUHUCQ2YCJJABP7TPHAMKDMZIM-2026-11-30/",
-      "date": "2026-11-30T06:13:00.000Z",
-      "lang": "ar",
-      "titleKo": "팩트 체크: 공격으로 인한 화재 영상은 리야드가 아닌 마나마의 고층 건물입니다.",
-      "url": "https://www.reuters.com/ar/fact-check/BUHUCQ2YCJJABP7TPHAMKDMZIM-2026-11-30/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Reuters"
-      ],
-      "related": [],
-      "tag": "고층·건물",
-      "sourceOrig": "Reuters"
-    },
-    {
-      "title": "Years-old video of Saudi building fire misrepresented as latest Houthi attack",
-      "source": "Yahoo",
-      "link": "https://malaysia.news.yahoo.com/years-old-video-saudi-building-035008536.html",
-      "date": "2026-11-30T03:50:00.000Z",
-      "lang": "en",
-      "titleKo": "사우디아라비아 건물 화재에 대한 수년 전 동영상이 최근 후티 반군 공격으로 왜곡됨",
-      "url": "https://malaysia.news.yahoo.com/years-old-video-saudi-building-035008536.html",
-      "body": "Yemen's Houthis targeted Saudi Arabia's financial district in Riyadh on November 19, 2026, but a video that surfaced online a day later did not show the damage. AFP traced the video to an incident tha...\n\"Latest news from Riyadh,\" reads a Malay-language Facebook post shared on November 20.\nThe attached 16-second video shows a building on fire. Part of the superimposed text reads \"Riyadh's financial district has been attacked\".\nThe video circulated elsewhere with similar claims after Yemen's Houthis damaged a skyscraper in the King Abdullah Financial District on November 19 in a strike ( archived here ). Saudi officials said the attack damaged several floors of the tower and two adjacent buildings but caused no casualties.\nAlthough authorities did not identify the building, photographs released by the civil defence agency appeared to show shattered glass and exterior damage to the tower housing the headquarters of the Public Investment Fund (PIF), the kingdom's sovereign wealth fund.",
-      "bodyKo": "예멘의 후티 반군은 2026년 11월 19일 리야드의 사우디아라비아 금융 지구를 공격했지만, 하루 뒤 온라인에 공개된 동영상에는 피해 상황이 나타나지 않았습니다. AFP는 해당 동영상이 어떤 사건과 관련이 있는지 추적했습니다...\n11월 20일에 공유된 말레이어 Facebook 게시물에는 \"리야드발 최신 소식\"이라는 문구가 있습니다.\n첨부된 16초 분량의 동영상에는 불이 난 건물이 보입니다. 삽입된 텍스트의 일부는 \"리야드의 금융지구가 공격받았습니다\"라고 되어 있습니다.\n이 영상은 예멘 후티 반군이 11월 19일 공격으로 압둘라 국왕 금융 지구의 고층 건물을 파손한 후 유사한 주장을 담아 다른 곳에서도 유포되었습니다( 여기 에서 보관됨). 사우디아라비아 당국은 이번 공격으로 타워의 여러 층과 인접한 건물 2채가 파손되었지만 인명 피해는 없었다고 밝혔습니다.\n당국은 건물을 특정하지 않았지만, 민방위청이 공개한 사진에는 사우디아라비아의 국부펀드인 공공투자펀드(PIF) 본부가 입주한 타워의 유리창이 깨지고 외관이 파손된 모습이 담겨 있는 것으로 보인다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Yahoo"
-      ],
-      "related": [],
-      "tag": "기타",
-      "sourceOrig": "Yahoo"
-    },
-    {
-      "title": "Multi Business Group Updates On Fire Incident At Riyadh Project Building",
-      "source": "TradingView",
-      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4770OL:0-multi-business-group-updates-on-fire-incident-at-riyadh-project-building/",
-      "date": "2026-11-26T13:32:49.000Z",
-      "lang": "en",
-      "titleKo": "리야드 프로젝트 건물 화재 사고에 대한 멀티 비즈니스 그룹 업데이트",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4770OL:0-multi-business-group-updates-on-fire-incident-at-riyadh-project-building/",
-      "body": "MULTI BUSINESS GROUP COMPANY FOR PROJECTS TADAWUL:9619:",
-      "bodyKo": "프로젝트를 위한 멀티 비즈니스 그룹 회사 TADAWUL:9619:",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "TradingView"
-      ],
-      "related": [],
-      "tag": "전기·배터리",
-      "sourceOrig": "TradingView"
     }
   ]
 }
