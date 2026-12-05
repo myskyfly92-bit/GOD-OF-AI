@@ -9,6 +9,14 @@
   "items": [
     {
       "kind": "감염병 발생",
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "date": "2026-12-04T20:27:07Z",
+      "summary": "Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. As of 2 December 2026, 12 550 confirmed cases, including 6209 confirmed deaths (crude case fatality ratio: 49.5%) and 3512 recoveries, had been reported across 69",
+      "link": "https://www.who.int/2026-DON632",
+      "donId": "2026-DON632"
+    },
+    {
+      "kind": "감염병 발생",
       "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
       "date": "2026-12-03T16:27:07Z",
       "summary": "Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In ",
@@ -198,15 +206,7 @@
       "summary": "On 20 October 2026, the National IHR Focal Point (NFP) of France notified WHO regarding the first documented human infection with Shamonda virus (SHAV). The case was an immunocompromised older man from eastern France with no travel history during the preceding year. He developed severe neurological illness on 23 September 2026 and was diagnosed with severe encephalitis (brain inflammation). The patient died on 8 October 2026. SHAV is recognized primarily as an animal-associated virus, like the c",
       "link": "https://www.who.int/2026-DON623",
       "donId": "2026-DON623"
-    },
-    {
-      "kind": "감염병 발생",
-      "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo, Kenya and Nigeria",
-      "date": "2026-10-23T15:48:48Z",
-      "summary": "Since the publication of the previous Disease Outbreak News on 8 October 2026, the Bundibugyo virus disease (BVD) outbreak has expanded geographically in the Democratic Republic of the Congo, as well as in the African Region, with Kenya and Nigeria reporting imported cases. Sustained, high-level transmission continues in the Democratic Republic of the Congo. As of 20 October 2026, a total of 9704 confirmed cases, including 4687 deaths (crude case fatality ratio: 48.3%), have been reported across",
-      "link": "https://www.who.int/2026-DON622",
-      "donId": "2026-DON622"
     }
   ],
-  "generatedAt": "2026-12-04T20:03:03.229362+00:00"
+  "generatedAt": "2026-12-05T05:05:45.867141+00:00"
 }
