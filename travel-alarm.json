@@ -863,16 +863,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "동남부 치타공 힐 트랙스 지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "동남부 치타공 힐 트랙스 지역"
     }
    ],
    "written": "",
@@ -1415,12 +1415,6 @@
    "level": 4,
    "regions": [
     {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "아제르바이잔 접경 5km 구간"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
@@ -1431,6 +1425,12 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "2, 4단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "아제르바이잔 접경 5km 구간"
     }
    ],
    "written": "",
@@ -1992,16 +1992,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "킹스턴, 세인트앤드류, 세인트캐서린"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "킹스턴, 세인트앤드류, 세인트캐서린"
     }
    ],
    "written": "",
@@ -2163,16 +2163,16 @@
    "level": 2,
    "regions": [
     {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "2단계 지정 지역을 제외한 지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "발파라이소주(이스터섬 제외), 산티아고 수도주, 비오비오주"
+    },
+    {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "2단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -2777,16 +2777,16 @@
    "level": 2,
    "regions": [
     {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "2단계 지정 지역을 제외한 지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "우크라이나 접경 30KM지역"
+    },
+    {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "2단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -2880,5 +2880,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-12-04T02:34:33.439873+00:00"
+ "generatedAt": "2026-12-05T09:52:26.091324+00:00"
 }
