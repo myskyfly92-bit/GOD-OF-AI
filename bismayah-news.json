@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:33:24.727Z",
+  "generatedAt": "2026-12-06T08:10:40.494Z",
   "items": [
     {
       "title": "فيديو | غرق شوارع مجمع بسماية السكني بعد هطول أمطار غزيرة",
@@ -483,19 +483,6 @@
       "sourceOrig": "연합인포맥스"
     },
     {
-      "title": "한화, 이라크 비스마야 미수금 1.1억달러 받는다…사업 재개 기대",
-      "source": "뉴스1",
-      "link": "https://www.news1.kr/realestate/general/6345336",
-      "date": "2026-11-06T08:00:00.000Z",
-      "lang": "ko",
-      "titleKo": "한화, 이라크 비스마야 미수금 1.1억달러 받는다…사업 재개 기대",
-      "url": "https://www.news1.kr/realestate/general/6345336",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "sourceOrig": "뉴스1"
-    },
-    {
       "title": "한화 건설부문 이라크 비스마야 신도시 사업 미수금 1차분 받는다, 공사 재개 기대 커져",
       "source": "비즈니스포스트",
       "link": "https://www.businesspost.co.kr/BP?command=article_view&num=451435",
@@ -507,6 +494,19 @@
       "bodyKo": "",
       "tried": true,
       "sourceOrig": "비즈니스포스트"
+    },
+    {
+      "title": "한화, 이라크 비스마야 미수금 1.1억달러 받는다…사업 재개 기대",
+      "source": "뉴스1",
+      "link": "https://www.news1.kr/realestate/general/6345336",
+      "date": "2026-11-06T08:00:00.000Z",
+      "lang": "ko",
+      "titleKo": "한화, 이라크 비스마야 미수금 1.1억달러 받는다…사업 재개 기대",
+      "url": "https://www.news1.kr/realestate/general/6345336",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "sourceOrig": "뉴스1"
     },
     {
       "title": "이라크, 한화 미수금 지급 절차…멈춘 7만 가구 공사도 재개하나 [핫이슈]",
