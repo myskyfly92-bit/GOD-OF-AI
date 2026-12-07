@@ -9,6 +9,22 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "Advancing AI for health: from innovation to impact through global collaboration",
+      "date": "2026-12-07T13:00:00Z",
+      "summary": "More than 700 participants from 41 countries gathered in Hangzhou to advance responsible AI in health through practical solutions, global standards and collaboration",
+      "link": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Traditional medicine experts chart path for stronger evidence and regulation at WHO advisory meeting",
+      "date": "2026-12-07T06:00:00Z",
+      "summary": "WHO’s Strategic and Technical Advisory Group on Traditional, Complementary and Integrative Medicine (STAG-TCIM) convened in Antalya, Türkiye, on 2 December 2026 to provide guidance on implementing the WHO Global Traditional Medicine Strategy 2025–2034. Co-chaired by Professor Martins Emeje, Director-General of the Nigeria Natural Medicine Development Agency, and Dr L. Susan Wieland, Director of the Cochrane Complementary Medicine Field at Georgetown University, the meeting brought together 16 ex",
+      "link": "https://www.who.int/news/item/07-12-2026-traditional-medicine-experts-chart-path-for-stronger-evidence-and-regulation-at-who-advisory-meeting",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "Partners strengthen collaboration for more resilient health product markets",
       "date": "2026-12-04T23:00:00Z",
       "summary": "Manufacturers, suppliers, regulatory authorities, procurement organizations, United Nations agencies and technical partners emphasized the need for earlier collaboration and more coordinated action to build resilient health product markets. Their discussions focused on ensuring that safe, effective and quality-assured medicines, vaccines, diagnostics and other health products reach people in a timely and sustainable way. The 2026 Joint UNICEF, UNFPA and WHO Meeting with Manufacturers and Supplie",
@@ -128,22 +144,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-      "date": "2026-11-27T17:00:00Z",
-      "summary": "Worldwide measles deaths are at a historic low as more children are vaccinated, the World Health Organization (WHO) said in a report released today. In 2025, an estimated 72 000 people died from measles worldwide, a 91% reduction since 2000.",
-      "link": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-      "newsType": "News release"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-      "date": "2026-11-27T13:57:09Z",
-      "summary": "The World Health Organization (WHO) has updated its recommendations for the Ebola epidemic caused by the Bundibugyo virus disease (BVD) in the Democratic Republic of the Congo (DRC), following a meeting of the Emergency Committee convened by the WHO Director-General under the International Health Regulations (2005).",
-      "link": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-      "newsType": "News release"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Influenza A(H5N1) - United States of America",
       "date": "2026-11-24T10:52:39Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON623"
     }
   ],
-  "generatedAt": "2026-12-07T05:04:09.897333+00:00"
+  "generatedAt": "2026-12-07T17:49:55.381431+00:00"
 }
