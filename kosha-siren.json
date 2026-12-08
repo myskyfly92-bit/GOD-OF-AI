@@ -1,7 +1,37 @@
 {
  "source": "https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01",
- "generatedAt": "2026-12-07T15:14:14.969Z",
+ "generatedAt": "2026-12-08T18:17:55.452Z",
  "items": [
+  {
+   "no": "964",
+   "title": "(261207)중대재해 발생 알림(3)",
+   "day": "2026-12-07",
+   "seq": 3,
+   "img": "assets/siren/964.webp",
+   "thumb": "assets/siren/964_t.webp",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-08T18:17:55.452Z"
+  },
+  {
+   "no": "963",
+   "title": "(261207)중대재해 발생 알림(2)",
+   "day": "2026-12-07",
+   "seq": 2,
+   "img": "assets/siren/963.webp",
+   "thumb": "assets/siren/963_t.webp",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-08T18:17:55.452Z"
+  },
+  {
+   "no": "962",
+   "title": "(261207)중대재해 발생 알림(1)",
+   "day": "2026-12-07",
+   "seq": 1,
+   "img": "assets/siren/962.webp",
+   "thumb": "assets/siren/962_t.webp",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-08T18:17:55.452Z"
+  },
   {
    "no": "961",
    "title": "(261204)중대재해 발생 알림(1)",
@@ -194,9 +224,9 @@
   },
   {
    "no": "942",
-   "title": "(261117)중대재해 발생 알림(4)",
+   "title": "(261117)중대재해 발생 알림(4)-외국어 추가",
    "day": "2026-11-17",
-   "seq": 4,
+   "seq": null,
    "img": "assets/siren/942.webp",
    "thumb": "assets/siren/942_t.webp",
    "posted": "2026-11-17",
@@ -204,9 +234,9 @@
   },
   {
    "no": "941",
-   "title": "(261117)중대재해 발생 알림(3)",
+   "title": "(261117)중대재해 발생 알림(3)-외국어 추가",
    "day": "2026-11-17",
-   "seq": 3,
+   "seq": null,
    "img": "assets/siren/941.webp",
    "thumb": "assets/siren/941_t.webp",
    "posted": "2026-11-17",
@@ -271,36 +301,6 @@
    "thumb": "assets/siren/935_t.webp",
    "posted": "2026-11-17",
    "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "934",
-   "title": "(261112)중대재해 발생 알림(1)",
-   "day": "2026-11-12",
-   "seq": 1,
-   "img": "assets/siren/934.webp",
-   "thumb": "assets/siren/934_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "933",
-   "title": "(261111)중대재해 발생 알림(3)",
-   "day": "2026-11-11",
-   "seq": 3,
-   "img": "assets/siren/933.webp",
-   "thumb": "assets/siren/933_t.webp",
-   "posted": "2026-11-11",
-   "firstSeen": "2026-11-11T09:21:48.781Z"
-  },
-  {
-   "no": "932",
-   "title": "(261111)중대재해 발생 알림(2)",
-   "day": "2026-11-11",
-   "seq": 2,
-   "img": "assets/siren/932.webp",
-   "thumb": "assets/siren/932_t.webp",
-   "posted": "2026-11-11",
-   "firstSeen": "2026-11-11T09:21:48.781Z"
   }
  ]
 }
