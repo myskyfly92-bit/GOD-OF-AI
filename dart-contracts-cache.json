@@ -11948,5 +11948,45 @@
 "start": "2023-12-19",
 "end": "2028-11-21",
 "contractDate": "2023-12-19"
+},
+"20261207800852": {
+"kind": "공사수주",
+"name": "싱가폴 Tekong 매립공사 2단계 (Construction and Management of Staging Ground and Infilling Works(Phase2))",
+"amount": "508,837,557,380",
+"counterparty": "HDB (Housing & Development Board)",
+"region": "싱가폴 Tekong Island",
+"start": "2015-08-25",
+"end": "2026-12-31",
+"contractDate": "2015-08-04"
+},
+"20261208800424": {
+"kind": "공사수주",
+"name": "뉴타운맨션삼호아파트지구 재건축정비사업",
+"amount": "987,269,000,000",
+"counterparty": "뉴타운맨션삼호아파트지구 주택재건축정비사업조합",
+"region": "경기도 안양시 동안구 비산동",
+"start": "2024-08-29",
+"end": "2027-12-31",
+"contractDate": "2023-01-17"
+},
+"20261207800379": {
+"kind": "공사수주",
+"name": "P5 사외 연결전력구 건설공사",
+"amount": "111,000,000,000",
+"counterparty": "삼성전자 주식회사",
+"region": "경기도 평택시 고덕동 1696 일원",
+"start": "2026-12-21",
+"end": "2029-11-30",
+"contractDate": "2026-12-04"
+},
+"20261208800511": {
+"kind": "공사수주",
+"name": "공주 천연가스발전소 건설공사",
+"amount": "206,552,133,576",
+"counterparty": "한국서부발전(주)",
+"region": "충청남도 공주시 이인면 남공주일반산업단지 내",
+"start": "2024-05-01",
+"end": "2027-04-30",
+"contractDate": "2024-01-05"
 }
 }
