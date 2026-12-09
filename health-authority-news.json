@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:07:03.676Z",
+  "generatedAt": "2026-12-09T05:46:00.479Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
@@ -10,6 +10,20 @@
       "date": "2026-12-07T01:03:00.000Z"
     },
     {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlRGcnJlZ3Y2QjdkemhxdGNYMkUxNnhGcTZ2Yy1oTXcwbFMzZHR1SlZHQ0x3bDF2bGxIbHE0NW5vcTFHQnJib3VBMHhwb3pyUzdDZWh5ZFNQVVp6S3RQMmxzRGd5SkR1U0l0cjRZc1NnTGtGaDVjcWhQTnZ5VmRJSW80Y2RmQ0J6NzY0?oc=5",
+      "date": "2026-12-08T10:43:46.000Z"
+    },
+    {
+      "title": "내년 노인일자리 130만 개로 올해보다 14.8만 개 늘어, 역대 최대규모 증가",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3JBcU8tektSNGhVelk5NFBnV3B5dTFwSTRLTjVPN1NzZlppWTdfaDFjRHNqZDl5WlNaUXFEcUFSUzNIUUFzTF91QV9oSFhncm5id0dZWno3Y3l0VE5lN0xlVDgxbGpGdmcxX2I2Q1ZITjF1bERDdG5ZU3FPcmVHZzNEMFdPYTVTYy1VT3dvMHV0dmtySlFYcXFfaw?oc=5",
+      "date": "2026-12-03T06:38:00.000Z"
+    },
+    {
       "title": "보건복지부, 2027년 예산 153조 3,397억 원 확정",
       "source": "보건복지부 대표홈페이지",
       "agency": "",
@@ -17,11 +31,18 @@
       "date": "2026-12-03T01:27:00.000Z"
     },
     {
-      "title": "건강교육 자료실",
-      "source": "질병관리청 국가건강정보포털",
+      "title": "의료질평가 13년 만에 전면 개편, 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할 강화",
+      "source": "보건복지부 대표홈페이지",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHpkQTR2cHl1c09QWjR6Ym1NT0R0YzdJRUx4dGt4UmxQaUZaem9yU2VlS0RLbDFONWRsNlgzNzRkUGVpZC1RX2pqQkFxd2psaWtOSXoxclF4SUJaVDZ5UTVyY1hySmVQV3NKZlFTeUtPVF9FalAxazRYeGxsY0ZSQVlHYkZmUUFQUGlMcGhST3k4TmxObXdncTdSSnR6d1lOVkF6VC1UbXpmd2RhOHFEdFR0R1JXVTljRXNGNVNR?oc=5",
-      "date": "2026-12-04T00:19:06.000Z"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVExBazdoWFBQU2hwczMzVzZrbkY4dENINFFwNlhiS3p3bVpOdC1YdjVxY2NkaVp0Q3diQVVjZXdRUFFJcWRFSUxXX3NDTV9DdTlEQTY2VmFkb1ZzTDg3V2Yxb0FKWElTcE1UdlpPd2tObUd5dXNmUmJLZENDUzZyUXlKeWRPdVpSQXhqSGJNUjJVOTdqRkFaVEFmRQ?oc=5",
+      "date": "2026-12-03T03:35:00.000Z"
+    },
+    {
+      "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXNZOXFwMHVTZnFjZzZtaFVteDZIWkdiY0FtTWxYTEZYaVdJcDE1dmJhNDQ4cEhidklwcElkX20xYmZKWmhwbXB3RTRzdjlpcUFDdlpuaFktWlVHQzNhVHJPWC05TVF3T2ZRcy1BMWUyd3hKWm5GNHUtbUI2MGJUUDRPMm9uRl9NazQ3VWVsaDBMSXR5bkIwanhTZw?oc=5",
+      "date": "2026-12-08T05:13:00.000Z"
     },
     {
       "title": "건강교육 자료실",
@@ -52,11 +73,11 @@
       "date": "2026-12-04T05:08:44.000Z"
     },
     {
-      "title": "건강교육 자료실",
-      "source": "질병관리청 국가건강정보포털",
+      "title": "통계 결과",
+      "source": "질병관리청 희귀질환 헬프라인",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZjBaQUNMY1FkRlZkRGpuZUlTRXRROEk0akhoZy1TZlJDYmlVMFNyTmNLR05ZQXJnUHVnSWhXQVJMSlVhTnRBd2F1NEFxVGUwZUpqb3IxYzk5dEhvTDZtVGt6WEZyUHRwSDhTVUNKdTlfQm9ZNVUzcHU1QVBsc0I2OGVmVlNwM0dveVA2ejYwUTl6TEMxU2h3M1pYTzlJbTg4V0w5QWdPLXhQMkFDdkhvbm9ZeWFMZ1RfQ0RYZVF3?oc=5",
-      "date": "2026-12-04T00:17:57.000Z"
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWQ3THItamR2Q3lTTGJpeDR4X1hxN1p0cnVBcm84cXJzcFVPblYwYTRrR2FYNkFFeEg1ZHJ5cEFSbHNZV1A2dWJXaHVNcGEySFhDV1FFNHdnWHI4akpNWnlGMkFFTTE1UFFDQzU2TlVVeFlPV3Z6eFZJOXhJNE9NU280Y1IxUi1ZRDRwTkhCVjFhU0hGR1JB?oc=5",
+      "date": "2021-01-14T09:58:21.000Z"
     },
     {
       "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
@@ -64,27 +85,6 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQ1Y5MHcxX3FQYWVIZ0xzdEU0bTNablRqWTV6QzZsVWZWeFNmSGEtRG9HYkJXR2xYbFVqR3RaTEIySGR0dGlGd3RIbUVya1dnZUhfQ1NpdFpGQU0?oc=5",
       "date": "2024-06-10T03:38:59.000Z"
-    },
-    {
-      "title": "- 질병관리청",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-12-08T02:58:56.000Z"
-    },
-    {
-      "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
-      "source": "질병관리청 감염병포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNUZlS2tac19jbDlnTlhBX2dhZXFnalhnN0xtWW1pUGFXWW9SSGtiekRnY0xNOW56NEswakd6Q3FtcEpfUW1rc2w4T0I1cUU1TFltbXJ6SW8xVWJ0?oc=5",
-      "date": "2024-06-10T02:47:27.000Z"
-    },
-    {
-      "title": "감염병 재난 위기관리 대응 체계",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieTlEOXc1ZXBvVUdOd0xWQnpVM3N4SXEzUVlxclQ4dlZJd0REaVU5enZHTDBpT2dLQ2RhZ2Z0ZWdyeTRlTlhQNjFhTEZlWW81TFYyaXVR?oc=5",
-      "date": "2025-12-16T12:35:01.000Z"
     }
   ]
 }
