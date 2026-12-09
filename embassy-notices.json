@@ -6,7 +6,7 @@
     "안전공지": true
   },
   "errors": {
-    "공지사항": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)"
+    "안전공지": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)"
   },
   "countries": [
     {
@@ -1343,5 +1343,6 @@
       "iso2": "KW",
       "file": ""
     }
-  ]
+  ],
+  "lastTriedAt": "2026-12-09T21:34:35.786467+00:00"
 }
