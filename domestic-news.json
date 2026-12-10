@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-09T05:30:30.277Z",
+  "generatedAt": "2026-12-10T09:22:39.766Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "질병청, 팬데믹 30일 내 하루 6만건 검사체계 구축…진단장비·시약 국산화",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2bW0wXzlESlNkODFnaVpVUGQ5dDA4ZmZYXzFPWE00eFJMbHpOalNNdEdIMTdXZUZtYjRYMDk1dGU5RlczazlRa0gxWkpKZw?oc=5",
-      "date": "2026-12-09T02:33:46.000Z",
-      "summary": "전자신문"
+      "title": "질병청-길리어드, HIV·C형간염 예방·치료 접근성 강화 맞손",
+      "source": "의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpRDlTWnhOYnE3YVJDY2lFRXVWY3A2RFhWcWctMEpZYkZ6Sm5Hc3Z4YzhHaUFDeW1BVHRPQ0RPaGZETFlST19ydXBRY1pBWTVrUTB1X0xTS05GcGJabmwyWFNiUXkyZEdnRkE?oc=5",
+      "date": "2026-12-10T08:40:38.000Z",
+      "summary": "의학신문"
     },
     {
-      "title": "국회 국제보건의료포럼, 창립 11년 만에 '첫' 대외행사",
-      "source": "의협신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUdWxjT0ZZZHM4YThhWnU2TVZONzRmZG4xUjBGMHhsN0VEaThNVkZFd3ctcFY3bGJmdGIyaUQzdGs1b1BpSzVIZzhObWVPLVdhV2lYSHpWa1pNMEgwT1FBQ00yc1FaRGRWenhlbldfSnJMQQ?oc=5",
-      "date": "2026-12-09T00:38:00.000Z",
-      "summary": "의협신문"
-    },
-    {
-      "title": "동네 병·의원 감염병 검사도 '국가 인증' 시대 열린다",
-      "source": "메디칼타임즈",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYcGJYb3VGOGFzb3RxS0hHSzRVV0NoTTlGdk1BRXlxcTJ3Z1NoMVlLSW1Cb0hockpOYXRMVEktTW1QTk1mQ1k4NzRkRl9CdXZPT2RHMFZfYWM5SVlwek1BQmxvVGlWdm15TjdqX0pqaEc?oc=5",
-      "date": "2026-12-09T03:00:00.000Z",
-      "summary": "메디칼타임즈"
-    },
-    {
-      "title": "AI에게 진료 결과 묻는 환자들, 치과 의료 새 변화",
-      "source": "치의신보",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DSkdaeFZQbUNYbkk5Wjk0Mm5yVGxDeTN0UjlOa0VuNWhfUXpJeFJoTGJXa3NaN0FFQnhWVW9Bd1FlS2FPNVl1RTN5aFBoT0FPWFBHQjZ5WXJFTk5vd1ZTR0h6eEItUVV1?oc=5",
-      "date": "2026-12-09T04:32:51.000Z",
-      "summary": "치의신보"
-    },
-    {
-      "title": "필수의료 '지원율' 올랐다는 복지부…의정갈등 전과 비교해보니",
-      "source": "MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fQm1zcFZSOG9VSUw0NFZ1UXJ5dlY2RmF4RXgwT2hqRHlJNWVjeTF2ZGRNNTZZOHNVZ3VxN1ZPZ3k0VVNmWGU0VnFybFpITjRVUUdfdmJaRQ?oc=5",
-      "date": "2026-12-09T04:21:32.000Z",
-      "summary": "MEDI:GATE NEWS"
-    },
-    {
-      "title": "바이젠셀 ‘VT-EBV-N’, 국내 첫 첨단재생의료 환자 투여…상업화 속도",
+      "title": "세니젠·현대바이오, 글로벌 감염병 ‘진단-치료 통합 솔루션’ 시장 공략한다",
       "source": "팜이데일리",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BTV82UWRmRXgzeUplQU1uOFJvazZjRFBPZFFqZWU4ZnJ6NTRMYUJhd1FlQWxtc0RINDgwcm9JT1FYUVRNTUtmNUw3TWpQblFDN0lhQ3RLUkRZZ2xBby1iblFBby1EZUVkcGhBZXBB?oc=5",
-      "date": "2026-12-09T01:43:06.000Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZU1tTWJqRU5IemZxcndRQWhIZ19udnh5eEgzY3h3eTUwd3ZYZmJ1ZU9YU21JTk44Nk5GT3kxd3lwdWxHWkRCNUZrbnp1Rzh5LW1TLU4yamR3Nm5nLU9Tbkd2cUE3N3VkR1g0dzFn?oc=5",
+      "date": "2026-12-10T05:55:03.000Z",
       "summary": "팜이데일리"
     },
     {
-      "title": "\"비만은 질병\" 외친 지 10년…이젠 건보 급여화 목소리 낸다",
-      "source": "히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FSWY2elNaTTF0TWNoVFhVR0RGQ19RSzh3bk1aWkFhS1E4TW9oY3g0eEI1LUV0WGR3MnBnY1cwZ29PQTM0M2ZmRHlTNEVhN1F6MEM3ZGZGQlc5bE91TXo1emg3ME1OUnJjV3RR?oc=5",
-      "date": "2026-12-09T03:05:00.000Z",
-      "summary": "히트뉴스"
-    },
-    {
-      "title": "'만취 운전 사고' 이용규 전 코치 징역 1년 6개월 구형",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2R1dCbFJHU3JGOW5GNUx0Y09VbkpJV2FRR2VLc1dxVlplWkI2ZjZZMEpiVWZpUjlKUTJFbm53aGJIeDd2YmZ0SXJuTGxUNW9FRm1iZk9GSFdjVFXSAWBBVV95cUxOdjJQU0tmaUh0VHpFV0dJenpwTTF5UVN2Vll3Z1lidG5rN0xhbGtfTExQclZra0xJYndUdFJXbHR4S09FcDFhcFRWbGtJVXpNS1BsQmVoRlZ0NGxlV3hYb00?oc=5",
-      "date": "2026-12-09T04:28:23.000Z",
-      "summary": "연합뉴스"
-    },
-    {
-      "title": "\"어떤 감염병도 원천 봉쇄\" 질병청, 감염병 진단분석 5개년 전략 수립",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZVgyZnFnUEFxQXduZFBaeUw2UHBhUkxfQjNrTlhKVzd2bHRfLWJ1WGZaeU9BQ0JWOUN0R1ZVTFpjVVQ0UXVNTlgtbzNfZnhWM1JYUklzMm5ySlJzRHp3N3R6aTRMeXdoeHfSAW9BVV95cUxNMlRjVEJYMHE1ZkR5dDBoQVBfZC1yUVhKOTQtcnBhbXpiZXEwcnRvaC05T1RfaHllbVU4UVdlVG5xMEh4a1JIOGNZbzI3U25mRnRKbHhmdlJLc0s5QTBxTTVvemcwNUdSU0QtMjg0UXc?oc=5",
-      "date": "2026-12-09T03:00:00.000Z",
-      "summary": "머니투데이"
-    },
-    {
-      "title": "국립암센터, 2025년 공공보건의료계획 시행결과 최우수 획득",
+      "title": "[동정] 고대 안암 유영 교수, 질병관리청장 표창 수상",
       "source": "메디칼업저버",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MN3lIMWNvWXhyYmxYLXdXUk02QUhGb0tTTy1SNXpLMEhGUXExVU1jYm0xMFFKbmRCNDA0UC1rVE9DZjBwb3pyNkt5RUlXNzJsTlJ0RV9yZ0k0QV9RLWU4WmRWQy1fVnlpVTNn?oc=5",
-      "date": "2026-12-09T01:46:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GYm83UGhZX1o1RDBGM0VzN1FrbVRPeG52ajZuTy1odE9LcnN3RnJHY3Z2TUREc1RFbFJwUUlZYUlOc3pTQVZpRkJEQzdZUV9RRHpzaWZPSU90YTVNSWFzdk8xWVZfY2NwVVRn?oc=5",
+      "date": "2026-12-10T07:44:35.000Z",
       "summary": "메디칼업저버"
     },
     {
-      "title": "의료·요양·돌봄 잇는 ‘포항형 통합돌봄’ 보건복지부 평가 우수상 수상",
-      "source": "데일리대구경북뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5RGNoRW95YXQ0dnJ5NFJsMURYN0p0N2YwWXFwQ054UlFueUxBVkFESGdSQVFuNzBqQTRIbVYxelBCRVJfQjN4VDVDNFZrWXduZllEMHhaY1ZPWkZ2dkphbVlVaWNjUQ?oc=5",
-      "date": "2026-12-09T02:29:22.000Z",
-      "summary": "데일리대구경북뉴스"
+      "title": "[ET시론] 미래 의료의 경쟁력, 바이오헬스 소재",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91bjdaYkxiNHJuTVpmWDhhNWNHcklKOU4yYUU0LW5LRFRGT0hhWnV6ZGdQU2FrRVdFZ3pLR3plZFM3NXBMS1VVYmczNHh1QQ?oc=5",
+      "date": "2026-12-10T08:15:00.000Z",
+      "summary": "전자신문"
     },
     {
-      "title": "티타늄 나노소재의 의료적 가능성… 부산대 연구팀, 차세대 활용 방향 제시",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lcWVKbFNNWVE0N1Zuek9LdUJqc2Jnd1ZwNzR3Z0lzWlpsR2x0RTVvSkVzU2JkMnYyWXJzTHM2d3JEdkd6NmpxR1FnNkxYcHFOWmRRNUtZUVFxTVZlTmpPbVF1WHI2LVpsTEpOUTRlcWlRSkRH0gF0QVVfeXFMTWVxZUpsU01ZUTQ3Vm56T0t1QmpzYmd3VnA3NHdnSXNaWmxHbHRFNW9KRXNTYmQydjJZcnNMczZ3ckR2R3o2anFHUWc2TFhwcU5aZFE1S1lRUXFNVmVOak9tUXVYcjYtWmxMSk5RNGVxaVFKREc?oc=5",
-      "date": "2026-12-09T01:44:03.000Z",
-      "summary": "연합인포맥스"
+      "title": "DL이앤씨 부천 공사장 사망 사고 수사 본격화‥현장소장 등 3명 입건",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdDZxTVZNVHdTRjRkakwzLUFCSjFZVU5JQ2JYTmZCaUpjcG12TDJGdXcwT1Z6NjI3THlUelkzVS03NWFMZHFiSkNtTDlpRmU4aHdlOXdVdnJjRERaY0ZpQkxFcnUxczN1WHFTNXN5NmhrMFU2Szhv0gF3QVVfeXFMTjYySVBVRkVfS0hWUHhScHFnWkQ4ZXl2eU1zQTRxcVFvWHJnZjVzaFYwSUJJTUlzeTNHdjgtQjVrQ3dGaTNhQ3I4Tk9mUUlqUW5GRERTc0tDQjRuMGhPcTdPSFZHRENJV1lfek9TdXJobE00bXlENk0?oc=5",
+      "date": "2026-12-10T06:29:56.000Z",
+      "summary": "MBC 뉴스"
+    },
+    {
+      "title": "세니젠·현대바이오, 글로벌 감염병 정조준···‘진단·치료 통합 솔루션’ 구축",
+      "source": "바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fcWNpdVRJd2pZN09jZlBLWGR0YXd0bTkwUW5RRThzSjdPdWpvaV94ckFWbHZQSW5kd1haRlFkTWotQWpjMkRjYjF1SVdIRzcxaWw2MmNTYVFudW40SWxJa21qMm5USHVZeU5HSg?oc=5",
+      "date": "2026-12-10T03:37:10.000Z",
+      "summary": "바이오타임즈"
+    },
+    {
+      "title": "성애병원·국립박물관문화재단, 의료·문화 협력 맞손",
+      "source": "의협신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12cWdSSlYtb0FMWTIxbDUxb2xDU09qRzcwX3RtM1l4R3BXazRaY3ZVOFduUnZjYzRFSThyQzJ2RE53aHdqMmVwQTR2Z1l4aGUxcjQxaVNLTjZwc1VWTlJNOUo5bFgyaXdXMUV1TVBzRDZXZw?oc=5",
+      "date": "2026-12-10T04:18:00.000Z",
+      "summary": "의협신문"
+    },
+    {
+      "title": "칠석의료재단 사랑의병원, ‘2026 대한민국 존경받는 의료대상’ 의료서비스 품질 우수병원 부문 대상 수상",
+      "source": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGeW9Pc1RjVU9ERDFCQ1NITzJvTE92Q2hvNlZycjdDM1gwY0F4Zi1zU05pZnBWNm82U2I5UjhMX0VuTWhBVkUxUXlNclg0ckFyeHRoV2xrSUE1UWo4bmlBTFRZYU1Qckw2LVZJZGhtTUxCcjFHU3fSAWZBVV95cUxPV1Y5cXhEMi1oZk9ORjRmOW9tMmNGYTRkdmh3WUpiRXZLallhU3dmc1JOQ1FZRkxWVjU4SkR2N2xwLXhCSUxCcE9HSnh2Ukd0RW5Td0NBN2FZYWVOVTRveWtBd0JLVkE?oc=5",
+      "date": "2026-12-10T09:10:00.000Z",
+      "summary": "동아일보"
+    },
+    {
+      "title": "의료AI 예산 증액…병원 실증·공급 기회 주목",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56TzhhRlR0TlE0bE1BaThHcms4VUgxTk52RGZYWFVVbEhjazFHeFlRS0YwbkFYRjcxbW95cTN3V0VjdGc2bnRrM2pqY1dSaVlQN3B1WXI4OGhDQlhoSmdqMTAwTQ?oc=5",
+      "date": "2026-12-10T07:55:00.000Z",
+      "summary": "데일리메디"
+    },
+    {
+      "title": "질병청-길리어드, HIV·C형간염 예방·치료 사각지대 해소 나서",
+      "source": "헬스경향",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSEtUWC1fbkkwX2JGbjZ2TTBWUlZxVDM1MndIMGxZZzl1ODc3UE9pcnpSNmdfUFBNM2lJYkxBaXhFYm5uOWFfbnNoeXVCWXV5MWo4MlU4SXp4Y1EwMnh5YUpYVTQyMGNYSUl3?oc=5",
+      "date": "2026-12-10T09:00:17.000Z",
+      "summary": "헬스경향"
+    },
+    {
+      "title": "울산대병원, 지역 의료공백 해소 위한 협력체계 강화",
+      "source": "메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oX01pMWN0QWpkTEZzUXdvV0Jva1FZZXZrWGhHem1ZX0JfMU94ZUZmUWJiM3NPeDJ1djdIRjEyblBRbzJ5eHp1STZLNFhhTTJvNmUxR3NnNUFQV2o1RXB4d0laMDd5WDJiVGJpTGd0cmg?oc=5",
+      "date": "2026-12-10T07:54:18.000Z",
+      "summary": "메디칼타임즈"
+    },
+    {
+      "title": "충북 동물위생시험소·전북대 수의대·바이오포아, 가축질병 진단역량 우수기관",
+      "source": "데일리벳",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rSm9ySms1STMyVUQ4cWlhWU5EaHNPZzVaTE42UWFBdXJYNVViRlBhZHhTQWUzaEQ1ZndMNEdJeWZiR0V4Y0V3bGI5MnZZMEJSUjg0R1ROa3Y?oc=5",
+      "date": "2026-12-10T06:28:49.000Z",
+      "summary": "데일리벳"
     }
   ]
 }
