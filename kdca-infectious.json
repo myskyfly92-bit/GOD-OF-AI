@@ -67,44 +67,44 @@
   },
   "제2급": {
    "diseases": 21,
-   "base": 2058,
+   "base": 2060,
    "prev": 2270,
-   "provisional": 1952,
+   "provisional": 1995,
    "outnatn": 3,
    "trend": [
-    1914,
+    1913,
     1907,
     1462,
-    2078,
-    1538,
+    2079,
+    1537,
     2057,
     1858,
     1837,
-    1901,
+    1902,
     1926,
     2270,
-    2058
+    2060
    ]
   },
   "제3급": {
    "diseases": 28,
-   "base": 454,
-   "prev": 559,
-   "provisional": 317,
+   "base": 456,
+   "prev": 561,
+   "provisional": 335,
    "outnatn": 5,
    "trend": [
     239,
-    218,
+    217,
     138,
     216,
     164,
     355,
     548,
-    864,
-    882,
-    725,
-    559,
-    454
+    863,
+    883,
+    726,
+    561,
+    456
    ]
   }
  },
@@ -114,7 +114,7 @@
    "grade": "제2급",
    "base": 996,
    "prev": 1141,
-   "provisional": 986,
+   "provisional": 988,
    "dmstc": 996,
    "outnatn": 0
   },
@@ -123,26 +123,26 @@
    "grade": "제2급",
    "base": 707,
    "prev": 751,
-   "provisional": 705,
+   "provisional": 739,
    "dmstc": 705,
    "outnatn": 2
   },
   {
    "name": "쯔쯔가무시증",
    "grade": "제3급",
-   "base": 286,
-   "prev": 373,
-   "provisional": 175,
-   "dmstc": 286,
+   "base": 287,
+   "prev": 375,
+   "provisional": 187,
+   "dmstc": 287,
    "outnatn": 0
   },
   {
    "name": "성홍열",
    "grade": "제2급",
-   "base": 212,
+   "base": 214,
    "prev": 214,
-   "provisional": 147,
-   "dmstc": 212,
+   "provisional": 151,
+   "dmstc": 214,
    "outnatn": 0
   },
   {
@@ -150,7 +150,7 @@
    "grade": "제3급",
    "base": 98,
    "prev": 106,
-   "provisional": 68,
+   "provisional": 70,
    "dmstc": 98,
    "outnatn": 0
   },
@@ -159,7 +159,7 @@
    "grade": "제2급",
    "base": 95,
    "prev": 94,
-   "provisional": 74,
+   "provisional": 76,
    "dmstc": 94,
    "outnatn": 1
   },
@@ -168,7 +168,7 @@
    "grade": "제2급",
    "base": 28,
    "prev": 42,
-   "provisional": 25,
+   "provisional": 26,
    "dmstc": 28,
    "outnatn": 0
   },
@@ -186,7 +186,7 @@
    "grade": "제3급",
    "base": 21,
    "prev": 18,
-   "provisional": 16,
+   "provisional": 18,
    "dmstc": 21,
    "outnatn": 0
   },
@@ -227,22 +227,22 @@
    "outnatn": 0
   },
   {
+   "name": "크로이츠펠트-야콥병(CJD) 및 변종크로이츠펠트-야콥병(vCJD)",
+   "grade": "제3급",
+   "base": 4,
+   "prev": 0,
+   "provisional": 0,
+   "dmstc": 4,
+   "outnatn": 0
+  },
+  {
    "name": "뎅기열",
    "grade": "제3급",
    "base": 4,
    "prev": 6,
-   "provisional": 5,
+   "provisional": 6,
    "dmstc": 0,
    "outnatn": 4
-  },
-  {
-   "name": "B형간염",
-   "grade": "제3급",
-   "base": 4,
-   "prev": 5,
-   "provisional": 1,
-   "dmstc": 4,
-   "outnatn": 0
   }
  ],
  "grade1Recent": [],
@@ -250,7 +250,7 @@
   {
    "name": "뎅기열",
    "grade": "제3급",
-   "count": 15
+   "count": 18
   },
   {
    "name": "매독",
@@ -264,6 +264,11 @@
   },
   {
    "name": "유행성이하선염",
+   "grade": "제2급",
+   "count": 1
+  },
+  {
+   "name": "성홍열",
    "grade": "제2급",
    "count": 1
   },
@@ -288,7 +293,7 @@
    "count": 1
   }
  ],
- "totalBase": 2512,
- "totalPrev": 2829,
- "generatedAt": "2026-12-09T07:09:42.424751+00:00"
+ "totalBase": 2516,
+ "totalPrev": 2831,
+ "generatedAt": "2026-12-10T10:50:39.201818+00:00"
 }
