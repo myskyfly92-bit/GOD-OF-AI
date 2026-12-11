@@ -9,6 +9,22 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day",
+      "date": "2026-12-11T10:09:12Z",
+      "summary": "Ahead of Universal Health Coverage Day on 12 December, the World Rehabilitation Alliance, a WHO-hosted network of 120+ members working to strengthen rehabilitation in health systems and to advance functioning as a health outcome, has launched its Global Champions Programme. The programme invites people with lived experience to bring their perspective to the Alliance’s work and to discussions on rehabilitation and universal health coverage.An estimated 2.6 billion people worldwide live with a hea",
+      "link": "https://www.who.int/news/item/11-12-2026-world-rehabilitation-alliance-launches-global-champions-programme-on-universal-health-coverage-day",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "High-income countries spend over 300 times more on health per person than low-income countries – new WHO report",
+      "date": "2026-12-11T08:00:00Z",
+      "summary": "A widening gap in public financing for health is putting progress towards universal health coverage (UHC) at risk, according to a new WHO report. Findings from the report, presented today at the UHC Knowledge Hub High-Level Forum 2026 reveal that governments in high-income countries spent an average of US$ 2814 per person on health in 2024, compared with just US$ 9 in low-income countries.",
+      "link": "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+      "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "WHO publishes first global mifepristone quality standards.",
       "date": "2026-12-09T10:00:00Z",
       "summary": "For the first time, globally recognized independent quality standards for mifepristone are now available. Published by the World Health Organization, together with the UNDP-UNFPA-UNICEF-WHO-World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP).",
@@ -128,22 +144,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO releases Self-Care Wheel to bring evidence-based health guidance closer to people.",
-      "date": "2026-12-02T23:00:00Z",
-      "summary": "The Self-care Wheel is a new tool published that translates the 2022 WHO Guideline on self-care interventions for health and well-being into a simple, visual format. It helps health and care workers and end-users to navigate WHO's evidence-based recommendations.",
-      "link": "https://www.who.int/news/item/02-12-2026-who-releases-self-care-wheel-to-bring-evidence-based-health-guidance-closer-to-people",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Ending violence against women means including women with disabilities",
-      "date": "2026-12-02T23:00:00Z",
-      "summary": "As part of ongoing conversations on advancing evidence-informed approaches in sexual and reproductive health and rights, HRP (the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction) spoke with Dr. Jane Ndungu.",
-      "link": "https://www.who.int/news/item/02-12-2026-ending-violence-against-women-means-including-women-with-disabilities",
-      "newsType": "Feature story"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Influenza A(H5N1) - United States of America",
       "date": "2026-11-24T10:52:39Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON623"
     }
   ],
-  "generatedAt": "2026-12-11T05:15:22.496464+00:00"
+  "generatedAt": "2026-12-11T22:38:10.564614+00:00"
 }
