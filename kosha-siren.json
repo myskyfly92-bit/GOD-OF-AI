@@ -1,7 +1,47 @@
 {
  "source": "https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01",
- "generatedAt": "2026-12-08T18:17:55.452Z",
+ "generatedAt": "2026-12-11T23:24:29.660Z",
  "items": [
+  {
+   "no": "968",
+   "title": "(261211)중대재해 발생 알림(2)",
+   "day": "2026-12-11",
+   "seq": 2,
+   "img": "assets/siren/968.webp",
+   "thumb": "assets/siren/968_t.webp",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-11T23:24:29.660Z"
+  },
+  {
+   "no": "967",
+   "title": "(261211)중대재해 발생 알림(1)",
+   "day": "2026-12-11",
+   "seq": 1,
+   "img": "assets/siren/967.webp",
+   "thumb": "assets/siren/967_t.webp",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-11T23:24:29.660Z"
+  },
+  {
+   "no": "966",
+   "title": "(261209)중대재해 발생 알림(1)",
+   "day": "2026-12-09",
+   "seq": 1,
+   "img": "assets/siren/966.webp",
+   "thumb": "assets/siren/966_t.webp",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-11T23:24:29.660Z"
+  },
+  {
+   "no": "965",
+   "title": "(261208)중대재해 발생 알림(1)",
+   "day": "2026-12-08",
+   "seq": 1,
+   "img": "assets/siren/965.webp",
+   "thumb": "assets/siren/965_t.webp",
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-11T23:24:29.660Z"
+  },
   {
    "no": "964",
    "title": "(261207)중대재해 발생 알림(3)",
@@ -259,46 +299,6 @@
    "seq": 1,
    "img": "assets/siren/939.webp",
    "thumb": "assets/siren/939_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "938",
-   "title": "(261113)중대재해 발생 알림(2)",
-   "day": "2026-11-13",
-   "seq": 2,
-   "img": "assets/siren/938.webp",
-   "thumb": "assets/siren/938_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "937",
-   "title": "(261113)중대재해 발생 알림(1)",
-   "day": "2026-11-13",
-   "seq": 1,
-   "img": "assets/siren/937.webp",
-   "thumb": "assets/siren/937_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "936",
-   "title": "(261112)중대재해 발생 알림(3)",
-   "day": "2026-11-12",
-   "seq": 3,
-   "img": "assets/siren/936.webp",
-   "thumb": "assets/siren/936_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "935",
-   "title": "(261112)중대재해 발생 알림(2)",
-   "day": "2026-11-12",
-   "seq": 2,
-   "img": "assets/siren/935.webp",
-   "thumb": "assets/siren/935_t.webp",
    "posted": "2026-11-17",
    "firstSeen": "2026-11-17T13:21:02.918Z"
   }
