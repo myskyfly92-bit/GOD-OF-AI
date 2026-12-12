@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-11T10:51:21.066Z",
+  "generatedAt": "2026-12-12T10:57:44.183Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "서울 약수사거리에서 교통사고...2명 사망, 1명 부상",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEtTZ1ZXSWpLVF9ubzBPbEpvWVJtLVg3aXVjeXVRbVkzbUx6QU1nMlFUd1plekJ0cTdhOGtieWZfdXdtcE5hb2VodG5WWXZ5cDRYb1NEZDNuTHdhS0dCR0R3Wl9sa1l3N0RsbTZuNlhtdjNJVmk4YTBLeDFTZExzdWZIWVVVX3lJTWxKVllYelE?oc=5",
-      "date": "2026-12-11T07:26:00.000Z",
-      "summary": "조선일보"
-    },
-    {
-      "title": "약수역 사거리 돌진 사고로 3명 사상...급발진 주장",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lYkhfX1ZFaVloeHVyQ0tGeEJJd256c3RMa1pCSks3b01RWHJHWlFVZURCWEdQcXJHdExxbFhnTjBSVmNmSWVVMWR4bW13Y25CVWpsUlN3NkJkb002bGFyUVFEMlJyVFFHUUdObEJpNA?oc=5",
-      "date": "2026-12-11T09:02:00.000Z",
-      "summary": "YTN"
-    },
-    {
-      "title": "의료윤리연구회 \"미프지미소 허가 보류해야…생명보호 입법부터\"",
+      "title": "'더 서울의사포럼 출범'…관리급여·수가협상·지역의료 해법 모색",
       "source": "의협신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OYXExMWdZTnVHeVozQXllRVM1SmQwTkZUdVBSV0lYeTN0SnRtbEtlZjEwRy1mb25MRVdjUWJEbkdiZGFHM3NMSGd5SUVQUmx1QWxkVnpRbDVRdElkdzBqaV9TWGE2bDEwREhDZ3A5eDVlZw?oc=5",
-      "date": "2026-12-11T07:51:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tMERyOFJMWmxfd3l0RHRvbm1OSzBGbi1OV1FHcGxxNEtBb1FKbi1GM0VtV1ZLZVNwQm9mTWUyRHAxdFdiWVFfVHdjZlR3cTYtUzMzQ0xPWU1qZ1MtMnhtWVdvNHkxYlFuZFJIb3RlVloydw?oc=5",
+      "date": "2026-12-12T08:42:00.000Z",
       "summary": "의협신문"
     },
     {
-      "title": "[보도설명자료][12.11.금 머니투데이] 의료 AI 평가'하세월'… 기업들은'발동동' 관련",
-      "source": "대한민국 정책브리핑",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZ1lQNVhUTXRfSjhQU1k1dGZ0YVdELWhOTkZ6Q2tjSTBoNXR0RTRNTGhqRVRYMUxyWl9BUGh6UXl6M3JtbkxEYnBSZmRRSF80eDYyRjIxM0xZMXA5UzZJWmRqRTRIMGtjRk5xZm9ubw?oc=5",
-      "date": "2026-12-11T06:50:35.000Z",
-      "summary": "대한민국 정책브리핑"
-    },
-    {
-      "title": "인하대병원, 감염병관리시설 운영 우수 질병청장 표창",
+      "title": "서울 의료의 미래 모색…‘더 서울의사포럼’ 출범",
       "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bd2h1MnBGeTRwdDlqTk5GanJSUXkydFZCSXoycl9ZRUhWQ2pHbjdlajFDdmdGTDQzRHdZSTZpMG5ob0JDYWtLZlQwQngtWU85c0R4R0tLN1J4X1p4UEtCdlpYV2V1X1RYamc?oc=5",
-      "date": "2026-12-11T05:27:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zTmlyOUl4WmJwSTFoNlV4Yk9COV9qcDlXelBvWWppNHFvenR2MlJwa245YXVWaTY5Vm90UUstQU44UHhxS004OElkazhJcTZLNElxZldFUmI1UXdUN19Qakpfb1h1YmdjNHc?oc=5",
+      "date": "2026-12-12T09:12:18.000Z",
       "summary": "의학신문"
     },
     {
-      "title": "제주, 보건의료 빅데이터 활용 지역 맞춤형 의료정책 개발 추진",
-      "source": "헤드라인제주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wUXdMeGRWTmROc2I5cldPem5RYmZDSzJyRUpQekZydnlkUW0yQldqbUNVZlNGSzluMVdDcG03UDA5VEZkLVNSa1hib0RTYXZmSE5PNExtWWdpYzBwc2JTWGdMTHVULTlQbDdSVklEc2wwa00?oc=5",
-      "date": "2026-12-11T06:15:48.000Z",
-      "summary": "헤드라인제주"
+      "title": "‘3명 사상’ 서울 약수역 돌진사고 운전자 구속영장 신청",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OY3ZCQnFSbGpmbE5BMUMyY3dXNFFjTEZNNG8wVjBETkI3dnVCX0l4SzNPaXprLUw5aTNlSUxfMi1wYlJZeklUc3luS0xrcTlEa3luZTNHVVBFQ2gyMUNzSnVzYXJhZw?oc=5",
+      "date": "2026-12-12T09:47:00.000Z",
+      "summary": "KBS 뉴스"
     },
     {
-      "title": "예수병원, ‘2026 대한민국 존경받는 의료대상’ 의료선교 사회공헌 우수병원 부문 대상 수상",
-      "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fbGpIOVRIREtBLU5FR0lvY0VnRVBpMmdveEd0R0lzSHluNjFfclE0bGE4QTU1VGRyRjltQVhCSVFtbU5wek1XU1FnaHExYXFDNExxZ2x3MDNYY0tPSlhxejZ4M1VETl9HR2R6Q1hHaUxaUEFVZ3fSAWZBVV95cUxOTzNfdlhLUE5xbmpuZ0o2Rld3NXp5TDV5TnhYODQwWUFuNklvWXI2dWlYVzJMMGFiRDZMbERMTGRSczJITE9DQ0ljazZnTTlmZnhQRktLbVZPWndDcHprLUlEazVMTGc?oc=5",
-      "date": "2026-12-11T08:16:00.000Z",
-      "summary": "동아일보"
+      "title": "지역사회 일차의료 혁신 시범사업, 시작부터 배가 산으로 간다",
+      "source": "MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yNWRTZXd6ekZReGlTbFl4a1YyV3ZGSGdKa2pYV0pZaHhhaEx5SEdNdG9jSlVXLUU4eXNmOUdhM3lfaWlrWnVXbWNoMFo0enNxakdiaVRxZw?oc=5",
+      "date": "2026-12-12T07:29:00.000Z",
+      "summary": "MEDI:GATE NEWS"
     },
     {
-      "title": "인하대병원, 질병관리청장 표창…감염병관리시설 평가 우수기관",
-      "source": "인천뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsR3N1SHVLMVRGNUhFcE5Vb0hsLU9KQ1l5VHVIcHVzVGhKTnFnVW9MUWNENXRZZXp5V1VDRTNYYXhNMVpZWmdIWTRVRVhpbXV4bDE2Q0E2V0NJWnZBd3YxYmR3VjdCZ2xqMDVIdFNSTQ?oc=5",
-      "date": "2026-12-11T07:21:08.000Z",
-      "summary": "인천뉴스"
+      "title": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVGtTcm55MFcyMHRQenFiSjdPVjJMOXpYdGxVYzlQN292VFJkVThvRzA3XzFua2NSY2p3M00zRzBHSVN0d0YtVDN0WFdqNkItdDhsbWd1SzJReWdTcTN1NFFlMkh0UFZHZ1pRNVA1Qmlhc3pUOFhnRtIBeEFVX3lxTE1tMm43VkdSVFNvdXVsby1kNUYzTENOVm1EZlo3Ui1RZDF1UVlkaFYtZmR0dmpxSWJnMGVERUE4MHdvc2RsUkI1SGVFX2MzZzk2YWFVeGQ0WDRWcmtLQ0FkMzIxOHJCLWd3Q3pIUGhRLUpHVDNMLU5Hdg?oc=5",
+      "date": "2026-12-12T08:42:08.000Z",
+      "summary": "MBC 뉴스"
     },
     {
-      "title": "\"비만은 질병\", 그 광고는 누구를 환자라고 부르나",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY0JRMW5uV3UwX2MyT0ZydnFrakljWlE1bFBLZzRud1M2VUVsRV9fYk5nZmV5b0dCMTVUd1A4SWt2TU0tWTRoUUdBZGZLSTdGcWhady1XZ2RQdWxmR0hESjljR0JOdHRfYkNhek1kYkFlNV9OcldtUzQtX0FoQjdyUEFPUXgwV3pIQUHSAXRBVV95cUxQQkJJak1wVDBYZ25yRmptNlhuUi1jSWt3bUozZy1LREF6ZU5pMW1vQklORkRRaHVBRENRRG5Ta1lXQmhwSnN1ZzNobjVPY2FHV1J0a2tDLTlFM3hIMXpuNnBTN0xMUzYyMjN4RGNEVXRGUFhIbQ?oc=5",
-      "date": "2026-12-11T08:44:00.000Z",
-      "summary": "OhmyNews"
+      "title": "감염병 예방·대응 역량 강화",
+      "source": "한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yb21jRjgxT1ZKdE5jYVZPUE82ZHVYVVM2VmdvZ1lUdEhvZ1hDakd1OUhpN052YW5mZVBEZkxfSmdnODRQOFpSamd5SlpVOG5OTlUtb2U5OGRKd1lYc1E?oc=5",
+      "date": "2026-12-12T05:18:49.000Z",
+      "summary": "한국방송뉴스"
     },
     {
-      "title": "[포토뉴스] 의과대학 제1의학관 리모델링 개소식",
-      "source": "뉴스H",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VX0NHeXNrYlN1eU9YZWRaZWNrTlV3YTFQdzlHcjkyUDdnSXNMSkpkMmV5WDdFQkhUVUxQTUt0cnpwYmxJT2JvUmpOSmhtOU5HR2JVTjdXNjhuWTNpRlo2MS1LOEZPQ3ZUb2M4?oc=5",
-      "date": "2026-12-11T07:32:01.000Z",
-      "summary": "뉴스H"
+      "title": "[속보] 약수역 사거리서 급가속 사고로 2명 숨지게 한 60대 운전자 구속영장",
+      "source": "강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bFpPOHpXQ2lLXzlDWExjUzFwVjJpaE0wLXRrT3k4M2JWc24yeGc4QnJPWXhHM3o5QmdYSlpoR04wcjdWbUxjMVU4SHlDSEJXTEpwbEtJdUZEWHc?oc=5",
+      "date": "2026-12-12T08:59:28.000Z",
+      "summary": "강원일보"
     },
     {
-      "title": "신변종 감염병 위기 대비…민간 검사기관 사전 지정 추진",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4OVl2WTZMa2pNOTNUS1lzbWMxTXV4a0FiaTNUYlFFeFZwWVZ1X01zZTNwMlRxZHptblVoY2hUQlNYMVJpTzdaTmkwTmU5UHJVS2x6bVFKYUpFWV9VSUpjYzV4OVQtdVhGalRZMFRB?oc=5",
-      "date": "2026-12-11T08:04:26.000Z",
-      "summary": "간호사신문"
+      "title": "경찰, ’3명 사상’ 약수역 돌진 사고 운전자에 구속영장 신청",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ael9qSjZlWm1XYjQzVlQ3YzlPR2ZaR0IyNTFrMGhBUlU1c0dOQ1FhNG1pbWlza0ZyUVljSVI2VnZyQXRzMG1EdjVLWl9nLXdra0daNl9RbUhPQUpZWGR1eG9TWWQ5c0U?oc=5",
+      "date": "2026-12-12T09:04:00.000Z",
+      "summary": "연합뉴스TV"
     },
     {
-      "title": "심평원·제주도, 年 230억원 필수의료 사업 지원 협력",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JR3FicWFzU0x0TERHbms1cjZUUWpOcnRRaDdoYUc4M0wyZndfLTVBcnBxN3JCZktwVHFXa0djY2s5WktrVXVBRnhFa1Z5dFprMzdpcTVqaW95c19PSmxEWW5fMFRFclVYc3fSAW9BVV95cUxQREZwb0R0TzNSTjdVaXN6d3g4MUQtMVJ6b3lMRFl5TDVaTDNoWXdMVXJjZm82UmwwODl6QjhSTDB4YnhwaC1vRmJlXzhoSTloYVZLTFBqeXFnYk9waXNsZW1lTU42d2NFY0lQNENkUkE?oc=5",
-      "date": "2026-12-11T07:42:32.000Z",
-      "summary": "머니투데이"
+      "title": "'약수역사거리 2명 사망' 사고 낸 60대 남성에 구속영장",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Mm9lUUo1bERrVWxsRHRvX0ZhejlQbXJ3ZVNaTzNYTDh1d0lLUDFPYklxaHpoVDRreVkzNE9OYnFxNmoza09UZnlOMVpBZVM1M0NWdWhpYU5ybWlPY3Ytd9IBYEFVX3lxTFB0Mm9lUUo1bERrVWxsRHRvX0ZhejlQbXJ3ZVNaTzNYTDh1d0lLUDFPYklxaHpoVDRreVkzNE9OYnFxNmoza09UZnlOMVpBZVM1M0NWdWhpYU5ybWlPY3Ytdw?oc=5",
+      "date": "2026-12-12T08:48:48.000Z",
+      "summary": "연합뉴스"
+    },
+    {
+      "title": "‘약수역 사거리 2명 사망’ 사고 낸 60대 남성에 구속영장",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jdXY3X3cybWthZFl5S3F4dkd5WmFzSlNYWmhIbTkzRDRaaG8xTnRER3JpWUFKaHVnclZfRFh1Xy03czdTOUVxaVMtMF9CTEtGbW9GMVFR?oc=5",
+      "date": "2026-12-12T09:19:30.000Z",
+      "summary": "중앙일보"
+    },
+    {
+      "title": "'보행자 2명 사망' 약수역 사거리 사고…60대 운전자 구속영장 신청",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmNIeTgtU3JTOWlhRDU5ek5fZVktUXdnQm1YRFZ5Z3hCLVZZNmdDbWhPRmRmZ3plSU90bk9xa0VUcDBNSEY1SHRtemFhZzJlZDdLZ29jdlhZUVJPWWFVblNmOWhNaE9kZ0d2dk9lZjZuY1FuaXREZXhqdWxsWjZoUmFxTlU?oc=5",
+      "date": "2026-12-12T10:37:29.000Z",
+      "summary": "글로벌이코노믹"
+    },
+    {
+      "title": "`약수역사거리서 인도 돌진해 2명 사망` 사고 낸 60대에 구속영장",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zMHJ4cXI3bkdJV3NLVVFNRDBQVTRPXzZ5WFIyRjNla2FZMEE2MWNhbFl5REM2ZEdVWllmRG5UcnJjS0RhQzBLbFUyOU1EeHA0WG4xZi10RVRYX2JaVlBlQWRDTFpVdXJ5emdDUjlrMzFfQzNWRFpjVw?oc=5",
+      "date": "2026-12-12T09:29:24.000Z",
+      "summary": "부산일보"
     }
   ]
 }
