@@ -6,8 +6,7 @@
     "안전공지": true
   },
   "errors": {
-    "공지사항": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1262000/CountryNoticeService/getCountryNoticeList?serviceKey=23e0ac38aea326db055087ef52e0d2f2a528def5f2a5a0e8070cbbbaea493d78&numOfRows=50&pageNo=1&isoCode1=ISR (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "안전공지": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)"
+    "안전공지": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1262000/CountrySafetyService7/getCountrySafetyList7?serviceKey=23e0ac38aea326db055087ef52e0d2f2a528def5f2a5a0e8070cbbbaea493d78&returnType=JSON&numOfRows=30&pageNo=1&cond%5Bcountry_iso_alp2%3A%3AEQ%5D=LB (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
   },
   "countries": [
     {
@@ -1345,5 +1344,5 @@
       "file": ""
     }
   ],
-  "lastTriedAt": "2026-12-12T02:46:20.222344+00:00"
+  "lastTriedAt": "2026-12-12T18:49:10.802385+00:00"
 }
