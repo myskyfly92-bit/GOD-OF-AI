@@ -68,8 +68,8 @@
   "제2급": {
    "diseases": 21,
    "base": 2064,
-   "prev": 2271,
-   "provisional": 2021,
+   "prev": 2270,
+   "provisional": 2025,
    "outnatn": 3,
    "trend": [
     1913,
@@ -80,17 +80,17 @@
     2056,
     1858,
     1836,
-    1902,
-    1927,
-    2271,
+    1901,
+    1929,
+    2270,
     2064
    ]
   },
   "제3급": {
    "diseases": 28,
    "base": 460,
-   "prev": 563,
-   "provisional": 352,
+   "prev": 564,
+   "provisional": 354,
    "outnatn": 6,
    "trend": [
     239,
@@ -99,11 +99,11 @@
     217,
     164,
     355,
-    548,
-    863,
-    883,
+    549,
+    864,
+    907,
     727,
-    563,
+    564,
     460
    ]
   }
@@ -113,7 +113,7 @@
    "name": "카바페넴내성장내세균목(CRE) 감염증",
    "grade": "제2급",
    "base": 995,
-   "prev": 1140,
+   "prev": 1139,
    "provisional": 988,
    "dmstc": 995,
    "outnatn": 0
@@ -123,7 +123,7 @@
    "grade": "제2급",
    "base": 709,
    "prev": 752,
-   "provisional": 743,
+   "provisional": 744,
    "dmstc": 707,
    "outnatn": 2
   },
@@ -132,7 +132,7 @@
    "grade": "제3급",
    "base": 288,
    "prev": 377,
-   "provisional": 195,
+   "provisional": 197,
    "dmstc": 288,
    "outnatn": 0
   },
@@ -141,7 +141,7 @@
    "grade": "제2급",
    "base": 217,
    "prev": 215,
-   "provisional": 170,
+   "provisional": 173,
    "dmstc": 217,
    "outnatn": 0
   },
@@ -185,8 +185,8 @@
    "name": "레지오넬라증",
    "grade": "제3급",
    "base": 21,
-   "prev": 18,
-   "provisional": 21,
+   "prev": 19,
+   "provisional": 22,
    "dmstc": 21,
    "outnatn": 0
   },
@@ -204,7 +204,7 @@
    "grade": "제3급",
    "base": 8,
    "prev": 8,
-   "provisional": 12,
+   "provisional": 11,
    "dmstc": 8,
    "outnatn": 0
   },
@@ -255,7 +255,7 @@
   {
    "name": "매독",
    "grade": "제3급",
-   "count": 8
+   "count": 9
   },
   {
    "name": "수두",
@@ -300,5 +300,5 @@
  ],
  "totalBase": 2524,
  "totalPrev": 2834,
- "generatedAt": "2026-12-11T11:47:48.957311+00:00"
+ "generatedAt": "2026-12-12T11:59:19.597564+00:00"
 }
