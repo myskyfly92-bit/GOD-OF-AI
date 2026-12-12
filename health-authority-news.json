@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:55:05.384Z",
+  "generatedAt": "2026-12-12T11:06:16.144Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
@@ -8,6 +8,27 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHF1aWFEMnRaSk13MGZtaGluMU5FSHcxdXNtX2JXeE56ekM0djV2dGRVOWdUOFgtN3VHcW1ucnJpdVdxdHR1YWhiRjVJcmpXdTZacFFBSGJmQ1dXRTBqTVdrR00tQ3h5UHM2X1ZtSGdjWkxGeGdDNUtnWElwem1ETzhibG9VbW1pV1piMXZNaEUxZXZQREM3ZGdlb1A1VE1lQlNHcWJR?oc=5",
       "date": "2026-12-10T09:30:55.000Z"
+    },
+    {
+      "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXZnNUF0ZGpKeDNoOHhSZklPb0NhcDdlakJ4N3ZvLVlLU19mamgyNGw0WWdFLWtBNUdSczZfVkF1eXNka3RvWGhCZ2txd1JjT1Rpd0x3NG1EdDBCLUdOOXNJTUhyUFJoQkN5VFJSZllTTXotVWZmOUhfNmZvaWhBZWI4WXM1NzZwQVJpcllOVC04MHpDOUZzeTdMMA?oc=5",
+      "date": "2026-12-09T04:35:00.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlRGcnJlZ3Y2QjdkemhxdGNYMkUxNnhGcTZ2Yy1oTXcwbFMzZHR1SlZHQ0x3bDF2bGxIbHE0NW5vcTFHQnJib3VBMHhwb3pyUzdDZWh5ZFNQVVp6S3RQMmxzRGd5SkR1U0l0cjRZc1NnTGtGaDVjcWhQTnZ5VmRJSW80Y2RmQ0J6NzY0?oc=5",
+      "date": "2026-12-11T13:37:58.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1hTRmhDTkRxLWRlOGRpQWhCRWxqYzl4OTYxTmc1ZlN5MDEyb2FqQmlNa3IzRDMtUmdWejNDZDVNQk5Wb2FhWHluODlaSGRGZEFqd1g5M1hmN0NwcHJpQVJpQmVkYW1vTF9hN19UNmliUG5LcjlDcEw5ZE1aQXRxUk5ma0hxcUM2Ykdr?oc=5",
+      "date": "2026-12-10T22:02:42.000Z"
     },
     {
       "title": "- 보건복지부 대표홈페이지",
@@ -20,15 +41,29 @@
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlRGcnJlZ3Y2QjdkemhxdGNYMkUxNnhGcTZ2Yy1oTXcwbFMzZHR1SlZHQ0x3bDF2bGxIbHE0NW5vcTFHQnJib3VBMHhwb3pyUzdDZWh5ZFNQVVp6S3RQMmxzRGd5SkR1U0l0cjRZc1NnTGtGaDVjcWhQTnZ5VmRJSW80Y2RmQ0J6NzY0?oc=5",
-      "date": "2026-12-10T11:09:30.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVRmQjFNZHFFbDFpV1pNaTJPdW9sRm94WTJUMU9QcHdyV3hwbnNFampRSE9NekZ3SEk1cnl2RElJbF85THRsOU1uNk9hSmxMY0hyV0hXSDVydy1fQm1PaGgxdDdONzJqdWMzcjRycE8xODBrd25qa0hlZkswMEZkWXZiWEFvSk9WVTJJ?oc=5",
+      "date": "2026-12-09T23:37:43.000Z"
     },
     {
-      "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
-      "source": "보건복지부 대표홈페이지",
+      "title": "알기쉬운 건강용어",
+      "source": "국가건강정보포털",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXNZOXFwMHVTZnFjZzZtaFVteDZIWkdiY0FtTWxYTEZYaVdJcDE1dmJhNDQ4cEhidklwcElkX20xYmZKWmhwbXB3RTRzdjlpcUFDdlpuaFktWlVHQzNhVHJPWC05TVF3T2ZRcy1BMWUyd3hKWm5GNHUtbUI2MGJUUDRPMm9uRl9NazQ3VWVsaDBMSXR5bkIwanhTZw?oc=5",
-      "date": "2026-12-08T05:13:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSE9QM2hPMDI1SHFnanpRalFsbzJCcHBoZW9IcDdHOG1Fd0ZFcjlfVnh2ZUNVeWVqX0VhN0FZM0tsZ1BtSzB2bUZ6alppR05jRk5iSkRaakxUQ3Fib0JRWVFvaF9CQlc1MUtxNUVKTHNfRkltWnlveG1jc0xLYUNXWDlsT0FjUFNZa3JTSmdwdHNpenlLYXlGTkZFdE9zN0l1WXJIN1dIVVFKYnVtTzVka3pjVTlKUGRM?oc=5",
+      "date": "2026-12-11T12:11:17.000Z"
+    },
+    {
+      "title": "알기쉬운 건강용어",
+      "source": "국가건강정보포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMGswX1FOZWFPVWZCSF9sbHU4UElXM3pRblNlUU1Fclp1VlFJM3BvR2pJLXdySm1STU5kaGlkOEZzbWd1T3JHN01VT0RyVHpYSjdNNV84cHVZRHZOODNLR3pVZDNZeXJES3ZYOThxbWlxZ0VHUHItZWZTRzJCYjlLRndZVzE2SFdwRUFrd3ctMXlZUFhOaVlvRlJxVzNGNE9ub1Y2RkVPN2dTQVJNLU5MMTBOTzhGOG1xaFE?oc=5",
+      "date": "2026-12-11T13:02:23.000Z"
+    },
+    {
+      "title": "설치류매개감염병관리",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHZ21jVmFuRWRSVUhnRERKTFc5X2dGQzRUQjBFc1R3NDNzNWxTN2gxZkJFSmJwaVhtcmh4b3ZIRUJvdkotNU9jZExiaDlnMndNOWUzMEt3?oc=5",
+      "date": "2025-12-16T15:56:57.000Z"
     },
     {
       "title": "희귀질환정보",
@@ -50,41 +85,6 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQ1Y5MHcxX3FQYWVIZ0xzdEU0bTNablRqWTV6QzZsVWZWeFNmSGEtRG9HYkJXR2xYbFVqR3RaTEIySGR0dGlGd3RIbUVya1dnZUhfQ1NpdFpGQU0?oc=5",
       "date": "2024-06-10T03:38:59.000Z"
-    },
-    {
-      "title": "- 질병관리청",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-12-11T09:35:32.000Z"
-    },
-    {
-      "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
-      "source": "질병관리청 감염병포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNUZlS2tac19jbDlnTlhBX2dhZXFnalhnN0xtWW1pUGFXWW9SSGtiekRnY0xNOW56NEswakd6Q3FtcEpfUW1rc2w4T0I1cUU1TFltbXJ6SW8xVWJ0?oc=5",
-      "date": "2024-06-10T02:47:27.000Z"
-    },
-    {
-      "title": "이달의건강소식",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zYUVPbmFrNXgtMm5rLTlHVWdkTGlNSDFrcmduZHRnSVpvSlpVZk5fYndfNkNvLVg3aVhDMFctYlctRGQ3ZThyMXYyVDZ6Wkk3VVNubEt3?oc=5",
-      "date": "2025-12-16T15:46:51.000Z"
-    },
-    {
-      "title": "감염병 재난 위기관리 대응 체계",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieTlEOXc1ZXBvVUdOd0xWQnpVM3N4SXEzUVlxclQ4dlZJd0REaVU5enZHTDBpT2dLQ2RhZ2Z0ZWdyeTRlTlhQNjFhTEZlWW81TFYyaXVR?oc=5",
-      "date": "2025-12-16T12:35:01.000Z"
-    },
-    {
-      "title": "예방접종 국가피해보상제도",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GZ1lEYkdPQkJEUndiVW1GV2hreDI5Ri1wSG5jRkozc3lEMHVISEpUVGVzTWxYejlEUWpwaVFhTFhBQm5lMEUzWm9CY180S1doaVVfWlV3?oc=5",
-      "date": "2025-12-16T13:02:10.000Z"
     }
   ]
 }
