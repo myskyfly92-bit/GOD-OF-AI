@@ -5,9 +5,7 @@
     "공지사항": true,
     "안전공지": true
   },
-  "errors": {
-    "안전공지": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1262000/CountrySafetyService7/getCountrySafetyList7?serviceKey=23e0ac38aea326db055087ef52e0d2f2a528def5f2a5a0e8070cbbbaea493d78&returnType=JSON&numOfRows=30&pageNo=1&cond%5Bcountry_iso_alp2%3A%3AEQ%5D=LB (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
-  },
+  "errors": {},
   "countries": [
     {
       "iso2": "IQ",
@@ -90,7 +88,7 @@
       "count": 10
     }
   ],
-  "generatedAt": "2026-12-11T07:45:45.490555+00:00",
+  "generatedAt": "2026-12-13T09:16:20.992364+00:00",
   "items": [
     {
       "kind": "안전공지",
@@ -1343,6 +1341,5 @@
       "iso2": "KW",
       "file": ""
     }
-  ],
-  "lastTriedAt": "2026-12-12T18:49:10.802385+00:00"
+  ]
 }
