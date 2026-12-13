@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:06:16.144Z",
+  "generatedAt": "2026-12-13T09:06:28.839Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
@@ -10,18 +10,32 @@
       "date": "2026-12-10T09:30:55.000Z"
     },
     {
-      "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
-      "source": "보건복지부 대표홈페이지",
+      "title": "- 질병관리청",
+      "source": "",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXZnNUF0ZGpKeDNoOHhSZklPb0NhcDdlakJ4N3ZvLVlLU19mamgyNGw0WWdFLWtBNUdSczZfVkF1eXNka3RvWGhCZ2txd1JjT1Rpd0x3NG1EdDBCLUdOOXNJTUhyUFJoQkN5VFJSZllTTXotVWZmOUhfNmZvaWhBZWI4WXM1NzZwQVJpcllOVC04MHpDOUZzeTdMMA?oc=5",
-      "date": "2026-12-09T04:35:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
+      "date": "2026-12-12T02:59:09.000Z"
     },
     {
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVlRGcnJlZ3Y2QjdkemhxdGNYMkUxNnhGcTZ2Yy1oTXcwbFMzZHR1SlZHQ0x3bDF2bGxIbHE0NW5vcTFHQnJib3VBMHhwb3pyUzdDZWh5ZFNQVVp6S3RQMmxzRGd5SkR1U0l0cjRZc1NnTGtGaDVjcWhQTnZ5VmRJSW80Y2RmQ0J6NzY0?oc=5",
-      "date": "2026-12-11T13:37:58.000Z"
+      "date": "2026-12-12T19:03:43.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGlOQ1BLdXJWcEJlcFJ6MVNSVnRVQ2YtRHRZTC1fU1dyS3A5ejZKZ3NNYlZadXhudkUwSzcxc2JYcWV4YVNySnpiTGZ2WU8xV1RMZURWVnpVc3lDb2FaQWliWHNIY01SanVPQy0xOEtRbWdoVmtkRGdoMUhTUzdGSllpWUx2cUJtSjFJ?oc=5",
+      "date": "2026-12-11T13:15:00.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVRmQjFNZHFFbDFpV1pNaTJPdW9sRm94WTJUMU9QcHdyV3hwbnNFampRSE9NekZ3SEk1cnl2RElJbF85THRsOU1uNk9hSmxMY0hyV0hXSDVydy1fQm1PaGgxdDdONzJqdWMzcjRycE8xODBrd25qa0hlZkswMEZkWXZiWEFvSk9WVTJJ?oc=5",
+      "date": "2026-12-12T19:03:53.000Z"
     },
     {
       "title": "- 보건복지부 대표홈페이지",
@@ -36,13 +50,6 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT09qaHFUYVNJZDBDVDlNczBISXdYU21TR1M5WTBVMi11cEdLVktrZmVGZ0k3R2ZnS3llNXFWdkRnRUZyMDY5R0U1U2lWTkpsckxYaTdGVUZOeVRRazRCZjdHbTRwbFdaRjRjNHd1Yjc2VXh5RkNyVkw4dUo3a0JjeGN0ZEE2U2t1UHJR?oc=5",
       "date": "2026-12-09T23:37:42.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVRmQjFNZHFFbDFpV1pNaTJPdW9sRm94WTJUMU9QcHdyV3hwbnNFampRSE9NekZ3SEk1cnl2RElJbF85THRsOU1uNk9hSmxMY0hyV0hXSDVydy1fQm1PaGgxdDdONzJqdWMzcjRycE8xODBrd25qa0hlZkswMEZkWXZiWEFvSk9WVTJJ?oc=5",
-      "date": "2026-12-09T23:37:43.000Z"
     },
     {
       "title": "알기쉬운 건강용어",
@@ -73,18 +80,11 @@
       "date": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "주요계획",
+      "title": "1339콜센터",
       "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVzlRZWFfckhHU2pEVVM1MldaV25zdUFkcUN5S3dLVVZmQkRzWW9IdFFRLWZaSmVMWjV0Wm5wOHhxV21aYWxaVHdNVWtTRkdULU1LUnhn?oc=5",
-      "date": "2025-12-16T12:34:32.000Z"
-    },
-    {
-      "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
-      "source": "질병관리청 감염병포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQ1Y5MHcxX3FQYWVIZ0xzdEU0bTNablRqWTV6QzZsVWZWeFNmSGEtRG9HYkJXR2xYbFVqR3RaTEIySGR0dGlGd3RIbUVya1dnZUhfQ1NpdFpGQU0?oc=5",
-      "date": "2024-06-10T03:38:59.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQU0xeUFtWTNKNnozU3h6YWV2WVBncU1oenZuMmR0R2dNMzRVUzR4QlBwaDVydWFReXgydVh0aTQ3Z0wxVjV6T3RWVVBpOEh5Ny1PVVdB?oc=5",
+      "date": "2026-08-23T23:28:53.000Z"
     }
   ]
 }
