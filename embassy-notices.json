@@ -6,7 +6,7 @@
     "안전공지": true
   },
   "errors": {
-    "공지사항": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1262000/CountryNoticeService/getCountryNoticeList?serviceKey=23e0ac38aea326db055087ef52e0d2f2a528def5f2a5a0e8070cbbbaea493d78&numOfRows=50&pageNo=1&isoCode1=TUR (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
+    "공지사항": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "안전공지": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "countries": [
@@ -1345,5 +1345,5 @@
       "file": ""
     }
   ],
-  "lastTriedAt": "2026-12-14T01:17:28.154605+00:00"
+  "lastTriedAt": "2026-12-14T19:55:54.103060+00:00"
 }
