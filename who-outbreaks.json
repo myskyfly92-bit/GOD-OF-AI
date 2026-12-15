@@ -9,6 +9,30 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "WHO launches HorizonX to test health emergency preparedness before the next crisis strikes",
+      "date": "2026-12-15T13:00:00Z",
+      "summary": "The World Health Organization (WHO) officially launched HorizonX on 7 December 2026, a global programme to test and improve global health emergency preparedness through regular simulation exercises.",
+      "link": "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "감염병 발생",
+      "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+      "date": "2026-12-15T09:41:35Z",
+      "summary": "In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and A(H9N2), mpox, Sudan virus disease, measles and Middle East Respiratory Syndrome Coronavirus (MERS-CoV). The African Region, the Region of the Americas and the Western Pacific Region rep",
+      "link": "https://www.who.int/2026-DON635",
+      "donId": "2026-DON635"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO redesignates Institut Pasteur as a Collaborating Centre for Salmonella",
+      "date": "2026-12-14T09:57:56Z",
+      "summary": "The World Health Organization (WHO) has renewed the designation of the Unité des Bactéries pathogènes entériques at Institut Pasteur, Paris, France, as a WHO collaborating centre for Salmonella for a further four-year period, from 4 December 2026 to 3 December 2030. The Centre will continue to be led by Professor François-Xavier Weill and Dr Alexandra Moura.Salmonella is a major foodborne pathogen that can spread between humans, animals, and the environment, including through contaminated food. ",
+      "link": "https://www.who.int/news/item/14-12-2026-who-redesignates-institut-pasteur-as-a-collaborating-centre-for-salmonella",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "World Rehabilitation Alliance launches Global Champions Programme on Universal Health Coverage Day",
       "date": "2026-12-11T10:09:12Z",
       "summary": "Ahead of Universal Health Coverage Day on 12 December, the World Rehabilitation Alliance, a WHO-hosted network of 120+ members working to strengthen rehabilitation in health systems and to advance functioning as a health outcome, has launched its Global Champions Programme. The programme invites people with lived experience to bring their perspective to the Alliance’s work and to discussions on rehabilitation and universal health coverage.An estimated 2.6 billion people worldwide live with a hea",
@@ -128,22 +152,6 @@
       "donId": "2026-DON631"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies",
-      "date": "2026-12-03T16:00:12Z",
-      "summary": "On 25 November 2026, the World Health Organization (WHO), the World Intellectual Property Organization (WIPO) and the World Trade Organization (WTO) held the 13th Trilateral Technical Symposium titled “Enabling Ecosystems for Local and Regional Health Products Manufacturing: Considering the Role of Trade, Intellectual Property, Artificial Intelligence and Digital Innovation.”The Symposium was hosted by WHO at the International Conference Centre Geneva, and co-organized with WIPO and WTO. WHO Ass",
-      "link": "https://www.who.int/news/item/03-12-2026-who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "WHO teams come together to strengthen One Health coordination",
-      "date": "2026-12-03T09:38:50Z",
-      "summary": "On 24–25 November 2026, the One Health Initiative organized a WHO One Health Coordination Meeting in Geneva, bringing together colleagues from 20 technical units across WHO headquarters and One Health focal points from regional offices.",
-      "link": "https://www.who.int/news/item/03-12-2026-who-teams-come-together-to-strengthen-one-health-coordination",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Influenza A(H5N1) - United States of America",
       "date": "2026-11-24T10:52:39Z",
@@ -198,15 +206,7 @@
       "summary": "Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region: Burkina Faso, Cameroon, the Central African Republic, Côte d’Ivoire, Ghana, Guinea, Liberia, Nigeria and Togo. The most recent outbreak activity has been concentrated in Burkina Faso, Côte d’Ivoire, Ghana and Liberia, including in areas close",
       "link": "https://www.who.int/2026-DON624",
       "donId": "2026-DON624"
-    },
-    {
-      "kind": "감염병 발생",
-      "title": "Shamonda virus in human - France",
-      "date": "2026-11-02T14:26:51Z",
-      "summary": "On 20 October 2026, the National IHR Focal Point (NFP) of France notified WHO regarding the first documented human infection with Shamonda virus (SHAV). The case was an immunocompromised older man from eastern France with no travel history during the preceding year. He developed severe neurological illness on 23 September 2026 and was diagnosed with severe encephalitis (brain inflammation). The patient died on 8 October 2026. SHAV is recognized primarily as an animal-associated virus, like the c",
-      "link": "https://www.who.int/2026-DON623",
-      "donId": "2026-DON623"
     }
   ],
-  "generatedAt": "2026-12-14T23:50:49.061344+00:00"
+  "generatedAt": "2026-12-15T17:31:52.978636+00:00"
 }
