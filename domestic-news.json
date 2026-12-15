@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-14T09:27:04.656Z",
+  "generatedAt": "2026-12-15T15:21:00.420Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "서울의료원, AI 기반 방문의료·연속진료체계 구축 모색",
+      "title": "영등포청과시장 인근 8중 추돌 사고... 오토바이 운전자 사망",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX0NoSDB5blh4LVE2eFZJalc2S1BfX25abkJ5dHNTQ3Q1cFc2ZlZxamlMa1o2VXpyNGJSSGhSYUdtQkJDckxFMzRUSllfM0VDOUhjYUk4TmdYbEkxd3Z6ZERuN1Q3aF9QS1ZTakNqLXNuaEcxemxxZ1h5cU45RXVQYl8zVmhIUQ?oc=5",
+      "date": "2026-12-15T07:01:00.000Z",
+      "summary": "조선일보"
+    },
+    {
+      "title": "복지부, AI 기반 지역의료 수요예측·재난대응 시스템 개발 추진",
       "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85OE50bGRQaW5xRXpQUEhiMUpESTNxYTdIVmo0Y3I2dW1mLU5CQzJNTWxOS1lvZVowclo2allleEZTWXRiV1pfRmlENS1RSUVIMGFnTGdGS3dUR0hzRVI1T0RlMHU3ZlZPNUE?oc=5",
-      "date": "2026-12-14T07:48:19.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QS2JqYVp4REVwNmdyZU4xc0lERkJRZmxnSFRiU3NXNnhOZWFTZWVJbXc1bkt4djkwdWgyVnlDcmZRR0NZaFp5T2ZySTdTSnNzTnE5NmFSUU9hSEtOeFQyNFY4cXVOMnUwUmc?oc=5",
+      "date": "2026-12-15T11:00:00.000Z",
       "summary": "의학신문"
     },
     {
-      "title": "'더 서울의사포럼' 창립…의료현장 중심 정책 개발·서울의료 발전 모색",
-      "source": "MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDWHF6LXF1dWNSVnB4UTliWFQ4bnltM1MzSTh6a09HR0haTFJOdExrN19aYTlHWnc5YWZDaVUwcndENmRLQWJ4V2FQQXZJc2FPOFdaUHNRVQ?oc=5",
-      "date": "2026-12-14T08:39:00.000Z",
-      "summary": "MEDI:GATE NEWS"
-    },
-    {
-      "title": "충주 자동차 부품 제조공장서 깔림 사고…50대 일용직 숨져",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iU0R5R3V5SE96bW5nM1pjTkVNMERDek93OGNNMXM0VDUtYmQxUlRqdkhxWEQtZVgzaVJEVm5PdlgxYnFpcTNvMnd5d1lIX1RORmNWalQzanRQZkHSAWBBVV95cUxOTEo2TXJiZTVsWGw1TzliaTdrZm1vcnoxSDhSWExJRmxiZG1RRVBpbFR0dWdvX21DeVp2MS1NZmRHTy1TME5vS0JCVHRxbkFocWFwZWFNQkZOR3R6Y2ctQjE?oc=5",
-      "date": "2026-12-14T08:15:52.000Z",
-      "summary": "연합뉴스"
-    },
-    {
-      "title": "복지부, '2026년 공공보건의료 성과보고회' 개최",
-      "source": "소셜포커스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83b2lrOWVVOHgyWGRuOUozb2FFZjI5M0dxSGc5S1BIWHpkemdTN25ncDJ4VFl1aENfd01rYjJZVTQzbDJlWDZFUjE1Q1NUVmp2QUxGcUMzNWFjdW51V1p0RDU4V3JuUm5tSmZjbDlZbEw?oc=5",
-      "date": "2026-12-14T09:01:00.000Z",
-      "summary": "소셜포커스"
-    },
-    {
-      "title": "[속보] 서울지하철 1호선 방학역 선로 위로 사다리차 레일 쓰러져‥1호선 운행 차질",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aWGVzd3YxRzlQOG5JN1ludXpiQWlGdXFkZHh5UEFyNENrYzNfaXNNTEN1YlpRcFp1eWc4TFlIeHNYMExRdTZYNXRVRWlRRTBvS0tEdUR1U21zbTNfck44bXcyeTJOY2gtOWdZZE50WjNwZktsbkZ0eNIBeEFVX3lxTE1CT1AweGpSeTBpczZiejJxZmwxMjJ2R2xCc3RLMkRIYV9vay1JcjJTVUtRaUg5UXBlbWJDam51UlFib19oMlRpTGl3eXlpVS1LOUdkUHhUWldkVFFyYUd6Z2U1bFlOZFowRTNKay03dzBob0FDdVBtTw?oc=5",
-      "date": "2026-12-14T08:27:53.000Z",
-      "summary": "MBC 뉴스"
-    },
-    {
-      "title": "한국한의학연구원, 나주 산포면 주민 100여 명 대상 한방 의료봉사",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qSy1wM3BPSmdiSE5JXzhxVXhxNEhYZmJscV9VbE9sX0ZEZjVEUjBhWXJTU3laV0hrWjNIcmxrT1UtZ1NvYTEzdDJwNVRUYmNBMVFId1I5cmlhdEcxVndYM3dSWnE?oc=5",
-      "date": "2026-12-14T08:37:47.000Z",
-      "summary": "매일일보"
-    },
-    {
-      "title": "질병으로 읽는 인간 사회의 역사",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YczR0NVpGS2NQbHItUV9KN2tuZVhDTjMtbGZ4bTgtdkdfQ0x1SmdSUDR5ajlYbVgybTF4YWlsbHFyUHd3eUlNNndZdGY4emFpNmZnaHBKMi1WblhzY3hmRTZYSUhlN0huR2dWQnpOamYwcTdG?oc=5",
-      "date": "2026-12-14T08:47:46.000Z",
-      "summary": "부산일보"
-    },
-    {
-      "title": "아이 키우기 좋은 양산, 더 촘촘한 보건의료 안전망 구축",
-      "source": "경남도민일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50NXlhc1lhbTBSc0Vsa3NYWGJldjN6dFlqTmNUaHNITFpXbXVfVjctaFltYXh6bG9OZjJ6Vl9QREgzZkVESGE0NEtqZF9VM1NPR1l5SWZodTh0cmNRY0ZMZzUyRWZxUDJ2YUE?oc=5",
-      "date": "2026-12-14T07:43:47.000Z",
-      "summary": "경남도민일보"
-    },
-    {
-      "title": "\"65세 이상 국가검진 항목 차별 부당\"…소병훈 의원, '의료급여법' 개정안 발의",
-      "source": "히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNWJ0cjFQTF9GalNPSFJGTlYyV2lJOWtOa29fd1FidkE3ZmtELWdZQW5WQmJiN3JNaEpESFdIdkhzYV9TMzF3YXBfTjBrUW9XZi0zLVdQMGp1c0ZOQnFpQmlMeDJreFBxbHlV?oc=5",
-      "date": "2026-12-14T08:35:08.000Z",
-      "summary": "히트뉴스"
-    },
-    {
-      "title": "명지병원, 현장 중심 의료혁신 위한 ‘Hi-FIRST 심포지엄’ 개최",
+      "title": "대한의학회, 제11회 이민화 의료창업상 수상자 발표",
       "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tV2JiQzE1WFZuVGt0UEtTSkVRVU1JU1c3WWdTeXJCckZfWFRNc1l5QUd6X1BGbldyU1Vad1d5cHBaSnVURjd0alY4Mm0tSE1Pd3hVRDFJZ3k0eXVrMXBGZzZ6NDRGcU0yT1E?oc=5",
-      "date": "2026-12-14T09:11:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tMXBDYV9TdDlLY2lwbXYtX2NXbV96V2lVZjZWMHI5Q1kzbU9oa253TmptbV9vU3VBU285X3JzOHBUbTlGdHR2ZkNMYXoxWTJoNXJiRVBRWEJDUTVQYVZvc3hqVGt4VXYyTEE?oc=5",
+      "date": "2026-12-15T13:47:35.000Z",
       "summary": "병원신문"
     },
     {
-      "title": "러시아 사보타주? 나토 소행?···온갖 의혹 이어지는 세르비아 공장 폭발 사고",
-      "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fVFF6REdtbG5lbUZwODZVTmZrYWNoenMzR3UtbTJqdGhwaTI4NENNWXlKeFVfdjlQU3lyWVV0VWJucWJlUTJYM2V2a0FxdzZPRnJVU3RwX3ptdw?oc=5",
-      "date": "2026-12-14T07:01:00.000Z",
-      "summary": "경향신문"
+      "title": "MetLife, 데이터 유출 공개…금융서비스 업계 사이버 사고 잇따라",
+      "source": "Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iMkl5SV9QNkIwNTR0WWYxRnFydTUzLThPanRDd3FwcWt6aVZFbUVaRzhKQkVTaXVJbndHRDBQdkJYLTJMQ2RvM0NfaTBUZENuZUlVNWx2Y0oxazc1b0hzUkJ2V2YwbnRzN05vV3RRRVc?oc=5",
+      "date": "2026-12-15T13:37:00.000Z",
+      "summary": "Investing.com 한국어"
     },
     {
-      "title": "낙상사고 잇따라",
-      "source": "제주일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jVkRsdTZLTHgtaUZnc05qNWlVUXBvTWxUNjZBYVVEOEUxM1JBNU5xV25odzhwdk04RlMzNU1hQ3BjdHd5V2F2cERHZTRkc3BfbnlZYWhyLVRFaGxfQW9LYTRhZUhfRkU?oc=5",
-      "date": "2026-12-14T08:09:11.000Z",
-      "summary": "제주일보"
+      "title": "인천시, 운영난 겪는 적십자병원 필수의료 기능 강화 추진",
+      "source": "기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40M2xoYWF3VkVGYUJ3SUFTWldQc1hzQm5OT0VKbzV1bW1xdGNiZXpKX1hUUTBLOEQtcnFWbUtoTTFNdndKUklsQ21CY2drenpxWktXUURBc0VodHlIUW9sYkJjbzlDYUhjS01DZld4UQ?oc=5",
+      "date": "2026-12-15T14:36:16.000Z",
+      "summary": "기호일보"
+    },
+    {
+      "title": "[동정] 오경재 원광대병원 공공보건의료실장, 복지부 장관상",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTEFGSF9aM2tONzdncEpIOHZlcm1EYWlPOXhTNnYzNDB4SnR2TFFYVERPSW54TENuZHFQWTRSbnN3RnNiUHNkMW1WYnRJNmpPS3pOejM1TzljbUZsN05EX2ZlWE8?oc=5",
+      "date": "2026-12-15T14:40:04.000Z",
+      "summary": "메디포뉴스"
+    },
+    {
+      "title": "'2명 사망' 차량 돌진 사고 낸 30대 운전자 구속영장 기각(종합)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3V3QzTkFrRDhvT3lJamRXdTRMSUFvY1Y1SlhUNHhrVDQ2WlV4aXotbkg3WGFTcmhkRzR3LWxiOFFHYkVCc21ZRzRPWE5hWkdwek5ucXNBdk9BZk3SAWBBVV95cUxPT21zZDNyOUhQVkltdFdvSklQdTBrZElpbVJ2NmRZdGlVYlBsNWFOZFBQd3U1OXZtcnhPNF9fajhpS2VCRVFOUkpaQTBUVG5saklRUnd3NmEzcUw2bEhZRUE?oc=5",
+      "date": "2026-12-15T09:10:34.000Z",
+      "summary": "연합뉴스"
+    },
+    {
+      "title": "AI로 지역 의료수요 예측…재난 시 환자 이송 지원",
+      "source": "메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Hd0VmeWw3U1htTS1pUF9LNWtIcEFQVjY4MkQ4dUhsU0ZyVFo3VFZTRWZnczZ2d2tCMkVCM2hCX3o5aGF1M083YzFHRlREazBHUmt1dTNUdHM4b2NTN1RqX0lHaXlsSWRuWlYzejVEQTE?oc=5",
+      "date": "2026-12-15T08:44:35.000Z",
+      "summary": "메디칼타임즈"
+    },
+    {
+      "title": "지멘스 헬시니어스, 시화병원 핵의학센터에 PET/CT 공급 예정",
+      "source": "MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VQzMzbmtqcWFSNTZmTFc3Q2xPZkVfVDMzZHAwczgwOElJNGlDYzVsZUIxQW1FdndINm5CdTBKWGxIS0dHNklxakFtcEVxRUpGM2lUNlZ1SQ?oc=5",
+      "date": "2026-12-15T11:27:00.000Z",
+      "summary": "MEDI:GATE NEWS"
+    },
+    {
+      "title": "[사건사고] 8중 추돌 사고로 1명 사망…\"브레이크 말 안 들어\" 진술",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UV0liM0pqUTAwRW1Oa1lVdjBxRDBDUkdPY2JRRFp2LU5WT2RIa1VpZjV6bUttVk1YenZyWDNXOHduM2lMVFByVERsdldxUTd4ZExVQkFaWjcwRVlHU0c4eW5lbjhpQms?oc=5",
+      "date": "2026-12-15T12:06:00.000Z",
+      "summary": "연합뉴스TV"
+    },
+    {
+      "title": "[분석] 의료행위 재평가, 권고와 수가 변경 사이에 남은 절차",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WM3I3alk0Y3hjQ3lBckVXcDZNZWpkS1oxQjBIWXZtOGtRRkhseUhsV0JOdW5JQXNEWFFZWWJveFdzWHo2WUs3VlVqZ1J6OWhFcUllODBSUTRFdi1ZakF4TXhEcE4?oc=5",
+      "date": "2026-12-15T14:05:58.000Z",
+      "summary": "메디포뉴스"
+    },
+    {
+      "title": "의료 수요 예측·재난 대비에 AI 활용한다",
+      "source": "병원신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvNUoxc0h0MkdoaFVPR283T0RXczF1ZVNNYzI3cHd4SVhhY01GVEtndEYxVUFCejFGbXhabDBMYVBGUTllUWc1TDczc2VZYWRRemhTY284MjVGa0p3ZUhWX3lqU3dyUFN2enc?oc=5",
+      "date": "2026-12-15T08:40:00.000Z",
+      "summary": "병원신문"
     }
   ]
 }
