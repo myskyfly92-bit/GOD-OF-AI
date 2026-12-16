@@ -1,6 +1,52 @@
 {
-  "generatedAt": "2026-12-16T11:57:56.912Z",
+  "generatedAt": "2026-12-16T21:27:06.989Z",
   "items": [
+    {
+      "title": "안성 원곡면 공장 화재 발생…2시간여 만에 초진",
+      "source": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCY3ZaV2xaVmh2S3ZSa01zRWc0SGk3S00xQm9VNDYxSUZaWE9MQl9XeTFOTk5fdjRxalpfYXI4NEVVazAyVFVRd1RIMnc5ZFN6VHB3OA?oc=5",
+      "date": "2026-12-16T20:49:50.000Z",
+      "lang": "ko",
+      "titleKo": "안성 원곡면 공장 화재 발생…2시간여 만에 초진",
+      "count": 8,
+      "sources": [
+        "알아랍 알야움",
+        "인터넷 출처",
+        "스포츠 스타디움",
+        "주@ item: inlistbox range in months",
+        "샤팍뉴스",
+        "Shams TV"
+      ],
+      "related": [
+        {
+          "titleKo": "미국 휴스턴 인근 석유화학 공장 화재, 부상자 없음, 주민들에게 외출 자제 경고",
+          "source": "알아랍 알야움",
+          "link": "https://www.arabstoday.net/1152/204509-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%85%D8%B5%D9%86%D8%B9-%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%B3%D9%83%D8%A7%D9%86-%D8%A8%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%A1-%D9%81%D9%8A"
+        },
+        {
+          "titleKo": "보세요... 미국 휴스턴주 석유화학 공장에서 대형 화재가 발생했고 당국이 경고를 발령했습니다.",
+          "source": "인터넷 출처",
+          "link": "https://msader-ye.net/muta.php?no=4952770"
+        },
+        {
+          "titleKo": "휴스턴 인근 석유화학 공장에서 대형 화재 발생, 주민들에게 경고",
+          "source": "스포츠 스타디움",
+          "link": "https://www.alestad.com/186084/%D8%AD%D8%B1%D9%8A%D9%82-%D9%87%D8%A7%D8%A6%D9%84-%D9%81%D9%8A-%D9%85%D8%B5%D9%86%D8%B9-%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D9%82%D8%B1%D8%A8-%D9%87%D9%8A%D9%88/"
+        },
+        {
+          "titleKo": "긴급| 미국 휴스턴 인근 석유화학 공장에서 대형 화재 발생",
+          "source": "주@ item: inlistbox range in months",
+          "link": "https://www.elaosboa.com/3057461/"
+        },
+        {
+          "titleKo": "미국.. 휴스턴 인근 석유화학 공장 화재로 학교와 도로 폐쇄",
+          "source": "샤팍뉴스",
+          "link": "https://www.shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%85%D8%B5%D9%86%D8%B9-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D9%8A%D8%BA%D9%84%D9%82-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%B7%D8%B1%D9%82%D8%A7-%D9%82%D8%B1%D8%A8-%D9%87%D9%8A%D9%88%D8%B3%D8%AA%D9%86"
+        }
+      ],
+      "tag": "공장·플랜트",
+      "sourceOrig": "이투데이"
+    },
     {
       "title": "서울소방, 리튬이온배터리 화재 대응 소화수조 개발",
       "source": "세이프투데이",
@@ -12,14 +58,14 @@
       "body": "서울소방재난본부(본부장 홍영근)는 전국 최초로 ‘개인형 이동장치 리튬이온배터리 화재 대응 소화수조(이하 소화수조)’를 개발해 서울시 내 모든 소방서에 보급했다고 12월16일 밝혔다. 전동킥보드와 전기자전거 등은 가정 내에서 보관하거나 충전하는 경우가 많아 배터리 화재 발생 시 열폭주로 불길이 빠르게 번지고 다량의 연기가 발생해 큰 인명피해로 이어질 우려가 있다.실제 서울소방재난본부가 작년 10월1일 노원구 재건축 예정 아파트에서 실내 배터리 충전 환경을 가정해 실시한 실물 화재 실험에서는 발열 패드에 전원을 공급한 지 약 9분 만에\n서울소방재난본부(본부장 홍영근)는 전국 최초로 &lsquo;개인형 이동장치 리튬이온배터리 화재 대응 소화수조(이하 소화수조)&rsquo;를 개발해 서울시 내 모든 소방서에 보급했다고 12월16일 밝혔다.\n그동안 개인형 이동장치 배터리 화재를 진압하기 위해 일반적인 화재진압 방식과 같이 다량의 물을 뿌려 소화할 수밖에 없어 열폭주, 재발화 위험에 노출되어 안전성을 담보하기 어려웠다\n이에 서울소방재난본부는 개인형 이동장치에 사용되는 리튬이온배터리의 화재 특성을 고려해 주거 공간 등 협소한 장소에서도 소방대원이 신속하게 설치&middot;사용할 수 있는 소화수조를 개발했다.\n올해 6월부터 9월까지 개인형 이동장치 리튬이온배터리 화재 사례 분석과 시장조사를 거쳐 소화수조 크기와 재질 등 규격을 정했으며, 10월에는 시제품을 활용한 재현실험을 통해 화재진압 효과와 사용 편의성을 검증하고 개선 사항을 보완했다.\n재현실험은 소방청 국립소방연구원에서 국제공인시험기관인 화재감정연구센터와 공동으로 진행했다. 전기자전거 배터리의 열폭주 유도실험을 총 4회 실시해 소화수조 사용 여부에 따른 화재진압 효과를 비교&middot;분석했다.",
       "bodyKo": "서울소방재난본부(본부장 홍영근)는 전국 최초로 ‘개인형 이동장치 리튬이온배터리 화재 대응 소화수조(이하 소화수조)’를 개발해 서울시 내 모든 소방서에 보급했다고 12월16일 밝혔다. 전동킥보드와 전기자전거 등은 가정 내에서 보관하거나 충전하는 경우가 많아 배터리 화재 발생 시 열폭주로 불길이 빠르게 번지고 다량의 연기가 발생해 큰 인명피해로 이어질 우려가 있다.실제 서울소방재난본부가 작년 10월1일 노원구 재건축 예정 아파트에서 실내 배터리 충전 환경을 가정해 실시한 실물 화재 실험에서는 발열 패드에 전원을 공급한 지 약 9분 만에\n서울소방재난본부(본부장 홍영근)는 전국 최초로 &lsquo;개인형 이동장치 리튬이온배터리 화재 대응 소화수조(이하 소화수조)&rsquo;를 개발해 서울시 내 모든 소방서에 보급했다고 12월16일 밝혔다.\n그동안 개인형 이동장치 배터리 화재를 진압하기 위해 일반적인 화재진압 방식과 같이 다량의 물을 뿌려 소화할 수밖에 없어 열폭주, 재발화 위험에 노출되어 안전성을 담보하기 어려웠다\n이에 서울소방재난본부는 개인형 이동장치에 사용되는 리튬이온배터리의 화재 특성을 고려해 주거 공간 등 협소한 장소에서도 소방대원이 신속하게 설치&middot;사용할 수 있는 소화수조를 개발했다.\n올해 6월부터 9월까지 개인형 이동장치 리튬이온배터리 화재 사례 분석과 시장조사를 거쳐 소화수조 크기와 재질 등 규격을 정했으며, 10월에는 시제품을 활용한 재현실험을 통해 화재진압 효과와 사용 편의성을 검증하고 개선 사항을 보완했다.\n재현실험은 소방청 국립소방연구원에서 국제공인시험기관인 화재감정연구센터와 공동으로 진행했다. 전기자전거 배터리의 열폭주 유도실험을 총 4회 실시해 소화수조 사용 여부에 따른 화재진압 효과를 비교&middot;분석했다.",
       "tried": true,
-      "count": 10,
+      "count": 9,
       "sources": [
         "한국지방정부신문",
         "보건환경신문",
         "세이프투데이",
-        "더팩트",
         "서남투데이",
-        "톱뉴스"
+        "톱뉴스",
+        "한국IT산업뉴스"
       ],
       "related": [
         {
@@ -33,11 +79,6 @@
           "link": "http://www.kimin071.kr/news/articleView.html?idxno=2008476"
         },
         {
-          "titleKo": "서울시, 전국 최초 리튬이온배터리 화재 전용 소화수조 개발",
-          "source": "더팩트",
-          "link": "https://news.tf.co.kr/read/life/2400938.htm"
-        },
-        {
           "titleKo": "서울시, 전국 최초 리튬이온배터리 화재 대응 맞춤형 소화수조 개발",
           "source": "서남투데이",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMcGllR3pKdnBYanVOYTgwWnltUGRUQ0lVOHFOQnY0Q1dwNTloTXE4TURGM2tjOG91allNVVFfZzVqQU9hRUN1SGN4TXpHUEVQTnlCT0VHUGxmdw?oc=5"
@@ -46,10 +87,115 @@
           "titleKo": "서울시, 전동킥보드 배터리 화재 잡는 소화수조 전국 첫 개발…소방서 54세트 보급",
           "source": "톱뉴스",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBER2d6LTdlcXAtR21DT0VqNUZtY3FFTjVtMHhvSFVPSzd5eThUWnZJOEdJYzFzeWtnQ1IxdDFRZlJXX0huRUhCUTZkajllVGhBVlZsaWVaclN3cXljLVRYMDBXNzQ0WlI1ZlBpYXFXVQ?oc=5"
+        },
+        {
+          "titleKo": "전기자전거 배터리 화재, 1~2분 만에 진화…서울시, 전국 최초 소화수조 54세트 보급",
+          "source": "한국IT산업뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsbnRwdjhtT2VXTVVuMG52VVB5QVo3cnVadXNvSzRtcGZkMkt3SGxCTzd3VTc0ZUxmT015ZWZoSzB4R254WUFoc1pKbURrZw?oc=5"
         }
       ],
       "tag": "전기·배터리",
       "sourceOrig": "세이프투데이"
+    },
+    {
+      "title": "하노이의 한 아파트 건물 오래된 창고에서 화재가 발생해 소화기 여러 대가 폭발했습니다.",
+      "source": "Vietnam.vn",
+      "link": "https://www.vietnam.vn/ko/chay-khu-vuc-de-cu-tai-chung-cu-o-ha-noi-nhieu-binh-cuu-hoa-phat-no",
+      "date": "2026-12-16T09:12:28.000Z",
+      "lang": "ko",
+      "titleKo": "하노이의 한 아파트 건물 오래된 창고에서 화재가 발생해 소화기 여러 대가 폭발했습니다.",
+      "url": "https://www.vietnam.vn/ko/chay-khu-vuc-de-cu-tai-chung-cu-o-ha-noi-nhieu-binh-cuu-hoa-phat-no",
+      "body": "최근 하노이 호앙리엣 동 라이스 아파트 단지 안뜰에 있는 중고품 보관소에서 화재가 발생했습니다. 화재 당시 높은 온도로 인해 소화기가 과압되어 폭발했습니다.\n0 하노이 시 경찰에 따르면, 12월 11일 오전 0시 40분경, 하노이시 호앙리엣동 떠이남린담 신도시에 위치한 라이스 아파트 건물 안뜰 임시 창고에서 화재가 발생했다는 신고가 114 긴급지휘센터에 접수되었습니다.\n하노이시 경찰지휘정보센터는 소방, 구조 및 구호 활동을 위해 소방구조팀 12호와 13호, 그리고 소방차 2대를 현장에 파견했습니다.\n화재 현장에서 화재 발생 구역은 약 10제곱미터였으며, 임시로 방수포로 둘러싸여 있었고 소화기를 포함한 많은 오래된 물건들이 있었다.\n경찰에 따르면 화재 발생 당시 고온으로 인해 소화기 내부의 압축 가스가 팽창하여 실린더 용량을 초과하는 압력이 발생했고, 이로 인해 폭발이 일어났다고 합니다.",
+      "bodyKo": "최근 하노이 호앙리엣 동 라이스 아파트 단지 안뜰에 있는 중고품 보관소에서 화재가 발생했습니다. 화재 당시 높은 온도로 인해 소화기가 과압되어 폭발했습니다.\n0 하노이 시 경찰에 따르면, 12월 11일 오전 0시 40분경, 하노이시 호앙리엣동 떠이남린담 신도시에 위치한 라이스 아파트 건물 안뜰 임시 창고에서 화재가 발생했다는 신고가 114 긴급지휘센터에 접수되었습니다.\n하노이시 경찰지휘정보센터는 소방, 구조 및 구호 활동을 위해 소방구조팀 12호와 13호, 그리고 소방차 2대를 현장에 파견했습니다.\n화재 현장에서 화재 발생 구역은 약 10제곱미터였으며, 임시로 방수포로 둘러싸여 있었고 소화기를 포함한 많은 오래된 물건들이 있었다.\n경찰에 따르면 화재 발생 당시 고온으로 인해 소화기 내부의 압축 가스가 팽창하여 실린더 용량을 초과하는 압력이 발생했고, 이로 인해 폭발이 일어났다고 합니다.",
+      "tried": true,
+      "count": 8,
+      "sources": [
+        "튀르키예 속보",
+        "Vietnam.vn",
+        "Dubai Eye 103.8",
+        "쿨 알아랍",
+        "Gulf News",
+        "Reuters"
+      ],
+      "related": [
+        {
+          "titleKo": "터키 아그리주 석탄 창고 화재가 주택으로 번짐",
+          "source": "튀르키예 속보",
+          "link": "https://turkey-breaking.com/news/2026/12/16/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D8%BA%D8%B1%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9-%D9%81%D8%AD%D9%85/"
+        },
+        {
+          "titleKo": "터키 오르두주 주거용 건물 창고 화재",
+          "source": "튀르키예 속보",
+          "link": "https://turkey-breaking.com/news/2026/12/16/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D9%88%D8%B1%D8%AF%D9%88-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9-%D8%A8%D9%86%D8%A7%D9%8A%D8%A9/"
+        },
+        {
+          "titleKo": "쿠축체크메제 지역 주택 건물 화재",
+          "source": "튀르키예 속보",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN1ZZMDZHQWNCWUYzMWhLekFSb053aWo3ZURzOUtRMmlpV0ozWEtyelRLQW5Oa0FxQ2tKRElNcHhrQWdtMkk2VjRqQUxhQ3BVU2NRWlk5ejRKWVV6THAwcU51WGt6cFZOTnJHeGtuX05CV19EbGRlQjZjeGd2a1VpTnNSa25mTjRkU1pTX0kwR3NqcVpSTS1Gc1BYSHc3QVdZbURMRkxGQ3RmRnRZaklnZEtkMDE0cGJ2VVMyZTVKVGpuQWpvY3BNMzhSTXp4Z2M1WUtreEItZ1JKU3RvVGxiWXJfcjdoeE52RFhiN1QzcTdwWVJSMmp0dnZ0bE5BeTVUakRnY3RHWXB2VUswUXN1TDlaekFmcTEwU0IyWmNB?oc=5"
+        },
+        {
+          "titleKo": "아부다비 당국, 무사파 건물 화재 진압",
+          "source": "Dubai Eye 103.8",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN01SUGRCRmpyZGpKNHo2d0VremRncGpMdWluV1dzN1RWTXdIbVlQWFJjTURDSjRNeU9aNzNBOXZLaVUzeGwyc01YWFU0SkZqMjNrSWw4d2NmU09tSm1fY1NfVFlUcHBCcEktUmo5RGlaZFhndUJfLVdnci1tS2RaT3FPNU9oZVBEN3gzRnNwMmFteU11OWZOeXI3VDlnOWxX?oc=5"
+        },
+        {
+          "titleKo": "비트 타흐우타: 주거용 건물 화재로 여성 1명 사망, 어린이 2명 구조",
+          "source": "쿨 알아랍",
+          "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPRHA5RjFCT05lRkgwMG5FRnlDNkNGQjdGakRkVXI4c0lIWFFVNEtuU3Fveklla3o4VFJ4NGlYVlhfT1VtQzBzdUxEQlZ3ajNNR3BaTGFQT3c0cVF4cXpGUzVsZ2VTdXJjQWtROVN1Rk1TRUhuTW1LR3VXMURpR3VTcnVseG1uTllqSzluZXdGM25vRXNSbDFFYi1pakxTV1VtNUR2am5EYmZHMFJQTkhwbHhzNlVuY1NfNWtYWU1PQVpTS2JnTTdZZng1aXF4SFRJdTVNUG9pM2JrODVEZGZodGRweUFlOGc4Yl8tVmU0NGt0aUhuUjJBWXZxTHpscE4xZTU1MndLY3o1WUdhQWVzQ2YtVUhoTUhsNUE2RUNHMmFVX3MyQzgwUlVXZmJIMnllTFo5bEZnZVFjMWgyZHhNTTdCRVItdXlNNXRaa2h4eTVpXzJQZXQ5UmZMMXAxSEdqTEh6MUpCNDJpVlo0Ul9nSkxNMnZZdm0xaENCWTNsSlc4N0d3U0tYWlptUDN6QlFNdG9tVS1HYnVHU1BDMHVlVkhVekxvTk01eG9CU1dMTUozelpCTllUSjBpcldsX3RCWHRkbldvTGEwdXZFbUhxMEdEYUtfd2hPR2x4VEc1bWRkMTM3T2dybTREYTg1M3U4WTZRSU50bDU2S0hES2NqUkZkbVJtRVVkU3BDQTRmV0RzdlJLajk4eTJEQ1FmMmhvUVFDcm9lUVFub3lCUERN0gFKQVVfeXFMTlpCa1FYVTI1a3UtbUFaSHpGMnVJYVZPZ180Y0xBamFDNzU3VGYtYXZsTjVXMldvNzVyR1JQa2dRNE9nVGc0QkRuSmc?oc=5"
+        }
+      ],
+      "tag": "숙소·창고",
+      "sourceOrig": "Vietnam.vn"
+    },
+    {
+      "title": "겨울철 화재예방 현장 안전지도 실시",
+      "source": "경남포스트",
+      "link": "https://gyeongnampost.com/post/zdF7lczz",
+      "date": "2026-12-16T09:10:05.000Z",
+      "lang": "ko",
+      "titleKo": "겨울철 화재예방 현장 안전지도 실시",
+      "url": "https://gyeongnampost.com/post/zdF7lczz",
+      "body": "울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다. 이번 방문은 화재 발생 시 자력 대피가 어려운 고령․와상 환자가 다수 입원해 있는 요양병원의 특성을 고려…\n가 − 가 + 선호 출처 추가 울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다.\n동부소방서 및 병원 관계자 10여 명이 참석해 ▲층별 피난시설 및 방화문 폐쇄․훼손여부 확인 ▲관계인 초기 소화 및 환자 유형별 피난계획 수립 확인 ▲ 소방시설 정상 작동 여부 등을 확인한다. 또한 ▲겨울철 전기․난방용품 안전사용 및 화기 취급 주의사항도 안내할 예정이다\n동부소방서 관계자는 “요양병원은 화재 시 다수의 인명피해로 이어질 우려가 큰 대표적인 피난약자시설”이라며 “관계자 중심의 자율 안전관리 체계를 확립하고, 실제 상황에 즉각 대응할 수 있도록 평소 피난 유도훈련과 시설 점검에 만전을 기해달라”라고 전했다.\n카카오톡으로 보내기 gyeongnampost.com/post/ zdF7lczz 링크 복사 링크 복사 BAND 밴드 페이스북 X 스레드 blog 블로그 광고 1인 언론사 자동화 솔루션 보도자료 리라이팅부터 오피니언·데이터탐사보도까지 자동 발행",
+      "bodyKo": "울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다. 이번 방문은 화재 발생 시 자력 대피가 어려운 고령․와상 환자가 다수 입원해 있는 요양병원의 특성을 고려…\n가 − 가 + 선호 출처 추가 울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다.\n동부소방서 및 병원 관계자 10여 명이 참석해 ▲층별 피난시설 및 방화문 폐쇄․훼손여부 확인 ▲관계인 초기 소화 및 환자 유형별 피난계획 수립 확인 ▲ 소방시설 정상 작동 여부 등을 확인한다. 또한 ▲겨울철 전기․난방용품 안전사용 및 화기 취급 주의사항도 안내할 예정이다\n동부소방서 관계자는 “요양병원은 화재 시 다수의 인명피해로 이어질 우려가 큰 대표적인 피난약자시설”이라며 “관계자 중심의 자율 안전관리 체계를 확립하고, 실제 상황에 즉각 대응할 수 있도록 평소 피난 유도훈련과 시설 점검에 만전을 기해달라”라고 전했다.\n카카오톡으로 보내기 gyeongnampost.com/post/ zdF7lczz 링크 복사 링크 복사 BAND 밴드 페이스북 X 스레드 blog 블로그 광고 1인 언론사 자동화 솔루션 보도자료 리라이팅부터 오피니언·데이터탐사보도까지 자동 발행",
+      "tried": true,
+      "count": 8,
+      "sources": [
+        "중부시사신문",
+        "내외뉴스통신",
+        "경남포스트",
+        "글로벌뉴스통신GNA",
+        "경찰연합신문",
+        "경상일보"
+      ],
+      "related": [
+        {
+          "titleKo": "광명소방서, 겨울철 화재예방을 위한 KTX광명역 관서장 현장안전지도 실시",
+          "source": "중부시사신문",
+          "link": "https://www.gninews.co.kr/news/article.html?no=903967"
+        },
+        {
+          "titleKo": "부천소방서, 겨울철 반복화재 공장 현장안전지도 실시",
+          "source": "내외뉴스통신",
+          "link": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1078383"
+        },
+        {
+          "titleKo": "현장 위험요인 미리 살펴 겨울철 공장 화재 막는다",
+          "source": "경남포스트",
+          "link": "https://gyeongnampost.com/post/sArhtf2J"
+        },
+        {
+          "titleKo": "서울주소방서, 건설현장 겨울철 화재예방 현장지도 나서",
+          "source": "글로벌뉴스통신GNA",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91Tjg0RDhpem5oNGh3NUVtTi12d1E4QVlXMzU5QmVhWG8wZndXZFBuYnVIcGxDcDMxcEdKLUVVYkNrdC1wY0RSRl9RYTVDdkVFTzRfaDFOV194dTVqaVJWQVlmY0FkR2RHcjRrT2RxNE02eGc3?oc=5"
+        },
+        {
+          "titleKo": "울산 서울주소방서 건설현장 겨울철 화재예방 현장지도 나서:경찰연합신문",
+          "source": "경찰연합신문",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bjhQYmI1VDBvS2RkWm9jaW5OSU0xMW5sWUNaRXZ3UFVETF9XcDBPYXVMX3Exc3hMVlRTY1V1NGZiQVRpMEhmNXNDSEVQei1VcU9uLU5WV2lkTkZp0gFsQVVfeXFMTTQ5NzgtNEU3MC1ZUl90YnpHTGFjdTRMUWgxQXlmbzBkWDl5aFhTLUtMSmd3a1ZxZms4S1VKQXpSSG5MRFZVOFJPWDNUeVFWWHd5ZElOQ3kwRTlwQndzUlhqX0JIT3JJRUI1bTNS?oc=5"
+        }
+      ],
+      "tag": "공장·플랜트",
+      "sourceOrig": "경남포스트"
     },
     {
       "title": "SK하이닉스, 신규 팹에 AMR 전용 충전실 설계···배터리 화재 선제 대응",
@@ -62,11 +208,17 @@
       "body": "[녹색경제신문 = 김지윤 기자] SK하이닉스가 신규 반도체 팹(Fab) 설계에 자율이동로봇(AMR) 전용 충전공간을 반영하고 있는 것으로 파악됐다. 신규 팹에 상당한 규모의 AMR이 투입될 것으로 예상되는 가운데 배터리 화재 위험을 최소화하기 위해 설계 단계부터 로봇 전용 안전 인프라 구축에 나선 것이다.16일 본지 취재를 종합하면 SK하이닉스는 신규 팹 내 AMR 전용 충전공간을 별도로 마련하고 배터리 화재에 대응할 수 있는 소방설비를 구축하는 방안을 추진하고 있다. 충전공간에는 배터리 화재 진압용 소화약제 설비 등이 반영되는 것\n삼성전자 역시 AMR 운용 과정에서 발생할 수 있는 배터리 화재에 대비해 유사한 안전설비 구축을 추진 중인 것으로 알려졌다. 국내 양대 반도체 제조기업이 AMR 도입 확대에 발맞춰 로봇 전용 안전 인프라 확보에 나서는 모습이다. 반도체 팹의 특성상 단 한 대의 AMR에서 화재가 발생하더라도 연기와 오염물질이 생산시설 내부로 확산되면서 팹 전체의 가동 중단으로 이어질 수 있기 때문이다.\n반도체 팹 설계에 관여하고 있는 한 업계 관계자는 \"확실히 양사 모두 신규 팹에는 AMR을 적극적으로 도입하려 하고 있는데 가장 큰 리스크는 역시 배터리 화재\"라며 \"일반적으로 AMR이 팹을 돌아다닐 때 화재가 날 확률은 극히 낮고 충전 중 화재를 예방하는 데에 주요 설비가 들어간다\"고 말했다.\n이어 \"화재 리스크 때문에 기업들이 AMR에 리튬인산철(LFP) 배터리를 탑재하는 것을 우선 고려하고 있고 삼원계 배터리 탑재는 가격이나 화재 안전성 면에서 채택될 가능성이 낮아보인다\"며 \"다만 LFP 배터리도 열폭주가 덜한 것이지 화재 위험은 상존하기 때문에 충전 공간을 생산공정과 완전히 분리하는 방화구획 방식을 택한 것\"이라고 말했다.",
       "bodyKo": "[녹색경제신문 = 김지윤 기자] SK하이닉스가 신규 반도체 팹(Fab) 설계에 자율이동로봇(AMR) 전용 충전공간을 반영하고 있는 것으로 파악됐다. 신규 팹에 상당한 규모의 AMR이 투입될 것으로 예상되는 가운데 배터리 화재 위험을 최소화하기 위해 설계 단계부터 로봇 전용 안전 인프라 구축에 나선 것이다.16일 본지 취재를 종합하면 SK하이닉스는 신규 팹 내 AMR 전용 충전공간을 별도로 마련하고 배터리 화재에 대응할 수 있는 소방설비를 구축하는 방안을 추진하고 있다. 충전공간에는 배터리 화재 진압용 소화약제 설비 등이 반영되는 것\n삼성전자 역시 AMR 운용 과정에서 발생할 수 있는 배터리 화재에 대비해 유사한 안전설비 구축을 추진 중인 것으로 알려졌다. 국내 양대 반도체 제조기업이 AMR 도입 확대에 발맞춰 로봇 전용 안전 인프라 확보에 나서는 모습이다. 반도체 팹의 특성상 단 한 대의 AMR에서 화재가 발생하더라도 연기와 오염물질이 생산시설 내부로 확산되면서 팹 전체의 가동 중단으로 이어질 수 있기 때문이다.\n반도체 팹 설계에 관여하고 있는 한 업계 관계자는 \"확실히 양사 모두 신규 팹에는 AMR을 적극적으로 도입하려 하고 있는데 가장 큰 리스크는 역시 배터리 화재\"라며 \"일반적으로 AMR이 팹을 돌아다닐 때 화재가 날 확률은 극히 낮고 충전 중 화재를 예방하는 데에 주요 설비가 들어간다\"고 말했다.\n이어 \"화재 리스크 때문에 기업들이 AMR에 리튬인산철(LFP) 배터리를 탑재하는 것을 우선 고려하고 있고 삼원계 배터리 탑재는 가격이나 화재 안전성 면에서 채택될 가능성이 낮아보인다\"며 \"다만 LFP 배터리도 열폭주가 덜한 것이지 화재 위험은 상존하기 때문에 충전 공간을 생산공정과 완전히 분리하는 방화구획 방식을 택한 것\"이라고 말했다.",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
         "녹색경제신문"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "SK하이닉스, 신규 팹에 AMR 전용 충전공간 설계···배터리 화재 선제 대응",
+          "source": "녹색경제신문",
+          "link": "https://www.greened.kr/news/articleView.html?idxno=357681"
+        }
+      ],
       "tag": "전기·배터리",
       "sourceOrig": "녹색경제신문"
     },
@@ -81,14 +233,12 @@
       "body": "[서울=뉴시스] 조성우 기자 = 16일 서울 서대문구의 한 빌라에서 화재가 발생해 소방대원들이 현장을 살펴보고 있다. 2026.12.16. xconfind@newsis.com",
       "bodyKo": "[서울=뉴시스] 조성우 기자 = 16일 서울 서대문구의 한 빌라에서 화재가 발생해 소방대원들이 현장을 살펴보고 있다. 2026.12.16. xconfind@newsis.com",
       "tried": true,
-      "count": 10,
+      "count": 4,
       "sources": [
         "알사아 네트워크",
         "이라크 국영통신(INA)",
         "뉴시스",
-        "Vietnam.vn",
-        "경남포스트",
-        "FPN-소방방재신문"
+        "시사코리아"
       ],
       "related": [
         {
@@ -102,22 +252,12 @@
           "link": "https://ina.iq/ar/international/282797-.html"
         },
         {
-          "titleKo": "닌빈시 남쭉 성당 화재 현장.",
-          "source": "Vietnam.vn",
-          "link": "https://www.vietnam.vn/ko/hien-truong-vu-chay-nha-tho-giao-xu-nam-truc-o-ninh-binh"
-        },
-        {
-          "titleKo": "현장 위험요인 미리 살펴 겨울철 공장 화재 막는다",
-          "source": "경남포스트",
-          "link": "https://gyeongnampost.com/post/sArhtf2J"
-        },
-        {
-          "titleKo": "거제소방서, 겨울철 화재 예방 위한 ‘관서장 현장 안전행보’ - FPN-소방방재신문",
-          "source": "FPN-소방방재신문",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zSk5EMnp3M3hoT0xiVm1HZVF4MWlzektrQjV6Zm1FaXRaY1Izb0pJbXQzc1BtUWNKVmdoSFhWT2l5amZ3QUE?oc=5"
+          "titleKo": "기계실 화재로 문 닫은 남동수영장…남동구의회, 복구 현장 직접 살폈다",
+          "source": "시사코리아",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95Z2RJbDVWMkUzZ2JZQ0xrMmVEUHVkeUZkS3pZdEx1aGJHcGoxSGJsVHVZdTVXZVZzdzJ0UXp2VmpkNjVtbUE?oc=5"
         }
       ],
-      "tag": "공장·플랜트",
+      "tag": "기타",
       "sourceOrig": "뉴시스"
     },
     {
@@ -131,14 +271,12 @@
       "body": "لقي شخصان، يُرجّح أنهما عاملان أجنبيان، مصرعهما صباح اليوم الأربعاء، إثر اندلاع حريق في مستودع يقع في منطقة مفتوحة في عين فيرد. ووصلت الطواقم الطبية إلى المكان برفقة طواقم الإطفاء، وعثرت على شخصين فا\nولم تُعرف بعد ملابسات اندلاع الحريق أو هوية الضحيتين.\nبيان صادر عن مكتب كايد ظاهر، الناطق الرسمي للإعلام العربي في سلطة الإطفاء والإنقاذ: عملت طواقم الإطفاء والإنقاذ من محطة نتانيا على إخماد الحريق، وخلال التمشيط داخل المبنى، عثرت على شخصين عالقين بداخله.\nوأضاف أن الطواقم تمكنت من إخراجهما وتسليمهما إلى الطواقم الطبية، التي أقرت وفاتهما في المكان.\nوأشار أنه تم استدعاء محقق حرائق للوقوف على أسباب اندلاع الحريق وملابساته.",
       "bodyKo": "오늘 수요일 아침, 아인 베르드(Ain Veret)의 개방 지역에 위치한 창고에서 화재가 발생하여 외국인 노동자로 추정되는 2명이 사망했다. 의료진이 소방대와 함께 현장에 도착하여 두 명의 사망자를 발견했다.\n화재 발생 경위와 사망자 신원은 아직 밝혀지지 않았습니다.\n소방구조청 아랍어 언론 대변인 카이드 자헤르 사무실 성명: 네타냐 소방서 소방구조대가 화재 진압 작업을 벌였으며, 건물 내부를 수색하는 과정에서 건물 안에 갇힌 2명을 발견했습니다.\n그는 구조대원들이 두 사람을 꺼내 의료진에게 인계했으며, 의료진이 현장에서 두 사람의 사망을 확인했다고 덧붙였습니다.\n화재 발생 원인과 경위를 파악하기 위해 화재 조사관을 불러들였다고 밝혔습니다.",
       "tried": true,
-      "count": 9,
+      "count": 5,
       "sources": [
         "쿨 알아랍",
         "모멘츠 뉴스",
         "자드 알-우르둔 뉴스",
-        "Gulf News",
-        "튀르키예 속보",
-        "Dubai Eye 103.8"
+        "Gulf News"
       ],
       "related": [
         {
@@ -149,7 +287,7 @@
         {
           "titleKo": "예루살렘 고층 건물 화재로 4명 부상, 6명 고립되어 구조",
           "source": "자드 알-우르둔 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeGRzMEtwdVJ0YWFxREs0b2FZQU9Dc3N5Yk4zekRUY3otN0gxdUkyX3NXT1NFSnVVMWoxeUdDT2c4X0lZZ011aXlQYlNuSUtIeGF3M3dWNURpUGtEMjlNTEhkUWd3amZHb3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2azE4N016UGJhb1dyZVNZUEdQeUdTbVpHN3BCSnE3eGduUnlvMXR4NnlzN2w4V0ExbzE3ZTF4Mml2Zmp4YTQ2M0N2RzhFcV91a2dKQVpXNEltWHJwYXdBR2Z1d25KOXlWUHc?oc=5"
         },
         {
           "titleKo": "예루살렘: 20층 건물 화재로 부상자 및 고립자 발생, 진압 시도 중",
@@ -160,11 +298,6 @@
           "titleKo": "쿠웨이트: 살미야 주거 건물 화재로 4명 부상",
           "source": "Gulf News",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTW8yUFdUTXdBdVc2M0dIOGRSWE52N2dCczJqejVUX2VaWVg4azROUElvQXhDNEtWU2ZMcDZiaXo5RDYwakN5ZURPcXpiX09KS2x0TnF5WE5RVWF0eFZib3cweTNPWF9ELUVYT19MR0xhU2RrX2szaXJTdDMzSE1kX24xMWxKakZVZnVfSUFTSG1kZTBEMDlzTk9mQ3c4czF5TmgyZHZaSDlmZ0hNa1NISXVkOEJtYzZYV2E5el9R0gHTAUFVX3lxTE42OTZKR0FBbGRmYWp5dy1ObTY2dFRlOVNzQUhkcTQ0aTZWY1JVdDl4Yko0amZId2d1V0I5TTM5WVJBYXVKaFJRbkY0X2laLXo1WVNPdEhINXAtTXQ4U3VGUHNLOHJoUU5pS0lwYzBibHVWOFV0Y21KWmoxYWtlMDVQZHFrWklaNGFRR3l2bE5JbWI0eVFkeGxJTFhuM3NuTndjcUJGdnEzNlZNQ3lYa2VhMm1TMXE0MnNUaUkxWUlsZnNTY2VDcGlrdkxsb1dfNU5GOFU?oc=5"
-        },
-        {
-          "titleKo": "쿠축체크메제 지역 주택 건물 화재",
-          "source": "튀르키예 속보",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN1ZZMDZHQWNCWUYzMWhLekFSb053aWo3ZURzOUtRMmlpV0ozWEtyelRLQW5Oa0FxQ2tKRElNcHhrQWdtMkk2VjRqQUxhQ3BVU2NRWlk5ejRKWVV6THAwcU51WGt6cFZOTnJHeGtuX05CV19EbGRlQjZjeGd2a1VpTnNSa25mTjRkU1pTX0kwR3NqcVpSTS1Gc1BYSHc3QVdZbURMRkxGQ3RmRnRZaklnZEtkMDE0cGJ2VVMyZTVKVGpuQWpvY3BNMzhSTXp4Z2M1WUtreEItZ1JKU3RvVGxiWXJfcjdoeE52RFhiN1QzcTdwWVJSMmp0dnZ0bE5BeTVUakRnY3RHWXB2VUswUXN1TDlaekFmcTEwU0IyWmNB?oc=5"
         }
       ],
       "tag": "고층·건물",
@@ -200,12 +333,11 @@
       "body": "한국도로공사(사장 유정훈)는 자체 개발한 ‘스마트 원격진압설비’의 실규모 터널 성능검증을 충북 영동에 위치한 터널방재인증센터에서 마치고, 이달 말 개통 예정인 서산아산고속도로 염치1터널(506m)에 50m 간격으로 총 22대를 시범 설치·운영한다고 밝혔다.고속도로 터널은 진출입로가 제한적이고 화재 시 열기와 연기가 빠르게 확산해 인력 접근이 어렵다. 초기 진압이 지연되면 대형 인명·재산 피해로 이어질 수 있어 무엇보다 신속한 초기 대응이 중요하다.그러나 기존에는 화재 발생 시 유선 신고나 CCTV 확인을 거쳐 직원이 현장에 직접 출\n한국도로공사(사장 유정훈)는 자체 개발한 &lsquo;스마트 원격진압설비&rsquo;의 실규모 터널 성능검증을 충북 영동에 위치한 터널방재인증센터에서 마치고, 이달 말 개통 예정인 서산아산고속도로 염치1터널(506m)에 50m 간격으로 총 22대를 시범 설치&middot;운영한다고 밝혔다.\n이번에 도입되는 &lsquo;스마트 원격진압설비&rsquo;는 카메라와 센서를 통해 반경 30m 이내의 화재를 자동으로 감지&middot;조준하며, 상황실 관리자가 이를 확인한 뒤 원격으로 소화용수를 분사하는 시스템이다. 관리자가 위험한 현장에 직접 진입하지 않고도 화재 발생 1분 이내에 초기 진압이 가능하다. 공사는 이번 설비 도입으로 골든타임 내 초기 대응 역량이 크게 강화되어 인명 보호는 물론, 터널 화재 1건당 약 1.7억원의 경제적 피해를 절감할 수 있을 것으로 기대하고 있다.\n한편 공사는 지난 10일 염치1터널 현장에서 국토교통부 등 관계기관이 참석한 가운데 &lsquo;스마트 원격진압설비&rsquo; 점검 및 기술 시연회를 개최했다.",
       "bodyKo": "한국도로공사(사장 유정훈)는 자체 개발한 ‘스마트 원격진압설비’의 실규모 터널 성능검증을 충북 영동에 위치한 터널방재인증센터에서 마치고, 이달 말 개통 예정인 서산아산고속도로 염치1터널(506m)에 50m 간격으로 총 22대를 시범 설치·운영한다고 밝혔다.고속도로 터널은 진출입로가 제한적이고 화재 시 열기와 연기가 빠르게 확산해 인력 접근이 어렵다. 초기 진압이 지연되면 대형 인명·재산 피해로 이어질 수 있어 무엇보다 신속한 초기 대응이 중요하다.그러나 기존에는 화재 발생 시 유선 신고나 CCTV 확인을 거쳐 직원이 현장에 직접 출\n한국도로공사(사장 유정훈)는 자체 개발한 &lsquo;스마트 원격진압설비&rsquo;의 실규모 터널 성능검증을 충북 영동에 위치한 터널방재인증센터에서 마치고, 이달 말 개통 예정인 서산아산고속도로 염치1터널(506m)에 50m 간격으로 총 22대를 시범 설치&middot;운영한다고 밝혔다.\n이번에 도입되는 &lsquo;스마트 원격진압설비&rsquo;는 카메라와 센서를 통해 반경 30m 이내의 화재를 자동으로 감지&middot;조준하며, 상황실 관리자가 이를 확인한 뒤 원격으로 소화용수를 분사하는 시스템이다. 관리자가 위험한 현장에 직접 진입하지 않고도 화재 발생 1분 이내에 초기 진압이 가능하다. 공사는 이번 설비 도입으로 골든타임 내 초기 대응 역량이 크게 강화되어 인명 보호는 물론, 터널 화재 1건당 약 1.7억원의 경제적 피해를 절감할 수 있을 것으로 기대하고 있다.\n한편 공사는 지난 10일 염치1터널 현장에서 국토교통부 등 관계기관이 참석한 가운데 &lsquo;스마트 원격진압설비&rsquo; 점검 및 기술 시연회를 개최했다.",
       "tried": true,
-      "count": 4,
+      "count": 3,
       "sources": [
         "한국건설신문",
         "투데이코리아",
-        "보건환경신문",
-        "교통뉴스"
+        "이투데이"
       ],
       "related": [
         {
@@ -214,68 +346,32 @@
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zd3YtbDJmMEljOUdJTlJ1cTVWbTdidEd1Smlnc2dTaE1SS3VXQnMzMnNQd2owWERHQklPN2tNYTlPVWJzbFdOc093THlhWHJpOEF5T014RkxwTHJ6eTNJamRGUURlcU5xOHZfVGFyLTE?oc=5"
         },
         {
-          "titleKo": "고속도로 터널 화재, 1분 내 원격 진압…한국도로공사 스마트 설비 시범 도입",
-          "source": "보건환경신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTb0xFTXRfaVFXZ013NGhvMEt3TXo0Uml4enJ3ODZabXZYVkIzNkVMVHpBU2FSdTQ3cjZkT2ppZ2NhUEVCS2ZCZXpJRFhTcWhIbmRTb09HMXplWFppVVdXS1dSckx4cDMtUzhR0gFuQVVfeXFMT1YwSHVRbVlDTFh0SFVYZ0VQY0sta0t4LWV0QmRRaWNXN04tZHFibHJtc2xubGZET3BDdTlNMWVHdHptT1JoMlEwZFVsVWF3M1ZZMXhaWWNVWUxFMFAwZHlsbW5rMzF6YW5SSGl0SXc?oc=5"
-        },
-        {
-          "titleKo": "도로공사, 터널 화재 1분 초기 진압 ‘스마트 원격 진압’ 운영",
-          "source": "교통뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUUpFTHRoVkFWZnplSkhneXktaFBZLW1mYjFJendlRkZ1ZnN5dlpLWndkcXptdmktdjkzV29qZnJXMzM0N25kdnhaekxxVlp0VkQwOWlra2NDWjQ5Z0dCQTZhZFlpR2w0b19Zag?oc=5"
+          "titleKo": "한국도로공사, 터널 화재 ‘1분내 초기 진압’ 시대 연다",
+          "source": "이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cUVIOTU4bDJrRVV3dnNsTjFueThCb2Z6UzdqMlZBOGVMa0tUdWliM0djdm9QbzhIVkNZYmFIUWo4WVVGbFhaMnlxczRpckdGU2tXVQ?oc=5"
         }
       ],
       "tag": "시장·상가",
       "sourceOrig": "한국건설신문"
     },
     {
-      "title": "겨울철 화재예방 현장 안전지도 실시",
-      "source": "경남포스트",
-      "link": "https://gyeongnampost.com/post/zdF7lczz",
+      "title": "[화재예방] 용인서부소방서, 겨울철 외국인 근로자 대상 화재안전수칙 집중 홍보",
+      "source": "서울뉴스통신",
+      "link": "http://www.snakorea.com/news/articleView.html?idxno=1072338",
       "date": "2026-12-16T00:59:52.000Z",
       "lang": "ko",
-      "titleKo": "겨울철 화재예방 현장 안전지도 실시",
-      "url": "https://gyeongnampost.com/post/zdF7lczz",
-      "body": "울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다. 이번 방문은 화재 발생 시 자력 대피가 어려운 고령․와상 환자가 다수 입원해 있는 요양병원의 특성을 고려…\n가 − 가 + 선호 출처 추가 울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다.\n동부소방서 및 병원 관계자 10여 명이 참석해 ▲층별 피난시설 및 방화문 폐쇄․훼손여부 확인 ▲관계인 초기 소화 및 환자 유형별 피난계획 수립 확인 ▲ 소방시설 정상 작동 여부 등을 확인한다. 또한 ▲겨울철 전기․난방용품 안전사용 및 화기 취급 주의사항도 안내할 예정이다\n동부소방서 관계자는 “요양병원은 화재 시 다수의 인명피해로 이어질 우려가 큰 대표적인 피난약자시설”이라며 “관계자 중심의 자율 안전관리 체계를 확립하고, 실제 상황에 즉각 대응할 수 있도록 평소 피난 유도훈련과 시설 점검에 만전을 기해달라”라고 전했다.\n카카오톡으로 보내기 gyeongnampost.com/post/ zdF7lczz 링크 복사 링크 복사 BAND 밴드 페이스북 X 스레드 blog 블로그 광고 1인 언론사 자동화 솔루션 보도자료 리라이팅부터 오피니언·데이터탐사보도까지 자동 발행",
-      "bodyKo": "울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다. 이번 방문은 화재 발생 시 자력 대피가 어려운 고령․와상 환자가 다수 입원해 있는 요양병원의 특성을 고려…\n가 − 가 + 선호 출처 추가 울산 동부소방서는 12월 16일 오전 11시 동구 방어동 방어진마린요양병원을 방문해 겨울철 화재예방대책의 일환으로 피난약자시설에 대한 현장지도를 실시한다고 밝혔다.\n동부소방서 및 병원 관계자 10여 명이 참석해 ▲층별 피난시설 및 방화문 폐쇄․훼손여부 확인 ▲관계인 초기 소화 및 환자 유형별 피난계획 수립 확인 ▲ 소방시설 정상 작동 여부 등을 확인한다. 또한 ▲겨울철 전기․난방용품 안전사용 및 화기 취급 주의사항도 안내할 예정이다\n동부소방서 관계자는 “요양병원은 화재 시 다수의 인명피해로 이어질 우려가 큰 대표적인 피난약자시설”이라며 “관계자 중심의 자율 안전관리 체계를 확립하고, 실제 상황에 즉각 대응할 수 있도록 평소 피난 유도훈련과 시설 점검에 만전을 기해달라”라고 전했다.\n카카오톡으로 보내기 gyeongnampost.com/post/ zdF7lczz 링크 복사 링크 복사 BAND 밴드 페이스북 X 스레드 blog 블로그 광고 1인 언론사 자동화 솔루션 보도자료 리라이팅부터 오피니언·데이터탐사보도까지 자동 발행",
+      "titleKo": "[화재예방] 용인서부소방서, 겨울철 외국인 근로자 대상 화재안전수칙 집중 홍보",
+      "url": "http://www.snakorea.com/news/articleView.html?idxno=1072338",
+      "body": "",
+      "bodyKo": "",
       "tried": true,
-      "count": 8,
+      "count": 1,
       "sources": [
-        "서울뉴스통신",
-        "경남포스트",
-        "글로벌뉴스통신GNA",
-        "경기핫타임뉴스",
-        "경찰연합신문",
-        "서프라이즈뉴스"
+        "서울뉴스통신"
       ],
-      "related": [
-        {
-          "titleKo": "[화재예방] 용인서부소방서, 겨울철 외국인 근로자 대상 화재안전수칙 집중 홍보",
-          "source": "서울뉴스통신",
-          "link": "http://www.snakorea.com/news/articleView.html?idxno=1072338"
-        },
-        {
-          "titleKo": "서울주소방서, 건설현장 겨울철 화재예방 현장지도 나서",
-          "source": "글로벌뉴스통신GNA",
-          "link": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511278"
-        },
-        {
-          "titleKo": "용인서부소방서, 겨울철 외국인 근로자 대상 화재안전수칙 집중 홍보",
-          "source": "경기핫타임뉴스",
-          "link": "https://www.ghottimenews.com/news/article.html?no=462565"
-        },
-        {
-          "titleKo": "울산 서울주소방서 건설현장 겨울철 화재예방 현장지도 나서:경찰연합신문",
-          "source": "경찰연합신문",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81bjhQYmI1VDBvS2RkWm9jaW5OSU0xMW5sWUNaRXZ3UFVETF9XcDBPYXVMX3Exc3hMVlRTY1V1NGZiQVRpMEhmNXNDSEVQei1VcU9uLU5WV2lkTkZp0gFsQVVfeXFMTTQ5NzgtNEU3MC1ZUl90YnpHTGFjdTRMUWgxQXlmbzBkWDl5aFhTLUtMSmd3a1ZxZms4S1VKQXpSSG5MRFZVOFJPWDNUeVFWWHd5ZElOQ3kwRTlwQndzUlhqX0JIT3JJRUI1bTNS?oc=5"
-        },
-        {
-          "titleKo": "건설현장 겨울철 화재예방 현장지도 나서",
-          "source": "서프라이즈뉴스",
-          "link": "http://www.surprisenews.kr/news/articleView.html?idxno=741087"
-        }
-      ],
+      "related": [],
       "tag": "기타",
-      "sourceOrig": "경남포스트"
+      "sourceOrig": "서울뉴스통신"
     },
     {
       "title": "속보 [현장영상+] 서울 서대문구 주택 화재...2명 심정지·3명 의식불명",
@@ -379,19 +475,12 @@
       "date": "2026-12-15T08:03:48.000Z",
       "lang": "ko",
       "titleKo": "이스라엘: 예루살렘 도심의 20층 건물에서 대형 화재 발생.",
-      "count": 2,
+      "count": 1,
       "sources": [
-        "Vietnam.vn",
-        "https://inews.ma/"
+        "Vietnam.vn"
       ],
-      "related": [
-        {
-          "titleKo": "태국 화학 공장에서 대형 화재 및 폭발 발생",
-          "source": "https://inews.ma/",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE55X19vZVpBeUhaV1BDRUhnZ3gxMGtRSC1odVY0MjRhRDhOU2xiZFZzRkxvQXFpMVl5U19OTEg3WmJ0YU0?oc=5"
-        }
-      ],
-      "tag": "공장·플랜트",
+      "related": [],
+      "tag": "기타",
       "sourceOrig": "Vietnam.vn"
     },
     {
@@ -522,12 +611,11 @@
       "date": "2026-12-15T06:12:00.000Z",
       "lang": "ko",
       "titleKo": "인천 대한항공 엔진정비센터 신축공사 현장서 화재",
-      "count": 7,
+      "count": 6,
       "sources": [
         "FPN-소방방재신문",
         "경기신문",
         "SBS 뉴스",
-        "인천투데이",
         "경기일보",
         "뉴시스"
       ],
@@ -553,9 +641,9 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xc2o2UWVCNUhBY2dOWS13YkxhWl9JdWNUeXJtSVRIcWQyNUNtLVBETU5LcjBqbWdhSjJQY012M2RZdXUwR0NtdzRMbW13QlZhN0Y5bHBjUFpENkV1VGV2d3dRWDRHRzNMSFE?oc=5"
         },
         {
-          "titleKo": "인천 영종구 대한항공 엔진정비센터 공사현장 화재··· 23분만 완진",
-          "source": "인천투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tS01lRWEwbzZwdS1LajhvbTNyTW9uRGh1MTdNODAzQ2hHZGQ5SERfZTZzYVNTS2p2enoxRS1vQ1NQRjNBelBudlhOS3ZvLXNoOHRqNUFqV0dUODE5RzlUQWxUTTIxZDZUZ0xyNHE1Q3k?oc=5"
+          "titleKo": "인천 영종도 대한항공 엔진정비센터 공사현장서 불…23분 만에 진화",
+          "source": "경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51WHhYdVNqaGlGaU9na2pCcFdMR1Bxa2VTQzE4NWUzQlJCYUtQWTB3UUJEdklvMEtaa2tJb1VPc2JNMDVISXlTMXhCVE9MTmpTT3hYZXZ1bGozNFU?oc=5"
         }
       ],
       "tag": "시장·상가",
@@ -579,28 +667,6 @@
       "related": [],
       "tag": "공장·플랜트",
       "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "안성 원곡면 공장 화재 발생…2시간여 만에 초진",
-      "source": "이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCY3ZaV2xaVmh2S3ZSa01zRWc0SGk3S00xQm9VNDYxSUZaWE9MQl9XeTFOTk5fdjRxalpfYXI4NEVVazAyVFVRd1RIMnc5ZFN6VHB3OA?oc=5",
-      "date": "2026-12-15T04:30:06.000Z",
-      "lang": "ko",
-      "titleKo": "안성 원곡면 공장 화재 발생…2시간여 만에 초진",
-      "count": 2,
-      "sources": [
-        "재경일보",
-        "이투데이"
-      ],
-      "related": [
-        {
-          "titleKo": "안성 공장 화재 2시간 만에 큰불 잡아…야산 확산 막았다",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ITnBDUlZ5ZWxkd3pTaFJlYW5kN1N4ZHVJeF9nbk8xdVJMV09qZnVVYnZNajBKeW5zVW5Jc1cxQmhkcE9BMkFiZnBCUQ?oc=5"
-        }
-      ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "이투데이"
     },
     {
       "title": "경기 평택 철거 앞둔 자동차 공업사 화재...인명피해 없어",
@@ -701,25 +767,6 @@
       "sourceOrig": "뉴스핌"
     },
     {
-      "title": "하노이의 한 아파트 건물 오래된 창고에서 화재가 발생해 소화기 여러 대가 폭발했습니다.",
-      "source": "Vietnam.vn",
-      "link": "https://www.vietnam.vn/ko/chay-khu-vuc-de-cu-tai-chung-cu-o-ha-noi-nhieu-binh-cuu-hoa-phat-no",
-      "date": "2026-12-14T21:23:49.000Z",
-      "lang": "ko",
-      "titleKo": "하노이의 한 아파트 건물 오래된 창고에서 화재가 발생해 소화기 여러 대가 폭발했습니다.",
-      "url": "https://www.vietnam.vn/ko/chay-khu-vuc-de-cu-tai-chung-cu-o-ha-noi-nhieu-binh-cuu-hoa-phat-no",
-      "body": "최근 하노이 호앙리엣 동 라이스 아파트 단지 안뜰에 있는 중고품 보관소에서 화재가 발생했습니다. 화재 당시 높은 온도로 인해 소화기가 과압되어 폭발했습니다.\n0 하노이 시 경찰에 따르면, 12월 11일 오전 0시 40분경, 하노이시 호앙리엣동 떠이남린담 신도시에 위치한 라이스 아파트 건물 안뜰 임시 창고에서 화재가 발생했다는 신고가 114 긴급지휘센터에 접수되었습니다.\n하노이시 경찰지휘정보센터는 소방, 구조 및 구호 활동을 위해 소방구조팀 12호와 13호, 그리고 소방차 2대를 현장에 파견했습니다.\n화재 현장에서 화재 발생 구역은 약 10제곱미터였으며, 임시로 방수포로 둘러싸여 있었고 소화기를 포함한 많은 오래된 물건들이 있었다.\n경찰에 따르면 화재 발생 당시 고온으로 인해 소화기 내부의 압축 가스가 팽창하여 실린더 용량을 초과하는 압력이 발생했고, 이로 인해 폭발이 일어났다고 합니다.",
-      "bodyKo": "최근 하노이 호앙리엣 동 라이스 아파트 단지 안뜰에 있는 중고품 보관소에서 화재가 발생했습니다. 화재 당시 높은 온도로 인해 소화기가 과압되어 폭발했습니다.\n0 하노이 시 경찰에 따르면, 12월 11일 오전 0시 40분경, 하노이시 호앙리엣동 떠이남린담 신도시에 위치한 라이스 아파트 건물 안뜰 임시 창고에서 화재가 발생했다는 신고가 114 긴급지휘센터에 접수되었습니다.\n하노이시 경찰지휘정보센터는 소방, 구조 및 구호 활동을 위해 소방구조팀 12호와 13호, 그리고 소방차 2대를 현장에 파견했습니다.\n화재 현장에서 화재 발생 구역은 약 10제곱미터였으며, 임시로 방수포로 둘러싸여 있었고 소화기를 포함한 많은 오래된 물건들이 있었다.\n경찰에 따르면 화재 발생 당시 고온으로 인해 소화기 내부의 압축 가스가 팽창하여 실린더 용량을 초과하는 압력이 발생했고, 이로 인해 폭발이 일어났다고 합니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Vietnam.vn"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "Vietnam.vn"
-    },
-    {
       "title": "الفيديو لحريق قديم في الكويت وليس لاستهداف مستودعات ومقرات تابعة للحوثيين في صنعاء",
       "source": "프로브 위치",
       "link": "https://www.misbar.com/factcheck/2026/12/14/%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%84%D8%AD%D8%B1%D9%8A%D9%82-%D9%82%D8%AF%D9%8A%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D9%84%D9%8A%D8%B3-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9%D8%A7%D8%AA-%D9%88%D9%85%D9%82%D8%B1%D8%A7%D8%AA-%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1",
@@ -740,7 +787,7 @@
     },
     {
       "title": "تقصي الحقيقة: فيديو لحريق بمنشأة لأرامكو في 2022 وليس محطة كهرباء بجزر فرسان",
-      "source": "Howl.Link",
+      "source": "Reuters",
       "link": "https://www.reuters.com/ar/fact-check/PPASALMYQROB3PJF6HC2PZSYFQ-2026-12-14/",
       "date": "2026-12-14T13:57:01.000Z",
       "lang": "ar",
@@ -751,11 +798,11 @@
       "tried": true,
       "count": 1,
       "sources": [
-        "Howl.Link"
+        "Reuters"
       ],
       "related": [],
       "tag": "공장·플랜트",
-      "sourceOrig": "Howl.Link"
+      "sourceOrig": "Reuters"
     },
     {
       "title": "سوق كيماويات مكافحة الحرائق حتى 2035: طلب مراكز البيانات والتحول إلى الرغوة الخالية من الفلور يقودان النمو",
@@ -786,21 +833,6 @@
       "related": [],
       "tag": "전기·배터리",
       "sourceOrig": "중도일보"
-    },
-    {
-      "title": "용인 자동차 정비공장서 불…40여 분 만에 진화",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FVGpqZFNVeDY2c180cVpueWMwc3BRQ3o3MFNTV05scjEtOERLaVdqVHlrSUg4LUpxZ0EzNzBPSmVJMzljdXdyTHA1OW9hOUxqeFhFUWhlRlRPbFJKSDdKcdIBeEFVX3lxTE1YeVRmMndNSW1GNC0xc2FfOUFIRF82WG00UE1mRkt6UmRBY3RwYlViNWQ5Rzd6RjNqZWF3dVFsTVVSN1hqeW5qd0tlZmNzSUplXzNoNmFsaDRxLUV3T1QxTVE0ZUtYTS1kakZHeTBWRDhvQmtWMDdBOQ?oc=5",
-      "date": "2026-12-13T03:28:27.000Z",
-      "lang": "ko",
-      "titleKo": "용인 자동차 정비공장서 불…40여 분 만에 진화",
-      "count": 1,
-      "sources": [
-        "뉴시스"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "뉴시스"
     }
   ]
 }
