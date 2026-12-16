@@ -67,44 +67,44 @@
   },
   "제2급": {
    "diseases": 21,
-   "base": 2030,
-   "prev": 2062,
-   "provisional": 1608,
+   "base": 2044,
+   "prev": 2064,
+   "provisional": 1921,
    "outnatn": 1,
    "trend": [
-    1907,
+    1906,
     1462,
     2079,
-    1537,
-    2053,
+    1538,
+    2052,
     1859,
     1835,
-    1904,
-    1927,
-    2272,
-    2062,
-    2030
+    1905,
+    1929,
+    2273,
+    2064,
+    2044
    ]
   },
   "제3급": {
    "diseases": 28,
-   "base": 365,
-   "prev": 461,
-   "provisional": 190,
+   "base": 369,
+   "prev": 462,
+   "provisional": 252,
    "outnatn": 10,
    "trend": [
     218,
     138,
     217,
-    164,
+    165,
     354,
     549,
     864,
-    909,
-    727,
-    567,
-    461,
-    365
+    921,
+    747,
+    570,
+    462,
+    369
    ]
   }
  },
@@ -112,55 +112,55 @@
   {
    "name": "카바페넴내성장내세균목(CRE) 감염증",
    "grade": "제2급",
-   "base": 988,
+   "base": 989,
    "prev": 992,
-   "provisional": 915,
-   "dmstc": 988,
+   "provisional": 972,
+   "dmstc": 989,
    "outnatn": 0
   },
   {
    "name": "수두",
    "grade": "제2급",
-   "base": 745,
-   "prev": 710,
-   "provisional": 456,
-   "dmstc": 744,
+   "base": 750,
+   "prev": 713,
+   "provisional": 666,
+   "dmstc": 749,
    "outnatn": 1
   },
   {
    "name": "쯔쯔가무시증",
    "grade": "제3급",
-   "base": 204,
-   "prev": 287,
-   "provisional": 72,
-   "dmstc": 204,
+   "base": 206,
+   "prev": 288,
+   "provisional": 106,
+   "dmstc": 206,
    "outnatn": 0
   },
   {
    "name": "성홍열",
    "grade": "제2급",
-   "base": 176,
+   "base": 182,
    "prev": 217,
-   "provisional": 152,
-   "dmstc": 176,
+   "provisional": 170,
+   "dmstc": 182,
    "outnatn": 0
   },
   {
    "name": "유행성이하선염",
    "grade": "제2급",
-   "base": 78,
+   "base": 79,
    "prev": 95,
-   "provisional": 51,
-   "dmstc": 78,
+   "provisional": 72,
+   "dmstc": 79,
    "outnatn": 0
   },
   {
    "name": "C형간염",
    "grade": "제3급",
-   "base": 74,
-   "prev": 100,
-   "provisional": 74,
-   "dmstc": 74,
+   "base": 76,
+   "prev": 99,
+   "provisional": 87,
+   "dmstc": 76,
    "outnatn": 0
   },
   {
@@ -168,17 +168,17 @@
    "grade": "제3급",
    "base": 37,
    "prev": 28,
-   "provisional": 22,
+   "provisional": 34,
    "dmstc": 35,
    "outnatn": 2
   },
   {
    "name": "A형간염",
    "grade": "제2급",
-   "base": 28,
+   "base": 29,
    "prev": 28,
-   "provisional": 22,
-   "dmstc": 28,
+   "provisional": 27,
+   "dmstc": 29,
    "outnatn": 0
   },
   {
@@ -186,7 +186,7 @@
    "grade": "제3급",
    "base": 23,
    "prev": 21,
-   "provisional": 7,
+   "provisional": 8,
    "dmstc": 23,
    "outnatn": 0
   },
@@ -194,7 +194,7 @@
    "name": "폐렴구균 감염증",
    "grade": "제2급",
    "base": 11,
-   "prev": 9,
+   "prev": 8,
    "provisional": 7,
    "dmstc": 11,
    "outnatn": 0
@@ -212,7 +212,7 @@
    "name": "뎅기열",
    "grade": "제3급",
    "base": 8,
-   "prev": 4,
+   "prev": 5,
    "provisional": 8,
    "dmstc": 0,
    "outnatn": 8
@@ -222,7 +222,7 @@
    "grade": "제2급",
    "base": 4,
    "prev": 7,
-   "provisional": 5,
+   "provisional": 6,
    "dmstc": 4,
    "outnatn": 0
   },
@@ -231,7 +231,7 @@
    "grade": "제3급",
    "base": 3,
    "prev": 2,
-   "provisional": 0,
+   "provisional": 1,
    "dmstc": 3,
    "outnatn": 0
   },
@@ -250,7 +250,7 @@
   {
    "name": "뎅기열",
    "grade": "제3급",
-   "count": 21
+   "count": 22
   },
   {
    "name": "매독",
@@ -260,7 +260,12 @@
   {
    "name": "수두",
    "grade": "제2급",
-   "count": 4
+   "count": 5
+  },
+  {
+   "name": "C형간염",
+   "grade": "제3급",
+   "count": 2
   },
   {
    "name": "유행성이하선염",
@@ -273,17 +278,12 @@
    "count": 1
   },
   {
-   "name": "C형간염",
-   "grade": "제3급",
-   "count": 1
-  },
-  {
    "name": "치쿤구니야열",
    "grade": "제3급",
    "count": 1
   }
  ],
- "totalBase": 2395,
- "totalPrev": 2523,
- "generatedAt": "2026-12-15T16:15:22.005850+00:00"
+ "totalBase": 2413,
+ "totalPrev": 2526,
+ "generatedAt": "2026-12-16T09:57:56.852666+00:00"
 }
