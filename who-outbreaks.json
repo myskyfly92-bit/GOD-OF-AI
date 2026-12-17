@@ -9,6 +9,22 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+      "date": "2026-12-17T19:17:22Z",
+      "summary": "The Director-General of the World Health Organization (WHO), Dr Tedros Adhanom Ghebreyesus, has arrived in the Democratic Republic of the Congo (DRC) for his third official visit to the country since the declaration, in May 2026, of the Ebola disease outbreak caused by the Bundibugyo virus.",
+      "link": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO global assessment reveals stronger health information systems",
+      "date": "2026-12-17T13:00:00Z",
+      "summary": "The SCORE for health data technical package: Global report on health data systems and capacity, 2025, developed with support from Bloomberg Philanthropies, covers 145 countries representing approximately 85% of the world's population. With 114 countries participating in both the 2020 and 2025 assessments, the report provides new evidence of how national health information systems have evolved over the past five years.",
+      "link": "https://www.who.int/news/item/17-12-2026-who-global-assessment-reveals-stronger-health-information-systems",
+      "newsType": "Departmental update"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "Strengthening health security and building resilience together: the Netherlands and WHO",
       "date": "2026-12-16T11:35:13Z",
       "summary": "The Netherlands and WHO are strengthening their long-standing partnership to help countries around the world prepare for and respond to health threats that can cross borders. In 2026, the Dutch Ministry of Health, Welfare and Sport is providing €4 million to support epidemic and pandemic preparedness, antimicrobial resistance (AMR), climate-resilient health systems, and risk communication and community engagement.",
@@ -22,6 +38,14 @@
       "summary": "The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration.",
       "link": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
       "newsType": "News release"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "WHO launches first global report on food safety, highlighting progress and priorities for action towards 2030",
+      "date": "2026-12-15T23:00:00Z",
+      "summary": "The World Health Organization (WHO) has released its first WHO global report on food safety: progress and pathways towards stronger food safety systems and global cooperation.",
+      "link": "https://www.who.int/news/item/15-12-2026-who-launches-first-global-report-on-food-safety--highlighting-progress-and-priorities-for-action-towards-2030",
+      "newsType": "Departmental update"
     },
     {
       "kind": "WHO 소식",
@@ -112,30 +136,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress",
-      "date": "2026-12-08T06:00:00Z",
-      "summary": "The WHO Global Traditional Medicine Centre (GTMC) brought its growing program of research, evidence and technical cooperation to the joint 18th European Congress for Integrative Medicine and 4th International Congress on Traditional and Complementary Medicine, held in Antalya, Türkiye, on 3–6 December 2026. Through a policy workshop, keynote and WHO collaborating centres round table, WHO and partners examined how the WHO Global Traditional Medicine Strategy 2025–2034 can inform practical, safe a",
-      "link": "https://www.who.int/news/item/08-12-2026-from-global-strategy-to-country-action--who-advances-traditional-medicine-cooperation-at-european-congress",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Global road safety leaders meet to turn UN Declaration into action",
-      "date": "2026-12-08T03:07:00Z",
-      "summary": "Road safety leaders from around 40 countries joined WHO, international and regional partners for the fourth meeting of the Global Network of Heads of Road Safety Agencies that was held virtually on 8 December. The WHO-hosted network strengthens collaboration between Heads of National Road Safety Agencies to drive progress towards the global goal of 50% drop in road fatalities by 2030.“This year, more than 100 000 people will get home safely that would not have if we had the same number of road f",
-      "link": "https://www.who.int/news/item/08-12-2026-global-road-safety-leaders-meet-to-turn-un-declaration-into-action",
-      "newsType": "Departmental update"
-    },
-    {
-      "kind": "WHO 소식",
-      "title": "Advancing AI for health: from innovation to impact through global collaboration",
-      "date": "2026-12-07T13:00:00Z",
-      "summary": "More than 700 participants from 41 countries gathered in Hangzhou to advance responsible AI in health through practical solutions, global standards and collaboration",
-      "link": "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "date": "2026-12-04T20:27:07Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON624"
     }
   ],
-  "generatedAt": "2026-12-17T12:02:57.454545+00:00"
+  "generatedAt": "2026-12-17T21:36:57.187545+00:00"
 }
