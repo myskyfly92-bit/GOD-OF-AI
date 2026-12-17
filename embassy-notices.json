@@ -5,10 +5,7 @@
     "공지사항": true,
     "안전공지": true
   },
-  "errors": {
-    "공지사항": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "안전공지": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-  },
+  "errors": {},
   "countries": [
     {
       "iso2": "IQ",
@@ -91,7 +88,7 @@
       "count": 10
     }
   ],
-  "generatedAt": "2026-12-16T08:47:07.058562+00:00",
+  "generatedAt": "2026-12-17T18:01:19.799022+00:00",
   "items": [
     {
       "kind": "안전공지",
@@ -1353,6 +1350,5 @@
       "iso2": "KW",
       "file": ""
     }
-  ],
-  "lastTriedAt": "2026-12-17T10:23:49.229893+00:00"
+  ]
 }
