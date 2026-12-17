@@ -1,7 +1,37 @@
 {
  "source": "https://portal.kosha.or.kr/archive/imprtnDsstrAlrame/CSADV50000/CSADV50000M01",
- "generatedAt": "2026-12-11T23:24:29.660Z",
+ "generatedAt": "2026-12-17T05:48:29.349Z",
  "items": [
+  {
+   "no": "971",
+   "title": "(261216)중대재해 발생 알림(2)",
+   "day": "2026-12-16",
+   "seq": 2,
+   "img": "assets/siren/971.webp",
+   "thumb": "assets/siren/971_t.webp",
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-17T05:48:29.349Z"
+  },
+  {
+   "no": "970",
+   "title": "(261216)중대재해 발생 알림(1)",
+   "day": "2026-12-16",
+   "seq": 1,
+   "img": "assets/siren/970.webp",
+   "thumb": "assets/siren/970_t.webp",
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-17T05:48:29.349Z"
+  },
+  {
+   "no": "969",
+   "title": "(261215)중대재해 발생 알림(1)",
+   "day": "2026-12-15",
+   "seq": 1,
+   "img": "assets/siren/969.webp",
+   "thumb": "assets/siren/969_t.webp",
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-17T05:48:29.349Z"
+  },
   {
    "no": "968",
    "title": "(261211)중대재해 발생 알림(2)",
@@ -269,36 +299,6 @@
    "seq": null,
    "img": "assets/siren/942.webp",
    "thumb": "assets/siren/942_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "941",
-   "title": "(261117)중대재해 발생 알림(3)-외국어 추가",
-   "day": "2026-11-17",
-   "seq": null,
-   "img": "assets/siren/941.webp",
-   "thumb": "assets/siren/941_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "940",
-   "title": "(261117)중대재해 발생 알림(2)",
-   "day": "2026-11-17",
-   "seq": 2,
-   "img": "assets/siren/940.webp",
-   "thumb": "assets/siren/940_t.webp",
-   "posted": "2026-11-17",
-   "firstSeen": "2026-11-17T13:21:02.918Z"
-  },
-  {
-   "no": "939",
-   "title": "(261117)중대재해 발생 알림(1)",
-   "day": "2026-11-17",
-   "seq": 1,
-   "img": "assets/siren/939.webp",
-   "thumb": "assets/siren/939_t.webp",
    "posted": "2026-11-17",
    "firstSeen": "2026-11-17T13:21:02.918Z"
   }
