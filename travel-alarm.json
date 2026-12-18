@@ -594,10 +594,10 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
+     "level": 1,
+     "levelName": "여행유의",
      "region": "일부",
-     "remark": "사바주 동부도서 지역 및 동부해안"
+     "remark": "3단계 지정 지역을 제외한 지역"
     },
     {
      "level": 2,
@@ -606,10 +606,10 @@
      "remark": "사바주 동부 해안"
     },
     {
-     "level": 1,
-     "levelName": "여행유의",
+     "level": 3,
+     "levelName": "출국권고",
      "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
+     "remark": "사바주 동부도서 지역 및 동부해안"
     }
    ],
    "written": "",
@@ -1558,12 +1558,6 @@
    "level": 3,
    "regions": [
     {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "알제주"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -1574,6 +1568,12 @@
      "levelName": "여행자제",
      "region": "일부",
      "remark": "카빌리 지역 6개주 산악지역(부메르데스, 부아라, 티지 우주, 베자이아, 보르즈부아레리즈, 지젤) 포함 3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "알제주"
     }
    ],
    "written": "",
@@ -2106,16 +2106,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "에리트레아•에티오피아•소말리아 국경 10km 이내 접경지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "에리트레아•에티오피아•소말리아 국경 10km 이내 접경지역"
     }
    ],
    "written": "",
@@ -2478,16 +2478,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 2,
-     "levelName": "여행자제",
-     "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
      "remark": "음트와라(Mtwara) 주"
+    },
+    {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "3단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -2731,16 +2731,16 @@
    "level": 4,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "4단계 지정 지역을 제외한 지역"
-    },
-    {
      "level": 4,
      "levelName": "여행금지",
      "region": "일부",
      "remark": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "4단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -2880,5 +2880,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-12-17T07:49:32.776537+00:00"
+ "generatedAt": "2026-12-18T07:23:23.778260+00:00"
 }
