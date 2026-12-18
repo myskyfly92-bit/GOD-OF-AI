@@ -1,16 +1,128 @@
 {
-  "generatedAt": "2026-12-18T09:53:29.478Z",
+  "generatedAt": "2026-12-18T19:53:03.368Z",
   "health": [
     {
-      "title": "Egypt eyes joint healthcare, pharmaceutical investments in Iraq with international consortium - Health - Egypt",
-      "source": "Ahram Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGlYRDM0dkxsdHNwcjkxbFhLQUdBanZ5MUsxdDkwWGxEQ0F3TkV6dXpnSEQ3bFRhaV9ULXVzZXVKUnNkV1BzX29SRnU4TWpTbi1sMEJQaWhGcUFxYURRUGMyWUo1T0RrMWNCRnNNSlJVRDVhbk1mWjdFbnJyVjVuU2tzZlMyU3U5MVdZT2M2QU1PX0xEclZKcW5HOVhfZmNVU0gwM3dWZndaLW14eXFnS0NHRzIwUENiaXM2MGhiNHo?oc=5",
-      "date": "2026-12-14T19:03:55.000Z",
-      "lang": "en",
-      "titleKo": "이집트, 국제 컨소시엄과 함께 이라크에 대한 공동 의료 및 제약 투자 추진 - 의료 - 이집트"
+      "title": "الصحة تعلن إنجازاً طبياً متقدماً بمستشفى ابن سينا في بغداد",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOeFZMaFgxLXgyTnItYkJVQnJDaUs2TUlDWWFOMzZzZDQta0E4aUNjdkxWdFk3YUU0b3J2TmprR1pNOFE0NnhUaGRPY0pFTDZ3c3l5ZklGeVVPSWxRQU1fQ19TUE54RTctMkNzRWhHX1YyeTVfaUdkZWt3WjM4Z3QzQ1UwcVhCc2JBY3FTRXk0a251MFg5N0VqTVpLZTVDRTJBZnk4c1R2YUR1cDRiUDM2N0VxcXVDQ2ZRVDJhS2UzMUtBRW45WEZOR1JiSWNRUjVSSlVaNDk0WS1uSWo2cnBCLW5ieGtqWTdNdnAweW81UnNRVGpzQXpfckRWZ2ZlZUdmNHlzWC1NTklNaHFnaEdvUWM1ejdScVZxS1Nka29mTDJhWW80NlcwTGNkTWpOdFFXdVdQT3NkLXlEdVFVV0lsNVhpWlhjM3JselNobmpMMkJxNEp1V2JTalAtWjFkRWxDZDl6LTBieklnYnY4djRTMWdpbTJ4R19BX1A0blJkUm1CckZrNjZteHdRV1ZkdjR0Z1VMWkR0QllSZHk1bzFidEJ1ZENRSzNla3FZbS0tQWlsNWsweDAtQU4zdlFFbkxhbnJYWGotWQ?oc=5",
+      "date": "2026-12-18T14:38:17.000Z",
+      "lang": "ar",
+      "titleKo": "보건부, 바그다드 이븐 시나 병원에서 획기적인 의료 성과 발표"
+    },
+    {
+      "title": "السفير العراقي في هنغاريا يكرّم عدداً من الطلبة العراقيين المتفوقين – سفارة جمهورية العراق في بودابست",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QcVJQUnV2bUpUdm9wWWdEaVBfZEVrVThWWjZoQlZ3R21Uc21CU1czT0lxdHJOVHFBaGhiNVBEcHl6S2M3MzhrZ3YxcE4?oc=5",
+      "date": "2026-12-18T10:48:38.000Z",
+      "lang": "ar",
+      "titleKo": "헝가리 주재 이라크 대사가 우수한 이라크 학생들을 표창하다 – 부다페스트 주재 이라크 공화국 대사관"
+    },
+    {
+      "title": "أزمة العراق في إدارة النفايات.. 35 ألف طن يوميا يتم حرقها وفقراؤه ينبشونها",
+      "source": "우리의 아랍 오로라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VeS16a2FnQzVhaEc4ejFGRGtJRDViQ013dE0ya0VRWkZmQkZjYlFpS2h6bTVOQjVNT3kxcWpDR21FRWVaNEhicHlR?oc=5",
+      "date": "2026-12-18T05:44:39.000Z",
+      "lang": "ar",
+      "titleKo": "이라크의 폐기물 관리 위기.. 하루 3만 5천 톤이 소각되고 가난한 사람들이 폐기물을 뒤집니다."
+    },
+    {
+      "title": "القنصل العام، يستقبل رئيس المجلس الإيزيدي الأعلى في استراليا – القنصلية العامة لجمهورية العراق في سدني",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWFI4a2FVVlM3eUdVLWNkYlcxUDB6REZ5ZWNuYzdGSUU0OVVNc3NXSFNhcnFXRTlyS1RSYzNnMVpCTUwyZ01wejd3?oc=5",
+      "date": "2026-12-18T02:24:50.000Z",
+      "lang": "ar",
+      "titleKo": "총영사, 호주 최고 야지디족 위원회 위원장 접견 – 시드니 주재 이라크 공화국 총영사관"
+    },
+    {
+      "title": "القنصل العام يستقبل عضو لجنة العلاقات الخارجية النيابية – القنصلية العامة لجمهورية العراق في سدني",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tMk9yM3M3UXRNMU5XbzZiN1pnWnJ3bFkweDJLdzQxTWJaRkpaNlM1VkwtcFQ3YVB1MFNhMl9DeDNMYk5WYUdMM3ZR?oc=5",
+      "date": "2026-12-17T22:36:51.000Z",
+      "lang": "ar",
+      "titleKo": "총영사가 국회 외교위원회 위원을 접견 – 이라크 공화국 시드니 총영사관"
+    },
+    {
+      "title": "رئيس وزراء العراق: ضبط الحدود ومنع التهريب وحصر السلاح ملفات مهمة تتعلق بفرض هيبة الدولة وسيادة القانون",
+      "source": "Lebanon ON",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjTUQ0d2hWQ0N6WERjc0FvUVJYOVdsZmNxcDZhNHJmZXhodnFQcVFydldfeUltWThseUtTUnpTMmdHbm1TNmpjMHB6RE1KZw?oc=5",
+      "date": "2026-12-17T20:47:59.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 총리: 국경 통제, 밀수 방지, 무기 통제는 국가의 권위와 법치주의 확립과 관련된 중요한 사안입니다."
+    },
+    {
+      "title": "سفير جمهورية العراق لدى الجزائر يلتقي نظيره الفلسطيني",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzS3RubUo5QXFxS0ZaUTd4X0hsT3lhTjN4YmlpN1hucGxXM3RBWlRidF9qWHV1aGRMYkttZUJhb203alZ5dGkyeFRJUQ?oc=5",
+      "date": "2026-12-17T17:45:58.000Z",
+      "lang": "ar",
+      "titleKo": "알제리 주재 이라크 공화국 대사, 팔레스타인 대사와 회담"
+    },
+    {
+      "title": "17 ديسمبر، 2026 – سفارة جمهورية العراق في بودابست",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51SXpoLTlUdWJ2Yjk1RkkyYThIZWZtbW9wYmV2RTRMYVlrY1UxU2NrdG9kZlNybHlFNWk5WVlha0labThFWkdGQld0MU9mMHVOV0E?oc=5",
+      "date": "2026-12-17T10:48:53.000Z",
+      "lang": "ar",
+      "titleKo": "2026년 12월 17일 – 주헝가리 이라크 대사관"
+    },
+    {
+      "title": "سفارة جمهورية العراق في بودابست تشارك في فعالية حول الثورة المجرية لعام 1956",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1MVEtTzhBRTZpNjJxbDh4amVYeEZUMGx1TlE5ZjNibVljamp4YkRDRktjWUpQa2NJNkFSQ01QSy12S2FUV3BRNXk2bHI?oc=5",
+      "date": "2026-12-17T10:48:52.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 공화국 주헝가리 대사관, 1956년 헝가리 혁명 관련 행사에 참여"
+    },
+    {
+      "title": "اعلان عطلة – سفارة جمهورية العراق في بودابست",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GeXlldUY2aHRMRll0TE52ck12UUdSemdJbVc0aUt1Um0wZzNjRWlnSUhjY0h4cEl6T0hhYWYxNVh5RURBTTJwNkdkZVU?oc=5",
+      "date": "2026-12-17T10:48:52.000Z",
+      "lang": "ar",
+      "titleKo": "휴무 공지 – 주헝가리 이라크 대사관"
+    },
+    {
+      "title": "وزير الصحة يتابع مراحل إنشاء أول مركز عراقي متخصص بزراعة الأعضاء البشرية في محافظة كربلاء المقدسة",
+      "source": "이라크 보건부",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydzJ0V2ZSdlh2T3pUUC03c3BvLUN3UXd2WUNodHlrajNlYzBpOUQ2dzJ2ZTRsVkZYaktxamxZVHV2WUdZUFdGRw?oc=5",
+      "date": "2026-12-17T05:58:00.000Z",
+      "lang": "ar",
+      "titleKo": "보건부 장관이 성스러운 카르발라 주에 설립되는 이라크 최초의 인체 장기 이식 전문 센터의 설립 단계를 점검하고 있습니다."
+    },
+    {
+      "title": "إحالة وزير الصحة العراقي إلى الادعاء العام",
+      "source": "참고용",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPV0ZleWlZR1R2am1nTnNqZFJDZVFrMTdxXzJkTkZRSmFQUTFwckhsdkRjMVEwTzF5T3Rwd0o5dVhKSTB1YlZONGJTa2tKX1labTJmbkdlYXJ0NTZvbkMzcklxLVRuWk1jRnE1dGxyVmxuR1JIVTNIaUROOW9sSjFsSlFkX09Zcl9kRGFZd1FaajFLeU9jeWtKM2Ntcmx0cU41SG9IUjBnSjgycENWLVgtSUp5ZzdOTDRTdUV3Wm9Sc2RJanozQlhRNlBFN1gycllqNC1VUVcxa1hwUTd5Y3VfUEVYSzM4TnR0QlgtNWpYMkNjd18xV0pCVkYyNGdGaWJkZW5yM1dEVWhqWnBOelhNamJxWVVyeUQtUEdUTTFTNVFPVFR6cWh1ejNUUlFWeVFnY2xmY0gzMU1McUlQYnlBellKeXFOaklKdjJ6Q3luNEZteGJWNk5BdmlJLWdURmV6WmhjSA?oc=5",
+      "date": "2026-12-16T18:04:31.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 보건부 장관을 검찰에 송치"
     }
   ],
   "environment": [
+    {
+      "title": "العراق.. ضبط مسيّرات وصواريخ قرب بغداد والزيدي يصل إلى جرف الصخر",
+      "source": "프레스비",
+      "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQRHNLWEM1VkR2WE5kbzZJMkMtMEVkWVRkOUtMc3hCVVpiUFU1MHdwd2k2cTVtX0ZVc0d2eVNabVF0TjloVGV4bEM4LVBSZ3pKNGZwMVhJOVNObVp4S1JocGJZdHQyYkRaekNSQktucEVWMHFKQTBqZXE4QUY1OU1DR1A3cmRKLU9jVGRSQXp5cjF0WV9aTF95d1RtUU90UkFNc0VlamJkZE1QMUNtOGZjd2pvYUxpMXViaFRPMjVCQ0U5S1ptUklrNUdKOWRrekJhMVZ2ZzZsOGtkb3VLYm12bk4wZkZ3YXdhVGVOcVJOSFFmRzFDUWxCWEtqSE5YMFRNdkVQOU9DQ0s2eDF0ajI3b1Y0cHpJbWNzRXNZZ1pVYWNDTEhhSmxXeTVnbFRjQngzNnhyMm5VOVVwWktuRVgtWVpySm5tdm9Mak1GUV9KTEdFRmJOTTRzWVIwS2NPVGVCdUFWSEdHNExfMlhUcWFjNTRvUXRuX2NEZTlEa2lmczlqb2VaaEJYSVNIS01waktaUGZYOEViVmV5Ukk3dTZydjdObWFHN3ZuMHByQWhxMkhmRGcxR0FlcC1IX3hfZWp0OF9kc3pIZDJXMGE2SWpYYmFvWW9NVHNNc3RVRE5UbTV6R2R4a0Q5OWlFQ3VTNks5NDJaMExYRENhdkQwb01lQmkwQXdZZ0pp0gFeQVVfeXFMUG9uakJ6RGVUTlpPdnNrSzFkY0hyY1g3cFBEQU1GaURuVC1mc09lcGh0MW9DZDNoLTZMRDFLV0UweEhqYXZjdFhnQkJOMERDM2JuX2k1QzJ4TFBvanBrQQ?oc=5",
+      "date": "2026-12-18T15:35:37.000Z",
+      "lang": "ar",
+      "titleKo": "이라크... 바그다드 인근에서 드론과 미사일이 발견되고 자이디가 자르프 알사크르에 도착했습니다."
+    },
+    {
+      "title": "القبانجي: نجاح العقلانية في إنهاء أزمة جرف النصر.. والعراق يسعى للوساطة بين واشنطن وطهران",
+      "source": "프레스비",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vU05RUGFKM3VjMUFYcXJiZVA1UG5EdUlya2FEMXRHNEswUnJsRHNyaE5lWWR0bl85bnlPZmtHZDVPdDhvOVBWSUMwLXZMdU1UMnhqM3NIRnHSAV5BVV95cUxPcDBCeTZvMjdhb3FTcDVYdlFKSEJwS252QW1WVzl2WlFjcTdXVTJKRHRaVXVmMFpmY3hxWXZQYk1ROVoxU2Y2cjNBbnFIemRaUzU2cEs3QkNNQUp2OEp3?oc=5",
+      "date": "2026-12-18T10:47:02.000Z",
+      "lang": "ar",
+      "titleKo": "알카반지: 합리주의가 자르프 알나스르 위기를 종식시키는 데 성공했으며 이라크는 워싱턴과 테헤란 사이의 중재를 모색하고 있습니다."
+    },
+    {
+      "title": "أزمة العراق في إدارة النفايات.. 35 ألف طن يوميا يتم حرقها وفقراؤه ينبشونها",
+      "source": "우리의 아랍 오로라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VeS16a2FnQzVhaEc4ejFGRGtJRDViQ013dE0ya0VRWkZmQkZjYlFpS2h6bTVOQjVNT3kxcWpDR21FRWVaNEhicHlR?oc=5",
+      "date": "2026-12-18T05:44:39.000Z",
+      "lang": "ar",
+      "titleKo": "이라크의 폐기물 관리 위기.. 하루 3만 5천 톤이 소각되고 가난한 이들이 폐기물을 뒤집니다."
+    },
     {
       "title": "الأنواء الجوية تحذر من موجة برد وصقيع تضرب العراق مطلع الأسبوع",
       "source": "알사아 네트워크",
@@ -36,6 +148,14 @@
       "titleKo": "총리 겸 외교부 장관과 이라크 쿠르드 자치정부 총리 간 전화 통화"
     },
     {
+      "title": "ارتفاع في أسعار الخضار بأسواق الجملة بالعاصمة بغداد",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQSGJyR3EtSmw4ZDZEbXlDZF9oeTl6aXpGXzlvYWRHaWNqX2s4eF9mM2xqczFyV1dac3ZTakY0OVFwMklrVjAwSnhKa1pidER3NVhnRlV6bGlJajMyUVZHR0dPS2xjWEszam1mcnFoT2tILThPYXhJZFR6TC15MmcwVTh5LWJHcEhVS0pOWjcwTUxzbFNIZzVjaXI1dk1TNVl4M0VLWnppSVR5all3LVdHWnpxeDZUeEpfSmYxaUlZLXVONjdFdXdNdFdvcl85TzgwRS1Ib2FjTERHekJPd2pDSDduczVQempQQ18ydmtjSkNNSDVsQU9QblNrazhxY0xlOTJndlhtSW1UYnBKUTRpbHY4b0c2aHBtdy1xVmVPcDVVSzhuRWt6MDZ6a01uQ2RkbGNiaGZWQ3lhcHpVNU04bjlTZEw2TmlnN2wwTFlNTUtHTUNpNXZVbUVFbzRRTFl4UjRfQWNVSGcxV3ZLOHdnbTg1R29naDhZTGNMR0tBMW1fVjJmR1l5ZXU4R0R3dmJDbGRZaVVjbkZoc3BqQ2VFaFI4bEFwb2lxSm8xaWxKOW9ZT1M5?oc=5",
+      "date": "2026-12-16T10:37:07.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드 수도권 도매 시장의 채소 가격 상승"
+    },
+    {
       "title": "البيئة تنصب محطة لمراقبة جودة الهواء في بسماية لرصد الملوثات",
       "source": "알사아 네트워크",
       "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNTTdrZlFWZXJoc0dvN0lZWklJX01mUHFZVFJkTGhMX3BrZFVQSzk0TmV2Z0VZcDMtT0VqMk5NWlBHVHZYMUVqeFpEMGluVFpSWkUxUXB2NmVueEEyaEY3VGRfWFM4anRqNkYydlJOWENZdnRvdGc5dC04SjNBb2FoSlZORVV6UVg5T0tfbmhPRjhoRVZ5UUN5Y0NGc1daMXZOajBKTjlBZV9KYjh5QmlWS1dvSVhkcVNwQVg0Wjg3cC1oUy1ZQWUxczVKYjA3eDlfenlhZ2RURW9mbXJmQWwwSDdSdV9qS3lIdkF1dzl0NThEZ0RoaGFGWVhIQjY0RS1RSVZUaF8tRFZCelJNcER5V3ZHam8zeEVQR0wxc09IZ3JTbEJMUDhadUR5V2NEV0Q5TWc4R253RFFwdGdSQThMTlAtTTFQMkN2dnRDLXJmMkNYUVRfcXVNZzhJc05TTllfUUVkcXh5VDV2RnNJMWNQbVhXMW96YzBzak1SX3FMSkZURmhpN2J1YkZheV9sLW0ySjhGbHA5RGtYOVVIQmZqdWFhQzNTZ2s3eUhWWnhkV0QtYWlFVXk4RG9PWTh4alRwa2dZMnZseENzM0xkeXMtTXB0SXFDN3BTRjFmS1UzbURlMFItSXUzZWV4a3lULUU?oc=5",
@@ -52,12 +172,12 @@
       "titleKo": "리야드 지역 에미르, 사우디아라비아 주재 이라크 공화국 대사 접견 - 두라 온라인 신문"
     },
     {
-      "title": "مكتب وزارة البيئة برفحاء ينفذ مبادرة لتشجير مقر البريد السعودي - صحيفة درة الالكترونية",
-      "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5XaUlrTDVnaE9iN0JlRjdlUGNqclJBY25LU2J0a0pfWXhQczN2M3VFVTIzZjc0WlZxS0pr?oc=5",
-      "date": "2026-12-15T12:45:54.000Z",
+      "title": "محافظ الطائف يستقبل مدير فرع وزارة البيئة والمياه والزراعة بالمحافظة",
+      "source": "UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDWmE4TDE2YmtvVkpsNUM4RjAtSmRXSkplS3NaVnNyR3BGVnpjWkFBemk0ZkdndzRtN0diTTJjRDdXZGVBdU0tMFVMSTVKejdsSlB6VENreUE4MUVZY1MxWA?oc=5",
+      "date": "2026-12-14T12:40:02.000Z",
       "lang": "ar",
-      "titleKo": "라프아 환경부 사무소가 사우디아라비아 우체국 본부에 나무를 심는 이니셔티브를 시행합니다 - 두라 온라인 신문"
+      "titleKo": "타이프 주지사, 주 환경·수자원·농업부 지부장을 접견하다"
     },
     {
       "title": "30 مليون كيس بلاستيكي يومياً في العراق.. تحذير من خطر يصل إلى موائد المواطنين",
@@ -68,44 +188,12 @@
       "titleKo": "이라크에서 매일 3천만 개의 비닐봉지... 시민들의 식탁에 닿는 위험에 대한 경고"
     },
     {
-      "title": "بدء أعمال ترميم أول محكمة في تاريخ البشرية بذي قار بالعراق",
+      "title": "المتحف الكبير يحتفل باليوم العالمي لذوي الهمم بالتعاون مع وزارة البيئة",
       "source": "Tourism Daily News",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOcElUV1d2ak1HbDR2YWhsZWFxRWhwXzRZWUFUVEg4c2RvdkZHVENCVFdVUXhtNTB4VVl1dE5Wd2xNWXV3VDVDd0hYLU1nTFRuM2s5VDBsMkpaTGdiY1F2Rm03WGljejdOUlAwbHprYUlQRVdkZEZKcmJjR0Nybi02Wk94NUxLOHlHYWJCSGdHNmJqNTd2b1F6V0M0ZmtpMzlmeHg2a2Jkd3pKVDhkVkZ1SEJCNkZvYi1XUXdvbm5GYlZNOVd5Mm5oQ1VKaVZmeHJJQWRmUnNhWnZOV3ZnejA0a09ZRmJCSlFFQ0FINWxFOGxlVl9oSEJYcGs3bHlxVXBZR3REczkxZTgtVVNOX2VsSmJSVnZ1dlJ5blBqNU5ydGJsZjkwMTl5czdtVURnb25KdTdBU21PeHl5bjhYUTZBV3Y2S2FZRmhOX2tydC1aVHgxRkpvbUZIWWxhSEg?oc=5",
-      "date": "2026-12-12T14:50:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPUlUtRldTUEc0Vkp3Q3VBa013YnJCU0lhV3UyN1h3UFZzUFBibXFwVDZZajBaSXZNMmo1NWpEUkZTUG9QTXl0RjRqeUx5WVY2SFAtdHJjOWcybEF6OWJvc3UzNl81NDM5bzViX1NoV05HWmdWMVpFWmpzQ3lndGZVdDdTNmwzSndRX0RtYldseU5ySHY2Tk1MamJVVG9taVVtSk1KY0RTU3ZlT0pGYzQ2djl1a2JkZmdfWVg4QUNhOWN2ZGRleGdFTm9sQjRzZ0VmZjd6QmpKS1RiVWgta0doZnF0bTNRNThWbm9FN0UxSElIN2cydUlMcXR5X09hU0pjSzc4Ul9zbldTWUF4NjFJSGNXa1VPdmVMa0FwUFFnMHlyYm9PQk1lYjRORDlTb0k5bjRRbXRXZUU4Y2xwVF9GUUZHejVCa2QtZW5aV3pFLVNuRVJpb0Y3dlVn?oc=5",
+      "date": "2026-12-12T15:15:19.000Z",
       "lang": "ar",
-      "titleKo": "이라크 디카르에서 인류 역사상 최초의 법원 복원 공사 시작"
-    },
-    {
-      "title": "وزيرة البيئة والسفير الصيني يبحثان تعزيز التعاون البيئي والمناخي",
-      "source": "NINA 통신",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOTTYwN3lyMjgtTU4xWjFWLURMUVV3eGZQYmZwOUJHTVlNcTNCVzdNc0dQSnFYdy0zcWppRE44a2dMaWdiRjJhdmtjaklWbXNvM1YtT3JwSkdCcjFjczJfdTJidw?oc=5",
-      "date": "2026-12-10T11:28:57.000Z",
-      "lang": "ar",
-      "titleKo": "환경부 장관과 중국 대사가 환경 및 기후 협력 강화 논의"
-    },
-    {
-      "title": "أسود في مزارع النفوذ.. من يحمي العراقيين من «هوايات» الأثرياء؟ - al-aalem.com",
-      "source": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOREJUZkZNQ0liQndDaGJvamNrSV9YV1U2YWFrSnljblVHT2xjSTdWZTk2d3ctcXUwaWs3M2pncHp0R2tGOTExX29KSDh2TVFLOS1CVW50eG1vWk5zZ0VpdFJ2NDlmSFVkbDJ3SWVubmVJS2FmMi1CNjc0dGxJM1RFTzZ5aXl2V0lueTNfaVVnOEMtckcwVDBIZGhfUzA4T1E1YXVRY2pTa2NIbFVLQ3FObVpLZVh0Wl83VDNWaG5SWXdSMmFXNnRWMU5KbUNiWXdDcnBHdUgybFdvOEw0Y2dFU3dodTB1X0lsTTEyMDA3ZjBnb1Rva1dDQkdkcGdMSDhmR2JucUJYUlNVZTJCa2d3NlRrc0ZfUTQ1VVBLVTdVd1hnN00tTFpfbzhZS2hVNkxENmw0QXNiMUk3RzlRNFY1eXdB?oc=5",
-      "date": "2026-12-09T08:00:00.000Z",
-      "lang": "ar",
-      "titleKo": "권력 농장의 사자들... 부자들의 '취미'로부터 이라크인들을 보호하는 것은 누구인가? - al-aalem.com"
-    },
-    {
-      "title": "هروب أسود في بغداد؟... وزارة البيئة تكشف: قصّة مفبركة!",
-      "source": "annahar.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNY0RqenQ3cm8wSHpGSjBua0xwMmhQc1FUZFNUNnNJWW8wdm9JcWo4YnhOYTF3RmxTLXZVYVJQOFVzTWZROE1ndF9ZbllQeXRDa1lqdWVPbjBVMEtacmtYX1QtakJEVXAyX25WOTdYSmxvSG0talNsU3owVXhwY2N5clBlckJMS01OemxZVjFJQ241NmJUdFhQZ0d6LTVHOVBUU3VtRUc1WlNnbkNwOUhvSV96QU9CQkF6amNqUS1Zc1BfVkxKalppSTZKV05oOXNNbVRSdHNsZ0R1b1JWWmNKa0Nuc0JORHg5VmRhTnhSM3pxbE16dkpaRzdFeUFEVkF5UmJmdFZFbTAzcUdma3hxQTdCS3VFSjZyY0otOGZieWRxb1BzVjZMTUM2aXhjZGhMdHZDQkdEbWpJem9yeGNGVHdvWGMtTlNSOElEekhNenllWXJhcW1CSUliZ0FFVnl0YWk1SHAwSXdmYUs3SmsxOTJ0MWl3bU94eDdpVjFYeGRUUmFWU1R3eDlIN3VHancxYnBVNUN1d0Q3MjVFaWJ6clZrQS1ENmRqRlNZ?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드에서 흑표범 탈출?... 환경부 발표: 조작된 이야기!"
-    },
-    {
-      "title": "حقيقة هروب أسود من مزرعة في بغداد",
-      "source": "알아인 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pcHk3YXhmM19sMll4R1EyWXdMbjA2SnZXTFJpaUhzcFRxQTVGdHk1UVRiR09Gbnh0Y3AwQnlWcmc2R3FCbW1GeDhNbmVaTUxhdDJUdEJUcjQyZlZ0aHFOWWxqVkZCeTA?oc=5",
-      "date": "2026-12-08T08:00:00.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드의 농장에서 사자가 탈출한 사건"
+      "titleKo": "그랜드 이집트 박물관, 환경부와 협력하여 세계 장애인의 날 기념"
     }
   ]
 }
