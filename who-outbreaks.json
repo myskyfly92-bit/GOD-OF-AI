@@ -25,7 +25,7 @@
     },
     {
       "kind": "감염병 발생",
-      "title": "Mpox clade Ia, Germany",
+      "title": "Mpox clade Ia-Germany",
       "date": "2026-12-18T16:14:24Z",
       "summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five cases were very closely related and contained genetic markers consistent with prior human-to-human transmission. Epidemiological and genomic f",
       "link": "https://www.who.int/2026-DON633",
@@ -208,5 +208,5 @@
       "donId": "2026-DON630"
     }
   ],
-  "generatedAt": "2026-12-19T11:12:34.395654+00:00"
+  "generatedAt": "2026-12-19T16:13:28.671174+00:00"
 }
