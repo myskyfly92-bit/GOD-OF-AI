@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-18T00:22:33.987Z",
+  "generatedAt": "2026-12-19T00:15:02.655Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "[게시판] 대전 정다운의료재단 이사장, 세브란스병원에 1억원 기부",
+      "title": "시엠레아프 보건청장 \"자금만큼 절실한 건 의료기술·인력\"",
       "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UQ3NtZ3ZIWTdVN0gxTFhLbW5kMjBPLVkxLWJ3ZERNU05jZjZnM08yU2E4eHRRdjF3Sjh1WFRCOFVvRjVNODF1ZjJ2SGlZbUpRenltTGx0UjFlLTjSAWBBVV95cUxObklkVXBVQWRhNWdvVXg5RTNqMFBLVTZURXVvZDJYQlZIWVpjQ0lQaEdmZWE1MFdGZkc5S01JWWRvZzZMRGN6UUJiaUZYblFwbFJKZXh0NzBQbU9Qa2ZMREY?oc=5",
-      "date": "2026-12-18T00:03:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xSG9RYmpyMEp6TmhGcXYzR1hzTmVGN1h2QjgzS2VOUjdRT1YtNnVXckdBYWowUHltczBYTzRGbzU2UEl4aU9CeHVaZ2t5eHdENzg0dkdyME1NSXfSAWBBVV95cUxNS0ZUV1NMazIyYzZYWUN5Z2w2VHlRX3NZa3RIWFNMbS1qM09FdFA0OVU0ZEs2cjZGTUFhY2QtY3cyNmY0Ullpb1d3aF9SRHNITXBWZ2xCQndDNUdhdVc0X24?oc=5",
+      "date": "2026-12-18T21:00:02.000Z",
       "summary": "연합뉴스"
     },
     {
-      "title": "대한의학회, 제12회 가송의학공헌상에 홍성태 서울대 명예교수 선정",
-      "source": "MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTldzSWwtMmExblI1Q0tVT1dKanlYLTlhWEN3bEZMbUFwTmZhNHZIZUZqTVVzSnYybVo4ZEJQYUxoVTlHN2FsTERKNWVnTHU0TGpCbg?oc=5",
-      "date": "2026-12-17T23:27:25.000Z",
-      "summary": "MEDI:GATE NEWS"
-    },
-    {
-      "title": "글로벌 의료기기 M&A 판도 변화…반독점 규제 속 사업 분리",
-      "source": "데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BMjkxMHFwaGpwT192dFdWdWMxS21pNWFRY19tNFNiankwTlFIaGVQVVVTUnpJc18ycEdEV2Y3b2o2dGtpb0o0TlV2RFNtb3ZKUFZrYlNlRkV1QkNCdHN4VjIyMA?oc=5",
-      "date": "2026-12-17T21:18:00.000Z",
-      "summary": "데일리메디"
-    },
-    {
-      "title": "[실손보험 30년②] 보험이 바꾼 의료시장…비급여의 두 얼굴",
-      "source": "투데이신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYeDNUMTJUWDJtbDBaODNid2RfMU4yb0UzSXFRNm8tQkt0Y3NPYnc2UUFacE1hMjJLZ0NDOElhd1VfZVhzb25nWjFZNDllM0l2bTNIVTNCTktjRVRsWmVnbElLSk50Tkltdy040gFvQVVfeXFMTVNoT04wSTVNSjQwX0tHRmZTMmw5NXFHNmF6RkxYMEdrZTFDMkJEUkZZcXp5ZGxwbzNvMFVGWDBNYkxvZkhLbUtSR0lpdkpvRXY3bnVycFdGZmR2b1BxWEhBalF6MkNZNEtXNHptYWZR?oc=5",
-      "date": "2026-12-17T23:30:48.000Z",
-      "summary": "투데이신문"
-    },
-    {
-      "title": "부천시, 신종 감염병 위기 선제 대응 … 민관 협력 강화",
-      "source": "부천포커스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHVTFWOGpRcUVsM2dSanlrUVRJNFNfWHlqczEzbGZELWtYM1c3YzBBYk0zMHJWLTRVU3ZMbHhMSno2SHN5LWxLdW4ycnRKRmE5MXZGOHYwSnJfZG5hUGFrSDFvS196N0t3OUE?oc=5",
-      "date": "2026-12-17T23:56:44.000Z",
-      "summary": "부천포커스"
-    },
-    {
-      "title": "국민건강보험 일산병원, 4년 연속 공공보건의료계획 ‘최우수’",
-      "source": "고양신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2cmpFbUtLbjBnQ1VZN1k3cEJDMTc2MUJLNE1nUlNVMjdUSEFZNUpld1dLV0FMVDN4V3BkWm1LOXVkRTl5cVBkTmVkdFlLajE0OVFSQ2oyN2JrMjVUOVZmM1kxVHRxNWFEWkE?oc=5",
-      "date": "2026-12-17T21:12:25.000Z",
-      "summary": "고양신문"
-    },
-    {
-      "title": "화장품업계 새 먹거리는 '의료기기'",
-      "source": "약업신문",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYRlBDNWJFakNVU1FNVGhPSnY4dEx5aUQzTC10UHVrbHhhclNDQWQtbnFKa280dVZka0d5RU95MXB3Q1JFVzU4bG5temtCczJHOFJpQ0lHdHN3YVdJdjZVRUlZQXpsUQ?oc=5",
-      "date": "2026-12-17T21:01:00.000Z",
-      "summary": "약업신문"
-    },
-    {
-      "title": "미래한국의료대상에 이화성 교수, 김진호 병원장",
-      "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1RkREaHh4OUtQVE10Q1oyZ1hMWE9US2Q0SzlWNUxNTDJqQjB6TE5jbVU3T0xNVjJCdm1RZ2djQzFGWUVISXFzX0Jyd2dwQlc5akNnRzM2WURyZ2RTbE9OZ0wwNGU4VUV0NHc?oc=5",
-      "date": "2026-12-17T23:52:47.000Z",
-      "summary": "병원신문"
-    },
-    {
-      "title": "대구 의료계 주도 197억 필수의료 사업 설계 결실",
+      "title": "“지역의사회, 재택의료 넘어 지역의료정책 주도해야”",
       "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yUHNuemprRkRWdjFael9NeFlrSklWZHdtTkZIbDZqd0NERzlYVTBRVklYZVpTMkF6MDNFVFZxNG1uX3p0WmhZdjk0SFc5QS1LQ1dCUWJXVk9HZkNxeWpIbXVsb0hpVzlubHc?oc=5",
-      "date": "2026-12-17T21:27:15.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZUZDdE5FaF9YbXBKTjQtQUpWbzVqYkhXaXhfd0F5S3Z4WEhaMjdOUHF3UGtXWG1BN3VFVXdpaXBPN2tneXZHYmZEQ0hlclljQjVKakl1V0F0Z2dJTUZFb3otb2tXSzB2Y1E?oc=5",
+      "date": "2026-12-18T21:00:00.000Z",
       "summary": "의학신문"
     },
     {
-      "title": "서울동물원, 제3호 거점동물원 지정..“동물의료 협력체계 강화”",
-      "source": "데일리벳",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wQXN0TmFNX29fcXZPWWlSSzhPVjJoMmlDbVc1TEdNeFNXakppSXVqcWl3RlVNZVpiQ25TWVpCRDk1eENEbGwzYkJZckNUSmVaaTRkNUl1eklyTUFuMmxkWEI1eE1oTVVxMnc?oc=5",
-      "date": "2026-12-17T22:35:02.000Z",
-      "summary": "데일리벳"
+      "title": "[보도설명자료][12.2.수 중앙일보 등] 필수의료 살린다더니... 이달 전공의 수련수당 40% 삭감 관련",
+      "source": "대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVF0dEdpcURoalhWYXl4V3c3VGJraEFTVmVsd0o0QUFoNTNJM2MwWHJUcGRaaTcxTW9GcFc5b2dqb3VLSnlaX1g5RW5RNUVqbWVhbE00NUhGb0dCcnpXOHFZUk5jcHpDYUpLVjl4Y2h6OGt5Q2psM2Nra092VmZtaWdmYjlEN1JJR0s0?oc=5",
+      "date": "2026-12-18T16:17:46.000Z",
+      "summary": "대한민국 정책브리핑"
     },
     {
-      "title": "[속보]평택 위험물 보관창고 선반 붕괴사고, 고립된 작업자 2명 아직 못찾아",
-      "source": "국제신문",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdktOLU03dG94ZlZuRU9Qc1RqTDZPc1l6bXZpcGNCckxUeGZSLXhIMkppaHV2MTlRcjlnRXdlMGhHczZEYU5wTlJsQXFQVHlZekFYcjZJT1RuSDZtMzhNYW1GUnl0Z0w5TWdLLW5DU3R0TGRLWFBFV0dsVVN3VzJxRWUxLTBtR3U3OF9ZVm53?oc=5",
-      "date": "2026-12-17T22:07:00.000Z",
-      "summary": "국제신문"
+      "title": "대구의료원, 공공보건의료 성과보고회서 장관표창·장관상 동시 수상",
+      "source": "간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VTXlROFpDSXlNc2lEbkQ2ME9DNncwUENZaG04Q2huT3hqRFUyQUhyRVFhc2FYZzVxYmhhREZueU9MdUs2VERzemNHb1RCU0VIeUdzSEw1NVdhaXlsOVg0MzEzMUtJTGZXOEVnZS1n?oc=5",
+      "date": "2026-12-18T23:41:55.000Z",
+      "summary": "간호사신문"
     },
     {
-      "title": "사고 발생 30초 내 후방 차량에 '위험' 경고… 2차 사고 방지 플랫폼 만든 경찰",
-      "source": "한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xa2VWdUU1bzVVNnlIRGFRNzFOLWROd01qYWF5YW5TTWh4UFQtcFNHYl9GR19neE5TRFk0aTFxbmZ5SHVGLTFHdXF3OG93Mkx5dGYwMmRzZ1Atcjl2SnhocGxqZmlOaGFFdzhXekhR0gFzQVVfeXFMUFVRa3BmSUJDeS1mdmVxb0tCV0JnVlVRTDNrNXN5THNjU3pocjZKTzdVQVJkX0pLd280MmNJN2pyZzFSWnk2UW1vT3pWWFdlNEExOFVWZjRRclRpY1UzR2tvcnB1VUUwdlUyU3NObC1XVVpIaw?oc=5",
-      "date": "2026-12-17T19:30:00.000Z",
-      "summary": "한국일보"
+      "title": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ta3FobzVxdEY3cFpQS2pqVGlKTDRieUxMc1RZeXN0OVNieW1QRXdySGo3eDFkeDdiNHlCQ3BSVXNIVHNzWFB5Szg3TmdhQVNtWHpwYk9UVFltNWNqTUJaS2gtWUNGNEhFbkhZRHRqU1BYVFnSAXhBVV95cUxNb1RvaHk0ZDl1WnU2ZHZXcHRHanJiQmM2Y2NuakNVX0xleW8tcGVVNUpZb3lVVTk4V1NveElUWlp0MEYwbHRTRGhyN2Zyd3N4ZFVPdFZ2bTlHSEtHZU4xOWYwNk5LSzE1Q0hYWHU2YW9Kc1JpdVAtSmY?oc=5",
+      "date": "2026-12-18T23:08:36.000Z",
+      "summary": "머니투데이"
+    },
+    {
+      "title": "'눈꽃 명소' 선자령의 두 얼굴...조난사고에 '입산 통제'",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Fa2tZVTlZbi1FZjlVMW5iNkg4d202QkV6UkZCaDVPcmZhSWI5N0lPaXlheXFIRjRpdzFwNW9HX05PSTN0LUZ0OHV5TkFINGFEMUcwYUlYeENVOS1EU0E?oc=5",
+      "date": "2026-12-18T14:17:00.000Z",
+      "summary": "YTN"
+    },
+    {
+      "title": "전영태 분당서울대병원장, 한국의학바이오기자협회 ‘환자소통 올해의 병원경영인상’ 수상",
+      "source": "시사일보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lVUpTbldtSmxBVnNfZUdZdkR4WngzU3k1VTZSTGkzdFhsNmNrUG9QY2d2QlBPVkRqZWg3bVFMYXRLMDlZT283bk9jbFk?oc=5",
+      "date": "2026-12-18T23:33:00.000Z",
+      "summary": "시사일보"
+    },
+    {
+      "title": "빚 갚기 바쁜 의료기기 기업들…병원 장비 공급도 '빨간불'",
+      "source": "메디칼타임즈",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TckU3c25tbUFzd3hMU2lWTERlZFc0bDdaUS1hLWdGdXNyRDFaZzIxd0FlMW5nbExiazdpWm03UWptT0J4QzMyb3VaZlp4RVdweE5oTHpVUy1zdEdxbnItMTFvRmV4OXZ0Tk16UDMwc2ZsWms?oc=5",
+      "date": "2026-12-18T20:30:00.000Z",
+      "summary": "메디칼타임즈"
+    },
+    {
+      "title": "60대도 30대 버스기사도 잇단 '페달 오조작'…\"사고 방지장치 보급 넓혀야\"",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CMEMxQi1ORmlZX19vZnAwaHRLZlhlM1ZfSHp0LUtBaTZoWlVWZnRWT0ctaC05bjVqUlZnbHdsbWpQQWp3d3RsNVFERW9IMmZPQnQ2TE5pN1BFNk5ZMlZ5amluZVo?oc=5",
+      "date": "2026-12-18T23:00:00.000Z",
+      "summary": "뉴스1"
+    },
+    {
+      "title": "영등포서 사흘 만에 또 버스 사고‥스쿨존 가드레일 부딪혀",
+      "source": "MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwMC1hMmdYdFVtc2MtSHFDNC1Cb2d5bG1qeWpQVW12ZFlmdFNidEFFTG5HenZaYlJVMHlQNnB5ZU9LTEJGeVlLeGtmenRCYW1zN1RDdHc0WEVnNTJFWVlqUnA3Y21XeDVwcl8xWTZHYW9rNnNrNEFsS9IBeEFVX3lxTFBuVHlPTjVjcjF6RnlIb2JLd2sxVmxXWjJwLWtPSFg4ZzFnMk5oZ280aGIzVl9DcUVNWkZ5YUpqOFVpQUl2RnB0SEM0SGpnU2ZHSmJjam0yNmNVcXdlYWUyeVF2MXJvRER3MTk0WG1rbGFTNTdOQW5JdA?oc=5",
+      "date": "2026-12-18T09:46:34.000Z",
+      "summary": "MBC 뉴스"
+    },
+    {
+      "title": "경희대서 졸업생·유학생 개인정보 유출 사고",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OOTlrdHJVSi16dU5MVjMwRXpPWXlUOXdnUjAtak5Xc0tKVGpLYWFLOTJCVVFjU3I4aDB2RURoeldWdEN5cVRyWE9RNHZmZUFIVm5xdEpEaUl1YldKaTNldFJiWTFPLXc?oc=5",
+      "date": "2026-12-18T12:55:00.000Z",
+      "summary": "연합뉴스TV"
+    },
+    {
+      "title": "의료급여 지급 지연에 약국 빨간불…은행은 대출 영업",
+      "source": "데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdGYtZ3duUUhEUXRIcDQwOGdabkpCemJjQ1RPeDIxLWVmbkM2R3V6NmtlZFFCS1NBaENzWVVPcTExU3FIQXY2WDU0TTVrTmx5?oc=5",
+      "date": "2026-12-18T12:22:56.000Z",
+      "summary": "데일리팜"
     }
   ]
 }
