@@ -67,30 +67,30 @@
   },
   "제2급": {
    "diseases": 21,
-   "base": 2045,
-   "prev": 2063,
-   "provisional": 2049,
+   "base": 2044,
+   "prev": 2064,
+   "provisional": 2056,
    "outnatn": 1,
    "trend": [
     1905,
     1462,
     2078,
     1538,
-    2051,
+    2050,
     1859,
     1833,
     1904,
     1927,
-    2273,
-    2063,
-    2045
+    2274,
+    2064,
+    2044
    ]
   },
   "제3급": {
    "diseases": 28,
-   "base": 369,
+   "base": 368,
    "prev": 463,
-   "provisional": 270,
+   "provisional": 278,
    "outnatn": 10,
    "trend": [
     219,
@@ -102,9 +102,9 @@
     865,
     923,
     748,
-    580,
+    581,
     463,
-    369
+    368
    ]
   }
  },
@@ -121,10 +121,10 @@
   {
    "name": "수두",
    "grade": "제2급",
-   "base": 750,
+   "base": 749,
    "prev": 713,
-   "provisional": 776,
-   "dmstc": 749,
+   "provisional": 781,
+   "dmstc": 748,
    "outnatn": 1
   },
   {
@@ -132,7 +132,7 @@
    "grade": "제3급",
    "base": 203,
    "prev": 288,
-   "provisional": 113,
+   "provisional": 118,
    "dmstc": 203,
    "outnatn": 0
   },
@@ -141,7 +141,7 @@
    "grade": "제2급",
    "base": 182,
    "prev": 217,
-   "provisional": 178,
+   "provisional": 179,
    "dmstc": 182,
    "outnatn": 0
   },
@@ -157,10 +157,10 @@
   {
    "name": "C형간염",
    "grade": "제3급",
-   "base": 76,
+   "base": 75,
    "prev": 99,
    "provisional": 89,
-   "dmstc": 76,
+   "dmstc": 75,
    "outnatn": 0
   },
   {
@@ -168,7 +168,7 @@
    "grade": "제3급",
    "base": 38,
    "prev": 28,
-   "provisional": 39,
+   "provisional": 41,
    "dmstc": 36,
    "outnatn": 2
   },
@@ -177,7 +177,7 @@
    "grade": "제2급",
    "base": 29,
    "prev": 28,
-   "provisional": 28,
+   "provisional": 29,
    "dmstc": 29,
    "outnatn": 0
   },
@@ -288,7 +288,7 @@
    "count": 1
   }
  ],
- "totalBase": 2414,
- "totalPrev": 2526,
- "generatedAt": "2026-12-18T01:47:22.381541+00:00"
+ "totalBase": 2412,
+ "totalPrev": 2527,
+ "generatedAt": "2026-12-19T01:41:52.916857+00:00"
 }
