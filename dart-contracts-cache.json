@@ -12368,5 +12368,85 @@
 "start": "2026-12-17",
 "end": "2032-09-19",
 "contractDate": "2026-12-17"
+},
+"20261218800520": {
+"kind": "공사수주",
+"name": "Papua LNG Downstream Project",
+"amount": "1,078,736,989,789",
+"counterparty": "Mobil PNG Gas Holdings Pty Ltd",
+"region": "파푸아뉴기니 포트모르즈비 북서쪽 약 20km",
+"start": "2026-12-18",
+"end": "2031-04-30",
+"contractDate": "2026-12-18"
+},
+"20261218800254": {
+"kind": "공사수주",
+"name": "Papua LNG Upstream Project Central Process Facility(CPF) and Wellpads",
+"amount": "1,970,201,048,670",
+"counterparty": "MOBIL PNG Gas Holdings Pty Ltd.",
+"region": "파푸아뉴기니 걸프주, 현지 수도 포트모르즈비로부터 북서쪽 약 350km 위치",
+"start": "2026-12-18",
+"end": "2031-10-18",
+"contractDate": "2026-12-18"
+},
+"20261218800602": {
+"kind": "공사수주",
+"name": "",
+"amount": "96,197,600,000",
+"counterparty": "조달청",
+"region": "전남 순천시 송광면 신흥리~주암면 요곡리",
+"start": "2019-06-18",
+"end": "2027-06-15",
+"contractDate": ""
+},
+"20261218800709": {
+"kind": "공사수주",
+"name": "호남고속철도2단계(고막원~목포) 제5공구 건설공사",
+"amount": "112,757,480,000 4.94",
+"counterparty": "국가철도공단",
+"region": "전라남도 무안군 망운면 ~ 청계면 일원",
+"start": "2021-06-29",
+"end": "2027-11-30",
+"contractDate": "2021-06-28"
+},
+"20261218801015": {
+"kind": "공사수주",
+"name": "송산그린시티 서측지구 1단계 제3공구 조성공사",
+"amount": "86,681,250,000 3.33",
+"counterparty": "한국수자원공사",
+"region": "경기도 화성시 송산면 일원",
+"start": "2024-04-09",
+"end": "2030-04-07",
+"contractDate": "2024-03-18"
+},
+"20261218800393": {
+"kind": "공사수주",
+"name": "남양주왕숙 S-8BL 아파트 건설공사 13공구",
+"amount": "95,970,791,916",
+"counterparty": "한국토지주택공사(LH)",
+"region": "경기도 남양주시 진건읍 신월리 진건읍 일원",
+"start": "2026-12-30",
+"end": "2030-02-18",
+"contractDate": "2026-12-17"
+},
+"20261218800900": {
+"kind": "공사수주",
+"name": "송산그린시티 남측지구 조성공사(1공구)",
+"amount": "151,812,765,000",
+"counterparty": "한국수자원공사",
+"region": "경기도 화성시 송산면 남양동 일원",
+"start": "2017-03-13",
+"end": "2027-10-29",
+"contractDate": "2020-12-10"
+},
+"20261218800212": {
+"kind": "공사수주",
+"name": "대구 아진아파트 가로주택정비사업 공사",
+"amount": "72,270,485,087",
+"counterparty": "아진아파트 가로주택정비사업조합",
+"region": "대구광역시 수성구 범어동",
+"start": "",
+"end": "",
+"contractDate": "2023-10-13"
 }
 }
