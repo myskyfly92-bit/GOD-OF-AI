@@ -9,6 +9,14 @@
   "items": [
     {
       "kind": "감염병 발생",
+      "title": "Nipah virus infection-India",
+      "date": "2026-12-19T11:09:43Z",
+      "summary": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in Jagtial and Karimnagar districts, Telangana State. All seven cases were adults and predominantly presented with neurological symptoms. Preliminary investigations suggest a potential c",
+      "link": "https://www.who.int/2026-DON634",
+      "donId": "2026-DON634"
+    },
+    {
+      "kind": "감염병 발생",
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "date": "2026-12-18T18:11:45Z",
       "summary": "Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected provinces, while insecurity continues to hamper response activities in parts of the outbreak-affected areas. As of 15 December 2026, a total of 13 392 confirmed cases, including 6710 deaths (crude case ",
@@ -22,6 +30,14 @@
       "summary": "On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five cases were very closely related and contained genetic markers consistent with prior human-to-human transmission. Epidemiological and genomic f",
       "link": "https://www.who.int/2026-DON633",
       "donId": "2026-DON633"
+    },
+    {
+      "kind": "WHO 소식",
+      "title": "Tokyo Forum advances country-led reforms towards universal health coverage",
+      "date": "2026-12-18T14:55:51Z",
+      "summary": "Health and finance leaders, senior government officials, and global health partners gathered in Tokyo, Japan, on 12 December 2026 for the Universal Health Coverage (UHC) High-Level Forum 2026, co-hosted by the Government of Japan, the World Bank Group, and the World Health Organization (WHO).",
+      "link": "https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage",
+      "newsType": "Departmental update"
     },
     {
       "kind": "감염병 발생",
@@ -152,14 +168,6 @@
       "newsType": "News release"
     },
     {
-      "kind": "WHO 소식",
-      "title": "New independent scientific panel to inform global response to antimicrobial resistance threat",
-      "date": "2026-12-08T10:10:41Z",
-      "summary": "Abuja, 7 December 2026 - The new Independent Panel on Evidence for Action against Antimicrobial Resistance (IPEA) was launched today in Abuja, Nigeria, to advance science-based action against antimicrobial resistance (AMR), one of the most urgent global health threats and development challenges.The Food and Agriculture Organization of the United Nations (FAO), the UN Environment Programme (UNEP), the World Health Organization (WHO), and the World Organisation for Animal Health (WOAH) - jointly k",
-      "link": "https://www.who.int/news/item/08-12-2026-new-independent-scientific-panel-to-inform-global-response-to-antimicrobial-resistance-threat",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "date": "2026-12-04T20:27:07Z",
@@ -198,15 +206,7 @@
       "summary": "Since the publication of the previous Disease Outbreak News on 6 November 2026, additional confirmed cases and deaths have been reported in the Democratic Republic of the Congo. While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the country. As of 17 November 2026, a total of 11 613 confirmed cases, including 5678 deaths (crude case fatality ratio: 48.9%), have been reported across 68 health zones in eight provinces, with active transmis",
       "link": "https://www.who.int/2026-DON630",
       "donId": "2026-DON630"
-    },
-    {
-      "kind": "감염병 발생",
-      "title": "Chikungunya virus disease - Switzerland",
-      "date": "2026-11-17T15:36:13Z",
-      "summary": "On 4 November 2026, health authorities in the canton of Ticino, Switzerland, in coordination with federal authorities, reported four locally acquired cases of chikungunya virus disease. These are the first reported locally acquired chikungunya cases in Switzerland. The earliest reported symptom onset was 10 August 2026, although this infection was identified retrospectively and the source of infection could not be identified. All cases were identified in October 2026. None of the affected indivi",
-      "link": "https://www.who.int/2026-DON627",
-      "donId": "2026-DON627"
     }
   ],
-  "generatedAt": "2026-12-19T02:59:53.889231+00:00"
+  "generatedAt": "2026-12-19T11:12:34.395654+00:00"
 }
