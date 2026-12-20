@@ -4884,12 +4884,45 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     });
   }
 
+  /* 브라우저 '뒤로' 버튼: 사이트를 나가지 않고 이전에 본 탭으로 돌아간다 (종합현황에서 한 번 더 누르면 나감)
+     탭마다 주소 끝에 #탭이름 이 붙어서, 새로고침하거나 주소를 공유해도 같은 탭이 열린다 */
+  let fromHistory = false;
+  const viewFromHash = () => {
+    const h = decodeURIComponent((location.hash || "").slice(1));
+    const id = h ? "view-" + h : "";
+    return id && document.querySelector(`.sub-row .tab-btn[data-view="${id}"]`) ? id : null;
+  };
+  try { history.replaceState(Object.assign({}, history.state, { hseView: viewFromHash() || "view-dashboard" }), ""); } catch (e) {}
+  function rememberView(v) {
+    if (fromHistory) return;
+    const cur = history.state && history.state.hseView;
+    if (cur === v) return;
+    try { history.pushState({ hseView: v }, "", v === "view-dashboard" ? location.pathname + location.search : "#" + v.slice(5)); } catch (e) {}
+  }
+  // 주소창에서 #탭이름 만 바꿔 들어온 경우 (예: 공유받은 링크를 같은 창에 붙여넣기)
+  window.addEventListener("hashchange", () => {
+    if (history.state && history.state.hseView) return;
+    const v = viewFromHash(); if (!v) return;
+    try { history.replaceState({ hseView: v }, ""); } catch (e) {}
+    const b = document.querySelector(`.sub-row .tab-btn[data-view="${v}"]`);
+    fromHistory = true; try { b.click(); } finally { fromHistory = false; }
+  });
+  window.addEventListener("popstate", (e) => {
+    const v = e.state && e.state.hseView;   // '#' 링크 같은 다른 주소 변화는 무시
+    if (!v) return;
+    const b = document.querySelector(`.sub-row .tab-btn[data-view="${v}"]`);
+    if (!b) return;
+    fromHistory = true;
+    try { b.click(); } finally { fromHistory = false; }
+  });
+
   document.querySelectorAll(".tab-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const row = btn.closest(".sub-row");
       const g = row ? row.dataset.group : "home";
       lastView[g] = btn.dataset.view;
       showGroup(g);
+      rememberView(btn.dataset.view);
       const view = document.getElementById(btn.dataset.view);
       restoreAll();
       if (view && view.classList.contains("view-borrow")) borrowInto(view);
@@ -4906,6 +4939,12 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
   }));
 
   showGroup("home");
+  // 주소에 #탭이름 이 있으면 그 탭으로 시작
+  const startView = viewFromHash();
+  if (startView && startView !== "view-dashboard") setTimeout(() => {   // 아래쪽 탭별 불러오기 코드가 모두 준비된 뒤에
+    const b = document.querySelector(`.sub-row .tab-btn[data-view="${startView}"]`);
+    fromHistory = true; try { b.click(); } finally { fromHistory = false; }
+  }, 0);
 })();
 
 
@@ -5070,6 +5109,15 @@ async function loadIraqNews(force) {
   } catch (e) {
     err = e.message;
   }
+  // Apps Script 가 안 되면(시간 초과·할당량 등) GitHub 가 하루 두 번 모아 두는 iraq-ministry-news.json 으로 대신 보여 준다
+  if (!data || !(data.items || []).some((n) => n.topic === "보건부" || n.topic === "환경부")) {
+    try {
+      const fb = await (await fetch("iraq-ministry-news.json", { cache: "no-store" })).json();
+      const map = { health: "보건부", environment: "환경부" };
+      const extra = Object.keys(map).flatMap((k) => (fb[k] || []).map((n) => Object.assign({}, n, { topic: map[k] })));
+      if (extra.length) data = { ok: true, items: ((data && data.items) || []).concat(extra), updatedAt: (data && data.updatedAt) || fb.generatedAt, gn: true };
+    } catch (e) {}
+  }
   if (!data) {
     lists.forEach((l) => { l.innerHTML = `<p class="skeleton">기사를 불러오지 못했습니다 (${escapeHtml(err)})</p>`; });
     return;
@@ -5113,7 +5161,7 @@ function renderIraqNews(data) {
     });
     const meta = list.parentElement.querySelector(".inews-meta");
     if (meta && data.updatedAt) {
-      meta.textContent = "이라크 언론 기사(GDELT 검색)를 모아 구글 번역으로 한국어로 옮긴 참고 자료입니다 · 번역은 기계 번역이라 어색할 수 있습니다 · 마지막 수집: " +
+      meta.textContent = (data.gn ? "이라크 언론 기사(구글 뉴스 검색)를 모아" : "이라크 언론 기사(GDELT 검색)를 모아") + " 구글 번역으로 한국어로 옮긴 참고 자료입니다 · 번역은 기계 번역이라 어색할 수 있습니다 · 마지막 수집: " +
         new Intl.DateTimeFormat("ko-KR", { timeZone: TIMEZONE, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(data.updatedAt));
     }
   });

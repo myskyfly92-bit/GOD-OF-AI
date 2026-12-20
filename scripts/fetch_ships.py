@@ -102,12 +102,35 @@ def main():
 
     # 위치 정보가 있는 선박만 남김
     ships_list = [s for s in ships_dict.values() if s.get("lat") is not None and s.get("lon") is not None]
+    live = len(ships_list)
+
+    # 1분 동안 한 척도 못 받는 때가 많아서(0척으로 덮이면 지도가 텅 빔),
+    # 이전 파일에서 최근 KEEP_HOURS 안에 위치가 잡힌 배는 이어서 남긴다
+    KEEP_HOURS = 6
+    now = datetime.now(timezone.utc)
+    def seen_at(s):
+        t = str(s.get("updatedAt") or "")[:19]
+        try:
+            return datetime.strptime(t, "%Y-%m-%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    try:
+        with open(OUTPUT_PATH, encoding="utf-8") as f:
+            old = json.load(f).get("ships") or []
+        have = {s["mmsi"] for s in ships_list}
+        for s in old if isinstance(old, list) else []:
+            t = seen_at(s)
+            if s.get("mmsi") not in have and t and (now - t).total_seconds() < KEEP_HOURS * 3600:
+                ships_list.append(s)
+    except (OSError, ValueError):
+        pass
     ships_list.sort(key=lambda s: s.get("name") or "")
 
     output = {
         "_readme": "이 파일은 GitHub Actions가 aisstream.io 웹소켓 API로 자동 생성/갱신합니다. 직접 수정하지 마세요.",
         "region": "Middle East",
         "count": len(ships_list),
+        "liveCount": live,  # 이번 수집에서 새로 받은 배 (나머지는 최근 6시간 안에 받은 위치)
         "ships": ships_list,
         "generatedAt": datetime.now(timezone.utc).isoformat(),
     }
@@ -115,7 +138,7 @@ def main():
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"중동 선박 {len(ships_list)}척 위치 수집 완료 → {OUTPUT_PATH}")
+    print(f"중동 선박 {len(ships_list)}척 (이번 수집 {live}척) → {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
