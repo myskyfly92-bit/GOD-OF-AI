@@ -373,51 +373,9 @@
     syncSetBtn();
   }
 
-
-  /* ---------- RTS 스킨 (일반 화면 겉모습) ----------
-     기본으로 켜짐(다크 모드). ⚙ 설정에서 끄면 이 PC에 'classic' 으로 기억.
-     켜져 있을 때 Q·S·H·E·F·X 키로 대분류 탭 이동 */
-  const SKIN = "hseSkin";
-  const skinOn = () => document.documentElement.classList.contains("skin-rts");
-  function setSkin(on) {
-    document.documentElement.classList.toggle("skin-rts", on);
-    try { if (on) localStorage.removeItem(SKIN); else localStorage.setItem(SKIN, "classic"); } catch (e) {}
-    syncSkinBtn();
-  }
-  let skinBtn = null;
-  function syncSkinBtn() {
-    if (!skinBtn) return;
-    const light = document.documentElement.getAttribute("data-theme") === "light";
-    skinBtn.innerHTML = `🕹️ RTS 스킨 ${skinOn() ? "끄기" : "켜기"}<small>${light ? "다크 모드에서만 보여요" : skinOn() ? "기존 둥근 카드 화면으로 돌아가요" : "철판 테두리·단축키(Q·S·H·E·F·X) 화면"}</small>`;
-  }
-  function addSkinBtn() {
-    const menu = document.getElementById("setMenu");
-    if (!menu || skinBtn) return;
-    skinBtn = document.createElement("button");
-    skinBtn.type = "button"; skinBtn.className = "set-item"; skinBtn.id = "skinToggle";
-    (setBtn || document.getElementById("deskInstall") || menu.lastChild).after(skinBtn);
-    skinBtn.onclick = () => setSkin(!skinOn());
-    menu.addEventListener("click", (e) => { if (e.target.closest("[data-th]")) setTimeout(syncSkinBtn, 0); });
-    syncSkinBtn();
-    if (!document.querySelector(".rts-scan")) { const sc = document.createElement("div"); sc.className = "rts-scan"; document.body.appendChild(sc); }
-  }
-  const GROUP_KEYS = { Q: "home", S: "safety", H: "health", E: "env", F: "fire", X: "etc" };
-  document.addEventListener("keydown", (e) => {
-    if (root || !skinOn() || e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
-    if (document.documentElement.getAttribute("data-theme") === "light") return;
-    const t = e.target;
-    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
-    if (document.querySelector('[role="dialog"]:not([hidden]) input:focus, .hse-intro')) return;
-    const grp = GROUP_KEYS[e.key.length === 1 ? e.key.toUpperCase() : ""];
-    if (!grp) return;
-    const b = document.querySelector(`.group-btn[data-group="${grp}"]`);
-    if (b) { e.preventDefault(); b.click(); }
-  });
-
   /* ---------- 시작 ---------- */
   function start() {
     addSetBtn();
-    addSkinBtn();
     let want = false;
     try { want = new URLSearchParams(location.search).get("console") === "1" || localStorage.getItem(LS) === "1"; } catch (e) {}
     if (!want || window.innerWidth < MIN_W) return;
