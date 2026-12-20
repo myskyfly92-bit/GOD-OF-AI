@@ -25,15 +25,14 @@
   const TZ = "Asia/Baghdad";
   const LAT = g("BISMAYAH_LAT") || 33.193, LON = g("BISMAYAH_LON") || 44.597;
 
-  let root = null, timers = [];
-  const st = { zone: 0, sel: null, wx: null, data: null, sa: [], zones: [], seen: {}, first: true, loaded: false };
+  let root = null, timers = [], st = null;
 
   /* ---------- 켜기 · 끄기 ---------- */
   function enter(remember) {
     if (root) return;
     if (window.innerWidth < MIN_W) { alert("지휘 콘솔 모드는 가로 1100px 이상 화면(PC·TV)에서 쓸 수 있어요."); return; }
     if (remember) try { localStorage.setItem(LS, "1"); } catch (e) {}
-    st.sel = null; st.first = true; st.seen = {};
+    st = { zone: 0, sel: null, wx: null, data: null, sa: [], zones: [], seen: {}, first: true };
     root = document.createElement("div");
     root.id = "hseConsole";
     root.setAttribute("role", "application");
@@ -43,7 +42,7 @@
     document.body.classList.add("cmd-on");
     bind();
     tickClock(); timers.push(setInterval(tickClock, 1000));
-    if (st.loaded) { pickZone(); render(); st.first = false; } else loadAll();
+    loadAll(); timers.push(setInterval(loadAll, 10 * 60 * 1000));
     timers.push(setInterval(render, 60 * 1000));          // 작업일정은 script.js 가 10분마다 다시 읽는다 → 1분마다 반영
     window.addEventListener("resize", fitMap);
     syncSetBtn();
@@ -138,6 +137,7 @@
       getJson("data.json"), getJson("sa-news.json"), getJson("work-zones.json"),
       getJson(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&wind_speed_unit=ms&timezone=${encodeURIComponent(TZ)}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,weather_code`),
     ]);
+    if (!root) return;
     if (data) st.data = data;
     if (sa && Array.isArray(sa.items)) st.sa = sa.items.filter((n) => Date.now() - Date.parse(n.date) < 72 * 3600 * 1000);
     if (wz && Array.isArray(wz.zones)) st.zones = wz.zones;
@@ -146,14 +146,13 @@
       try { const c = JSON.parse(localStorage.getItem("wx_main") || "null"); const cur = c && c.d && c.d.current;
         if (cur) st.wx = { t: cur.temperature_2m, at: cur.apparent_temperature, rh: cur.relative_humidity_2m, ws: cur.wind_speed_10m / 3.6, wg: null, fresh: false }; } catch (e) {}
     }
-    st.loaded = true;
-    if (root) { if (st.first) pickZone(); render(); st.first = false; }
-    renderDock();
-  }
-  function pickZone() {   // 처음 켤 때는 오늘 작업이 가장 많은 구역부터
-    const counts = st.zones.map((z) => jobsIn(z).length);
-    const best = counts.indexOf(Math.max(...counts));
-    if (best >= 0 && counts[best] > 0) st.zone = best;
+    if (st.first) {   // 처음 켤 때는 오늘 작업이 가장 많은 구역부터
+      const counts = st.zones.map((z) => jobsIn(z).length);
+      const best = counts.indexOf(Math.max(...counts));
+      if (best > 0 && counts[best] > 0) st.zone = best;
+    }
+    render();
+    st.first = false;
   }
 
   const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -384,7 +383,6 @@
     document.documentElement.classList.toggle("skin-rts", on);
     try { if (on) localStorage.removeItem(SKIN); else localStorage.setItem(SKIN, "classic"); } catch (e) {}
     syncSkinBtn();
-    if (on) buildDock(); else removeDock();
   }
   let skinBtn = null;
   function syncSkinBtn() {
@@ -410,98 +408,16 @@
     const t = e.target;
     if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
     if (document.querySelector('[role="dialog"]:not([hidden]) input:focus, .hse-intro')) return;
-    const K = e.key.length === 1 ? e.key.toUpperCase() : "";
-    const dc = dock ? DOCK_CMDS.findIndex((x) => x[0] === K) : -1;
-    if (dc >= 0) { e.preventDefault(); DOCK_CMDS[dc][3](); return; }
-    const grp = GROUP_KEYS[K];
+    const grp = GROUP_KEYS[e.key.length === 1 ? e.key.toUpperCase() : ""];
     if (!grp) return;
     const b = document.querySelector(`.group-btn[data-group="${grp}"]`);
     if (b) { e.preventDefault(); b.click(); }
   });
 
-
-  /* ---------- RTS 스킨의 아래쪽 명령 콘솔 (일반 화면에 붙는 줄) ----------
-     구역 미니맵 · 자원/메시지 · 초상화 · 명령 버튼 3×3 (오른쪽 아래 둥근 버튼 대신) */
-  let dock = null, dockSeen = {};
-  const DOCK_CMDS = [
-    ["G", "📖", "사용 안내", () => window.hseGuideStart && window.hseGuideStart()],
-    ["C", "💬", "1:1 상담", () => document.querySelector(".talk-fab")?.click(), "talk"],
-    ["L", "⚖️", "법령 도우미", () => document.querySelector(".ai-fab")?.click()],
-    ["M", "🗺️", "작업구역", () => goView("view-workzone")],
-    ["W", "🌦️", "날씨·대기", () => goView("view-env-weather")],
-    ["D", "🌪️", "모래폭풍", () => goView("view-env-dust")],
-    ["A", "🚨", "중대재해", () => goView("view-sa")],
-    ["R", "🔥", "화재 현황", () => goView("view-fires")],
-    ["T", "🎮", "지휘 콘솔", () => enter(true), "tv"],
-  ];
-  function buildDock() {
-    if (dock || !skinOn()) return;
-    dock = document.createElement("div");
-    dock.className = "rts-dock"; dock.id = "rtsDock";
-    dock.setAttribute("aria-label", "명령 콘솔");
-    dock.innerHTML = `
-      <div class="rd-bay rd-mm" id="rdZones"></div>
-      <div class="rd-bay rd-mid"><div class="rd-res" id="rdRes"></div><div class="rd-log" id="rdLog"></div></div>
-      <div class="rd-bay rd-pt" id="rdPt"></div>
-      <div class="rd-bay rd-cmd">${DOCK_CMDS.map(([k, ic, t, , cls], i) => `<button type="button" class="${cls || ""}" data-dc="${i}" title="${t} (${k})"><kbd>${k}</kbd><i>${ic}</i>${t}${cls === "talk" ? `<b class="rd-badge" hidden></b>` : ""}</button>`).join("")}</div>`;
-    document.body.appendChild(dock);
-    document.body.classList.add("has-dock");
-    dock.querySelector(".rd-cmd").onclick = (e) => { const b = e.target.closest("[data-dc]"); if (b) DOCK_CMDS[+b.dataset.dc][3](); };
-    dock.querySelector("#rdZones").onclick = (e) => { if (e.target.closest("[data-z]")) goView("view-workzone"); };
-    renderDock();
-    if (!st.loaded) loadAll();
-  }
-  function removeDock() {
-    if (!dock) return;
-    dock.remove(); dock = null;
-    document.body.classList.remove("has-dock");
-  }
-  function renderDock() {
-    if (!dock) return;
-    const d = st.data || {}, site = d.site || {}, wx = st.wx, jobs = todayJobs();
-    const free = site.lastIncidentDate ? Math.max(0, Math.floor((Date.parse(today()) - Date.parse(site.lastIncidentDate)) / 86400000)) : null;
-    const risky = jobs ? jobs.filter((it) => it.risks && it.risks.length).length : null;
-    const crew = jobs ? jobs.reduce((a, it) => a + (it.crew || 0), 0) : null;
-    const gust = wx ? (wx.wg != null ? wx.wg : wx.ws) : null;
-    const lv = (v, w, x) => (v == null ? "" : v >= x ? "d" : v >= w ? "a" : "");
-    dock.querySelector("#rdRes").innerHTML =
-      `<span title="최종 사고 기준일 ${esc(site.lastIncidentDate || "")}">🛡️ 무재해 <b class="g">${free ?? "–"}</b>일</span>` +
-      `<span>📋 오늘 작업 <b>${jobs ? jobs.length : "–"}</b> · 위험 <b class="${risky ? "d" : ""}">${risky ?? "–"}</b></span>` +
-      `<span>👷 투입 <b>${crew || "–"}</b>명</span>` +
-      `<span>🌡️ 체감 <b class="${wx ? lv(wx.at, 33, 35) : ""}">${wx ? Math.round(wx.at) + "℃" : "–"}</b></span>` +
-      `<span title="${wx && wx.wg != null ? "순간풍속(돌풍)" : "평균 풍속"}">💨 ${wx && wx.wg != null ? "순간" : "풍속"} <b class="${gust != null ? lv(gust, 10, 20) : ""}">${gust != null ? gust.toFixed(1) : "–"}</b>m/s</span>`;
-    const ev = events();
-    dock.querySelector("#rdLog").innerHTML = (ev.length ? ev.slice(0, 3) : [{ lv: "o", t: hm(new Date()), m: "✔ 특이사항 없음 — 오늘도 무재해!" }])
-      .map((e) => `<div class="${e.k && !dockSeen[e.k] && Object.keys(dockSeen).length ? "new" : ""}"><span class="t">${esc(e.t)}</span><span class="${e.lv}">${esc(e.m)}</span></div>`).join("");
-    ev.forEach((e) => { dockSeen[e.k] = 1; });
-    const zs = st.zones.slice(0, 3);
-    dock.querySelector("#rdZones").innerHTML = zs.map((z, i) => {
-      const js = jobsIn(z), r = js.filter((it) => it.risks && it.risks.length).length;
-      return `<button type="button" data-z="${i}" style="background-image:url('${esc(z.image)}')" title="${esc(z.name)} · 작업구역 탭 열기"><span>${esc(z.name)}</span><em>${jobs ? js.length : "–"}${r ? ` <b>⚠${r}</b>` : ""}</em></button>`;
-    }).join("") || `<p>구역 정보 불러오는 중…</p>`;
-    const mood = ev.some((e) => e.lv === "d") ? "d" : ev.some((e) => e.lv === "w") ? "c" : "";
-    const lines = SAY[mood];
-    const pt = dock.querySelector("#rdPt");
-    pt.className = "rd-bay rd-pt " + mood;
-    pt.innerHTML = `<img src="assets/${mood ? "mascot-stand" : "mascot-salute"}.webp" alt=""><span class="mood">${mood === "d" ? "경고" : mood === "c" ? "주의" : "평온"}</span><div class="nm">헌수호</div>`;
-    pt.title = lines[Math.floor(Date.now() / 60000) % lines.length];
-  }
-  // 1:1 상담 새 답변 표시를 명령 버튼에도
-  setInterval(() => {
-    if (!dock) return;
-    const src = document.querySelector(".talk-badge"), dst = dock.querySelector(".rd-badge");
-    if (!dst) return;
-    const on = src && !src.hidden && src.textContent.trim();
-    dst.hidden = !on; if (on) dst.textContent = src.textContent.trim();
-  }, 3000);
-
   /* ---------- 시작 ---------- */
   function start() {
     addSetBtn();
     addSkinBtn();
-    if (skinOn() && window.innerWidth >= MIN_W) buildDock();
-    setInterval(() => { if (dock || root) loadAll(); }, 10 * 60 * 1000);
-    setInterval(renderDock, 60 * 1000);
     let want = false;
     try { want = new URLSearchParams(location.search).get("console") === "1" || localStorage.getItem(LS) === "1"; } catch (e) {}
     if (!want || window.innerWidth < MIN_W) return;
