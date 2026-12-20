@@ -1,6 +1,904 @@
 {
-  "generatedAt": "2026-12-20T06:35:24.254Z",
+  "generatedAt": "2026-12-20T13:32:38.186Z",
   "items": [
+    {
+      "title": "الزيدي والحلبوسي يبحثان الأوضاع الاقتصادية والخدمية في العراق",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74509-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%88%D8%B3%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "date": "2026-12-20T13:22:23.000Z",
+      "lang": "ar",
+      "titleKo": "자이디와 할부시, 이라크의 경제 및 서비스 상황 논의",
+      "url": "https://alssaa.com/post/show/74509-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%88%D8%B3%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "‏الحكومة العراقية: اتفاق على تشكيل غرفة عمليات مشتركة لإدارة أمن الحدود الدولية",
+      "source": "하다 알야움",
+      "link": "https://hathalyoum.net/articles/4285974",
+      "date": "2026-12-20T13:16:54.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 정부: 국제 국경 안보 관리를 위한 합동 작전실 설치에 합의",
+      "url": "https://hathalyoum.net/articles/4285974",
+      "body": "‏الحكومة العراقية: اتفاق على تشكيل غرفة عمليات مشتركة لإدارة أمن الحدود الدولية...",
+      "bodyKo": "이라크 정부: 국제 국경 안보 관리를 위한 합동 작전실 설치에 합의...",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "알사아 네트워크",
+        "하다 알야움"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 국경 보안 관리를 위한 합동 작전실 설치 결정",
+          "source": "알사아 네트워크",
+          "link": "https://alssaa.com/post/show/74507-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%BA%D8%B1%D9%81%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A3%D9%85%D9%86-%D8%AD%D8%AF%D9%88%D8%AF%D9%87"
+        },
+        {
+          "titleKo": "이라크 정부: 국경 보안 관리 합동 작전실은 현장에서 군이 지휘하게 됩니다.",
+          "source": "하다 알야움",
+          "link": "https://hathalyoum.net/articles/4285973"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "هذا اليوم"
+    },
+    {
+      "title": "‏زعيم الاتحاد الوطني الكردستاني: توصلنا لمحطة مهمة في الحوار مع بغداد وحل عادل ودائم",
+      "source": "하다 알야움",
+      "link": "https://hathalyoum.net/articles/4285966",
+      "date": "2026-12-20T12:43:02.000Z",
+      "lang": "ar",
+      "titleKo": "쿠르드스탄 민족연합(PUK) 대표: 바그다드와의 대화에서 중요한 단계에 도달했으며 공정하고 지속적인 해결책을 찾았습니다.",
+      "url": "https://hathalyoum.net/articles/4285966",
+      "body": "‏زعيم الاتحاد الوطني الكردستاني: توصلنا لمحطة مهمة في الحوار مع بغداد وحل عادل ودائم...",
+      "bodyKo": "쿠르드스탄 민족연합(PUK) 대표: 우리는 바그다드와의 대화에서 중요한 단계에 도달했으며 공정하고 지속적인 해결책을 찾았습니다...",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "하다 알야움"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "هذا اليوم"
+    },
+    {
+      "title": "نعيم قاسم يشكر العراق على مواقفه المساندة للبنان",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74486-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%B4%D9%83%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D9%82%D9%81%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D8%AF%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+      "date": "2026-12-20T12:24:42.000Z",
+      "lang": "ar",
+      "titleKo": "나임 카심, 레바논을 지지하는 입장에 대해 이라크에 감사",
+      "url": "https://alssaa.com/post/show/74486-%D9%86%D8%B9%D9%8A%D9%85-%D9%82%D8%A7%D8%B3%D9%85-%D9%8A%D8%B4%D9%83%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D9%82%D9%81%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D8%AF%D8%A9-%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "\"تلاقي الرؤى\" يجمع 6 فنانين تشكيليين عراقيين في معرض فني بأربيل",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74485-%D8%AA%D9%84%D8%A7%D9%82%D9%8A-%D8%A7%D9%84%D8%B1%D8%A4%D9%89-%D9%8A%D8%AC%D9%85%D8%B9-6-%D9%81%D9%86%D8%A7%D9%86%D9%8A%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D9%8A%D9%86-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D8%B6-%D9%81%D9%86%D9%8A-%D8%A8%D8%A3%D8%B1%D8%A8%D9%8A%D9%84",
+      "date": "2026-12-20T12:24:14.000Z",
+      "lang": "ar",
+      "titleKo": "'시각의 만남'은 이라크의 6명의 시각 예술가를 에르빌의 미술 전시회에 모았습니다.",
+      "url": "https://alssaa.com/post/show/74485-%D8%AA%D9%84%D8%A7%D9%82%D9%8A-%D8%A7%D9%84%D8%B1%D8%A4%D9%89-%D9%8A%D8%AC%D9%85%D8%B9-6-%D9%81%D9%86%D8%A7%D9%86%D9%8A%D9%86-%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D9%8A%D9%86-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D8%B6-%D9%81%D9%86%D9%8A-%D8%A8%D8%A3%D8%B1%D8%A8%D9%8A%D9%84",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "에르빌",
+        "km": 338
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "احتجاجات الكتائب تختبر سيادة العراق",
+      "source": "알와탄 신문",
+      "link": "https://www.alwatan.com.sa/article/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "date": "2026-12-20T12:12:27.000Z",
+      "lang": "ar",
+      "titleKo": "카타이브 시위가 이라크의 주권을 시험하다",
+      "url": "https://www.alwatan.com.sa/article/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "body": "منذ 1 ساعة استمع للخبر انتقلت المواجهة بين الحكومة العراقية وكتائب حزب الله من معقلها في جرف الصخر إلى الشارع، بعدما امتدت احتجاجات مؤيدة للكتائب إلى 6 محافظات عراقية، مساء أمس، وفق تقارير محلية، بالتزامن مع مساعي بغداد لترسيخ سلطة الدولة، وتنفيذ تعهداتها بإنهاء ملف النزوح وحصر السلاح خلال عام 2027، وسط مؤشرات على خلافات داخل قيادة الفصيل المدعوم من إيران.\nشهدت محافظات عراقية عدة، بينها بغداد والبصرة وميسان وذي قار وواسط وبابل، مسيرات لمؤيدي كتائب حزب الله، عقب تنفيذ قرار رئيس الوزراء العراقي محمد شياع السوداني بحل 3 ألوية مرتبطة بالكتائب وإعادة توزيع عناصرها ضمن تشكيلات الحشد الشعبي.\nوأعلنت الحكومة انسحاب عناصر الكتائب من جرف الصخر وعكاشات والقائم، والتحاق 4 آلاف عنصر بتشكيلات أخرى، فيما حددت يونيو 2027 موعدا حاسما لاستكمال إجراءات حصر السلاح بيد الدولة.\nكشف تحليل حديث لمعهد دراسة الحرب الأمريكي عن مؤشرات خلاف بين الأمين العام للكتائب أبو حسين الحميداوي والقيادي أبو فدك، على خلفية اتفاق مع الحكومة العراقية يتيح استعادة السيطرة على جرف الصخر والمضي في إجراءات نزع السلاح.",
+      "bodyKo": "1시간 전 소식을 들었습니다. 이라크 정부와 카타이브 히즈불라 간의 대립이 카타이브 히즈불라의 거점인 자르프 알 사크르에서 거리로 옮겨갔습니다. 현지 보도에 따르면 어제 저녁 카타이브 히즈불라를 지지하는 시위가 이라크 6개 주(州)로 확산되었으며, 이는 바그다드가 국가 권력을 공고히 하고 2027년까지 실향민 문제 해결 및 무기 통제를 약속한 것과 맞물려 있습니다. 한편 이란의 지원을 받는 이 무장 단체의 지도부 내부에 분열 조짐이 보이고 있습니다.\n이라크 총리 무함마드 시아 알수다니의 카타이브 히즈불라와 연계된 3개 여단을 해산하고 그 구성원들을 인민동원군 부대 내에서 재배치하라는 결정이 시행된 후, 바그다드, 바스라, 마이산, 지카르, 와싯, 바빌을 포함한 여러 이라크 주에서 카타이브 히즈불라 지지자들의 시위가 있었습니다.\n정부는 카타이브 대원들이 자르프 알-사크르, 아카샤트 및 알-카임에서 철수하고 4,000명의 대원이 다른 부대에 합류했다고 발표했으며, 무기 통제 조치를 완료하기 위한 마감 시한을 2027년 6월로 정했습니다.\n미국 전쟁 연구소(ISW)의 최근 분석에 따르면 이라크 정부와의 합의로 인해 카타이브 히즈불라 사무총장인 아부 후사인 알-하미다위와 지도자 아부 파다크 사이에 불화의 징후가 드러났습니다. 이 합의는 자르프 알-사크르에 대한 통제권을 회복하고 무장 해제 절차를 진행할 수 있게 해줍니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알와탄 신문"
+      ],
+      "related": [],
+      "tag": "시위·통제",
+      "impact": {
+        "lv": "g",
+        "line": "시위 소식 — 장소 확인 필요",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "صحيفة الوطن"
+    },
+    {
+      "title": "이라크 친이란 민병대, 무장해제 시한 넘기고 거부…긴장 고조",
+      "source": "공감신문",
+      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889859",
+      "date": "2026-12-20T12:08:14.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 친이란 민병대, 무장해제 시한 넘기고 거부…긴장 고조",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889859",
+      "body": "[공감신문] 허은영 기자=이라크 내 친이란 시아파 민병대인 카타이브 헤즈볼라가 거점 철수와 무장해제 최후통첩 시한이 끝난 18일(현지시간) 정부의 무기 인도 요구를 거부하며 정면 반발했다.알리 알자이디 이라크 총리는 앞서 이 단체의 핵심 거점을 찾아가 \"더 이상 무장 분파가 설 자리는\n그는 핵심 거점인 중부 주르프 알사카르를 내줄 뜻이 없다며 \"주르프 알사카르의 배치에 어떤 변화가 있더라도 이곳은 우리에게 '성역 중의 성역'으로 남을 것\"이라고 강조했다. 이라크 관영 매체는 정부군이 본부를 \"평화롭게\" 인수했고 17일 대원 철수가 끝났다고 보도했으나, 당국은 최종 철수 인원을 공개하지 않았고 취재진 접근도 막혀 실제 철수는 확인되지 않았다.\n고위 안보 당국자들은 카타이브 헤즈볼라가 지난달 충돌을 피하려고 맺은 타협안을 어기고 주르프 알사카르에 약 2천명의 병력을 남겨뒀다고 로이터에 전했다. 정부는 이 단체가 국영 송유관 원유를 빼돌리는 대규모 밀수 망을 운영해왔다고 지목했지만 민병대 측은 부인하고 있다.\n정부는 지난 15일 72시간 안에 3개 여단을 해체해 하시드 알샤아비(인민동원군&middot;PMF) 내 다른 부대로 재배치하고 무기 반납을 마치라고 최후통첩했고 시한은 18일 끝났다. 알자이디 총리는 이날 주르프 알사카르를 찾아 \"모든 세력은 군 통수권자의 명령에 따르는 하시드 알샤아비의 우산 아래 들어와야 한다\"고 강조했다.\n알자이디 총리의 강경 기조 뒤에는 트럼프 미국 행정부의 지원과 압박이 있다. 그는 지난 9월 모든 무기를 국가 통제 아래 두고 내년 6월 30일까지 친이란 민병대를 해산하겠다는 시간표를 제시했다. 전문가들은 워싱턴과 테헤란의 영향력 다툼이 이어지는 만큼 친이란 무장세력이 실질적으로 무기를 내려놓을 가능성은 낮다고 보고 있다.",
+      "bodyKo": "[공감신문] 허은영 기자=이라크 내 친이란 시아파 민병대인 카타이브 헤즈볼라가 거점 철수와 무장해제 최후통첩 시한이 끝난 18일(현지시간) 정부의 무기 인도 요구를 거부하며 정면 반발했다.알리 알자이디 이라크 총리는 앞서 이 단체의 핵심 거점을 찾아가 \"더 이상 무장 분파가 설 자리는\n그는 핵심 거점인 중부 주르프 알사카르를 내줄 뜻이 없다며 \"주르프 알사카르의 배치에 어떤 변화가 있더라도 이곳은 우리에게 '성역 중의 성역'으로 남을 것\"이라고 강조했다. 이라크 관영 매체는 정부군이 본부를 \"평화롭게\" 인수했고 17일 대원 철수가 끝났다고 보도했으나, 당국은 최종 철수 인원을 공개하지 않았고 취재진 접근도 막혀 실제 철수는 확인되지 않았다.\n고위 안보 당국자들은 카타이브 헤즈볼라가 지난달 충돌을 피하려고 맺은 타협안을 어기고 주르프 알사카르에 약 2천명의 병력을 남겨뒀다고 로이터에 전했다. 정부는 이 단체가 국영 송유관 원유를 빼돌리는 대규모 밀수 망을 운영해왔다고 지목했지만 민병대 측은 부인하고 있다.\n정부는 지난 15일 72시간 안에 3개 여단을 해체해 하시드 알샤아비(인민동원군&middot;PMF) 내 다른 부대로 재배치하고 무기 반납을 마치라고 최후통첩했고 시한은 18일 끝났다. 알자이디 총리는 이날 주르프 알사카르를 찾아 \"모든 세력은 군 통수권자의 명령에 따르는 하시드 알샤아비의 우산 아래 들어와야 한다\"고 강조했다.\n알자이디 총리의 강경 기조 뒤에는 트럼프 미국 행정부의 지원과 압박이 있다. 그는 지난 9월 모든 무기를 국가 통제 아래 두고 내년 6월 30일까지 친이란 민병대를 해산하겠다는 시간표를 제시했다. 전문가들은 워싱턴과 테헤란의 영향력 다툼이 이어지는 만큼 친이란 무장세력이 실질적으로 무기를 내려놓을 가능성은 낮다고 보고 있다.",
+      "tried": true,
+      "count": 4,
+      "sources": [
+        "The Jerusalem Post",
+        "Iran International",
+        "Al Jazeera",
+        "공감신문"
+      ],
+      "related": [
+        {
+          "titleKo": "바그다드와 베이루트, 이란이 지원하는 민병대 헤즈볼라의 권력에 도전하다",
+          "source": "The Jerusalem Post",
+          "link": "https://www.jpost.com/middle-east/article-918765"
+        },
+        {
+          "titleKo": "이란이 지원하는 민병대 지지자들이 이라크의 무장해제 명령에 항의하다",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202612204447"
+        },
+        {
+          "titleKo": "이라크 민병대, 정부의 무장해제 명령에 항의",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "공감신문"
+    },
+    {
+      "title": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
+      "source": "TIKR.com",
+      "link": "https://www.tikr.com/ko/blog/iraq-clears-preliminary-oilfield-deals-for-exxon-and-chevron-tied-to-oil-prices-with-crude-sliding-that-cuts-both-ways?",
+      "date": "2026-12-20T12:03:38.000Z",
+      "lang": "ko",
+      "titleKo": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways",
+      "url": "https://www.tikr.com/ko/blog/iraq-clears-preliminary-oilfield-deals-for-exxon-and-chevron-tied-to-oil-prices-with-crude-sliding-that-cuts-both-ways?",
+      "body": "엑슨모빌 ( XOM ) 과 셰브런 ( CVX ) 이 이라크로의 복귀를 준비 중이며, 이번에는 그들의 이익이 원유 가격과 함께 오르내릴 것입니다.\n이라크 각료회의는 엑슨모빌이 마주눈 유전을 개발하고, 셰브런이 웨스트 쿠르나 2와 나시리야를 개발하기 위한 예비 조건을 승인했으며, 조건서는 12월 16일에 서명되었습니다. 회사들은 생산량에서 비용을 회수한 후, 정부와 이익을 나누게 되며, 정부는 로열티도 징수합니다. 블룸버그는 12월 19일 이렇게 보도했습니다.\n두 개의 다른 회사들도 이해관계를 가지고 있습니다. BP ( BP ) 는 이미 이라크의 새로운 계약 하에서 작업 중이며, SLB ( SLB ) 는 중동 회복을 통해 2027년 성장을 기대하고 있습니다.\n국제에너지기구(IEA)에 따르면, 2009년과 2010년에 대부분의 회사들은 배럴당 약 1~2달러의 고정 수수료를 지급하는 서비스 계약을 체결했으며, 셸(Shell)은 2018년에 마주눈 유전의 통제권을 반환했습니다.\n정치적 리스크 컨설팅 회사 3TEN32 Associates의 라드 알카디리(Raad Alkadiri) 매니징 파트너가 말했듯이: \"이라크에서 배럴당 수익은 이전의 일부 계약들보다 훨씬 더 나아 보입니다.\"\n엑슨모빌은 이 모델을 잘 알고 있습니다. 가이아나에서는 파트너들이 생산량의 최대 75%에서 비용을 회수하고 나머지를 정부와 50대 50으로 나눕니다. 그리고 상은 큽니다: 이라크는 마주눈 유전의 목표를 현재 약 20만~24만 배럴에서 하루 97만 배럴로 설정했으며, 총리실은 마주눈과 웨스트 쿠르나 2가 합쳐서 하루 약 180만 배럴의 생산 능력을 목표로 하고 있어, 현재 생산량의 두 배 이상이라고 밝혔습니다.",
+      "bodyKo": "엑슨모빌 ( XOM ) 과 셰브런 ( CVX ) 이 이라크로의 복귀를 준비 중이며, 이번에는 그들의 이익이 원유 가격과 함께 오르내릴 것입니다.\n이라크 각료회의는 엑슨모빌이 마주눈 유전을 개발하고, 셰브런이 웨스트 쿠르나 2와 나시리야를 개발하기 위한 예비 조건을 승인했으며, 조건서는 12월 16일에 서명되었습니다. 회사들은 생산량에서 비용을 회수한 후, 정부와 이익을 나누게 되며, 정부는 로열티도 징수합니다. 블룸버그는 12월 19일 이렇게 보도했습니다.\n두 개의 다른 회사들도 이해관계를 가지고 있습니다. BP ( BP ) 는 이미 이라크의 새로운 계약 하에서 작업 중이며, SLB ( SLB ) 는 중동 회복을 통해 2027년 성장을 기대하고 있습니다.\n국제에너지기구(IEA)에 따르면, 2009년과 2010년에 대부분의 회사들은 배럴당 약 1~2달러의 고정 수수료를 지급하는 서비스 계약을 체결했으며, 셸(Shell)은 2018년에 마주눈 유전의 통제권을 반환했습니다.\n정치적 리스크 컨설팅 회사 3TEN32 Associates의 라드 알카디리(Raad Alkadiri) 매니징 파트너가 말했듯이: \"이라크에서 배럴당 수익은 이전의 일부 계약들보다 훨씬 더 나아 보입니다.\"\n엑슨모빌은 이 모델을 잘 알고 있습니다. 가이아나에서는 파트너들이 생산량의 최대 75%에서 비용을 회수하고 나머지를 정부와 50대 50으로 나눕니다. 그리고 상은 큽니다: 이라크는 마주눈 유전의 목표를 현재 약 20만~24만 배럴에서 하루 97만 배럴로 설정했으며, 총리실은 마주눈과 웨스트 쿠르나 2가 합쳐서 하루 약 180만 배럴의 생산 능력을 목표로 하고 있어, 현재 생산량의 두 배 이상이라고 밝혔습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "TIKR.com"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "나시리야(디카르)",
+        "km": 284
+      },
+      "sourceOrig": "TIKR.com"
+    },
+    {
+      "title": "بينهم مسؤول كهرباء..ضبط 3 متهمين بقضايا فساد في كربلاء",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D9%85%D8%B3-%D9%88%D9%84-%D9%83%D9%87%D8%B1%D8%A8%D8%A7-%D8%B6%D8%A8%D8%B7-3-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D9%81%D8%B3%D8%A7%D8%AF-%D9%81%D9%8A-%D9%83%D8%B1%D8%A8%D9%84%D8%A7",
+      "date": "2026-12-20T11:43:54.000Z",
+      "lang": "ar",
+      "titleKo": "그들 중에는 전기 담당자도 있습니다. 카르발라에서 부패 혐의로 3명이 체포되었습니다.",
+      "url": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D9%85%D8%B3-%D9%88%D9%84-%D9%83%D9%87%D8%B1%D8%A8%D8%A7-%D8%B6%D8%A8%D8%B7-3-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D9%81%D8%B3%D8%A7%D8%AF-%D9%81%D9%8A-%D9%83%D8%B1%D8%A8%D9%84%D8%A7",
+      "body": "أعلنت هيئة النزاهة الاتحادية، يوم الأحد، ضبط ثلاثة متهمين بقضايا فساد في محافظة كربلاء، خلال عمليتين منفصلتين، شملتا التجاوز على أراضٍ زراعية وتحويلها إلى منشآت تجارية خلافاً للقانون، واختلاس قابلوات وأسلاك كهربائية وبيعها في الأسواق المحلية.\nوذكرت الهيئة في بيان ورد لوكالة شفق نيوز، أن \"فريقاً من شعبة التحري والضبط في مكتب تحقيق كربلاء، تمكن بعد عمليات تقصٍ ومتابعة ونصب كمين محكم، من ضبط متهم أقدم على تجريف وتفتيت أرض زراعية وإقامة منشأة تجارية عليها، رغم أن عقد الإيجار المبرم ينص على استغلال العقار لأغراض زراعية\".\nوأضافت أن \"العملية الثانية أسفرت عن ضبط متهمين اثنين، أحدهما مسؤول فرع صيانة شبكة الكهرباء، بعد الكشف عن اشتراكهما في سرقة قابلوات وأسلاك كهربائية عائدة للفرع وبيعها في الأسواق المحلية\".\nوأشارت الهيئة إلى \"ضبط جزء من المواد المسروقة، فضلاً عن بطاقة دفع إلكتروني (فيزا كارد) استخدمت في تحويل الأموال المتحصلة من بيع تلك المواد\".",
+      "bodyKo": "연방 청렴성 위원회는 일요일, 카르발라 주에서 두 건의 별도 작전을 통해 부패 혐의로 기소된 피의자 3명을 체포했다고 발표했습니다. 이 사건들은 농경지를 불법적으로 침범하여 상업 시설로 전환한 것과 전선과 케이블을 횡령하여 현지 시장에서 판매한 것을 포함합니다.\n샤팍 뉴스 통신사에 보낸 성명에서 위원회는 \"카르발라 조사국의 수사 및 단속 부서 소속 팀이 조사, 추적 및 철저한 매복 작전을 펼친 끝에 농업 목적으로 부동산을 사용하도록 규정된 임대차 계약에도 불구하고 농경지를 불도저로 밀어 훼손하고 그 위에 상업 시설을 건설한 피의자를 체포했다\"고 밝혔습니다.\n또한 \"두 번째 작전에서는 두 명의 용의자가 체포되었는데, 그 중 한 명은 전력망 유지보수 부서의 책임자로, 이들이 부서 소유의 전선과 케이블을 도난하고 현지 시장에서 판매한 사실이 밝혀졌습니다.\"라고 덧붙였습니다.\n당국은 \"도난당한 물품의 일부와 해당 물품을 판매하여 얻은 수익을 이체하는 데 사용된 전자 결제 카드(비자카드)가 압수되었다\"고 밝혔습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "카르발라",
+        "km": 86
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "بغداد تستضيف مستر يونيفرس 2027 بمشاركة أبطال آسيا وأوروبا",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74468-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D8%B1%D8%B3-2027-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A2%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+      "date": "2026-12-20T11:42:36.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드, 아시아 및 유럽 챔피언이 참가하는 2027 미스터 유니버스 개최",
+      "url": "https://alssaa.com/post/show/74468-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D8%B1%D8%B3-2027-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%A2%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "البصرة تسوّق ألف طن من الطماطم إلى مختلف المحافظات",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74462-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9-%D8%AA%D8%B3%D9%88-%D9%82-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D9%85%D8%A7%D8%B7%D9%85-%D8%A5%D9%84%D9%89-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+      "date": "2026-12-20T11:14:52.000Z",
+      "lang": "ar",
+      "titleKo": "바스라, 여러 도에 토마토 1,000톤 판매",
+      "url": "https://alssaa.com/post/show/74462-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9-%D8%AA%D8%B3%D9%88-%D9%82-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D9%85%D8%A7%D8%B7%D9%85-%D8%A5%D9%84%D9%89-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "이라크는 새로운 계약 방식을 통해 미국의 석유 및 가스 회사들을 유치하고 있다.",
+      "source": "Vietnam.vn",
+      "link": "https://www.vietnam.vn/ko/iraq-thu-hut-cac-tap-doan-dau-khi-my-bang-co-che-hop-dong-moi",
+      "date": "2026-12-20T11:10:17.000Z",
+      "lang": "ko",
+      "titleKo": "이라크는 새로운 계약 방식을 통해 미국의 석유 및 가스 회사들을 유치하고 있다.",
+      "url": "https://www.vietnam.vn/ko/iraq-thu-hut-cac-tap-doan-dau-khi-my-bang-co-che-hop-dong-moi",
+      "body": "이라크는 미국 기업들의 수십억 달러 투자가 워싱턴이 이라크의 안정을 유지하는 데 도움이 되어, 바그다드가 이란과의 관계와 관련된 제재를 피할 수 있기를 기대하고 있다.\n0 이라크는 엑손모빌과 셰브론을 포함한 주요 미국 에너지 기업들이 자국 내 석유 탐사에 복귀하도록 유도하기 위해 더욱 유리한 조건의 새로운 석유 및 가스 계약 메커니즘을 시행하고 있다.\n이라크 정부는 투자를 유치함으로써 생산량을 늘리고 수익을 증대시키며, 호르무즈 해협을 우회하는 석유 파이프라인 건설 프로젝트에 필요한 재정을 확보할 수 있기를 기대하고 있다.\n이번 주, 이라크 각료회의는 이라크에서 두 번째로 큰 유전인 웨스트 쿠르나 2 복합단지와 나시리야 유전에 관한 셰브론과의 예비 계약 조건을 승인했습니다.\n엑손모빌과도 마즈눈 유전에서 유사한 합의가 이루어졌으며, 해당 유전에서는 저장 시설 및 석유 수출 인프라를 포함한 대규모 개발 프로젝트가 계획되어 있습니다.\n이라크는 웨스트 쿠르나 2호와 마즈눈호 유전의 총 생산 능력을 하루 약 180만 배럴까지 늘리는 것을 목표로 하고 있으며, 이는 현재 생산량의 두 배 이상이다.\n최근 몇 주 동안 엑손모빌과 셰브론과의 협상이 가속화되면서, 두 회사가 중동 국가에서 철수한 지 3년도 채 안 되어 이라크에 복귀할 가능성이 열렸습니다.\n이라크 석유부 대변인 살림 알-리카비는 바그다드가 석유 및 가스 탐사·생산 부문에 대한 투자자들의 매력을 높이기 위해 서비스 계약 모델에서 수익 분배 계약 모델로 전환했다고 밝혔다.\n새로운 메커니즘에 따라 기업은 정부와 이익을 공유하고 자원 사용료 의무를 이행하기 전에 기존 생산에서 발생하는 수익으로 비용을 회수할 수 있습니다. 이전처럼 고정된 수수료를 받는 대신, 기업의 소득은 원유 가격에 연동됩니다.",
+      "bodyKo": "이라크는 미국 기업들의 수십억 달러 투자가 워싱턴이 이라크의 안정을 유지하는 데 도움이 되어, 바그다드가 이란과의 관계와 관련된 제재를 피할 수 있기를 기대하고 있다.\n0 이라크는 엑손모빌과 셰브론을 포함한 주요 미국 에너지 기업들이 자국 내 석유 탐사에 복귀하도록 유도하기 위해 더욱 유리한 조건의 새로운 석유 및 가스 계약 메커니즘을 시행하고 있다.\n이라크 정부는 투자를 유치함으로써 생산량을 늘리고 수익을 증대시키며, 호르무즈 해협을 우회하는 석유 파이프라인 건설 프로젝트에 필요한 재정을 확보할 수 있기를 기대하고 있다.\n이번 주, 이라크 각료회의는 이라크에서 두 번째로 큰 유전인 웨스트 쿠르나 2 복합단지와 나시리야 유전에 관한 셰브론과의 예비 계약 조건을 승인했습니다.\n엑손모빌과도 마즈눈 유전에서 유사한 합의가 이루어졌으며, 해당 유전에서는 저장 시설 및 석유 수출 인프라를 포함한 대규모 개발 프로젝트가 계획되어 있습니다.\n이라크는 웨스트 쿠르나 2호와 마즈눈호 유전의 총 생산 능력을 하루 약 180만 배럴까지 늘리는 것을 목표로 하고 있으며, 이는 현재 생산량의 두 배 이상이다.\n최근 몇 주 동안 엑손모빌과 셰브론과의 협상이 가속화되면서, 두 회사가 중동 국가에서 철수한 지 3년도 채 안 되어 이라크에 복귀할 가능성이 열렸습니다.\n이라크 석유부 대변인 살림 알-리카비는 바그다드가 석유 및 가스 탐사·생산 부문에 대한 투자자들의 매력을 높이기 위해 서비스 계약 모델에서 수익 분배 계약 모델로 전환했다고 밝혔다.\n새로운 메커니즘에 따라 기업은 정부와 이익을 공유하고 자원 사용료 의무를 이행하기 전에 기존 생산에서 발생하는 수익으로 비용을 회수할 수 있습니다. 이전처럼 고정된 수수료를 받는 대신, 기업의 소득은 원유 가격에 연동됩니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Vietnam.vn"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Vietnam.vn"
+    },
+    {
+      "title": "منتخب النجف للقوة البدنية يصل ليبيا للمشاركة في بطولة \"مخلوف\" الدولية",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74452-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D9%86%D8%AC%D9%81-%D9%84%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A8%D8%AF%D9%86%D9%8A%D8%A9-%D9%8A%D8%B5%D9%84-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D9%85%D8%AE%D9%84%D9%88%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "date": "2026-12-20T10:46:38.000Z",
+      "lang": "ar",
+      "titleKo": "나자프 체력 대표팀이 '막훌루프' 국제대회에 참가하기 위해 리비아에 도착했습니다.",
+      "url": "https://alssaa.com/post/show/74452-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D9%86%D8%AC%D9%81-%D9%84%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%A8%D8%AF%D9%86%D9%8A%D8%A9-%D9%8A%D8%B5%D9%84-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D9%85%D8%AE%D9%84%D9%88%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "나자프",
+        "km": 135
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "بـ101 مليون دولار.. العراق يتصدر مستوردي معجون الطماطم التركي",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNNmJRMFcyT1BHMXhteUt2V2VNRlZEeWFvRk1zUHZVVEU5T2VEc3ItRDJpZ25MbWVFX0liWWp1ZEw2WkVlYTdpWTNLdE94MDhyY3ZkRTA1SURkb051SGRCX0JrSUNjTmVRY1h3bHJ2RllUMkZRalR2R2xEY0RnZVYyamJ1bjhILWZ5UjhSc1YwRGtNbjZtR2RuUndXblk4SWExS1QxZjB2bFNSVTZhTEJjcVpwWTFCNk1FTXpwMndvU1V5bktZRjZtcUJvOE40R1dmSjVINlBVY1ZlUkF4VFRRT0tFclg5OFV0OEZmUGhNMDRKSDRzNU01SUdiUnlZcDNVazYzRE1wbUJvQkhnVXREV3owcl92SGJsSnBSTEctS0NNRXdQaHdubFZRTkNCXzZRdDBVa0VvQ19LRjhEVnFzOWhwa215ME5wbUV5WnVLRWxCTzR2a0VGNmJCRHBrWmtlRUM4WHVVNWNGVVdLcXZTTGJhZ0ctQ3FuenFYdzdSWnFZdUp5cXhYQk5od19xMm1ESXktTUg5aE1QcTltTHFEWS1TWEIyTW9IbGd2b01hVF9NOUw4eE5IaFIxeFNfbDBreUtORUFXQnc0Vy1VTnhmcTJXcy0wM2c1QWc?oc=5",
+      "date": "2026-12-20T10:37:32.000Z",
+      "lang": "ar",
+      "titleKo": "1억 100만 달러로 이라크가 터키산 토마토 페이스트 수입국 1위 차지",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "إنجاز 81% من البرنامج التصحيحي للسلامة تمهيداً لرفع الحظر الأوروبي عن الطيران العراقي",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPX3NvMzdQSElQWnFZakRnV2thbWQzNDM4R1RlemhiSGF3VUM3UTRFRVZGS0ljZU9jajFCT0Ytb3hQSGoydkJNLWdpMmw1bVJZaVdXWkVkUUh4Q21NOFFPV1NObDdZR3ZCVnRoeDhjVkNMTnd3bE9uazljVnRjWnZnb3RFcjdidHJUejlHTE80NWNpaV9YR2hLWXNCNGl0RkktTXJDLXhZdzlGMGRkcHdLMmxOWjhnZksxajhCS21ORU9ycWd4dGhpYTJyQm40cjVlR0hXdHJJR3ZNOWJFWmF2Z1V2S3FzcVp6X2tqUW9XeEFrX2dIbjhtcVlXRWpjVV9SbXg0VXlmcTk1d2dlYmZWS3lxaUM1RENjYlVPMWY0amNycmRwUU5ZN0pXT2luS1lmaGVDVWtJY2ZUcFpFSmxXZ0lhdGNxMURJNmxxTjJmYzN1c1N0MFV0RG1tTlctVjMxU2NQVC1aVDlEdFBzc21KWXJyLVUyakhLbzFnU2dKUzhCRHVfNDdNb2gwbUwyeUtEdjlmdjdIVWRNSXJGRW5OV0s2SjdKVlg0ODIzRExCbk9IRl93djhwOV9GcWw4VWRDRUItMzlCSG5uUnVVZFVwZ215RUQ2VVlFSDliOEd4X2R5VVhsNHRhZzRxekpza29IYjFybUw2SERJZkE4ZXR2Z0RTNGY4eDR3ZWdTdy1QVG5LeEQzSmhXc3NLUVNzZDQ2clBVNXdoajVkZ0hXSkZsSTRGdGZWdlB1TTduWGtQdGNqMUlYSEJjUUVhdGxOUzNKNmQ1OUpFXzZzSk1fcVpTUVBEbmlrdU5BdFNDYW9YS1NRdGNSQ09RSE5YU2pPREZVVjNIWTRB?oc=5",
+      "date": "2026-12-20T10:37:25.000Z",
+      "lang": "ar",
+      "titleKo": "유럽의 이라크 항공 운항 금지 조치 해제를 위한 안전 시정 프로그램의 81%가 완료되었습니다.",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "Japan and Iraq prime ministers expected to meet in January: Kyodo",
+      "source": "アラブニュース",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd21xZWNfZUxsRnZqZTNLdkFTOUE3aXZaS3Npc3U5bFdlRmZ4Wnp0RkZ5U1cwWU9vVDZCcHM4bGwwOHItX2VaYTR6S2xsT2JEQnhXeXE2eHlSLUdQMUR4YmVfWWpmcFBoYUpjUER1bFZYWTJlRXZQdnNCVHBqWDFQZEdkX3dIcEpLZ01Hd1JIY2NveTk5VFpBdWpNTi1NV2ZyM3FHQnFySjFiTUc1NjdYcg?oc=5",
+      "date": "2026-12-20T10:19:49.000Z",
+      "lang": "en",
+      "titleKo": "일본과 이라크 총리, 1월 회담 예정: 교도통신",
+      "count": 1,
+      "sources": [
+        "アラブニュース"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "アラブニュース"
+    },
+    {
+      "title": "Iraq’s Yazidis wary as regional governor launches return campaign - Al-Monitor",
+      "source": "Al-Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1B4RVhOV2RNcjhZbUNGdlBnT2l6RnlPR1A0Yzg0RlNnVU9xYmZaUFdFVURzbzMxQmFFSmtoZnpQaTh1cllxMloyM1NaRUZ1SGwzU2JPZzF0WU9SbUJxTjR1eU5ucWtVU0dPdVdTVGRqOXlGclRvZzJfQWZ6UWJKWnRrMnNIcVF5eHJGNVRfSmhPMU93b2p1bjVuQmw2MTl5QlZJYTNSYnQzdw?oc=5",
+      "date": "2026-12-20T09:52:37.000Z",
+      "lang": "en",
+      "titleKo": "이라크 야지디족, 지역 주지사의 귀환 캠페인 시작에 경계심 - 알-모니터",
+      "count": 1,
+      "sources": [
+        "Al-Monitor"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Al-Monitor"
+    },
+    {
+      "title": "'Turn this page': Iraq to start process of returning Jurf Al Sakhar's displaced",
+      "source": "The National",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXFCX3RIdjc4MTktRFNycHVNR0d6MlVocWJvRkV0cXJQT1h2YmtjeFFnRlg4aWdGYVlGeFRFVWpwOUQ5TndRQ2NUZ1dmdEY5dFhCOWpEMUF2RzFPN255MXZlS2QwTWpOMzlhekZ5cHlyRzZzVDJHVUJxbHd5QWloV2xpdXhDNmdVZWxJR3o2NG1EclFYN2pWSDVyMnVTNk5GbDIwQXlKZ3BNSXRBNk5WbGZSdkdCN0otT1pYRlhyRXR3bEZOUVFjbg?oc=5",
+      "date": "2026-12-20T09:51:54.000Z",
+      "lang": "en",
+      "titleKo": "'새로운 시작': 이라크, 주르프 알 사카르 이재민 송환 절차 개시",
+      "count": 1,
+      "sources": [
+        "The National"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The National"
+    },
+    {
+      "title": "بين التجربتين \"العراقية\" و\"اللبنانية\": وحدة اهل الحكم في الأولى قطعت الطريق على التدخل الإيراني!",
+      "source": "중앙 집중화",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQa0dDU2h0engyXzNvUG5tZHRULXE4YXVrejFwbk40N0FXU2FCOEhqazNqUGNYNVRoSzZjNUVabjZhNWlJdzNYOUtXSzJSUGZqMklKMW5FY1BDZkZITzVCYzJoNkxYU0p4dlgtcEtGelJpenNrSWd4alZCMDJMSkJ3RnBTdFZVSjM3LS1KbDhlZXdkeUNCellHamtLZ3lnVXJLR19RblN5N2JwM29MTElJbEtyODllUDNrNVdLSUluYTAydGhoZXpMZ3BXUlM0UXRWTzZPUXpORC11NDA1VFRzTUwzTm1teVoxQzZfQUJpa2tSMzdLQ2o5d2RvSW9oeE5zLXlMM1NSRmJEWVRrc2ZVbjg1SjhuNTA3NHd6b1luZkVZT2s2RjdRclRkT2JSRzdvTk1DU0w5aER1N3lOOVczSTR5WVBWNk1HNWtXVEkzQzljbUVrc0hvZHZVc0huR016enVTNU8wdG9uay1KcWNUMU1wN3B4MFFndXFBN3NES3VRc0dJOFJmNDdkT2VRWVV6dkk3RGJmMjd3UQ?oc=5",
+      "date": "2026-12-20T09:41:43.000Z",
+      "lang": "ar",
+      "titleKo": "'이라크'와 '레바논' 두 사례 사이: 첫 번째 사례에서 통치자들의 단합이 이란의 개입을 막았습니다!",
+      "count": 1,
+      "sources": [
+        "중앙 집중화"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "المركزية"
+    },
+    {
+      "title": "Iraqi MP Warns Some Missions Abroad May Close Over Finances",
+      "source": "Kurdistan24",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xTkFtVVkxUlhiTkZDMWF5Y2ZSeWtOeHphZHlXdURzMW1fcWROSW5iRGhCWW9nZ2F4MnlLN0hROERxWHVBV0xtSzY3c21Jcm9xdDhHUWZn?oc=5",
+      "date": "2026-12-20T09:36:09.000Z",
+      "lang": "en",
+      "titleKo": "이라크 국회의원, 재정 문제로 일부 해외 공관 폐쇄 가능성 경고",
+      "count": 1,
+      "sources": [
+        "Kurdistan24"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Kurdistan24"
+    },
+    {
+      "title": "Iraq Weather Forecast: Clear skies, localized fog, and warming trend",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3NETml1VzI0R0tiZUJhWHJySzZhek14ekpUTWFIV1dhSHVVMmdXR3NEcW1YYklJbmM2dmlvdnNYU0RyeFN3MVVPNkJ6VE5UblM3R1BKWW15LWh2bkM2eV9vcWxKY3FEODFoUklfOEl5ai1HdmdwZFZrV0JYYU1JOTRSY0dZUUdwNE5aZ0g1RUFNQWFJMG9WMA?oc=5",
+      "date": "2026-12-20T09:34:20.000Z",
+      "lang": "en",
+      "titleKo": "이라크 일기 예보: 맑은 하늘, 국지적 안개, 기온 상승 추세",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Dollar rises against Iraqi dinar in Baghdad",
+      "source": "뉴스 영상 통신사",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzcyQU83eFBvVGxERWgybmJwQXlUdHZDNDJKalhZSHFic0t5dmZPNll4SzBDX1V1d0xWbWZrLXNudkpMYVRrVlZQeldHeEdnbXUtNjB0SU5UVzRJeEZBR0JncmZ3ckhMWWJiNWU4bzFDZ1N6bF9kQ0pKT2F6ME9qWnNPQW5jQ05naVp1NHl4bw?oc=5",
+      "date": "2026-12-20T09:30:49.000Z",
+      "lang": "en",
+      "titleKo": "바그다드에서 이라크 디나르 대비 달러 가치 상승",
+      "count": 5,
+      "sources": [
+        "IraqiNews",
+        "뉴스 영상 통신사",
+        "샤팍뉴스",
+        "오늘의 세계 뉴스"
+      ],
+      "related": [
+        {
+          "titleKo": "일요일 바그다드와 에르빌 시장에서 미국 달러화가 이라크 디나르화 대비 상승",
+          "source": "IraqiNews",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT09wUmZKWGhTZ0Z5TDJ6OE5aWWo2c2l4MTRRRnRja3lLVm1lZXY1bklfVmYzRGl4TldFVnU4eWZlY1pueXFIQllxNWN6UjN5bU05ZFY1dlVYUjc5MGpqbEdNOGFPZkxBUEVXYks3R19LTEZMY1BoNllYRFlJa2FrRFI5bWcyUDFuZDRneHpGQVZiTlpDXzJuVjdCNWdBVDF6UlBJYTFyY3M?oc=5"
+        },
+        {
+          "titleKo": "바그다드와 에르빌에서 이라크 디나르 대비 달러 가치 하락",
+          "source": "뉴스 영상 통신사",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEFwU3VrTWlQcVBKc2hkT1Zadnd5N0Jna2lpb0NydHRUR2E0cXJwZDZodGtHSlJlTWY2Y1ZIa0dxTV9XcHY0ZUNWNnVjVTNlX2FCaVpVOWRlLXpWUHBULXFzU1Q2Y3ZNdm5EaTFleVhBbF9fN2dhRUpKTUNYZTZOR2swU0x1NEcwM1ZwLUtoUnhUUXc?oc=5"
+        },
+        {
+          "titleKo": "샤파크 뉴스.. 바그다드, 에르빌에서 이라크 디나르 대비 달러 가치 상승",
+          "source": "샤팍뉴스",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUW1QSTBMWXlkcXBUOTdlNXpuQVZEVWJuZUgyR0FKWDFXMkItNzdTZWhTUjE2YzVMcExYdFdPQVM2X3R4SmN2S2h5WWIwRldRWE8zekRDdUtfbUZsdmR0MHRONzBuaE5lNnRvT0tjQ2daekxhRERvbll5ejJtRWZJSFBXNGtvUQ?oc=5"
+        },
+        {
+          "titleKo": "오늘 2026년 12월 20일 일요일 암시장에서 이라크 디나르 대비 달러 환율",
+          "source": "오늘의 세계 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMigwVBVV95cUxOQ0Q0RmxZMWJuVThOak1ZV2RxTVc4cG5LVkxIa2I0QnloS3ByaV8wRDlnVVliemxkX3FEUlZTSkh4M214cnVVa05tUWFEMnZ5a3JZQVYyaTdVeF9LN3JmV0hfNGNfWV9FT09leE4xT1hCSTh6TW50N2tQam5RaGRWZUxsbXhsVGdSS1RQY0lTQWNfc3RJNWFUbHVNTk1JclR4Vlo4Z3VudnYwTVhESWxlSGc4VnZnZjhzVXRlYmJpMlpESEE2YzdvaEVJOUxRcEcyTFRVWEdwcEU2b29LdWJUMFphaDZOYzZSbUQ4TG5UeWZpaHctSEZFZ29IdFU3Q0prcU1tX3NDeVc0N0xBSEpRS1lGZHpfTmFxbVdWWmtVT3JzaXVBMnQ2S2ctd3JBMEpZdS1HSE5rWHNvOEU4bzFkaUVwOE4tblBLNEM3aXI5X2FhN0tueGVkVnR1ZVVuZ1hFWVJKWnNBMDVkZzVGVXBmTDFheDA0ZHNFamNmMzNQTC1STUk1SThpaU5HWmdzNW8yak5DSG9iakxzOVhjbDdodV9Pd0VCUjMyY2x6RmhxbXRIekkyZ0VoS0VXOHVRVTVCNndXSUg2aEZPT0JfN2w4MFF2MzJUcl80TndyTU9aakVnUFBsNHQ2WjA4Q2hCTlBPMFJXaUNUUDNYSEMzZU5USTYyNVFOamhMUV9ydkd1Zk4teHBIMG93TEtOZ2swUjdsNmRVd0lPLXByU202SE05MVlUcF9XV0pmLUxxVVB6NW0wVUVsQ0VwSGgzaHIyVkg1VnduSXlSWThaakx1VmFsTVl5cy0wMFlfNXR5am0xa0Uyalhpcmw4b3AwakJaTWZHX2o00gGIBUFVX3lxTE9RdTdDdzhpM2t5QjlHOFpfMEU3Sk5YSjhveGNYOHN2VndGNkl4ZnE1cFAxdGtOWWJTYnRGN05xZEl6Z2wxQkJidGpRdlZ0anJDOExKLVVZQnhMNzZYLU4yM3I4OUhZOGRqbGdaZHFmT0tXMEh0MXplM2NyTVNaTUt2SkJDc0ZFOElxNWJtZzVtX3J3UE9hMjBTQnpud0w5T3hWQ1Z0VlVHWEFnWWpMLVZ2Z1d2d29xOC1qUHduR0tIbHktLTVVY3lELUQyRE8xelhXRVJfR2Y0Z19EY01XNk52WmJnRTZzM1h1Ul93ektlR1BZLVlObkxTMEhjR24wWG9lX1k4YklDSFd6UXZWaC1IamlQYkF4RU1zSXBJbG1BR0lOdmtsU0xhYVQ3VFB6SGxlTFIzLTNnbl91YUwyanlHcWEzX3JXNWpBb1VGV3JDcWp5RXpSNGF5blhRc0xQakNNV3NEaFdpZXA2TlMzUVMzeWIxMXVnNXhCZURXM3FYQlg3STNQV1YxZkNPUmRYUkJXS2NnSnFWU3loNzN5ZFdQQU9nQ05NQzhLUU42bHNESmVfWGFNOW5sZEktWExrOE5kRHUxbUtuMzE0TVMtS0JGVXJCLXBKRVE2aGw2Yjk0NkJvbHlReFJ1X2J2LWZoNGNwWTNtcUlCdDJOclp3XzB5X0g2X3ZsTDAtODMtVGNiWWNPVkhtcXo0S0ZoQmNWZ29udV9vMUJkUWxNYzFxbC1oMVNmVlNic3ZhVDlrRFhmTXZGemdWUlhGUm1ZZzdSM2hUUE5VcWhzN1hyWU5QTEVTenBfOGNBQ2xpSGxHTHJuczdlZkQydzVoRjVlTlBsZ2tiUTBCSllhNg?oc=5"
+        }
+      ],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "وكالة فيديو الإخبارية"
+    },
+    {
+      "title": "Iraq’s cabinet delays voting on 2027 budget",
+      "source": "The New Region",
+      "link": "https://thenewregion.com/posts/7457",
+      "date": "2026-12-20T09:23:18.000Z",
+      "lang": "en",
+      "titleKo": "이라크 내각, 2027년 예산안 표결 연기",
+      "url": "https://thenewregion.com/posts/7457",
+      "body": "The meeting to vote on the 2027 federal budget was adjourned to Saturday next week, a source from inside the cabinet meeting told The New Region, with ministerial discussions set to be held on Monday and Tuesday.\nERBIL, Kurdistan Region of Iraq &ndash; Iraq&rsquo;s Council of Ministers on Saturday delayed voting on the country&rsquo;s budget by a week, with ministerial discussions set to be held on Monday and Tuesday, amid disagreements between Erbil and Baghdad on the Kurdistan Region&rsquo;s share.\nIn a statement shortly after the meeting concluded, Iraqi Prime Minister Ali al-Zaidi's office confirmed that the session had been postponed to Saturday, &rdquo;with the aim of finalizing it for submission to the Council of Representatives [parliament], in accordance with the provisions of the Constitution.&rdquo;",
+      "bodyKo": "내각 회의 내부 소식통이 더 뉴 리전(The New Region)에 전한 바에 따르면, 2027년 연방 예산안에 대한 표결을 위한 회의가 다음 주 토요일로 연기되었으며, 장관급 논의는 월요일과 화요일에 진행될 예정이다.\n이라크 쿠르드 자치구 에르빌 – 이라크 각료회의는 쿠르드 자치구의 예산 배분액을 놓고 에르빌과 바그다드 간에 이견이 있는 가운데, 지난 11일(토) 국가 예산안에 대한 표결을 일주일 연기하고 월요일과 화요일에 각료 논의를 진행하기로 했다.\n회의가 끝난 직후 발표된 성명에서 알리 알자이디 이라크 총리실은 \"헌법 조항에 따라 [의회] 대표자 의회에 제출하기 위한 최종 작업을 완료할 목적으로\" 회의가 토요일로 연기되었음을 확인했다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "샤팍뉴스",
+        "The New Region",
+        "뉴스 영상 통신사"
+      ],
+      "related": [
+        {
+          "titleKo": "샤파크 뉴스.. 이라크, 2027년 예산안 표결을 12월 26일까지 연기",
+          "source": "샤팍뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnZKb1BENVRJZ2RhbUdPcGxNV0F0TGI1MnJkLURCY1FtYWFxd25Md1ZsMFVwMFA1UFBFT3ExQzZ3RWpQY1NiMklNT3FXVkJ2dkJmSHlVVVJDQzJac1lEQ01zQmVDR2t1R3paWTQ5RnJYQk1XTU92YVE1OEFjbjNITzZ3?oc=5"
+        },
+        {
+          "titleKo": "이라크의 2027년 예산안에 연료 가격 단일화 및 쿠르드 자치구 지원책이 포함되어 있다고 국민입장운동(National Stance Movement)이 밝혔다.",
+          "source": "뉴스 영상 통신사",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVpVaHlmdXE2dDJHSnE3YlBGV1NzcGZVZW9tNVhPM29RZUQyOEhCdTBVLVdkc0JYTGlQU1JkQzl4X3h1bHMtZGVRQ0JWcmhGZG0xWmt1VHQ2WHh5RGNsXzBRanB1V2pDRVBXckFMd19pblNnX3dhZnh2aWR4SW53eFBjRXBXRmlwMzdPc0UyaVRLcEN5Wl9zdVljSjV0NTZVYVV0NkN0M3V3UQ?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "Iraqi-American boxer Julius Ballo improves to 6–0 with unanimous decision win in San Francisco",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnN4WnlwOUI3cllKR0p0WGJtdW1kOHhGczhHbFFDdFhpaER2bGdFdGFLR0pwcjJrTUFHbks2RE9FbzF1MkUwNlF5bm0yWGJGUFhVNWROVGM5VzJHYWdoVGRaVmYtbDc4ZG1hTmxSWGtraG44R2J6eEUyeUtmWFFwVWJkQVZkZGd3czdOLUdISTVaWEo4YkxyZ18ySW5ya0xUdmlzbVRCYlFlYzZGQnBwU3drS0p3TFdqTDRxM29rbW5CX1lwQUxaWmVB?oc=5",
+      "date": "2026-12-20T09:18:54.000Z",
+      "lang": "en",
+      "titleKo": "이라크계 미국인 복서 줄리어스 발로, 샌프란시스코에서 만장일치 판정승을 거두며 6승 무패 기록을 달성하다",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "[앵커 한마디] 2003 이라크, 2026 호르무즈",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NY1FCS1ZMbUJha3FOZGV4c3EweUxCblhGZFhSaXREdzBrWmVlRUE0NzJVMTJrVm1rYVhLZENTcHZVSlZEYmlEbGFrajdwdzdsd2c?oc=5",
+      "date": "2026-12-20T09:09:07.000Z",
+      "lang": "ko",
+      "titleKo": "[앵커 한마디] 2003 이라크, 2026 호르무즈",
+      "count": 1,
+      "sources": [
+        "JTBC"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "JTBC"
+    },
+    {
+      "title": "Iraq to begin screening Jurf Al-Sakhr returnees Monday",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXl6RDRnLXd0WVdycTZBNTUtZVhVR20xX3U4aUladDFxa0JYUXpLQWE2UjgtSEhsT0hGRnpkR0VnaXZBMG1vSVJ4c29uNEphZmhxdmppZlk4OUNIMDNxeU9xN0lIN0I1cTByQjN2bEYxSEdmUkRYaHNFZDJvY2dKbTBmOWI1dlk3OGNrcg?oc=5",
+      "date": "2026-12-20T08:59:54.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 이라크, 월요일부터 주르프 알사크르 귀환자 검진 시작",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "العراقيون يستعيدون الشعور بالأمان: سلطة الدولة تواجه قوى اللادولة",
+      "source": "알아라비 알자디드",
+      "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNdHFUZFR6WlB4dHdRelhtTXJINGxFbF96UUl0Z2pZbzNFOXhvVktnaUhDMC1iellsVVJGMklTb2FoZXZzckZnNklLTXlOdU9PUGx0TTlGUVlNYXRXQ1pPTXFONnZiNkJwLVRrakk3RlRuM0ZpZXRDUC13SWpKX2FsRndGcUxoLTkwVjdwNHpxZkJrTXc5YjVvRHRZbk1WLXM4ajB6ang2bnc1eTJQbmRKczRaZWMzVVFqR1lST3NwWUtZMVBqSW5LZDg0V1dpTWl3cWZjRHppX1ZpcEVoQnJOVXItd3hsZk9tS0tQeWJaZ3A3V3kzcVFpbnVFa085RU1TdkRQbWNXSzZpb19kWDk0TUN4SWYteEtZd0FieUJ2aHZRcjRsZjBPeWFpNk1RVXRhV29iZWZPTXlMSnR4U2NTbUN4YnVqV0JCcUVOZmdRaVVheVhaWFVndDF3OC1zSjhJUXRiZkwyZGNqN0lJbFp4OE1EMDJQeVdzRGpvbEFRcFZiMVRJMHhHd2RlZnZLU3BLejZPUWdOX0VuTElmY3ViTXB6cjY4ZHV0YmpuQ1RMV1BzUkF6d2p1aVI5SndrWmF0dkpxRmZlX0oyR0NrSTczSWlFZkh5UjVZbHYtTFd0OU5oRWlSbDFNWWhBaHkyN0hVYlNaV0J0bHpEaWJMRXdpWjJrY2kyUENWS1VWeEFWTVA2M3FDWVHSAZsEQVVfeXFMTTRfS3Q1YUJaOUNxSWphNWJGZWdPeG51VllxUVFSX2tDU0JldUF0V2FkMGJ4bl8yWnJDMVpOd05jY09xM0ItT1hMeC1tSC1kV1FEMGRVd1FoQmdjWWlkMGxtRG1sN1dJdXNXTXFUc1NsTTF4bURMZ3B1RGp3cHd5elVYLUQ0ZGNjWGF5Z0dnWDQwSXFBXzFpYzdEYkFTUGRPeENuczJXcFE1Z3lwSUlNN2pFODFxZU1BcjFkaE0yblViamRtT203a2VqNmtSd0ZwV2VHdW15NDF2cDUxUDNfWWtDRUxJbEo1NGZaa0x2ZXpKUWVHb2d0TEZMWTJQX0lRQ29yYXVsMzB5R2lHRHhfUlFCMjQ3c0ktaDlnaXpXX3QtXzJFVGNNcUpYdFRBQnJRZF95Mjg4Y3Noam9DNlVCWWNwRkcxTkdUM3prSWFCd2xlUklJdVR3R0xqdGw4SHB1b3Zra3RhTW1BYkFzb1V4M1hoNXR6Qy02TmVnUUtOVnhmUlUwWGl2UEZ0ZGV2QUVlajZjdmlmMDd6dTZuN3I2WjhmZW41SUUtS3NMLWJhU3IyMi1YSUk4MU5XNGlQX1hEMG42TkpkNHJlY2RlaUFWRU1NWHowbW9ybi1IdXFpTVk2d3RFNDhFc1NkQW9hb3VyS2hkN3lqbUZPaWozUkdpSFVFX1Z0U3hwYnBJN1VsTm1JOWd0YWNvYTRVa3c?oc=5",
+      "date": "2026-12-20T08:34:21.000Z",
+      "lang": "ar",
+      "titleKo": "이라크인들이 안전에 대한 감각을 되찾다: 국가 권력이 비국가 세력에 맞서다",
+      "count": 1,
+      "sources": [
+        "알아라비 알자디드"
+      ],
+      "related": [],
+      "tag": "휴일·행사",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "العربي الجديد"
+    },
+    {
+      "title": "تباين أسعار صرف الدولار.. مرتفع في بغداد والبصرة ومستقر بأسواق أربيل",
+      "source": "964 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKM1dvb0J5MDJGanJYbGlDM1RUQ0ZRSEYwNi1GLWdnNjhSRTZlbzdqbGtrQzQ3VFV5RkJuWDBna2haZw?oc=5",
+      "date": "2026-12-20T07:59:56.000Z",
+      "lang": "ar",
+      "titleKo": "달러 환율 차이.. 바그다드와 바스라에서는 높고 에르빌 시장에서는 안정적입니다.",
+      "count": 1,
+      "sources": [
+        "964 네트워크"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شبكة 964"
+    },
+    {
+      "title": "Faith or Sovereignty? Mohsen Araki and the Battle Over Iraq’s Army | Opinion",
+      "source": "Howl.link",
+      "link": "https://t.co/wFKBNWNYAU",
+      "date": "2026-12-20T07:52:30.000Z",
+      "lang": "en",
+      "titleKo": "신앙인가, 주권인가? 모센 아라키와 이라크 군대를 둘러싼 논쟁",
+      "url": "https://t.co/wFKBNWNYAU",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Howl.link"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Howl.link"
+    },
+    {
+      "title": "السفيرة صفية طالب السهيل تودّع كادر سفارة جمهورية العراق في الرياض وتشيد بجهودهم في تعزيز العلاقات وخدمة الجالية العراقية",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VeHo0eUlpUmNIY19xMWg2TWZfODQ5VXppd1hXMTVHbTA0Um4xRXRzcjdXQzl0RlpsWGhWS1ZpSzIyZUxUdVhIOVlB?oc=5",
+      "date": "2026-12-20T06:56:12.000Z",
+      "lang": "ar",
+      "titleKo": "사피야 탈렙 알수헤일 대사가 리야드 주재 이라크 공화국 대사관 직원들에게 작별 인사를 전하며 양국 관계 증진 및 이라크 교민을 위한 그들의 노고에 찬사를 보냅니다",
+      "count": 1,
+      "sources": [
+        "이라크 외교부"
+      ],
+      "related": [],
+      "tag": "한국·외교",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وزارة الخارجية العراقية"
+    },
+    {
+      "title": "'We Do Not See It as Our Army': Halabja Voices Reject Iraqi Troop Deployment",
+      "source": "Kurdistan24",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaDBnWHlVZ3VEUTJvanlSaW9JT2xNc2R4YUxCbWt1azl4aFBkWGRrcFBoZE02ankwYS1DZl93c0g1Q1ZWSWxwRWhabmlmd25tVXkzc1JKM1UzYnRPeTJ4N3QteHBiSnB1Z2dDZzdDckhwMWxKM3RDNVFGc3NBUENTc0RNSUNKeVB1TDdzb0RESHp6WFNxLUdJN2lxQjE5N1VyMk5pUHU5RkVNWGFsOU13YmhnQnRaVEV3?oc=5",
+      "date": "2026-12-20T06:56:00.000Z",
+      "lang": "en",
+      "titleKo": "'우리는 이라크군을 우리 군대로 여기지 않는다': 이라크군 파병에 반대하는 할라브자 주민들의 목소리",
+      "count": 1,
+      "sources": [
+        "Kurdistan24"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Kurdistan24"
+    },
+    {
+      "title": "طقس العراق الأحد.. أجواء باردة وضباب كثيف في مناطق جنوبية",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQeWtkcWdDcFVMODRpaVpOYlktYzJmS3NhODFzdnZaWHgwWUJEY1ZoZEdqbjAyRnNCZGVHajlxWWFWc1VXdXVEbHBGcXJiWjk3OW02Z1FwRTlvSklSV0pOUGhIWXFSRHZoUnU5SlFDTzVfVEFENXlnMzNMaFF0NG1qSklwVDFqNk1GMFVZdTRMdjI2RWN4d0pOQU9uVGxGZnZtLXgtRGFZZ1pYeFN1dXFrNFVXaWw4V0xEa0syeXN6S3BUdU5MYTRXdm5ocVoxVVBPWUFrVl96TWJQZmVTREZ1NXRzZmtBWTFjYUFnNnR1XzFSZ0YtTWZDVGZsaTJvSmk3b2dNNW1SdjJja0Fxa21HRUtfYlhvOXpVMXFNdGd5QklZS0p3Q2diOGpwU3hIRTV3SkRLNmwwWnVwZTBrQktuRE1ESElNSGQ3OElJR1MzSVFxY1lSRXZVamN3eXJSSjNyTEttUHRwRW43YlhXX1RhNXFEU1ZTWW1IZjBmVWJVeXB3bXg1M0hobEhDN0EzZDI2SEFhVERJUExxYkFOU3h2VU5acmlkWk5PMVBobHdhLXZoWi1lejZIUjFJcGQyRDB4bGFONWdNOA?oc=5",
+      "date": "2026-12-20T06:35:57.000Z",
+      "lang": "ar",
+      "titleKo": "일요일 이라크 날씨.. 남부 지역에 추운 날씨와 짙은 안개",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "العراق يستأنف تصدير النفط إلى أمريكا بـ43 ألف برميل يومياً",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxPSHk1SzVON3U3OTJBTENjRkMyRFFxZERFQmVfczU3T2Q2d1B4MWx0STlUVVlSYlB2Wk5IZ3N0Q0RFdHV3TE5kSTZjZVRTQTRCVTN1NTRCeURiQUlJVkVRa3JxUWpSazdVOWhxNnhCQUJ6TTM2X3VFRXNFQ1lJTXU5T1JhSURmUkhCOGF3TkdpRGl3dHVVcjJIYld2UktmMEp2QWNHRW9zdzhYNTdhc0JmblZrUFE5N2lXOWtZUDQyN2NiZjJKWG15M1pqTV82WWw0a0M2Q1ZsLUxLcTZjOHF0Qi03M0EydzdXQW5lQ3dUTWxlMHpRZ01vUHFaRGJQaTMyS0h6QXZQZGY5N2tEVGJQNW54OUM2cTdGX05qUjNON1ZuOWpPNTFhRGY4dlBBYVdBa2puZzItc0J3UjA5Q3ZFTms3eENROU9vbEdkcXZBNGsyOTJ5YXJhcFQwRWRvdF83a3hsRjVNYmVRY3lLZ0twVlJKZGdVWEdEalg2azgyWDhqWVlwNWVsWUc1VTctNGoxeHJpbnJvM1otRVdJNEZfY0daeU9kZ2ZDY1l4elNtQkZMeUdtV2ZONXFuQ3hWUi15bFlncEY2Wlp3QQ?oc=5",
+      "date": "2026-12-20T06:10:25.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 미국으로 하루 4만3천 배럴의 원유 수출 재개",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "بغداد تستعد لإنشاء مطار دولي جديد.. النقل تبدأ دراسة المواقع المقترحة",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxOQlBQQlNodXlPeTlWZ3V0dmlTeDhEQ3g4cnVJTWhiUUIxS2c4TWZXUXlHNDJnRmZIMDhOeEF5dC1sWGEwY2lfYktXNWNPWDZsZWFuUVAySFZmWVJuSG1HLTVKaGdpRkVLS1JzaENoVnd4RnQ1bmxwQ1ZkZGR6X19hOUlLdS1aSFpscU1xejNDZ1B1VWJFcU1SbmlKMms2UllhOGw4V0l5dTFjQklzekhvVko4Qi15QVp4NjFUUEN0UWJyREdTUEl1Rk5QNU9wSC1teDBQVGpxX3dWckVLbjlQUTU2MjN4TnNIc0NxakNkcUZRd3lKdEgycHpIQ3dEWUZEWXhxN3lVS01ZTXJTSEEtSThkbkkwd2h1Z0I0ay1xYnVZVk9jdEJUaXU1dzVXNWFnY2J3WDRPU09HZUdZSl9hVnZLRjU0RjhJRTB1cW1uMWJHakV0M0lhc2M2VVpJejdqa3ZUZ2E1bTQ2aFpHWXdKRTRPV2RQTHVtcG9DLWJ6ejR6ODhEQ0QtSFVyZjNKUkptMk1saFhDZ3ZUcmhtczN4cVNQQkpaZVc2OFhCQWhZSWFubUhaM1lfVlFWSGdiWTVRWHhDZ3YtUVUtbHRidGJXbXg4MjVrajR5SWZ3Z2tZX3V1akdlMUl1WklNQjdiYnRKQkZIaU52UGV6VERTMXBaMjZhOFJlbnNwazFOWVJ2MjNWeUpaR0JoMDJIc1NDQ1NY?oc=5",
+      "date": "2026-12-20T06:07:00.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드, 신규 국제공항 건설 준비 중... 교통부, 후보지 검토 시작",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "منازل مستولى عليها وتمثيل غائب.. لماذا لا يعود مسيحيو العراق من المهجر؟",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOb3Y5OXN3X0Zta3E0M0ZPdU1xU19GQkVlTGtvUGtVQ0R5bG9RaE5zS1JTY0tfdlpGQzhxRC1KVXZTa3V5WFVXR2lpZzhSUFdKQ1BoVm5hTjBKd0RJdmNETWx6akliY3g4M0MyRmhHVEdTNWh4MElpdDJfcmFSWkIwczM3SlV0bm9ET0ZLd1I5cHBxQ1N5bi1XblhxajRZUmFhZWdCUmFKbEc0WncwcWlPUzBRR2VwOFpBU21nNTlzUDd4RGM3bFdtQ1l6ZURJRHVFZGtOelVfOTZtdEM2T3pJVktJdU1MYkR2LUxzVWJKSFR5Vm9sS2RJelk3LWo1b0sxS0g0cTQxdFA3WW5zdUUyMnRfOFA0TVU4NHlUNjR3cEc0QklZT2dYWl9ob0VTbDZia3ljbGw3QnBKaUtKSzBqTlZxNEpMSmcwLTRpS1N0OVo0Ykg5VHlrRHZTZDNZV0Y2RW04VlEyaXE5Uk9SLVBXU0lWbV9fQlZieXVKYmwycHNDMXAtczM0cVpPdEVPY0NuclR0X01velhqT05IaGpSTjV6cEF2bW9ib3o3dVBrZm1BZVhDRWJnRjRKRnJmaWtvY3QxdWc2WC1zQkF3OC1LS3ZXZ3lFS3NKeGw2NjRaX1VLN0UzWWtCSDFOMjNSQjAzZE1DUEgzUi05LTlZN1k0aWwxa0VaZG5lalVGVVNTazcyQmdhbnRDOVlLTnJ1ZUhzbHc?oc=5",
+      "date": "2026-12-20T05:26:04.000Z",
+      "lang": "ar",
+      "titleKo": "점령된 주택과 부재하는 대표성... 이라크 기독교인들은 왜 이민지에서 돌아오지 않을까요?",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
     {
       "title": "Iraqi MP: Deployment to Kurdistan Region a 'Red Line'",
       "source": "Kurdistan24",
@@ -26,6 +924,72 @@
         "km": null
       },
       "sourceOrig": "Kurdistan24"
+    },
+    {
+      "title": "العراق يستهدف رفع الالتحاق بالابتدائية إلى 100%.. وهذه نسب التعليم المتوسطة والإعدادية",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPTlpIU3ZRSlpBeWZjYWYyU3ZsdzA4aHhVaFY2Q2VvQjhtV3FEd3Q5WVZCTi1RMGVHWWZ3SDYydVhYdE94bjZvMGRlUHRla0xTemxuVTZXdWxaNmFMT09ES0xfaHUtOHduZlNkRkNhN0tLVEZjMzRjclRORm1Nekw5V09BaVFYTUk3YkFzRE81U0s4UERXdDc0QklRYUY5ZWdKUWVIX2hReDhTZmdpOGtTb184a185eGtjcTJScUl2dnRGV0Z0NDNKc21kcUYwZGE0U1NKOVFjMjIwbVBJOF9CaFZfZXRpVTNJbDdTRGR0UVpYbFNWTzJQY2RkTE1ibC1WVkgzOVRlbzA3ZzNoMmVkbEh6dXRwdjV6OW9vaGFlbm1RV25SUDNqdXM3UUF4cE14QUFFSi1fZ051bUhvTUVxX2RiLW9WdFhCajFDdDRWN2JtZU85NC1leTVUMk1jMFh4TW5LX1BoRFdodEt2V3czNmlrZFVSOFJjNWVybEV6cjFpZEVTRGZpN1psUXRQTWp3R2pVcFNFY2p3d0NyLWJaSWZCQkZ3U3o1WnlnZ3EwWUFnazFYRE13c285cGM3eHRWeXYwSXNtV05yaHU0YzVxbURTaWtZYzVqRVhjOS1rbVFxWGhSMENHYWVjQzZVZmllTkpQSG5tdHVUN2pSYnhfM2NDM3dKM0RKWlBZMG5RNGJCU01QajQ5eW1EN0VhMlJ1U2ZCT0hoaDJVeDhzWDBQOVhOaDRDSlZING9BSkdST3R3TDh1alR4VlVkUFY3eVFqZ3lpREhGcnZ0a3BwRlZ4bU42Q3hMSXllM1dNX3hucEQweUhzc01mWnBxbEVEckFNY0R6TFdR?oc=5",
+      "date": "2026-12-20T05:02:57.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 초등학교 입학률 100% 달성 목표... 중학교 및 고등학교 입학률은 다음과 같습니다.",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
+      "title": "Drone attack targets military base housing US troops in Iraq",
+      "source": "Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnBxZEM5TFF1N2ZvQXRkbWpid1ZPaDN5SFpZSEk3NWdfSW1FcG9kdXgwaEt5MkVKVlNiUFQzOUpBR2sySjBmWFpFUmpoXzdzLXNvc1kzRVBCMjVTNlQwQTNfcXhxV3hPbHdDMXg5V05YUHpseWVMYk1FcGxtRzVvS21tc09hcnIxM0hBOUs3THRWdEk3dUlXZnJhYVpkN01q?oc=5",
+      "date": "2026-12-20T02:17:45.000Z",
+      "lang": "en",
+      "titleKo": "이라크 주둔 미군이 주둔한 군사 기지를 겨냥한 드론 공격",
+      "count": 1,
+      "sources": [
+        "Yeni Safak English"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Yeni Safak English"
+    },
+    {
+      "title": "تقرير استخباراتي: الحكومة العراقية تسعى لقطع طرق تهريب النفط إلى إيران",
+      "source": "참고용",
+      "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxNbnYyOHN0UGp2bWYtNDBDc0pzV1JXZnB3T05MR09oc3RudHhkQWNpR1dMampnWHNldzB1dU1pSndFUVd3eTRJUWpOa2wwT0UzUm1uOVRFN1ZVcFU1dW5wNS10enBKcm5jeDV4SXFlWGNBb0lZUVhhUjNCSlhvRWRadkhNc2VubTJoaHhEN2NPU0dGNzJRenlQS3lObG5LRUZtWTB5eENmRnBxa0dTZ3U4RHRzczg3Slc5dGVPYk5SaXFRb1dPWHRaZGFMZEtvemlCNjc3U3NjVmZvSDZiRFJjUXNRRkQwRUZTV1RJZzNZeFpfQkV1YzJtUjJfMVllcm1MaUVFVkdZT2JfcFdUZ2pnTW9lMXpDUDM4MEdCZ21mRXN5bVVKc3RlX25MRlNEUHVjb0NnTlBTYXhwS3IwME9PSzNUTmM3T2c1STNodVcyMzdQaXVsSmhYM3dHZnQxb25WaFQ0S1E2dlN6azBqNUJqSV93YUV0TkpYTlRBMWpqa1Y4Tl8yVzRRMEpvOExUQ0RzWnJZbi15SUU1Y05uQzYtVUR1V2x6Sk5EU2h3V2FWSEZUN2ZCZ0VsZDkteGhBZVNmVGR0Rk1BN2g0dmp5RDZia1I0Z0taU0Q0TFhhSnUzTVhOb2R1dUVqUHNfcXdaMlp2clRfSklQdVlRT3hjZGFQTUtFaExhMl8zWG54emVqMlRYZXl5WTJrNDloeV9rMG15b2VaSVJBZ1BFQmQw?oc=5",
+      "date": "2026-12-20T02:06:38.000Z",
+      "lang": "ar",
+      "titleKo": "정보 보고서: 이라크 정부, 이란으로의 석유 밀수 경로 차단 시도",
+      "count": 1,
+      "sources": [
+        "참고용"
+      ],
+      "related": [],
+      "tag": "시위·통제",
+      "impact": {
+        "lv": "r",
+        "line": "통행금지·도로 통제 — 출퇴근·공항 이동 지연 가능",
+        "act": "외부 이동 일정 조정 · 현지 인력 출근 경로 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "أمد للإعلام"
     },
     {
       "title": "이라크, 엑손·셰브론에 '이익공유' 당근…OPEC과 증산 충돌하나",
@@ -54,55 +1018,26 @@
       "sourceOrig": "이데일리"
     },
     {
-      "title": "이라크 친이란 민병대, 무장해제 시한 넘기고 거부…긴장 고조",
-      "source": "공감신문",
-      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889859",
-      "date": "2026-12-20T01:13:50.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 친이란 민병대, 무장해제 시한 넘기고 거부…긴장 고조",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889859",
-      "body": "[공감신문] 허은영 기자=이라크 내 친이란 시아파 민병대인 카타이브 헤즈볼라가 거점 철수와 무장해제 최후통첩 시한이 끝난 18일(현지시간) 정부의 무기 인도 요구를 거부하며 정면 반발했다.알리 알자이디 이라크 총리는 앞서 이 단체의 핵심 거점을 찾아가 \"더 이상 무장 분파가 설 자리는\n그는 핵심 거점인 중부 주르프 알사카르를 내줄 뜻이 없다며 \"주르프 알사카르의 배치에 어떤 변화가 있더라도 이곳은 우리에게 '성역 중의 성역'으로 남을 것\"이라고 강조했다. 이라크 관영 매체는 정부군이 본부를 \"평화롭게\" 인수했고 17일 대원 철수가 끝났다고 보도했으나, 당국은 최종 철수 인원을 공개하지 않았고 취재진 접근도 막혀 실제 철수는 확인되지 않았다.\n고위 안보 당국자들은 카타이브 헤즈볼라가 지난달 충돌을 피하려고 맺은 타협안을 어기고 주르프 알사카르에 약 2천명의 병력을 남겨뒀다고 로이터에 전했다. 정부는 이 단체가 국영 송유관 원유를 빼돌리는 대규모 밀수 망을 운영해왔다고 지목했지만 민병대 측은 부인하고 있다.\n정부는 지난 15일 72시간 안에 3개 여단을 해체해 하시드 알샤아비(인민동원군&middot;PMF) 내 다른 부대로 재배치하고 무기 반납을 마치라고 최후통첩했고 시한은 18일 끝났다. 알자이디 총리는 이날 주르프 알사카르를 찾아 \"모든 세력은 군 통수권자의 명령에 따르는 하시드 알샤아비의 우산 아래 들어와야 한다\"고 강조했다.\n알자이디 총리의 강경 기조 뒤에는 트럼프 미국 행정부의 지원과 압박이 있다. 그는 지난 9월 모든 무기를 국가 통제 아래 두고 내년 6월 30일까지 친이란 민병대를 해산하겠다는 시간표를 제시했다. 전문가들은 워싱턴과 테헤란의 영향력 다툼이 이어지는 만큼 친이란 무장세력이 실질적으로 무기를 내려놓을 가능성은 낮다고 보고 있다.",
-      "bodyKo": "[공감신문] 허은영 기자=이라크 내 친이란 시아파 민병대인 카타이브 헤즈볼라가 거점 철수와 무장해제 최후통첩 시한이 끝난 18일(현지시간) 정부의 무기 인도 요구를 거부하며 정면 반발했다.알리 알자이디 이라크 총리는 앞서 이 단체의 핵심 거점을 찾아가 \"더 이상 무장 분파가 설 자리는\n그는 핵심 거점인 중부 주르프 알사카르를 내줄 뜻이 없다며 \"주르프 알사카르의 배치에 어떤 변화가 있더라도 이곳은 우리에게 '성역 중의 성역'으로 남을 것\"이라고 강조했다. 이라크 관영 매체는 정부군이 본부를 \"평화롭게\" 인수했고 17일 대원 철수가 끝났다고 보도했으나, 당국은 최종 철수 인원을 공개하지 않았고 취재진 접근도 막혀 실제 철수는 확인되지 않았다.\n고위 안보 당국자들은 카타이브 헤즈볼라가 지난달 충돌을 피하려고 맺은 타협안을 어기고 주르프 알사카르에 약 2천명의 병력을 남겨뒀다고 로이터에 전했다. 정부는 이 단체가 국영 송유관 원유를 빼돌리는 대규모 밀수 망을 운영해왔다고 지목했지만 민병대 측은 부인하고 있다.\n정부는 지난 15일 72시간 안에 3개 여단을 해체해 하시드 알샤아비(인민동원군&middot;PMF) 내 다른 부대로 재배치하고 무기 반납을 마치라고 최후통첩했고 시한은 18일 끝났다. 알자이디 총리는 이날 주르프 알사카르를 찾아 \"모든 세력은 군 통수권자의 명령에 따르는 하시드 알샤아비의 우산 아래 들어와야 한다\"고 강조했다.\n알자이디 총리의 강경 기조 뒤에는 트럼프 미국 행정부의 지원과 압박이 있다. 그는 지난 9월 모든 무기를 국가 통제 아래 두고 내년 6월 30일까지 친이란 민병대를 해산하겠다는 시간표를 제시했다. 전문가들은 워싱턴과 테헤란의 영향력 다툼이 이어지는 만큼 친이란 무장세력이 실질적으로 무기를 내려놓을 가능성은 낮다고 보고 있다.",
-      "tried": true,
-      "count": 5,
+      "title": "تحذير لمستخدمي أجهزة \"آيفون\" في العراق",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaUZGRWVjVGFWaXVrelhYcXFwY1BWdFVzaHNFV3QzbTVFYi1LV0RTaVdPQ2VwTVJOTHRRd1NmX2t1cHdwN1ozNHlTdnBORjJTNm5wdFotRkJPeVBCME1rT2k2TFcwdlo2SnlrSllGcnZ2TFhUaHBvTm11RDFhQVNqYmJoMDgyWVh4V0x6cnVWeW1valV6ZWQ5M1BPY2xCVXlJRC1SdjZQLUx1RUlWX1VWek1rQ3RtNjJDa3NvcjJaVTVGb1JSZlNDQk9fWVZqeF8yZ1BMUjBHOUM5R2tvc1RJeUpVeVFaRmhKVDQxdU9LWEs4bU52SFBwV1d3TW1Nb3JRcG1QRG1yMWlMOVhSZnZUYVlxZV9YdUZGWnhaY3pXX3ZIX3JlSjlCREx1cGJ1OTZMMnFLQy1TbDJ4Tnl3MFlOQkh4cXdrNmxueXc?oc=5",
+      "date": "2026-12-19T22:31:29.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 내 아이폰 사용자들에 대한 경고",
+      "count": 1,
       "sources": [
-        "Iran International",
-        "Al Jazeera",
-        "공감신문",
-        "Howl.link",
-        "연합뉴스"
+        "알사아 네트워크"
       ],
-      "related": [
-        {
-          "titleKo": "이란이 지원하는 민병대 지지자들이 이라크의 무장해제 명령에 항의하다",
-          "source": "Iran International",
-          "link": "https://www.iranintl.com/en/202612204447"
-        },
-        {
-          "titleKo": "이라크 민병대, 정부의 무장해제 명령에 항의",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order"
-        },
-        {
-          "titleKo": "이란의 지원을 받는 카타이브 헤즈볼라, 시한이 만료된 이라크의 무장해제 명령에 반발",
-          "source": "Howl.link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FWXB0N2lXWjkwX0FIOG96TzJRWlhQTEE3MmN2anRNT3psbUVvZU9keGpuWnpncVFLeTNN?oc=5"
-        },
-        {
-          "titleKo": "이라크 친이란 민병대, 무장해제 최후통첩 거부…긴장 고조",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261219050700079"
-        }
-      ],
-      "tag": "치안·테러",
+      "related": [],
+      "tag": "기타",
       "impact": {
         "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "line": "현장 직접 영향 낮음",
         "act": "",
         "place": "",
         "km": null
       },
-      "sourceOrig": "공감신문"
+      "sourceOrig": "شبكة الساعة"
     },
     {
       "title": "مسؤول أميركي يرحب ببدء تدفق 600 ميغاواط من الكهرباء التركية إلى الشبكة العراقية",
@@ -209,50 +1144,6 @@
       "sourceOrig": "International Policy Digest"
     },
     {
-      "title": "Iraq’s cabinet delays voting on 2027 budget",
-      "source": "The New Region",
-      "link": "https://thenewregion.com/posts/7457",
-      "date": "2026-12-19T20:39:43.000Z",
-      "lang": "en",
-      "titleKo": "이라크 내각, 2027년 예산안 표결 연기",
-      "url": "https://thenewregion.com/posts/7457",
-      "body": "The meeting to vote on the 2027 federal budget was adjourned to Saturday next week, a source from inside the cabinet meeting told The New Region, with ministerial discussions set to be held on Monday and Tuesday.\nERBIL, Kurdistan Region of Iraq &ndash; Iraq&rsquo;s Council of Ministers on Saturday delayed voting on the country&rsquo;s budget by a week, with ministerial discussions set to be held on Monday and Tuesday, amid disagreements between Erbil and Baghdad on the Kurdistan Region&rsquo;s share.\nIn a statement shortly after the meeting concluded, Iraqi Prime Minister Ali al-Zaidi's office confirmed that the session had been postponed to Saturday, &rdquo;with the aim of finalizing it for submission to the Council of Representatives [parliament], in accordance with the provisions of the Constitution.&rdquo;",
-      "bodyKo": "내각 회의 내부 소식통이 더 뉴 리전(The New Region)에 전한 바에 따르면, 2027년 연방 예산안에 대한 표결을 위한 회의가 다음 주 토요일로 연기되었으며, 장관급 논의는 월요일과 화요일에 진행될 예정이다.\n이라크 쿠르드 자치구 에르빌 – 이라크 각료회의는 쿠르드 자치구의 예산 배분액을 놓고 에르빌과 바그다드 간에 이견이 있는 가운데, 지난 11일(토) 국가 예산안에 대한 표결을 일주일 연기하고 월요일과 화요일에 각료 논의를 진행하기로 했다.\n회의가 끝난 직후 발표된 성명에서 알리 알자이디 이라크 총리실은 \"헌법 조항에 따라 [의회] 대표자 의회에 제출하기 위한 최종 작업을 완료할 목적으로\" 회의가 토요일로 연기되었음을 확인했다.",
-      "tried": true,
-      "count": 4,
-      "sources": [
-        "Rudaw",
-        "Kurdistan24",
-        "The New Region"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 정부, 오는 토요일 2027년 예산안 표결 예정",
-          "source": "Rudaw",
-          "link": "https://www.rudaw.net/english/categories/iraq/1080683/iraqi-government-schedules-2027-budget-vote-for-next-saturday"
-        },
-        {
-          "titleKo": "업데이트: 이라크 내각, 2027년 연방 예산안에 대한 결정 다음 주 토요일로 연기",
-          "source": "Kurdistan24",
-          "link": "https://www.kurdistan24.net/en/story/961375"
-        },
-        {
-          "titleKo": "이라크 각료회의, 2027년 연방예산 초안 표결 예정",
-          "source": "Kurdistan24",
-          "link": "https://www.kurdistan24.net/en/story/961222/iraqs-council-of-ministers-set-to-vote-on-draft-2027-federal-budget"
-        }
-      ],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The New Region"
-    },
-    {
       "title": "Kurdistan Region’s 2027 Budget Share: Iraqi Cabinet Postpones Discussion Following Bafel’s Proposal",
       "source": "PUKmedia",
       "link": "https://www.pukmedia.com/EN/Details/83803",
@@ -279,22 +1170,44 @@
       "sourceOrig": "PUKmedia"
     },
     {
-      "title": "Faith or Sovereignty? Mohsen Araki and the Battle Over Iraq’s Army | Opinion",
-      "source": "Howl.link",
-      "link": "https://t.co/wFKBNWNYAU",
-      "date": "2026-12-19T19:04:50.000Z",
+      "title": "Updated: Iraq Cabinet Postpones Decision on 2027 Federal Budget Draft Until Next Saturday",
+      "source": "Kurdistan24",
+      "link": "https://www.kurdistan24.net/en/story/961375",
+      "date": "2026-12-19T20:02:55.000Z",
       "lang": "en",
-      "titleKo": "신앙인가, 주권인가? 모센 아라키와 이라크 군대를 둘러싼 논쟁 | 오피니언",
-      "url": "https://t.co/wFKBNWNYAU",
-      "body": "",
-      "bodyKo": "",
+      "titleKo": "업데이트: 이라크 내각, 2027년 연방 예산안에 대한 결정 다음 주 토요일로 연기",
+      "url": "https://www.kurdistan24.net/en/story/961375",
+      "body": "A source tells Kurdistan24 that the Council of Ministers concluded its meeting without approving the draft budget law, delaying a decision for another week amid disagreements over its provisions\nERBIL (Kurdistan24) &mdash; Iraq&rsquo;s Council of Ministers concluded its meeting on Saturday evening without approving the draft 2027 federal budget law, postponing a decision on the proposal until next Saturday, Dec. 26 a source within the Council of Ministers told Kurdistan24.\nEarlier on Saturday, Iraqi Prime Minister Ali Faleh al-Zaidi chaired a resumed Council of Ministers meeting to complete discussions on the draft federal budget law ahead of its approval and submission to the Council of Representatives, the Prime Minister&rsquo;s Media Office announced.\nIn a statement, the media office said the meeting had been specifically allocated to finalizing deliberations on the proposed federal budget for the 2027 fiscal year.",
+      "bodyKo": "한 소식통이 Kurdistan24에 전한 바에 따르면, 각료회의는 예산안 법률안의 조항에 대한 이견으로 인해 결정을 일주일 더 미루면서 법률안을 승인하지 않은 채 회의를 마무리했다고 합니다.\n에르빌(쿠르디스탄24) — 이라크 각료회의가 2027년 연방 예산안 법률안을 승인하지 않은 채 토요일 저녁 회의를 마무리하고, 해당 안건에 대한 결정을 다음 주 토요일인 12월 26일로 연기했다고 각료회의 내부 소식통이 쿠르디스탄24에 전했다.\n앞서 토요일, 알리 팔레흐 알자이디 이라크 총리는 연방 예산안 법안의 승인 및 하원 제출에 앞서 법안에 대한 논의를 마무리하기 위해 재개된 각료회의를 주재했다고 총리실 홍보실이 발표했다.\n언론실은 성명을 통해 이번 회의가 2027 회계연도 연방 예산안에 대한 논의를 마무리하기 위해 특별히 배정된 것이라고 밝혔다.",
       "tried": true,
       "count": 1,
       "sources": [
-        "Howl.link"
+        "Kurdistan24"
       ],
       "related": [],
-      "tag": "기타",
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "에르빌",
+        "km": 338
+      },
+      "sourceOrig": "Kurdistan24"
+    },
+    {
+      "title": "Iraq: Federal court to consider election law changes",
+      "source": "Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFYxejhFc0ExVWFqS1BSNE84YV9sYXJoVWh1TEFpMDhVMzVVaUVwUHdURVZSajdFdE1YZTJ4Qm1OQndGM3NrZHV6cGx6TFJ3QVhrVzZzOTcxWjlTU0ZGNDExRDJOS2pjbk10TXJwSHVaTVd3Ul9tM2pkeXE4NWRYbnplMDh3TFFPZWhaYXQ0cjlnVnFQ?oc=5",
+      "date": "2026-12-19T19:01:42.000Z",
+      "lang": "en",
+      "titleKo": "이라크: 연방 법원이 선거법 개정안 심의 예정",
+      "count": 1,
+      "sources": [
+        "Yeni Safak English"
+      ],
+      "related": [],
+      "tag": "정치·선거",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -302,7 +1215,7 @@
         "place": "",
         "km": null
       },
-      "sourceOrig": "Howl.link"
+      "sourceOrig": "Yeni Safak English"
     },
     {
       "title": "“الكهرباء” تنفذ صيانة طارئة في محطة المنصورية المتنقلة بديالى وتعيد معداتها إلى الخدمة#",
@@ -331,34 +1244,22 @@
       "sourceOrig": "عراق اوبزيرفر"
     },
     {
-      "title": "إيران توقف بالكامل إمدادات الغاز إلى العراق",
-      "source": "미들 이스트 온라인",
-      "link": "https://middle-east-online.com/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "title": "Iraq denies complete suspension of Iranian gas supplies",
+      "source": "샤팍뉴스",
+      "link": "https://www.shafaq.com/en/Economy/Iraq-denies-complete-suspension-of-Iranian-gas-supplies",
       "date": "2026-12-19T18:47:27.000Z",
-      "lang": "ar",
-      "titleKo": "이란, 이라크에 가스 공급 전면 중단",
-      "url": "https://middle-east-online.com/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%88%D9%82%D9%81-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "body": "مصدر عراقي يقول إن الانقطاع طال في مرحلته الأخيرة محطات توليد الكهرباء في وسط البلاد، بعدما كانت التدفقات إلى محافظة البصرة قد توقفت أواخر الشهر الماضي.\nبغداد - توقفت إمدادات الغاز الإيراني إلى العراق بالكامل منذ الثامن من كانون الأول/ديسمبر الجاري، في تطور يأتي وسط تباينات بين بغداد وطهران بشأن ملفات أمنية وسياسية، من بينها مساعي الحكومة العراقية للحد من نفوذ الفصائل المسلحة وإحكام السيطرة على المنافذ الحدودية، في سياق ضغوط أميركية متزايدة على حكومة علي الزيدي. وقال مصدر مطلع لموقع شفق نيوز الكردي العراقي الجمعة إن الانقطاع طال في مرحلته الأخيرة محطات توليد الكهرباء في وسط البلاد، بعدما كانت التدفقات إلى محافظة البصرة قد توقفت في 23 تشرين الثاني/نوفمبر الماضي. وأوضح أن محطات الجنوب تعتمد حاليا على الغاز المحلي والوقود الثقيل لتأمين احتياجاتها التشغيلية. ولم تتضح حتى الآن الأسباب التي دفعت طهران إلى وقف الإمدادات، كما لم تقدم وزارة النفط العراقية توضيحا بشأن موعد استئنافها أو انعكاس الانقطاع على إنتاج الكهرباء. غير أن توقيت الخطوة يثير تساؤلات بشأن احتمال ارتباطها بالتباينات السياسية و",
-      "bodyKo": "이라크 소식통에 따르면 지난 달 말 바스라 주(Basra Governorate)로의 전력 공급이 중단된 후 정전의 마지막 단계가 국가 중심부의 발전소에 영향을 미쳤다고 합니다.\n바그다드 - 이라크에 대한 이란의 가스 공급이 12월 8일부터 완전히 중단되었습니다. 이는 알리 알 자이디 정부에 대한 미국의 압력이 증가하는 맥락에서 무장 세력의 영향력을 제한하고 국경 통과에 대한 통제를 강화하려는 이라크 정부의 노력을 포함하여 안보 및 정치 문제에 관한 바그다드와 테헤란 간의 불일치가 발생한 가운데 발생했습니다. 소식통은 지난 금요일 이라크 쿠르드족 샤파크 뉴스 웹사이트에 지난해 11월 23일 바스라 주에 대한 전력 공급이 중단된 후 이번 정전의 마지막 단계가 국가 중심부의 발전소에 영향을 미쳤다고 전했다. 그는 현재 남부 발전소가 운영상의 필요를 확보하기 위해 지역 가스와 중유에 의존하고 있다고 설명했습니다. 테헤란이 전력 공급을 중단한 이유는 아직 명확하지 않으며, 이라크 석유부는 재개 날짜나 전력 생산 중단이 미치는 영향에 대해 설명을 제공하지 않았습니다. 그러나 움직임의 시기는 그것이 정치적 차이와 연관될 수 있는지에 대한 의문을 제기합니다.",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 이라크, 이란 가스 공급 완전 중단 부인",
+      "url": "https://www.shafaq.com/en/Economy/Iraq-denies-complete-suspension-of-Iranian-gas-supplies",
+      "body": "Shafaq News- Baghdad Iraq continues to receive Iranian gas through its southern pipeline, albeit in limited quantities of approximately 2.1 million standard cubic meters, Electricity Ministry spokesp\nDespite the addition of generating units and rehabilitation of existing power plants, Jiyad said, electricity demand continues to outpace supply due to population growth, urban expansion, and industrial development. The ministry plans to bring more generating units online and expand combined-cycle projects, which recover waste heat to produce additional electricity, while coordinating with the Oil Ministry to secure fuel for power stations.\nOther priorities include developing solar and other renewable energy projects and expanding electricity interconnections with Turkiye and Gulf states, including Saudi Arabia.",
+      "bodyKo": "샤파크 뉴스 - 바그다드 이라크는 남부 가스관을 통해 여전히 이란산 가스를 수입하고 있지만, 그 양은 약 210만 표준입방미터(scm)로 제한적이다. 전기부 대변인\n지야드 장관은 발전 설비를 추가하고 기존 발전소를 개보수했음에도 불구하고 인구 증가, 도시 확장, 산업 발전으로 인해 전력 수요가 공급을 계속 초과하고 있다고 말했다. 전력부는 더 많은 발전기를 가동하고 폐열을 회수하여 추가 전력을 생산하는 복합 사이클 프로젝트를 확대하는 한편, 석유부와 협력하여 발전소에 연료를 공급할 계획이다.\n그 외 우선순위에는 태양광 및 기타 재생 에너지 프로젝트 개발과 사우디아라비아를 포함한 튀르키예 및 걸프 국가와의 전력 연계 확대가 포함된다.",
       "tried": true,
-      "count": 3,
+      "count": 1,
       "sources": [
-        "샤팍뉴스",
-        "미들 이스트 온라인"
+        "샤팍뉴스"
       ],
-      "related": [
-        {
-          "titleKo": "샤파크 뉴스.. 이라크, 이란 가스 공급 완전 중단 부인",
-          "source": "샤팍뉴스",
-          "link": "https://www.shafaq.com/en/Economy/Iraq-denies-complete-suspension-of-Iranian-gas-supplies"
-        },
-        {
-          "titleKo": "이란 가스 공급 중단 후 이라크 전력청, 발전량 증대 계획 발표",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84-%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AE%D8%B7%D8%B7%D9%87%D8%A7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84-%D9%86%D8%AA%D8%A7%D8%AC"
-        }
-      ],
-      "tag": "전력·생활",
+      "related": [],
+      "tag": "기타",
       "impact": {
         "lv": "g",
         "line": "현장 직접 영향 낮음",
@@ -366,7 +1267,7 @@
         "place": "",
         "km": null
       },
-      "sourceOrig": "ميدل ايست اونلاين"
+      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "Iraqi resistance warns raids and seizures will carry heavy price, rejects disarmament",
@@ -453,6 +1354,28 @@
       "sourceOrig": "Yemen Online"
     },
     {
+      "title": "العراق يضبط خرقا في أحد خطوط نقل النفط",
+      "source": "https://inews.ma/",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NOTd1OGlfSFdCbkNmd2ZXQ2ZJMW5PMXhBa2xGclpKNldVQy0xcTFRSkY5S1ZScEVPMWlQU0xxRUltczg?oc=5",
+      "date": "2026-12-19T17:57:59.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 석유 수송 파이프라인 중 한 곳에서 파손 발견",
+      "count": 1,
+      "sources": [
+        "https://inews.ma/"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "https://inews.ma/"
+    },
+    {
       "title": "Source: Iran returns detained Iraqi security officers",
       "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVVUwclh2TFVlTkczcDhrbWhTcU51SkI0QVZtUGN0SXdiYmwzZVNKOEFHRzZFTnF1a1A5U1QzbEtka2Z5ODNRRDNuWXE5YXJjUHd0dDBpOTFLa29nNE5vbkF4b2hSRFBmU1F5TFNuVHo4LXRUNXRIdi1SdkM0QjdWUzM4ak8xNkYtM1Bj?oc=5",
@@ -482,7 +1405,7 @@
       "title": "الإعلام الأمني العراقي ينفي لرووداو وقوع انفجار في جرف النصر",
       "source": "rudawarabia.net",
       "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPQkNzckJucElDeUVEUmp0SEU2NUE5eTFFNkUwbGM3a0Vyb0hGLVVxcGNXSTFWUm16X19CT2R3SlFUWGRYRDRPekhqbWxOZEJkWXVaa00wTjFBaUlwY0Jta0lORmZmcDBINnBiQWczREtqYlQyNHUxOC1tQmNndzJ6anI5bG1fVGVFV2cyOExTWGVQTTVtdF96Ni1SNm9ZSXlZV1RISmlsVzg4VlFqb0kyX0tHNDI3ZUFIVExUaUZPWkJrQXZERWhDaXZXaDB2VkRYM1VrMHNiX3hSM1dFa192cllJTE1NQmlxM0xuaHZaYXZQeTdMRE5UNnhLMHJXbXNqdWhCdzZDbWhaR1pXZnJLSUdYRjdfYmVsaS1JSjVpMWkwVjVBeDNDWE04dTkxcDdlTnFfU0hCMVhzUWtOQUZGX28xQmNaMV9kWndtdndUY2VwaWFaX1hlVzVQODVqZWE4am41UjR5TzFSZnZBYndJZzA3MmlTT2ZwS3Zna0xrTXZiTWtWRlFBVUJRd1lFMmJJaDZOUzhUMGo3eXlrc1JFQWIyUVFGUHBNaW5PUS1iWXVaUnBrb2d5c1J2UE0zOG1sNDRuYTFWdHVpUHo3SENKZHB2Z1FwNU9UMlN3Z3h6VnhQOW1zQ0tHRDZvSjVfanNqS3U0QXFVUnJCLUFacXVtSVRZR3pyOWJheF9mbWRn?oc=5",
-      "date": "2026-12-19T16:03:14.000Z",
+      "date": "2026-12-19T16:20:11.000Z",
       "lang": "ar",
       "titleKo": "이라크 안보 매체가 루다우에 자라프 알나스르에서 폭발이 발생했다는 사실을 부인했습니다.",
       "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPQkNzckJucElDeUVEUmp0SEU2NUE5eTFFNkUwbGM3a0Vyb0hGLVVxcGNXSTFWUm16X19CT2R3SlFUWGRYRDRPekhqbWxOZEJkWXVaa00wTjFBaUlwY0Jta0lORmZmcDBINnBiQWczREtqYlQyNHUxOC1tQmNndzJ6anI5bG1fVGVFV2cyOExTWGVQTTVtdF96Ni1SNm9ZSXlZV1RISmlsVzg4VlFqb0kyX0tHNDI3ZUFIVExUaUZPWkJrQXZERWhDaXZXaDB2VkRYM1VrMHNiX3hSM1dFa192cllJTE1NQmlxM0xuaHZaYXZQeTdMRE5UNnhLMHJXbXNqdWhCdzZDbWhaR1pXZnJLSUdYRjdfYmVsaS1JSjVpMWkwVjVBeDNDWE04dTkxcDdlTnFfU0hCMVhzUWtOQUZGX28xQmNaMV9kWndtdndUY2VwaWFaX1hlVzVQODVqZWE4am41UjR5TzFSZnZBYndJZzA3MmlTT2ZwS3Zna0xrTXZiTWtWRlFBVUJRd1lFMmJJaDZOUzhUMGo3eXlrc1JFQWIyUVFGUHBNaW5PUS1iWXVaUnBrb2d5c1J2UE0zOG1sNDRuYTFWdHVpUHo3SENKZHB2Z1FwNU9UMlN3Z3h6VnhQOW1zQ0tHRDZvSjVfanNqS3U0QXFVUnJCLUFacXVtSVRZR3pyOWJheF9mbWRn?oc=5",
@@ -531,7 +1454,7 @@
       "sourceOrig": "Investing.com 한국어"
     },
     {
-      "title": "Disarming Kata’ib Hezbollah in Iraq: A Prelude to a Ground Offensive Against Iran? | Opinion",
+      "title": "Disarming Kata’ib Hezbollah in Iraq: A Prelude to a Ground Offensive Against Iran?",
       "source": "Howl.link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTYWNhaS1yRExDTk5vX0p1ZzN5T2NzWEwzV3V4RlhBdDNuakRzR3RGVVlSTGRINmQ5Smx3?oc=5",
       "date": "2026-12-19T15:47:26.000Z",
@@ -555,968 +1478,19 @@
         "km": null
       },
       "sourceOrig": "Howl.link"
-    },
-    {
-      "title": "Iraqi Prime Minister Visits Stronghold of Iran-Backed Group as Ultimatum Ends",
-      "source": "Military.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2w0eEtzS0l4amc0R1dQU3ZycXVBam5zNWoxSDBncUw5LVNZX043eXBFcXI0WXhBa0k3bnB2cTBPTm8yTzlaTGZBc1VIeWY4OGxGSU1MYXZ2UVh6Uk9qTkUtVGFjTFEyY0ppNHFfYVhKQmN1d0FSVFBYc3l4UmRheHFkdWljWGlsX0ZPOW05c0pKRVJHOGVWMzdhTGxUdzRkT1NBaW9na3ZsOGpH?oc=5",
-      "date": "2026-12-19T15:45:17.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리, 최후통첩 시한이 다가옴에 따라 이란의 지원을 받는 무장단체의 거점 방문",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2w0eEtzS0l4amc0R1dQU3ZycXVBam5zNWoxSDBncUw5LVNZX043eXBFcXI0WXhBa0k3bnB2cTBPTm8yTzlaTGZBc1VIeWY4OGxGSU1MYXZ2UVh6Uk9qTkUtVGFjTFEyY0ppNHFfYVhKQmN1d0FSVFBYc3l4UmRheHFkdWljWGlsX0ZPOW05c0pKRVJHOGVWMzdhTGxUdzRkT1NBaW9na3ZsOGpH?oc=5",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Military.com"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Military.com"
-    },
-    {
-      "title": "كنانة خلف الكردي تكتب: كيف ترسم صفقة جرف الصخر ملامح الحدود السورية العراقية؟",
-      "source": "아크바르 알가드",
-      "link": "https://www.ghadnews.net/2026/12/19/%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A/",
-      "date": "2026-12-19T15:37:25.000Z",
-      "lang": "ar",
-      "titleKo": "카나나 칼리프 알쿠르디가 쓴 글: 자르프 알사크르 협상이 시리아-이라크 국경의 윤곽을 어떻게 그리는가?",
-      "count": 1,
-      "sources": [
-        "아크바르 알가드"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "أخبار الغد",
-      "url": "https://www.ghadnews.net/2026/12/19/%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%B5%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A/",
-      "body": "تحليل استراتيجي لكيفية رسم صفقة جرف الصخر ملامح الحدود السورية العراقية وتداعياتها الأمنية والجيوسياسية على دمشق وبغداد.\nوقت النشر: 6:37 م 19 ديسمبر، 2026 شارك: واتساب فيسبوك إكس تيليجرام إنستجرام وتطبيقات أخرى نسخ الرابط أدوات القراءة طباعة أ + أ − لم تكن التحركات الميدانية التي شهدتها ناحية جرف الصخر جنوب بغداد في نهاية عام 2026 مجرد حدث عراقي داخلي عابر ولا لحظة فاصلة في استعادة الدولة لهيبتها بقدر ما مثّلت إعادة هندسة دقيقة للنفوذ الإقليمي عبر إخراج عملياتي جزئي يفضّل إدارة المخاطر على التفكيك الحقيقي. فبين خطاب رسمي يرفع شعار حصر السلاح وفتح الباب أمام عودة النازحين وواقع يتقاطع فيه حل ألوية مسلحة مع استيعابها داخل مظلة هيئة الحشد الشعبي، تتبدى الفجوة الاستراتيجية بين تبديل الواجهات وإنهاء البنية وإذا كانت العواصم المعنية تبحث عن تهدئة قابلة للإدارة وتجنّب مواجهة شاملة فإن ارتدادات هذه الصفقة الصامتة تتجه مباشرة نحو سورية عبر شريط حدودي يمتد لنحو ستمائة كيلومتر دون فواصل طبيعية حادة لتضع دمشق وبغداد أمام اختبار أمني وجيوسياسي معقّد.",
-      "bodyKo": "자르프 알사크르 협정이 시리아-이라크 국경의 윤곽을 어떻게 그리는지, 그리고 다마스쿠스와 바그다드에 미치는 안보 및 지정학적 영향에 대한 전략적 분석.\n게시 시간: 2026년 12월 19일 오후 6시 37분 공유: WhatsApp Facebook X Telegram Instagram 및 기타 앱 링크 복사 읽기 도구 인쇄 A + A - 2026년 말 바그다드 남부의 자르프 알-사크르 지역에서 목격된 현장 움직임은 단순한 일시적인 이라크 국내 사건도, 국가가 위신을 회복하는 결정적인 순간도 아니었습니다. 오히려 실제 해체보다는 위험 관리를 선호하는 부분적인 작전적 철수를 통해 지역 영향력을 정교하게 재구성하는 것이었습니다. 무기 통제와 실향민의 귀환을 위한 길을 열겠다는 공식적인 담론과 민병대 해체가 교차하는 현실 사이에서",
-      "tried": true
-    },
-    {
-      "title": "Iraqi Prime Minister: Sovereignty is a prerequisite for a strong state and combating corruption.",
-      "source": "아랍에미리트의 목소리",
-      "link": "https://www.voiceofemirates.com/en/news/2026/12/19/iraqi-prime-minister-sovereignty-is-a-prerequisite-for-a-strong-state-and-fighting-corruption-is-the-path-to-sustainable-reform/",
-      "date": "2026-12-19T15:25:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리: 주권은 강력한 국가와 부패와의 전쟁을 위한 전제 조건이다.",
-      "url": "https://www.voiceofemirates.com/en/news/2026/12/19/iraqi-prime-minister-sovereignty-is-a-prerequisite-for-a-strong-state-and-fighting-corruption-is-the-path-to-sustainable-reform/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "아랍에미리트의 목소리"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "صوت الإمارات"
-    },
-    {
-      "title": "أهم عناوين شفقنا العراق ليوم السبت 19 ديسمبر 2026 | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات",
-      "source": "우리의 아랍 오로라",
-      "link": "https://ar.shafaqna.com/AR/612041/",
-      "date": "2026-12-19T14:57:49.000Z",
-      "lang": "ar",
-      "titleKo": "2026년 12월 19일 토요일 샤파크나 이라크 주요 헤드라인",
-      "url": "https://ar.shafaqna.com/AR/612041/",
-      "body": "فيما يلي مقتطفات مختارة من أهم عناوين شفقنا العراق المنشورة في يوم السبت 19 كانون الأول/ديسمبر 2026 الموافق 9 رجب 1448ه\nشدد السفير العراقي لدى إيران، ياسر عبد الزهراء الحجاج، على الدور المحوري الذي تلعبه المرجعية الدينية في العراق، واصفاً إياها بـ “صمام الأمان” ورمز الحكمة والاستقرار، ومؤكداً في الوقت ذاته أن العراقيين هم الأقدر على إدارة شؤونهم وحل خلافاتهم بعيداً عن أي تدخلات خارجية.\nحصر السلاح في العراق.. أكثر من 16 ألف طلب في أسبوع والرصافة تتصدر\nفي خطوة جديدة تعزز مسار حصر السلاح في العراق وترسيخ سلطة القانون، سجلت وزارة الداخلية، اليوم السبت، أكثر من 16 ألف طلب جديد لتنظيم حيازة الأسلحة في بغداد والمحافظات خلال أسبوع واحد، تصدرتها قيادة شرطة بغداد الرصافة.\nأزمة الطاقة في العراق.. إخفاقات الغاز تهدد إنتاج الكهرباء\nسلط مرصد «إيكو عراق» الضوء على أزمة الطاقة في العراق، مشيراً إلى الإخفاق في حماية المنشآت النفطية والغازية وتأمين مصادر الطاقة وتقليل الاعتماد على الغاز المستورد، الأمر الذي أدى إلى توقف إمدادات الغاز وتأثر إنتاج الكهرباء، عقب استهداف حقل كورمور وتوقف إنتاجه.",
-      "bodyKo": "다음은 2026년 12월 19일 토요일, 이슬람력 1448년 라자브월 9일에 게시된 샤피크나 이라크의 주요 기사 중 엄선된 발췌문입니다.\n이란 주재 이라크 대사인 야세르 압둘 자흐라 알-하지지는 이라크의 종교적 권위가 수행하는 핵심적인 역할을 강조하며 이를 \"안전 장치\"이자 지혜와 안정의 상징이라고 묘사했습니다. 동시에 그는 이라크인들이 외부의 간섭 없이 스스로의 문제를 관리하고 갈등을 해결할 능력이 가장 뛰어나다고 강조했습니다.\n이라크의 무기 제한... 1주일에 16,000건 이상의 신청이 접수되었으며 라사파가 선두를 달리고 있습니다.\n이라크 내 무기 통제와 법치주의 확립을 위한 새로운 조치로, 내무부는 오늘 토요일 단 한 주 만에 바그다드와 각 주에서 무기 소지를 규제하기 위한 16,000건 이상의 새로운 신청이 접수되었으며, 그 중 바그다드 라사파 경찰서가 가장 많은 신청을 받았다고 밝혔습니다.\n이라크의 에너지 위기.. 가스 공급 실패가 전력 생산을 위협하다\n'에코 이라크' 관측소는 이라크의 에너지 위기를 조명하며 석유 및 가스 시설을 보호하고 에너지원을 확보하며 수입 가스 의존도를 낮추는 데 실패한 점을 지적했습니다. 이는 코르모르 유전이 공격을 받아 생산이 중단된 후 가스 공급이 중단되고 전력 생산에 차질이 빚어진 결과입니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "우리의 아랍 오로라",
-        "오늘의 세계 뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "오늘 2026년 12월 19일 토요일 이라크 달러 환율, 이라크 디나르 대비.. 매도 가격 1,682.5~1,685디나르",
-          "source": "오늘의 세계 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMixAVBVV95cUxOWXo4Z1Jkd2k4bVBhNEpLTHdRb2hucU95dndPT2ZTem9qV3VSdkxpaU9rLWN0QkJaaEh0dmpDbzJBQVVia2dnUkNGWEJIaDF1bHhPMGZvVGNYM285cEduMnZYTEtLQzNwYzNJTXJsVkhjLWs1eFYxUExPR0ZiLXo3OHBnb3JUNWdkY00tYW1aQWgyRF8zcmloODVVeVJ6b1BKSnhyVERuYS1TUHBxTkZmeFRSRkg2Vy1nRWprNU5aRlM5Sm1hamtlVVpWUkg2b2Y0cktxSk1iNURDX0hMazdTQnVhY2lRS3ZFVmRhQzJveWlGY0ZhcUpTaHZBNV9QMGp4YVNiMkkwSEpTRTFmcWZiMVhHVTNiaC1vUHhERkpIRGU0aGpwWVozTFRUbDdtbnA1eTRtUVFCSDlBVUlFYmZxUGxiU1J5SHJQYkVZWDA4cnE1QnZvbHRWOXFzU3BLS0dnYV8tc3VqaTFnRURnd09WNWNkVFAycnNMc0FteFRoTmtiTllia1JjemxNWVdsRjFtOS05TDJJTVg0YW1MSk9EYzFDbk1vOEJZZXdqdjJVdTNHWXJQZXBqaEFCTjgwX3FqWjEwYllkWF9xNGhVMU9GWlhrc2VWLWpyUG5hMkl1ZGtQMzEzd3R1eUVGekd1LVRlUEEzb2I3dGpWV3FPdWJzZEtxdmhacGVTd1VSampJcnY2TGhmN0xjWEtodU9sYXJjeHdKR09uTmQwaENLQU1aZjVLNE43R3l0dDN5ZDhTRk9RaDhJbS1Qb0FKajJIVjRhQnlicjhrZUFSVTY2Sm1NVm9DSjRsMkJQMmFpWURsbmhEenByUFZzeXZGUFJEM1ZYTFdYUXVJcjdHczNFZFNyQ1JENzdoU2ZGcG9LYVdKQmJQSjhSSkx6cVFTLVVka3FUWG12ZkUtNkx5NUhzUjB5Z3pJdmXSAcoFQVVfeXFMUGhVNGFxcERPMm9DR0x1YUR0R3BEdlNFRVZ3VlplS09EV1RDN3dHZ2ZLLV9lSUpkM3JqZ0plYVFnOExPQXQwamVvVnNRSS1tbzhmYVJpZWdKWVNISDlWUFhJdGdVN1dGclNvUUdXTmxrTlI4Zm1hcFhiZmpTNWpqcjVwSGd0WkFkbUhQZUNXSXppanZBNC1tQmtWdC1YdTE0dVo3RTJkNWZKMGRyVkQ1N0NSZXBiaXVob1V4MWEtd0hNa0dINFVuOFlMV2ZzbkJfUzluWW5SaldCdnNvOW51MUFVcmQ4Yy1LT2JRbmFYVFYtWVdJbTB1MEVtanV0OXVmTWRTTExCdUE1U0Exb0MzaktFMEstT1Q3cG92Nld6UWpiYVItX2FyakQ4S184MTVPMllfd19tOFZ2NV9kZHM3SkpuTlVHeUNGVXhwZm15U1RyTEJ5UU1KNnROcmJvdUlIZlBfelBnTkdlVmlJSl9EN3J1YkNXUFZKYjZjSUwyUEJkUGVHM09RRnlJZ1p0SWh3eFAtR3NBV3A4cTl1M3BvY1FRdjNCcmZ0dWZvQ19RZGRlVFRwUVRvSzNUWjlia2V2THdWYlZYLUFjVEcxSW9rYTlOVXlaQUh0QjBfNGJwRG1LR202bXFKNmZqcDJzQ3c1eUNQZ2dhR3dXV2FJWEE2VkdqV1MxNjUyX0N1bDN6ZWhINjlMOTB0UzNmVHFqWk5zcC1VSTZXYlhqdGY4bE1WYU0xamFsbHQxb0E2bFNYMzRGaVNvMDEwVHNoWWF0cDZja1JxM2JEb0NCZm1PeXdmcWpwcHpIVHFEMnhxMEttNzQwSVdKOTlrMmZRMzljenkzVnctakFNVU4wc2hsNTNkMkEtZEViRjB3bk81d1JlQUtyREpXM1dOcXRjOV9rZVN1a3hXUEUxQ1pDWmtXaWsyTlZ2X000bVVrZmZR?oc=5"
-        }
-      ],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفقنا العربي"
-    },
-    {
-      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "source": "Bloomberg.com",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "date": "2026-12-19T14:56:56.000Z",
-      "lang": "en",
-      "titleKo": "OPEC과의 관계가 악화되는 가운데, 이라크가 석유 자원으로 엑손모빌과 셰브론을 유치하다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Bloomberg.com"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Bloomberg.com"
-    },
-    {
-      "title": "Dollar rises in Baghdad, Erbil markets",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Economy/Dollar-rises-in-Baghdad-Erbil-markets-8",
-      "date": "2026-12-19T14:49:32.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스.. 바그다드, 에르빌 시장에서 달러 가치 상승",
-      "url": "https://shafaq.com/en/Economy/Dollar-rises-in-Baghdad-Erbil-markets-8",
-      "body": "Shafaq News- Baghdad/ Erbil The US dollar opened Saturday&rsquo;s trading higher in Iraq, hovering around 168,000 dinars per 100 dollars. According to a Shafaq News market survey, the dollar traded\nIn the Iraqi capital, exchange shops sold the dollar at 168,750 dinars and bought it at 167,750 dinars, while in Erbil, selling prices stood at 168,150 dinars and buying prices at 168,050 dinars.",
-      "bodyKo": "샤팍 뉴스- 바그다드/에르빌 이라크에서 미 달러화는 토요일 장을 상승세로 시작했으며, 100달러당 약 168,000디나르 수준에서 등락을 거듭했다. 샤팍 뉴스 시장 조사에 따르면, 달러 환율은 다음과 같이 거래되었다.\n이라크 수도에서는 환전소가 달러를 168,750디나르에 매도하고 167,750디나르에 매수했으며, 에르빌에서는 매도 가격이 168,150디나르, 매수 가격이 168,050디나르였다.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "샤파크 뉴스..신세대당, 바그다드-에르빌 간 석유 및 급여 협상 제안",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/New-Generation-proposes-Baghdad-Erbil-deal-on-oil-and-salaries"
-        },
-        {
-          "titleKo": "샤파크 뉴스..신세대당, 바그다드-에르빌 간 석유 및 급여 협상 제안",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/New-Generation-proposes-Baghdad-Erbil-deal-on-oil-and-salaries"
-        }
-      ],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Kataib Hezbollah downplays claims it has been brought under Iraqi state control",
-      "source": "The National",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
-      "date": "2026-12-19T14:39:53.000Z",
-      "lang": "en",
-      "titleKo": "카타이브 헤즈볼라, 이라크 정부의 통제를 받고 있다는 주장을 축소",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/19/iraq-militias-kataib-hezbollah/",
-      "body": "Militia's leader says it remains devoted to Iran despite Prime Minister Ali Al Zaidi's show of force in its stronghold Jurf Al Sakhar\nThe commander of Iraq ’s Kataib Hezbollah militia, an Iranian Shiite proxy force that has been under US-backed government pressure to disband, has vowed to continue supporting Tehran and said moves against it did not affect its core fighting strength.\n“Our blood will remain cheap in defending the sanctity of the Islamic Republic of Iran,” Kataib Hezbollah Secretary General Abu Hussein Al Hamdawi said in a statement late on Friday.\nThe remarks came after Prime Minister Ali Al Zaidi visited Jurf Al Sakhar , the militia's stronghold for more than a decade, in what state media described as a show of Iraqi sovereignty.\nDissolving the group is seen as a test of how much power Mr Al Zaidi actually wields. The former banker took office in May with Iranian and US backing and immediately sought to improve the economy, striking deals with the US and with neighbours",
-      "bodyKo": "민병대 지도자는 알리 알 자이디 총리가 민병대의 거점인 주르프 알 사카르에서 무력 시위를 펼쳤음에도 불구하고 여전히 이란에 충성하고 있다고 밝혔다.\n미국이 지원하는 이라크 정부의 해산 압박을 받고 있는 이란 시아파 대리 세력인 이라크 카타이브 헤즈볼라 민병대의 사령관이 테헤란에 대한 지원을 계속하겠다고 다짐하며, 카타이브 헤즈볼라에 대한 공격이 핵심 전투력에 영향을 미치지 않았다고 밝혔다.\n카타이브 헤즈볼라의 사무총장인 아부 후세인 알 함다위는 지난 12일 늦은 시간에 발표한 성명에서 \"이란 이슬람 공화국의 신성함을 수호하는 데 있어 우리의 피는 값싼 것이 될 것\"이라고 말했다.\n이러한 발언은 이라크 국영 언론이 이라크의 주권을 과시하는 것이라고 표현한, 알리 알 자이디 총리가 10년 이상 민병대의 거점이었던 주르프 알 사카르를 방문한 후 나온 것이다.\n이 단체의 해산은 알 자이디 총리가 실제로 얼마나 많은 권력을 행사하는지를 가늠하는 시험대로 여겨진다. 전직 은행가인 알자이디 총리는 이란과 미국의 지지를 받아 5월에 취임했으며, 즉시 미국 및 이웃 국가들과의 협상을 통해 경제를 개선하고자 노력했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "The National"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The National"
-    },
-    {
-      "title": "علاوي يطالب المالكي بالاستقالة بعد تفجيرات عنيفة هزت العراق اليوم",
-      "source": "요르단 통신사",
-      "link": "https://petra.gov.jo/labwiki/LabWiki/index.php/ar/news/%D8%B9%D9%84%D8%A7%D9%88%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%81%D8%AC%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%87%D8%B2%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
-      "date": "2026-12-19T14:15:22.000Z",
-      "lang": "ar",
-      "titleKo": "알라위, 오늘 이라크를 강타한 폭탄 테러 이후 말리키 총리에게 사퇴를 요구하다",
-      "url": "https://petra.gov.jo/labwiki/LabWiki/index.php/ar/news/%D8%B9%D9%84%D8%A7%D9%88%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%83%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%81%D8%AC%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%87%D8%B2%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "요르단 통신사"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "Dollar rises again in Baghdad and Erbil at close",
-      "source": "뉴스 영상 통신사",
-      "link": "https://video-agencyia.iq/EN/Detail/101018/dollar-rises-again-in-baghdad-and-erbil",
-      "date": "2026-12-19T14:04:59.000Z",
-      "lang": "en",
-      "titleKo": "장 마감 시점에 바그다드와 에르빌에서 달러화 가치가 다시 상승",
-      "url": "https://video-agencyia.iq/EN/Detail/101018/dollar-rises-again-in-baghdad-and-erbil",
-      "body": "The US dollar rose against the Iraqi dinar at the close of trading on Saturday in Baghdad and in Erbil, the capital of the Kurdistan Region.Dollar rates on Baghdad's Kifah and Har…\nDollar rates on Baghdad's Kifah and Harithiya exchanges rose to 168,450 dinars per 100 dollars, up from 168,200 dinars in the morning, a Video Agency correspondent said.\nSelling rates also rose at exchange shops in Baghdad's local markets, the correspondent said. Shops sold 100 dollars for 169,000 dinars and bought them at 168,000 dinars.\nIn Erbil, the dollar also rose. The selling rate was 168,400 dinars per 100 dollars and the buying rate was 168,300 dinars.",
-      "bodyKo": "토요일 바그다드와 쿠르드 자치구의 수도인 에르빌에서 거래가 마감될 때 미국 달러화가 이라크 디나르화 대비 상승했습니다. 바그다드의 키파와 하르…\n비디오 에이전시(Video Agency) 통신원(correspondent)은 바그다드의 키파(Kifah)와 하리시야(Harithiya) 환전소의 달러 환율이 아침의 168,200디나르에서 100달러당 168,450디나르로 상승했다고 전했다.\n특파원은 바그다드 현지 시장의 환전소에서도 매도 환율이 상승했다고 전했다. 환전소들은 100달러를 169,000디나르에 매도하고 168,000디나르에 매수했다.\n에르빌에서도 달러 가치가 상승했습니다. 매도 환율은 100달러당 168,400디나르였고, 매수 환율은 168,300디나르였다.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "뉴스 영상 통신사",
-        "알사아 네트워크",
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "시장 폐장과 함께 바그다드와 에르빌에서 달러화 가치 상승",
-          "source": "알사아 네트워크",
-          "link": "https://alssaa.com/post/show/74344-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D9%85%D8%B9-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82"
-        },
-        {
-          "titleKo": "달러화는 시장이 문을 닫으면서 바그다드와 에르빌에서 계속 상승세를 보이고 있습니다.",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%B5%D8%B9%D9%88%D8%AF-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88-%D8%B1%D8%A8%D9%8A%D9%84-%D9%85%D8%B9-%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84-%D8%B3%D9%88%D8%A7%D9%82"
-        }
-      ],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "UK urges Baghdad, Erbil to implement Article 140",
-      "source": "The New Region",
-      "link": "https://thenewregion.com/posts/7455",
-      "date": "2026-12-19T13:53:43.000Z",
-      "lang": "en",
-      "titleKo": "영국, 바그다드와 에르빌에 제140조 이행 촉구",
-      "url": "https://thenewregion.com/posts/7455",
-      "body": "UK Minister of State for Middle East, North Africa, and Pakistan Stephen Doughty said London “supports a strong and thriving Kurdistan Region of Iraq within a stable, secure and prosperous Iraq.”\nERBIL, Kurdistan Region of Iraq &ndash; Britain urged Baghdad and Erbil on Friday to work together toward resolving their outstanding issues, including the implementation of the Iraqi Constitution&rsquo;s Article 140, amid heightened tensions between the federal and regional governments.\nIn response to three questions on Kurds by Labour MP Karl Turner, UK Minister of State for Middle East, North Africa, and Pakistan Stephen Doughty said London &ldquo;supports a strong and thriving Kurdistan Region of Iraq within a stable, secure and prosperous Iraq.&rdquo;\nTurner had asked the minister if Britain had offered expertise to assist Iraq in establishing a Federation Council, whether he had discussed implementing Article 140 of the Iraqi Constitution since December 1 with counterparts in Baghdad, an",
-      "bodyKo": "스티븐 도티 영국 중동·북아프리카·파키스탄 담당 국무장관은 런던이 \"안정되고 안전하며 번영하는 이라크 내 강력하고 번성하는 이라크 쿠르드 지역을 지지한다\"고 밝혔다.\n이라크 쿠르드스탄 지역 에르빌 – 영국은 지난 15일 이라크 연방 정부와 쿠르드스탄 지역 정부 간의 긴장이 고조되는 가운데, 이라크 헌법 제140조의 이행을 포함한 미해결 문제를 해결하기 위해 바그다드와 에르빌이 협력할 것을 촉구했다.\n영국 노동당 의원인 칼 터너(Karl Turner)가 쿠르드족에 대해 제기한 세 가지 질문에 대해 스티븐 도티(Stephen Doughty) 영국 중동·북아프리카·파키스탄 담당 국무장관은 런던이 \"안정되고 안전하며 번영하는 이라크 내에서 강력하고 번성하는 이라크 쿠르드 지역을 지지한다\"고 답했다.\n터너 장관은 영국이 이라크의 연방평의회 설립을 지원하기 위해 전문 지식을 제공했는지, 12월 1일 이후로 바그다드의 해당 관계자들과 이라크 헌법 제140조의 이행에 대해 논의했는지,",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "The New Region"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "The New Region"
-    },
-    {
-      "title": "أزمة الطاقة في العراق.. إخفاقات الغاز تهدد إنتاج الكهرباء",
-      "source": "샤파크나 이라크",
-      "link": "https://iraq.shafaqna.com/AR/682515/",
-      "date": "2026-12-19T13:22:44.000Z",
-      "lang": "ar",
-      "titleKo": "이라크 에너지 위기.. 가스 공급 실패가 전력 생산을 위협하다",
-      "url": "https://iraq.shafaqna.com/AR/682515/",
-      "body": "سلط مرصد «إيكو عراق» الضوء على أزمة الطاقة في العراق، مشيراً إلى الإخفاق في حماية المنشآت النفطية والغازية وتأمين\nشفقنا العراق-سلط مرصد «إيكو عراق» الضوء على أزمة الطاقة في العراق، مشيراً إلى الإخفاق في حماية المنشآت النفطية والغازية وتأمين مصادر الطاقة وتقليل الاعتماد على الغاز المستورد، الأمر الذي أدى إلى توقف إمدادات الغاز وتأثر إنتاج الكهرباء، عقب استهداف حقل كورمور وتوقف إنتاجه.\nرصد مرصد “إيكو عراق”، اليوم السبت، سلسلة من الإخفاقات الاقتصادية التي شهدها العراق خلال عام 2026، مؤكداً أن التطورات التي مرت بها البلاد كشفت عن ضعف واضح في التخطيط الاقتصادي وعجز الحكومة عن إدارة الأزمات، ما انعكس بشكل مباشر على معيشة المواطنين.\nوقال المرصد إن “أحداث عام 2026 كشفت عن إخفاقات حكومية بارزة في ملفات حماية المنشآت النفطية والغازية، وتأمين مصادر الطاقة، فضلاً عن الفشل في تقليل الاعتماد على الغاز المستورد، وهو ما أدى لاحقاً إلى توقف إمدادات الغاز وتأثر إنتاج الكهرباء، لاسيما بعد استهداف حقل كورمور وتوقف إنتاجه وما تبعه من خسائر اقتصادية”.",
-      "bodyKo": "'에코 이라크' 관측소는 이라크의 에너지 위기를 조명하며 석유 및 가스 시설을 보호하고\n샤파크나 이라크 - '에코 이라크' 관측소가 이라크의 에너지 위기를 조명하며 석유 및 가스 시설을 보호하고 에너지원을 확보하며 수입 가스 의존도를 낮추는 데 실패한 점을 지적했습니다. 이는 코르모르 유전이 공격을 받아 생산이 중단된 후 가스 공급이 중단되고 전력 생산에 차질이 빚어진 결과로 이어졌습니다.\n'에코 이라크' 관측소는 오늘 토요일 이라크가 2026년에 겪은 일련의 경제적 실패를 관찰하고, 이라크가 겪은 상황 전개가 경제 계획의 명백한 취약점과 정부의 위기 관리 능력 부족을 드러냈으며, 이는 국민들의 생활에 직접적인 영향을 미쳤다고 강조했습니다.\n관측소는 \"2026년 사건은 석유 및 가스 시설 보호, 에너지 자원 보안, 수입 가스 의존도 감소 실패와 관련된 정부의 중대한 실패를 드러냈으며, 이는 이후 가스 공급 중단과 발전량 감소로 이어졌습니다. 특히 코르모어 유전이 공격을 받아 생산이 중단되고 그에 따른 경제적 손실이 발생한 이후 더욱 그러했습니다.\"라고 밝혔습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "샤파크나 이라크"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفقنا العراق"
-    },
-    {
-      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us",
-      "date": "2026-12-19T12:47:02.000Z",
-      "lang": "en",
-      "titleKo": "이란의 고위 학자가 이라크 총리는 '정당성이 없다'며 '미국에 복종하고 있다'고 말했다.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us",
-      "body": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By Al Jazeera Staff Published On 19 Dec 2026 19 Dec 2026 A senior Iranian Muslim scholar, Mohsen Araki, has condemned Iraq’s prime minister, saying he has “no legitimacy” and is merely obeying the United States.\nThis comes as Prime Minister Ali al-Zaidi has garnered praise from senior US officials as he pushes on with his pledge to bring armed groups under state control and combat widespread oil smuggling in Iraq.\nAl-Zaidi on Friday declared that there is “no place for armed groups” in Iraq during a visit to Jurf al-Sakhar, the former stronghold of Kataib Hezbollah, a powerful Iran-backed armed group.\nAraki said in a statement on his website that the Iraqi government “under orders from the American occupier” attacked the headquarters of the Islamic Resistance in Iraq, the umbrella group to which Kataib Hezb",
-      "bodyKo": "알자이디 총리는 미국의 압박 속에서 군축 캠페인의 일환으로 이란이 지원하는 단체를 겨냥한 데 대해 비판을 받았습니다.\nx whatsapp-stroke copylink google Google에서 알자지라 추가 정보 알자지라 기자 작성 게시일: 2026년 12월 19일 2026년 12월 19일 이란의 고위 이슬람 학자 모센 아라키가 이라크 총리를 비난하며 그에게 \"정당성이 없다\"고 말하고 그저 미국에 순종하고 있을 뿐이라고 말했습니다.\n이는 알리 알자이디 총리가 무장 단체를 국가의 통제하에 두고 이라크 전역에서 만연한 석유 밀수를 단속하겠다는 약속을 이행하면서 미국 고위 관계자들로부터 찬사를 받은 데 따른 것이다.\n자이디 장관은 지난 10일 이란의 지원을 받는 강력한 무장단체인 카타이브 헤즈볼라의 전 거점인 주르프 알사카르를 방문한 자리에서 이라크에 \"무장단체의 설 자리는 없다\"고 선언했다.\n아라키는 자신의 웹사이트에 올린 성명에서 이라크 정부가 \"미국 점령군의 명령에 따라\" 카타이브 헤즈불라가 속한 연합 단체인 이라크 이슬람 저항군의 본부를 공격했다고 밝혔다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Al Jazeera"
-    },
-    {
-      "title": "Iraqi PM Visits Jurf al-Sakhar After Militia Pullout",
-      "source": "Kurdistan24",
-      "link": "https://www.kurdistan24.net/en/story/961306/iraqi-pm-visits-jurf-al-sakhar-after-militia-pullout",
-      "date": "2026-12-19T12:39:54.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리, 민병대 철수 후 주르프 알사카르 방문",
-      "url": "https://www.kurdistan24.net/en/story/961306/iraqi-pm-visits-jurf-al-sakhar-after-militia-pullout",
-      "body": "The government says three brigades were dissolved, while the group's allies say they remain in the Popular Mobilization Forces under a political understanding\nERBIL (Kurdistan 24) - Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar, south of Baghdad, on Friday, the first visit by a prime minister since 2014, as Kataib Hezbollah's fighters pulled out and federal forces deployed.\n\"There is no place for armed factions in Iraq,\" Zaidi said, adding that the Popular Mobilization Forces (PMF) now take orders from him as commander in chief, according to a statement from his office reported by Arab News.\nHis government had ordered three brigades linked to Kataib Hezbollah, the 45th, 46th and 47th, to demobilize and leave the area within 72 hours, move to designated camps under the PMF and hand over their weapons, according to Arab News.",
-      "bodyKo": "정부는 3개 여단이 해체되었다고 밝혔지만, 해당 단체의 동맹 세력은 정치적 합의에 따라 여전히 인민동원군에 소속되어 있다고 말한다.\n에르빌(쿠르디스탄 24) - 이라크의 알리 알자이디 총리가 11월 17일 금요일 바그다드 남부의 주르프 알사카르를 방문했습니다. 이는 2014년 이후 이라크 총리의 첫 방문이며, 카타이브 헤즈볼라의 전투원들이 철수하고 연방군이 배치된 시점에 이루어졌습니다.\n자이디 장관은 아랍 뉴스(Arab News)가 보도한 성명에서 \"이라크에는 무장 세력이 설 자리가 없다\"며 이제 인민동원군(PMF)이 자신을 최고 사령관으로 여기고 그의 명령을 따른다고 덧붙였다.\n아랍 뉴스에 따르면, 이라크 총리는 카타이브 헤즈볼라와 연계된 제45, 46, 47여단에게 72시간 이내에 해산하고 해당 지역을 떠나 PMF 소속 지정 캠프로 이동한 후 무기를 넘기도록 명령했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Kurdistan24"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Kurdistan24"
-    },
-    {
-      "title": "Tom Barrack and Esmail Qaani’s Struggle for Iraq",
-      "source": "Middle East Forum",
-      "link": "https://www.meforum.org/mef-observer/tom-barrack-and-esmail-qaanis-struggle-for-iraq",
-      "date": "2026-12-19T12:33:49.000Z",
-      "lang": "en",
-      "titleKo": "톰 배럭과 에스마일 카아니의 이라크를 위한 투쟁",
-      "url": "https://www.meforum.org/mef-observer/tom-barrack-and-esmail-qaanis-struggle-for-iraq",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Middle East Forum"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Middle East Forum"
-    },
-    {
-      "title": "US dollar holds near 168,000 dinars across Baghdad, Basra, and Erbil",
-      "source": "IraqiNews",
-      "link": "https://www.iraqinews.com/iraq/us-dollar-holds-near-168000-dinars-third-straight-day-baghdad-basra-erbil-december-19-2026/",
-      "date": "2026-12-19T12:24:50.000Z",
-      "lang": "en",
-      "titleKo": "미국 달러화, 바그다드, 바스라, 에르빌 전역에서 168,000디나르 선 유지",
-      "url": "https://www.iraqinews.com/iraq/us-dollar-holds-near-168000-dinars-third-straight-day-baghdad-basra-erbil-december-19-2026/",
-      "body": "US dollar holds near 168,000 dinars across Baghdad, Basra, and Erbil\nPacks of US dollars and Iraqi dinars. Photo: Pukmedia\nBaghdad (IraqiNews.com) – The U.S. dollar traded near 168,000 Iraqi dinars per $100 across parallel currency markets in Baghdad, Basra, and Erbil on Saturday, December 19, 2026, holding steady at this threshold for the third consecutive day.\nThe parallel market rates continue to sit well above the Central Bank of Iraq’s official retail exchange rate of 152,000 IQD per $100.\nAccording to market figures, local exchange counters in both Baghdad and Basra posted identical retail rates, with selling prices reaching 168,500 IQD per $100 and purchasing bids standing at 168,000 IQD per $100.\nIn Erbil, retail rates were slightly lower, with selling prices settling at 168,350 IQD per $100 and buying offers at 167,750 IQD per $100.",
-      "bodyKo": "미국 달러화, 바그다드, 바스라, 에르빌 전역에서 168,000디나르 근처에서 등락\n미국 달러와 이라크 디나르 뭉치. 사진: Pukmedia\n바그다드(IraqiNews.com) – 2026년 12월 19일 토요일, 바그다드, 바스라, 에르빌의 병행 환전 시장에서 미국 달러 환율은 100달러당 168,000 이라크 디나르 부근에서 거래되었으며, 3일 연속 이 수준을 유지했다.\n평행 시장 환율은 이라크 중앙은행의 공식 소매 환율인 100달러당 152,000이라크 디나르를 훨씬 상회하고 있습니다.\n시장 수치에 따르면, 바그다드와 바스라의 현지 환전소는 동일한 소매 환율을 적용했으며, 매도 가격은 미화 100달러당 168,500이라크디나르, 매수 호가는 미화 100달러당 168,000이라크디나르였다.\n에르빌에서는 소매 환율이 약간 낮아져, 매도 가격은 미화 100달러당 168,350 이라크 디나르, 매수 가격은 미화 100달러당 167,750 이라크 디나르로 정착되었습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "A lesson in spelling? Iraq’s education minister under fire over apparent blackboard blunder",
-      "source": "Gulf News",
-      "link": "https://gulfnews.com/world/mena/a-lesson-in-spelling-iraqs-education-minister-under-fire-over-apparent-blackboard-blunder-1.500789498",
-      "date": "2026-12-19T12:17:41.000Z",
-      "lang": "en",
-      "titleKo": "철자법 수업? 칠판에 쓴 명백한 오기로 인해 비난을 받고 있는 이라크 교육부 장관",
-      "count": 1,
-      "sources": [
-        "Gulf News"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/a-lesson-in-spelling-iraqs-education-minister-under-fire-over-apparent-blackboard-blunder-1.500789498",
-      "body": "",
-      "bodyKo": "",
-      "tried": true
-    },
-    {
-      "title": "Over 2,200 displaced families register to return to town in Iraq’s Anbar",
-      "source": "The New Region",
-      "link": "https://thenewregion.com/posts/7454",
-      "date": "2026-12-19T12:08:22.000Z",
-      "lang": "en",
-      "titleKo": "2,200가구가 넘는 이재민 가정이 이라크 안바르의 마을로 돌아가기 위해 등록",
-      "url": "https://thenewregion.com/posts/7454",
-      "body": "The registrations come after state media on Thursday cited security forces as saying that fighters from the 45th, 46th and 47th brigades of the Popular Mobilization Forces (PMF), affiliated with Kataib Hezbollah, had withdrawn from Akashat, al-Qaim and Jurf al-Nasr and relocated to newly designated bases.\nERBIL, Kurdistan Region of Iraq &ndash; More than 2,200 families have registered to return to Akashat and surrounding areas in Anbar province, a local official told state media on Saturday, following the reported withdrawal of fighters from disbanded armed brigades stationed in the area.\n&ldquo;The number of families registered for return in Akashat and the surrounding villages has reached 2,277 families,&rdquo; Rutba District Mayor Imad Mashaal told state media. He described the current return as &ldquo;an initial stage,&rdquo; during which families can inspect their homes and assess whether they are safe and habitable before further returns.",
-      "bodyKo": "이러한 등록은 지난 14일 국영 언론이 카타이브 헤즈볼라와 연계된 인민동원군(PMF)의 제45, 46, 47여단 소속 전투원들이 아카샤트, 알카임, 주르프 알나스르에서 철수하여 새로 지정된 기지로 이동했다고 보안군을 인용해 보도한 데 따른 것이다.\n이라크 쿠르드 자치구 에르빌 – 한 현지 관계자가 지난 11일(토) 국영 언론에 밝힌 바에 따르면, 이 지역에 주둔하던 해체된 무장 여단 소속 전투원들이 철수한 것으로 알려진 후 2,200가구 이상이 안바르 주 아카샤트 및 주변 지역으로 귀환하기 위해 등록을 마쳤다.\n루트바 지구의 이마드 마샬(Imad Mashaal) 시장은 국영 언론에 \"아카샤트와 주변 마을로 귀환하기 위해 등록한 가족 수가 2,277가구에 달했다\"고 밝혔습니다. 그는 현재의 귀환을 \"초기 단계\"라고 설명하며, 이 단계에서 가족들은 집을 점검하고 추가 귀환 전에 집이 안전하고 거주하기에 적합한지 평가할 수 있다고 덧붙였습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "The New Region"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "안바르",
-        "km": 198
-      },
-      "sourceOrig": "The New Region"
-    },
-    {
-      "title": "مسلحون من «حزب الله» يغادرون جرف الصخر قبل انتهاء مهلة بغداد",
-      "source": "아샤르크 알아우사트",
-      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5353868-%D9%85%D8%B3%D9%84%D8%AD%D9%88%D9%86-%D9%85%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D9%87%D9%84%D8%A9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
-      "date": "2026-12-19T12:02:26.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드 시한이 끝나기 전에 헤즈볼라 무장세력이 자르프 알사크르를 떠났습니다.",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5353868-%D9%85%D8%B3%D9%84%D8%AD%D9%88%D9%86-%D9%85%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D9%87%D9%84%D8%A9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
-      "body": "بدأت أعداد من المسلحين مغادرة مقرات «حزب الله» العراقي في جرف الصخر، وسط تضارب بشأن حل الألوية الثلاثة التابعة للفصيل.\nقبل انتهاء المهلة التي حددتها الحكومة العراقية لمسلحي «حزب الله» للالتحاق بتشكيلات أخرى في هيئة «الحشد الشعبي»، شهدت منطقة جرف الصخر جنوب بغداد تحركات عسكرية وأمنية، الخميس، شملت إرسال تعزيزات من الجيش وانتشار قوات الشرطة الاتحادية قرب مداخل المنطقة، فيما بدأت أعداد من المسلحين مغادرة مقرات الكتائب، وسط تضارب بشأن حل الألوية الثلاثة التابعة للفصيل.\nوجاءت هذه التطورات غداة إجراءات اتخذها رئيس الوزراء علي الزيدي، تضمنت إلغاء الألوية 45 و46 و47 المرتبطة بكتائب «حزب الله»، وإعادة توزيع منتسبيها على تشكيلات أخرى في «الحشد الشعبي»، مع منحهم مهلة 72 ساعة للالتحاق بمواقعهم الجديدة وتسليم المقرات والأسلحة والعجلات.\nوفيما لم تتمكن الكتائب من تنظيم مظاهرة واعتصام في بغداد على «الجسر المعلق»، وفق مصادر، اكتفت بتنظيم اعتصام محدود في جرف الصخر. وتداولت وسائل إعلام صوراً للاعتصام، بالتزامن مع تحركات عسكرية باتجاه المنطقة.",
-      "bodyKo": "헤즈볼라의 세 여단 해체에 대한 상충되는 의견 속에서 일부 무장세력이 자르프 알사크르에 있는 이라크 헤즈볼라 본부를 떠나기 시작했습니다.\n이라크 정부가 헤즈볼라 무장세력에게 '인민동원군'의 다른 부대로 편입하라는 시한이 끝나기 전에, 바그다드 남부의 자르프 알-사크르 지역은 목요일에 군사 및 보안 활동을 목격했습니다. 여기에는 군대의 증원 병력 파견과 지역 입구 근처에 연방 경찰 병력의 배치 등이 포함되었습니다. 한편, 무장세력의 일부는 여단의 본부를 떠나기 시작했으며, 이 파벌에 속한 세 개의 여단 해체에 대한 상충되는 의견이 있었습니다.\n이러한 전개는 알리 자이디 총리가 취한 조치 직후에 이루어졌습니다. 이 조치에는 헤즈볼라 대대와 관련된 제45, 46, 47여단을 해체하고 그 소속원들을 '인민동원군'의 다른 부대로 재배치하는 것이 포함되었으며, 그들에게 새로운 배치 장소로 이동하고 본부, 무기 및 차량을 인계할 수 있도록 72시간의 유예 기간이 주어졌습니다.\n소식통에 따르면 카타이브가 바그다드의 '현수교'에서 시위와 농성을 조직할 수 없었기 때문에 자르프 알사크르에서 소규모 농성만 조직하는 것으로 만족해야 했다. 언론은 이 지역으로의 군사 이동과 동시에 시위 사진을 보도했습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "아샤르크 알아우사트"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "الشرق الأوسط"
-    },
-    {
-      "title": "لهذا السبب.. متظاهرو طوزخورماتو يغلقون الطريق الرابط بين بغداد وإقليم كردستان",
-      "source": "알사아 네트워크",
-      "link": "https://alssaa.com/post/show/74307-%D9%84%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8-%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88-%D8%B7%D9%88%D8%B2%D8%AE%D9%88%D8%B1%D9%85%D8%A7%D8%AA%D9%88-%D9%8A%D8%BA%D9%84%D9%82%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86",
-      "date": "2026-12-19T11:50:31.000Z",
-      "lang": "ar",
-      "titleKo": "이러한 이유로 투즈쿠르마투 시위대가 바그다드와 쿠르드 자치구를 연결하는 도로를 봉쇄하고 있습니다.",
-      "url": "https://alssaa.com/post/show/74307-%D9%84%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8-%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88-%D8%B7%D9%88%D8%B2%D8%AE%D9%88%D8%B1%D9%85%D8%A7%D8%AA%D9%88-%D9%8A%D8%BA%D9%84%D9%82%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "알사아 네트워크"
-      ],
-      "related": [],
-      "tag": "시위·통제",
-      "impact": {
-        "lv": "y",
-        "line": "바그다드권 시위·집회 (바그다드) — 시내·공항 이동 지연 가능",
-        "act": "시위 시간대 시내 이동 피하기",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "Private generator owners strike leaves Baghdad in the dark",
-      "source": "Rudaw",
-      "link": "https://www.rudaw.net/english/categories/iraq/1079088/private-generator-owners-strike-leaves-baghdad-in-the-dark",
-      "date": "2026-12-19T11:39:48.000Z",
-      "lang": "en",
-      "titleKo": "민간 발전기 소유주들의 파업으로 바그다드가 암흑에 휩싸이다",
-      "url": "https://www.rudaw.net/english/categories/iraq/1079088/private-generator-owners-strike-leaves-baghdad-in-the-dark",
-      "body": "Private generator owners in Iraq’s capital announced a strike late Monday which has resulted in a blackout in Baghdad neighborhoods overnight, in what owners claim is a response to governmental retroa",
-      "bodyKo": "이라크 수도 바그다드의 민간 발전기 소유주들이 월요일 늦게 파업을 선언하면서 밤새 바그다드 인근 지역에 정전이 발생했다. 소유주들은 이번 파업이 정부의 소급적 조치에 대한 대응이라고 주장한다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Rudaw"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "Rudaw"
-    },
-    {
-      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups",
-      "date": "2026-12-19T11:37:45.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 카타이브 헤즈볼라 무기 압수: 무장 단체 해체 노력의 이면",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups",
-      "body": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By Heba Habib Published On 19 Dec 2026 19 Dec 2026 Iraqi Prime Minister Ali al-Zaidi has travelled to Jurf al-Sakhar, a strategic town south of Baghdad that the armed group Kataib Hezbollah has controlled since 2014, after fighters from the Iran-aligned armed group were forced to withdraw under a government order .\nOn Friday, Iraq’s security forces said they had seized drones, including jet-powered Hadid-110 suicide drones, missiles and launch equipment during raids conducted as part of the Iraq government’s crackdown on armed groups, according to media reports.\n“No more factions after today. Everyone is under the umbrella of the Popular Mobilisation Forces,” al-Zaidi said during his visit to Jurf al-Sakhar.",
-      "bodyKo": "알리 알자이디 총리가 이란 연계 단체와 연관된 PMF 여단 3개를 해체했습니다. 왜 지금일까요?\nx whatsapp-stroke copylink google Google에 알자지라 추가 정보 Heba Habib 작성 게시일: 2026년 12월 19일 2026년 12월 19일 이라크의 알리 알자이디 총리가 바그다드 남쪽의 전략적 요충지인 주르프 알사카르를 방문했습니다. 이 지역은 2014년부터 이란과 연계된 무장단체 카타이브 헤즈볼라가 장악해 왔으나, 정부의 명령에 따라 전투원들이 철수할 수밖에 없었습니다.\n언론 보도에 따르면, 이라크 보안군은 지난 11일 무장 단체에 대한 이라크 정부의 단속의 일환으로 실시된 급습 작전에서 제트 엔진을 장착한 하디드-110 자폭 드론을 비롯한 드론과 미사일, 발사 장비를 압수했다고 밝혔다.\n\"오늘 이후로 더 이상 파벌은 없습니다. 모두가 '인민동원군'의 우산 아래 있습니다.\" 알자이디는 주르프 알사카르 방문 중 이렇게 말했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Al Jazeera"
-    },
-    {
-      "title": "العراق يشارك في أعمال الدورة الـ112 للجنة السلامة البحرية في لندن",
-      "source": "알사아 네트워크",
-      "link": "https://alssaa.com/post/show/74301-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%80112-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%86%D8%AF%D9%86",
-      "date": "2026-12-19T11:37:16.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 런던에서 열린 제112차 해사안전위원회 회의에 참석",
-      "count": 1,
-      "sources": [
-        "알사아 네트워크"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "도라",
-        "km": 22
-      },
-      "sourceOrig": "شبكة الساعة",
-      "url": "https://alssaa.com/post/show/74301-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%80112-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%86%D8%AF%D9%86",
-      "body": "",
-      "bodyKo": "",
-      "tried": true
-    },
-    {
-      "title": "تحركات واشنطن الإقليمية.. رسائل السفير الأمريكي من تركيا بشأن العراق وسوريا",
-      "source": "튀르키예 속보",
-      "link": "https://turkey-breaking.com/news/2026/12/19/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA/",
-      "date": "2026-12-19T11:27:10.000Z",
-      "lang": "ar",
-      "titleKo": "워싱턴의 지역적 움직임.. 이라크와 시리아에 관한 튀르키예 주재 미국 대사의 서한",
-      "url": "https://turkey-breaking.com/news/2026/12/19/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "튀르키예 속보"
-      ],
-      "related": [],
-      "tag": "한국·외교",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "تركيا عاجل"
-    },
-    {
-      "title": "Iraq begins repairing Jurf al-Nasr power grid ahead of return of displaced families",
-      "source": "뉴스 영상 통신사",
-      "link": "https://video-agencyia.iq/EN/Detail/100970/iraq-begins-repairing-jurf-al-nasr-power-grid",
-      "date": "2026-12-19T10:46:44.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 실향민 가족들의 귀환에 앞서 주르프 알나스르 전력망 복구 시작",
-      "url": "https://video-agencyia.iq/EN/Detail/100970/iraq-begins-repairing-jurf-al-nasr-power-grid",
-      "body": "The Ministry of Electricity said on Saturday it has begun rehabilitating the power grid in the Jurf al-Nasr sub-district of Babylon province, to handle the expected rise in demand…\nMinistry spokesman Ahmed Turki told Video Agency News that technical teams from the Babylon electricity distribution branch began the work last Thursday.\nThe work includes repairing damaged sections of the Jurf al-Nasr secondary substation (33/11 kV), he said. The substation is currently running on three 11 kV feeders.\nTurki said specialized teams are still carrying out technical surveys to determine the loads expected once procedures for the displaced people's return are completed. He said the work aims to prepare the grid to meet residents' needs and ensure power supply to the areas covered by the return.",
-      "bodyKo": "이집트 전력부는 지난 16일 바빌론주 주르프 알나스르 하위지구의 전력망을 복구하기 시작했다고 밝혔습니다. 이는 수요 증가에 대비하기 위한 조치로...\n아흐메드 투르키(Ahmed Turki) 이라크 전기부 대변인은 비디오 에이전시 뉴스(Video Agency News)에 바빌론 전력 배전 지부의 기술팀이 지난 목요일부터 작업을 시작했다고 밝혔습니다.\n그는 이 작업에 주르프 알나스르 변전소(33/11kV)의 손상된 구간 수리가 포함된다고 말했다. 변전소는 현재 11kV 피더 3개로 가동되고 있습니다.\n투르키 장관은 실향민 귀환 절차가 완료되면 예상되는 전력 수요를 파악하기 위해 전문팀이 여전히 기술 조사를 진행하고 있다고 밝혔다. 그는 이 작업이 주민들의 수요를 충족하고 귀환 대상 지역에 전력 공급을 보장하기 위해 전력망을 준비하는 것을 목표로 한다고 말했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "힐라(바빌)",
-        "km": 81
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "이라크: 민병대, 총리의 무기 반납 요구 거부.",
-      "source": "Vietnam.vn",
-      "link": "https://www.vietnam.vn/ko/iraq-luc-luong-dan-quan-bac-yeu-cau-giao-nop-vu-khi-cua-thu-tuong",
-      "date": "2026-12-19T10:04:33.000Z",
-      "lang": "ko",
-      "titleKo": "이라크: 민병대, 총리의 무기 반납 요구 거부.",
-      "url": "https://www.vietnam.vn/ko/iraq-luc-luong-dan-quan-bac-yeu-cau-giao-nop-vu-khi-cua-thu-tuong",
-      "body": "이라크 정부와 카타이브 헤즈볼라 민병대 간의 긴장은 12월 18일, 정부가 헤즈볼라에게 장악 지역에서 철수하고 무기를 반납하며 해산할 것을 요구하는 72시간 시한을 제시한 후 고조되었습니다. 정부의 최후통첩에도 불구하고, 친이란 성향의 헤즈볼라는 주르프 알 사카르 마을의 전략적 요충지를 포기하지 않겠다고 선언했습니다.\n12월 18일, 알리 알 자이디 이라크 총리 는 바그다드 남서쪽 약 60km 지점에 위치한 주르프 알 사카르를 직접 방문했습니다. 이 지역은 오랫동안 카타이브 헤즈볼라 그룹의 통제하에 있었습니다. 자이디 총리는 현지 보안 관계자들과의 회담에서 정부는 독립적인 무장 세력을 용납하지 않을 것이며, 모든 군대는 국가 지휘하에 있어야 하고 군 최고사령관의 명령에 복종해야 한다고 강조했습니다.\n앞서 12월 16일, 이라크 정부는 카타이브 헤즈볼라에 72시간 이내에 정부의 지시를 따를 것을 요구했습니다. 이에 대해 카타이브 헤즈볼라 사무총장 아부 후세인 알 하미다위는 무기 압수 및 항복 요구는 자이디 총리가 서명한 무기 통제 협정을 위반하는 것이라고 밝혔습니다. 그는 또한 주르프 알 사카르 지역이 여전히 단체 내에서 특별한 위치를 차지하고 있으며, 해당 지역을 포기할 의사가 없다고 강조했습니다.\n주르프 알 사카르는 자이디 총리 휘하 중앙 정부의 통제력 강화 캠페인에서 중요한 쟁점이 되었습니다. 이라크 정부는 카타이브 헤즈볼라가 이 지역을 장악하고 국영 송유관에서 원유를 빼돌려 대규모 석유 밀수를 자행하고 있다고 비난했습니다. 그러나 헤즈볼라는 이러한 혐의를 부인했습니다.\n자이디 총리는 7개월 전 집권 이후 군대 통제를 최우선 과제 중 하나로 삼아왔습니다. 이라크 안보 관계자들에 따르면, 정부는 무장 단체와 그들의 군사력 및 장비를 국가 행정 체계에 통합함으로써 안보를 강화하고 안정을 유지하며 외국인 투자를 유치하는 데 유리한 환경을 조성하고자 합니다.",
-      "bodyKo": "이라크 정부와 카타이브 헤즈볼라 민병대 간의 긴장은 12월 18일, 정부가 헤즈볼라에게 장악 지역에서 철수하고 무기를 반납하며 해산할 것을 요구하는 72시간 시한을 제시한 후 고조되었습니다. 정부의 최후통첩에도 불구하고, 친이란 성향의 헤즈볼라는 주르프 알 사카르 마을의 전략적 요충지를 포기하지 않겠다고 선언했습니다.\n12월 18일, 알리 알 자이디 이라크 총리 는 바그다드 남서쪽 약 60km 지점에 위치한 주르프 알 사카르를 직접 방문했습니다. 이 지역은 오랫동안 카타이브 헤즈볼라 그룹의 통제하에 있었습니다. 자이디 총리는 현지 보안 관계자들과의 회담에서 정부는 독립적인 무장 세력을 용납하지 않을 것이며, 모든 군대는 국가 지휘하에 있어야 하고 군 최고사령관의 명령에 복종해야 한다고 강조했습니다.\n앞서 12월 16일, 이라크 정부는 카타이브 헤즈볼라에 72시간 이내에 정부의 지시를 따를 것을 요구했습니다. 이에 대해 카타이브 헤즈볼라 사무총장 아부 후세인 알 하미다위는 무기 압수 및 항복 요구는 자이디 총리가 서명한 무기 통제 협정을 위반하는 것이라고 밝혔습니다. 그는 또한 주르프 알 사카르 지역이 여전히 단체 내에서 특별한 위치를 차지하고 있으며, 해당 지역을 포기할 의사가 없다고 강조했습니다.\n주르프 알 사카르는 자이디 총리 휘하 중앙 정부의 통제력 강화 캠페인에서 중요한 쟁점이 되었습니다. 이라크 정부는 카타이브 헤즈볼라가 이 지역을 장악하고 국영 송유관에서 원유를 빼돌려 대규모 석유 밀수를 자행하고 있다고 비난했습니다. 그러나 헤즈볼라는 이러한 혐의를 부인했습니다.\n자이디 총리는 7개월 전 집권 이후 군대 통제를 최우선 과제 중 하나로 삼아왔습니다. 이라크 안보 관계자들에 따르면, 정부는 무장 단체와 그들의 군사력 및 장비를 국가 행정 체계에 통합함으로써 안보를 강화하고 안정을 유지하며 외국인 투자를 유치하는 데 유리한 환경을 조성하고자 합니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Vietnam.vn"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Vietnam.vn"
-    },
-    {
-      "title": "‏مصدر أمني ينفي للعربية وقوع أي انفجارات داخل منطقة جرف الصخر بالعراق",
-      "source": "하다 알야움",
-      "link": "https://hathalyoum.net/articles/4285358",
-      "date": "2026-12-19T10:03:59.000Z",
-      "lang": "ar",
-      "titleKo": "이라크 안보 소식통이 이라크 자르프 알사크르 지역 내 폭발이 있었다는 아랍 언론의 보도를 부인했습니다.",
-      "url": "https://hathalyoum.net/articles/4285358",
-      "body": "‏مصدر أمني ينفي للعربية وقوع أي انفجارات داخل منطقة جرف الصخر بالعراق...",
-      "bodyKo": "이라크 자르프 알사크르 지역 내 폭발 사건 발생을 아랍권 언론에 대해 보안 당국이 부인했습니다...",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "하다 알야움"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "هذا اليوم"
-    },
-    {
-      "title": "이라크 총리, 친이란 민병대 거점 찾아 무장 해산 압박",
-      "source": "재경일보",
-      "link": "https://news.jkn.co.kr/post/1178975",
-      "date": "2026-12-19T09:20:30.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 총리, 친이란 민병대 거점 찾아 무장 해산 압박",
-      "url": "https://news.jkn.co.kr/post/1178975",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "재경일보"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "재경일보"
-    },
-    {
-      "title": "الكهرباء توضح بشأن توقف إمدادات الغاز الإيراني إلى العراق بشكل كامل",
-      "source": "Al Daee News",
-      "link": "https://www.aldaaenews.com/AR/Details/65779",
-      "date": "2026-12-19T08:55:40.000Z",
-      "lang": "ar",
-      "titleKo": "이라크에 대한 이란의 가스 공급이 완전히 중단된 것에 대해 전기공사가 설명합니다.",
-      "url": "https://www.aldaaenews.com/AR/Details/65779",
-      "body": "نفى المتحدث باسم وزارة الكهرباء أحمد تركي، اليوم السبت، الأنباء المتداولة عن توقف إمدادات الغاز الإيراني إلى العراق بشكل كامل، مؤكداً في تصريح خاص لشبكة 964 استمرار التدفق عبر خط الجنوب بكميات قليلة تصل إلى نحو 2.1 مليون متر مكعب قياسي بسبب احتياج إيران للغاز داخلياً، فيما كشف عن بدء العمل التنفيذي لمنصة الغاز العائمة “أوكسيليريت” تمهيداً لتشغيلها مطلع الربع الأول من عام 2027، ودخول الخط الخليجي الخدمة قبل صيف العام ذاته.\nالداعي نيوز / محلي نفى المتحدث باسم وزارة الكهرباء أحمد تركي، اليوم السبت، الأنباء المتداولة عن توقف إمدادات الغاز الإيراني إلى العراق بشكل كامل، مؤكداً في تصريح خاص لشبكة 964 استمرار التدفق عبر خط الجنوب بكميات قليلة تصل إلى نحو 2.1 مليون متر مكعب قياسي بسبب احتياج إيران للغاز داخلياً، فيما كشف عن بدء العمل التنفيذي لمنصة الغاز العائمة &ldquo;أوكسيليريت&rdquo; تمهيداً لتشغيلها مطلع الربع الأول من عام 2027، ودخول الخط الخليجي الخدمة قبل صيف العام ذاته. وقال تركي ، رداً على أنباء تحدثت عن توقف تصدير الغاز الإيراني كلياً منذ يوم أمس الجمعة، إنه &ldquo;لا يوجد انقطاع للغ",
-      "bodyKo": "전력부 대변인인 아흐메드 투르키는 오늘 토요일, 이란의 가스 공급이 이라크로 완전히 중단되었다는 소문을 부인하며, 이란의 국내 가스 수요로 인해 남부 라인을 통해 약 210만 세제곱미터의 소량의 가스가 계속 유입되고 있다고 964 네트워크에 독점적으로 밝혔습니다. 또한 그는 2027년 1분기 초 가동을 앞두고 부유식 가스 플랫폼 '옥실러리트'의 시공이 시작되었으며, 같은 해 여름 이전에 걸프 라인이 가동될 것이라고 밝혔습니다.\n알다이 뉴스 / 국내 이라크 전력부 대변인 아흐메드 투르키는 오늘 토요일, 이란의 이라크 가스 공급이 완전히 중단되었다는 소문을 부인했다. 그는 964 네트워크에 대한 독점 성명에서 이란의 국내 가스 수요로 인해 남부 라인을 통한 가스 유입이 약 210만 표준입방미터의 소량으로 계속되고 있다고 확인했다. 또한 그는 2027년 1분기 초 가동을 준비하기 위해 부유식 가스 플랫폼 \"옥실러리트\"의 실행 작업이 시작되었으며, 걸프 라인이 같은 해 여름 이전에 가동될 것이라고 밝혔다. 투르키 대변인은 다음과 같은 질문에 대해 답변했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Al Daee News"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Al Daee News"
-    },
-    {
-      "title": "تحذير من انهيار جسر يربط بغداد بكركوك وإقليم كوردستان",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%AC%D8%B3%D8%B1-%D9%8A%D8%B1%D8%A8%D8%B7-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A8%D9%83%D8%B1%D9%83%D9%88%D9%83-%D9%88-%D9%82%D9%84%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86",
-      "date": "2026-12-19T08:25:33.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드와 키르쿠크, 쿠르디스탄 지역을 연결하는 다리 붕괴 경고",
-      "url": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D8%AC%D8%B3%D8%B1-%D9%8A%D8%B1%D8%A8%D8%B7-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A8%D9%83%D8%B1%D9%83%D9%88%D9%83-%D9%88-%D9%82%D9%84%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86",
-      "body": "تظاهر العشرات من أهالي قضاء طوزخورماتو شرقي محافظة صلاح الدين، يوم السبت، مطالبين بتحسين الخدمات ومعالجة الأضرار المتكررة التي تطال الطريق الحولي، بينما حذروا من احتمال انهيار الجسر الذي يربط بغداد بكركوك وإقليم كوردستان، بسبب تصدعات في بنيته التحتية.\nوقال حسن البياتي - أحد المتظاهرين - لوكالة شفق نيوز، إن المتظاهرين تجمعوا وسط القضاء ووجهوا رسالة إلى رئيس الوزراء علي الزيدي، طالبوه فيها بالتدخل لإنهاء معاناة الأهالي جراء سوء الخدمات، ومعالجة مشكلة انهيار الطريق الحولي مع كل موجة أمطار أو سيول.\nوأوضح البياتي أن الطريق لم يخضع حتى الآن لمعالجة نهائية تضع حداً لتكرار هذه المشكلة، وأن الجسر الرابط بين طوزخورماتو وبغداد وكركوك وإقليم كوردستان يعمل حالياً بمسار واحد، محذراً من أنه معرض للانهيار نتيجة وجود تصدعات في بنيته التحتية، الأمر الذي يثير مخاوف بشأن سلامة العابرين واستمرار حركة النقل على هذا الطريق الحيوي.",
-      "bodyKo": "살라딘 주 동부의 투즈쿠르마투 지구 주민 수십 명이 토요일에 시위를 벌이며 서비스 개선과 순환 도로에 반복적으로 발생하는 피해를 해결할 것을 요구했습니다. 또한 기반 시설의 균열로 인해 바그다드와 키르쿠크, 쿠르디스탄 지역을 연결하는 다리가 붕괴될 가능성이 있다고 경고했습니다.\n시위대 중 한 명인 하산 알-바야티는 샤팍 뉴스 통신사에 시위대가 군 중심부에 모여 알리 알-자이디 총리에게 서한을 보내 열악한 서비스로 인한 주민들의 고통을 끝내고 비가 오거나 홍수가 날 때마다 붕괴되는 우회 도로 문제를 해결하도록 개입해 달라고 요청했다고 말했습니다.\n알-바야티는 이 문제가 반복되는 것을 막기 위한 최종적인 조치가 아직 취해지지 않았으며, 투즈후르마투와 바그다드, 키르쿠크, 쿠르디스탄 지역을 연결하는 다리가 현재 한 방향으로만 운영되고 있다고 설명했습니다. 그는 다리 구조에 균열이 있어 붕괴될 위험이 있으며, 이는 이 중요한 도로를 통행하는 사람들의 안전과 교통 흐름의 지속성에 대한 우려를 불러일으킨다고 경고했습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "العبايجي تسجل أعلى كمية أمطار مسجلة في العراق خلال 24 ساعة",
-      "source": "알사아 네트워크",
-      "link": "https://alssaa.com/post/show/74251-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D9%8A%D8%AC%D9%8A-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A3%D8%B9%D9%84%D9%89-%D9%83%D9%85%D9%8A%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B3%D8%AC%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9",
-      "date": "2026-12-19T08:12:39.000Z",
-      "lang": "ar",
-      "titleKo": "알-우바이지, 이라크에서 24시간 동안 기록된 최고 강우량 기록",
-      "url": "https://alssaa.com/post/show/74251-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D9%8A%D8%AC%D9%8A-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A3%D8%B9%D9%84%D9%89-%D9%83%D9%85%D9%8A%D8%A9-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%85%D8%B3%D8%AC%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AE%D9%84%D8%A7%D9%84-24-%D8%B3%D8%A7%D8%B9%D8%A9",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "알사아 네트워크"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "إيران توقف تصدير الغاز إلى العراق بالكامل وبغداد تبحث عن بديل للطاقة",
-      "source": "바스뉴스",
-      "link": "https://www.basnews.com/ar/babat/925378",
-      "date": "2026-12-19T08:03:00.000Z",
-      "lang": "ar",
-      "titleKo": "이란이 이라크로의 가스 수출을 완전히 중단하고 바그다드는 대체 에너지원을 찾고 있습니다.",
-      "url": "https://www.basnews.com/ar/babat/925378",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "바스뉴스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "باسنیوز"
-    },
-    {
-      "title": "Iraq’s Kataib Hezbollah: From Founding to Fighting ISIS and Withdrawing from Jurf Al-Sakhr",
-      "source": "이슬람 타임즈",
-      "link": "https://www.islamtimes.com/en/article/1318767/iraq-s-kataib-hezbollah-from-founding-to-fighting-isis-and-withdrawing-from-jurf-al-sakhr",
-      "date": "2026-12-19T07:48:54.000Z",
-      "lang": "en",
-      "titleKo": "이라크의 카타이브 헤즈볼라: 창립부터 ISIS 퇴치, 그리고 주르프 알 사흐르에서 철수까지",
-      "url": "https://www.islamtimes.com/en/article/1318767/iraq-s-kataib-hezbollah-from-founding-to-fighting-isis-and-withdrawing-from-jurf-al-sakhr",
-      "body": "Islam Times - As more Iraqi army forces enter Jurf Al-Sakhr military base and the Prime Minister Ali al-Zaidi in person visits the military facility in Babil province, another stage of handover of the base to the government#039;s forces was conducted by Kataib Hezbollah resistance factions, making the process going smoothly without any challenges and according to the agreement made early, though the group said that the decision to dissolve the Al-Jazira Operations Command and Brigades 45,46,47, as well as appointment of Hamid al-Yaseri as new commander of Ansar Al-Marjaaya Brigade, do not conform to the earlier agreements with the ruling Shiite Coordination Framework (SCF).",
-      "bodyKo": "Islam Times - 더 많은 이라크 군대가 Jurf Al-Sakhr 군사 기지에 진입하고 알리 알-자이디 총리가 바빌 지방의 군사 시설을 직접 방문함에 따라 카타이브 헤즈볼라 저항세력이 기지를 정부군에 이양하는 또 다른 단계를 진행하여 초기 합의에 따라 아무런 문제 없이 원활하게 진행되었습니다. 45,46,47과 Hamid al-Yaseri를 Ansar Al-Marjaaya 여단의 새로운 사령관으로 임명하는 것은 집권 Shiite Coordination Framework(SCF)과의 이전 합의를 따르지 않습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이슬람 타임즈"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "힐라(바빌)",
-        "km": 81
-      },
-      "sourceOrig": "اسلام تايمز"
-    },
-    {
-      "title": "[앵커 한마디] 2003 이라크, 2026 호르무즈",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NY1FCS1ZMbUJha3FOZGV4c3EweUxCblhGZFhSaXREdzBrWmVlRUE0NzJVMTJrVm1rYVhLZENTcHZVSlZEYmlEbGFrajdwdzdsd2c?oc=5",
-      "date": "2026-12-19T07:07:01.000Z",
-      "lang": "ko",
-      "titleKo": "[앵커 한마디] 2003 이라크, 2026 호르무즈",
-      "count": 1,
-      "sources": [
-        "JTBC"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "JTBC"
-    },
-    {
-      "title": "العراق يستأنف تصدير نفط كركوك عبر ميناء جيهان التركي",
-      "source": "Attasiaa",
-      "link": "https://www.attasiaa.com/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D9%86%D9%81%D8%B7-%D9%83%D8%B1%D9%83%D9%88%D9%83-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7/",
-      "date": "2026-12-19T06:49:17.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 터키 세이한항을 통해 키르쿠크 석유 수출 재개",
-      "url": "https://www.attasiaa.com/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1-%D9%86%D9%81%D8%B7-%D9%83%D8%B1%D9%83%D9%88%D9%83-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7/",
-      "body": "أعلنت السلطات العراقية ، اليوم الأربعاء، استئناف تصدير النفط الخام من حقول كركوك الشمالية عبر خط أنابيب يمتد إلى ميناء جيهان التركي بطاقة تصل في البداية إلى 250 ألف برميل يومياً، بعد توقف دام نحو ثلاث سنوات نتيجة خلافات قانونية وتقلبات إقليمية أثرت على مسارات التصدير. وأفادت الحكومة بأن استئناف التصدير جاء نتيجة اتفاق بين الحكومة الاتحادية في بغداد وإقليم كردستان العراق، يقضي بإعادة تشغيل أنبوب النفط وتأمين استمرار تدفق الخام إلى السوق العالمية، وهو ما يمثل تطوراً مهمّاً في جهود العراق لتنويع منافذ تصدير إنتاجه النفطي وتعزيز عائداته في ظل الاضطرابات التي يشهدها مضيق هرمز والممرات البحرية الرئيسية. وكانت صادرات النفط عبر خط كركوك–جيهان قد توقفت منذ عام 2023، بعد قرار غرفة التحكيم الدولية في باريس المتعلق بخلافات بين بغداد وأنقرة بشأن تصدير النفط الكردي، ما أدى إلى تعطيل أحد أهم المسارات التصديرية للعراق. وبهذا يعود هذا الخط للعمل مجدداً بعد وساطة بين الأطراف لتجاوز الخلافات السابقة. وقال مسؤولون عراقيون إن الاستئناف التجريبي للتصدير سيبدأ بمنسوب أولي قدره 250 ألف برميل يومياً، مع العمل",
-      "bodyKo": "이라크 당국은 오늘 수요일, 법적 분쟁과 수출 경로에 영향을 미치는 지역적 변동으로 인해 약 3년간 중단되었던 터키 세이한(Ceyhan) 항구까지 이어지는 파이프라인을 통해 북부 키르쿠크 유전에서 원유 수출을 재개했다고 발표했습니다. 원유 수출은 처음에는 하루 250,000배럴에 달했습니다. 정부는 이번 수출 재개가 송유관 재개와 세계 시장으로의 지속적인 원유 흐름 보장을 규정한 바그다드 연방정부와 이라크 쿠르드 지역 간 합의의 결과라고 보고했다. 이는 호르무즈 해협과 주요 해로에서 발생하는 혼란을 고려하여 석유 생산을 위한 수출처를 다각화하고 수익을 증대하려는 이라크의 노력에서 중요한 발전을 의미한다. 키르쿠크-세한 노선을 통한 석유 수출은 쿠르드족 석유 수출에 관한 바그다드와 앙카라 간의 분쟁과 관련하여 파리 국제 중재 회의소의 결정으로 인해 이라크의 가장 중요한 수출 경로 중 하나가 중단된 후 2023년부터 중단되었습니다. 따라서 이 노선은 이전의 차이점을 극복하기 위해 당사자 간의 조정 후에 다시 작동하게 됩니다. 그리고 그는 말했다",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Attasiaa"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "키르쿠크",
-        "km": 254
-      },
-      "sourceOrig": "Attasiaa"
-    },
-    {
-      "title": "العراق ينشر صور الأسلحة المضبوطة قرب بغداد",
-      "source": "CNN Arabic",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2xpaUFScTYyaHRrSTJSa2oxX2wwaHRlM0VYX1lKa2dmSlViR1RNOVdraEZrcjNHVld1YXdYOWRjZ3NZRXVaZlJjbVdpQl9rSGYwNWhwSjhtenk5NWg5a1FvaFA0MWdjUHNGVHBvOHN6UE1hY0xkX2VtNVJEMkRQODBMOUYyLXN5Ny15Mm5R?oc=5",
-      "date": "2026-12-19T04:51:09.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 바그다드 인근에서 압수한 무기 사진 공개",
-      "count": 1,
-      "sources": [
-        "CNN Arabic"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "CNN Arabic"
-    },
-    {
-      "title": "توضيح من الكهرباء حول تنفيذ عقود الامتياز - شفقنا العراق | الوكالة الشيعية للأخبار من العراق، النجف، كربلاء والعالم",
-      "source": "샤파크나 이라크",
-      "link": "https://iraq.shafaqna.com/AR/682405/",
-      "date": "2026-12-19T04:32:16.000Z",
-      "lang": "ar",
-      "titleKo": "양허 계약 이행에 관한 전력청의 설명 - 이라크 샤파크나",
-      "url": "https://iraq.shafaqna.com/AR/682405/",
-      "body": "أكدت وزارة الكهرباء، اليوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين.وذكر بيان للوزارة اطلع عليه\nشفقنا العراق- أكدت وزارة الكهرباء، يوم الجمعة، أن تنفيذ عقود الامتياز لن يترتب عليه أي زيادة في تعرفة الكهرباء للمواطنين.\nوذكر بيان للوزارة اطلع عليه (شفقنا العراق) أن “مشروع عقود الامتياز الاستثمارية يأتي ضمن توجهات الحكومة وخطط الوزارة الاستراتيجية لتطوير قطاع توزيع الطاقة الكهربائية والارتقاء بمستوى الخدمات المقدمة للمواطنين”.\nوأوضحت الوزارة، بحسب البيان، أن “المشروع يهدف إلى تحديث شبكات التوزيع وأتمتتها، واعتماد أنظمة القياس الذكية، وخفض الضائعات الكهربائية، ورفع كفاءة التشغيل والصيانة، مع الحفاظ على ملكية الدولة للأصول”.\nوبيّنت أن “تنفيذ عقود الامتياز الاستثمارية لن يترتب عليه أي زيادة في تعرفة الكهرباء المعتمدة للمواطنين”.\nوأكدت الوزارة، أن “المشروع يستهدف تطوير البنية التحتية لقطاع التوزيع، وتعزيز موثوقية التجهيز بالطاقة الكهربائية، وتحسين جودة الخدمات المقدمة للمواطنين، مع ضمان حقوقهم ومراعاة مصالحه”.",
-      "bodyKo": "전력부는 오늘 금요일 양허 계약의 시행으로 인해 시민들의 전기 요금이 인상되지 않을 것이라고 확인했습니다. 검토한 국토부 발표에 따르면\n이라크 샤팍나(Shafaqna 이라크) - 금요일 전기부는 양허 계약의 시행으로 인해 시민들의 전기 요금이 인상되지 않을 것이라고 확인했습니다.\nShafaqna 이라크가 본 부처의 성명서는 \"투자 양허 계약 프로젝트는 정부의 지시와 전기 에너지 유통 부문을 개발하고 시민에게 제공되는 서비스 수준을 향상시키려는 부처의 전략적 계획에 따라 이루어졌습니다\"라고 밝혔습니다.\n국토부는 성명서에 “이 프로젝트는 자산의 국가 소유권을 유지하면서 배전망을 현대화 및 자동화하고 스마트 미터링 시스템을 채택하며 전력 손실을 줄이고 운영 및 유지 관리의 효율성을 높이는 것을 목표로 한다”고 설명했습니다.\n그녀는 “투자 양허 계약의 시행으로 인해 시민들에게 승인된 전기 요금이 인상되지는 않을 것”이라고 말했습니다.\n국토부는 “이 사업은 배전 부문 인프라를 발전시키고, 전력 공급의 신뢰성을 높이며, 국민에게 제공되는 서비스의 질을 향상시키는 동시에 국민의 권리를 보장하고 이익을 고려하는 것을 목표로 한다”고 강조했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "샤파크나 이라크"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "카르발라",
-        "km": 86
-      },
-      "sourceOrig": "شفقنا العراق"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "kind": "control",
+      "titleKo": "정보 보고서: 이라크 정부, 이란으로의 석유 밀수 경로 차단 시도",
+      "title": "تقرير استخباراتي: الحكومة العراقية تسعى لقطع طرق تهريب النفط إلى إيران",
+      "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxNbnYyOHN0UGp2bWYtNDBDc0pzV1JXZnB3T05MR09oc3RudHhkQWNpR1dMampnWHNldzB1dU1pSndFUVd3eTRJUWpOa2wwT0UzUm1uOVRFN1ZVcFU1dW5wNS10enBKcm5jeDV4SXFlWGNBb0lZUVhhUjNCSlhvRWRadkhNc2VubTJoaHhEN2NPU0dGNzJRenlQS3lObG5LRUZtWTB5eENmRnBxa0dTZ3U4RHRzczg3Slc5dGVPYk5SaXFRb1dPWHRaZGFMZEtvemlCNjc3U3NjVmZvSDZiRFJjUXNRRkQwRUZTV1RJZzNZeFpfQkV1YzJtUjJfMVllcm1MaUVFVkdZT2JfcFdUZ2pnTW9lMXpDUDM4MEdCZ21mRXN5bVVKc3RlX25MRlNEUHVjb0NnTlBTYXhwS3IwME9PSzNUTmM3T2c1STNodVcyMzdQaXVsSmhYM3dHZnQxb25WaFQ0S1E2dlN6azBqNUJqSV93YUV0TkpYTlRBMWpqa1Y4Tl8yVzRRMEpvOExUQ0RzWnJZbi15SUU1Y05uQzYtVUR1V2x6Sk5EU2h3V2FWSEZUN2ZCZ0VsZDkteGhBZVNmVGR0Rk1BN2g0dmp5RDZia1I0Z0taU0Q0TFhhSnUzTVhOb2R1dUVqUHNfcXdaMlp2clRfSklQdVlRT3hjZGFQTUtFaExhMl8zWG54emVqMlRYZXl5WTJrNDloeV9rMG15b2VaSVJBZ1BFQmQw?oc=5",
+      "source": "참고용",
+      "date": "2026-12-20T02:06:38.000Z",
+      "count": 1
+    }
+  ],
   "announcedHolidays": [],
   "holLog": [
     {
@@ -1532,13 +1506,13 @@
   ],
   "brief": [
     {
-      "lv": "y",
-      "titleKo": "이러한 이유로 투즈쿠르마투 시위대가 바그다드와 쿠르드 자치구를 연결하는 도로를 봉쇄하고 있습니다.",
-      "line": "바그다드권 시위·집회 (바그다드) — 시내·공항 이동 지연 가능",
-      "act": "시위 시간대 시내 이동 피하기",
-      "km": 27,
-      "link": "https://alssaa.com/post/show/74307-%D9%84%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%A8-%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88-%D8%B7%D9%88%D8%B2%D8%AE%D9%88%D8%B1%D9%85%D8%A7%D8%AA%D9%88-%D9%8A%D8%BA%D9%84%D9%82%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B7-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86",
-      "date": "2026-12-19T11:50:31.000Z",
+      "lv": "r",
+      "titleKo": "정보 보고서: 이라크 정부, 이란으로의 석유 밀수 경로 차단 시도",
+      "line": "통행금지·도로 통제 — 출퇴근·공항 이동 지연 가능",
+      "act": "외부 이동 일정 조정 · 현지 인력 출근 경로 확인",
+      "km": null,
+      "link": "https://news.google.com/rss/articles/CBMirARBVV95cUxNbnYyOHN0UGp2bWYtNDBDc0pzV1JXZnB3T05MR09oc3RudHhkQWNpR1dMampnWHNldzB1dU1pSndFUVd3eTRJUWpOa2wwT0UzUm1uOVRFN1ZVcFU1dW5wNS10enBKcm5jeDV4SXFlWGNBb0lZUVhhUjNCSlhvRWRadkhNc2VubTJoaHhEN2NPU0dGNzJRenlQS3lObG5LRUZtWTB5eENmRnBxa0dTZ3U4RHRzczg3Slc5dGVPYk5SaXFRb1dPWHRaZGFMZEtvemlCNjc3U3NjVmZvSDZiRFJjUXNRRkQwRUZTV1RJZzNZeFpfQkV1YzJtUjJfMVllcm1MaUVFVkdZT2JfcFdUZ2pnTW9lMXpDUDM4MEdCZ21mRXN5bVVKc3RlX25MRlNEUHVjb0NnTlBTYXhwS3IwME9PSzNUTmM3T2c1STNodVcyMzdQaXVsSmhYM3dHZnQxb25WaFQ0S1E2dlN6azBqNUJqSV93YUV0TkpYTlRBMWpqa1Y4Tl8yVzRRMEpvOExUQ0RzWnJZbi15SUU1Y05uQzYtVUR1V2x6Sk5EU2h3V2FWSEZUN2ZCZ0VsZDkteGhBZVNmVGR0Rk1BN2g0dmp5RDZia1I0Z0taU0Q0TFhhSnUzTVhOb2R1dUVqUHNfcXdaMlp2clRfSklQdVlRT3hjZGFQTUtFaExhMl8zWG54emVqMlRYZXl5WTJrNDloeV9rMG15b2VaSVJBZ1BFQmQw?oc=5",
+      "date": "2026-12-20T02:06:38.000Z",
       "more": 0
     }
   ]
