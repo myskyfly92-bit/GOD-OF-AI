@@ -8,6 +8,14 @@
   "errors": {},
   "items": [
     {
+      "kind": "WHO 소식",
+      "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+      "date": "2026-12-20T20:00:22Z",
+      "summary": "On his third visit to DRC since the outbreak was declared on 15 May, Dr Tedros met government officials, health partners, community leaders and affected communities in Kinshasa; Bunia and Rwampara in Ituri province; and Beni and Mabalako in North Kivu. In Rwampara, the Director-General opened a new Tumaini vaccine trial site, along with the governor of Ituri province – this was the fifth site to open in Ituri. He said his visit was primarily aimed at supporting frontline responders working throu",
+      "link": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+      "newsType": "News release"
+    },
+    {
       "kind": "감염병 발생",
       "title": "Middle East respiratory syndrome (MERS) - China",
       "date": "2026-12-20T16:32:44Z",
@@ -168,14 +176,6 @@
       "newsType": "Departmental update"
     },
     {
-      "kind": "WHO 소식",
-      "title": "Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden",
-      "date": "2026-12-08T11:30:00Z",
-      "summary": "The new global estimates show that deaths attributable to unsafe WASH nearly halved between 2000 and 2023. Despite major progress, unsafe WASH remains a major yet preventable cause of death and disability worldwide. It contributes to diarrhoeal diseases, undernutrition, neglected tropical diseases and respiratory infections, with the greatest impact on the most vulnerable populations.",
-      "link": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
-      "newsType": "News release"
-    },
-    {
       "kind": "감염병 발생",
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "date": "2026-12-04T20:27:07Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON628"
     }
   ],
-  "generatedAt": "2026-12-21T03:00:23.536974+00:00"
+  "generatedAt": "2026-12-21T13:46:36.461584+00:00"
 }
