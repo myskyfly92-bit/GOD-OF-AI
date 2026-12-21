@@ -5,7 +5,7 @@
   "lon": 44.618
  },
  "radiusKm": 45,
- "updatedAt": "2026-12-14T17:25:50.646981+00:00",
+ "updatedAt": "2026-12-21T08:52:25.255722+00:00",
  "items": [
   {
    "id": "node/9547504717",
@@ -629,6 +629,24 @@
    "spec": []
   },
   {
+   "id": "node/14318122698",
+   "name": "عيادة الزعفرانية الطبية",
+   "nameEn": "Al Zaafaraniyah Medical Clinic",
+   "nameAr": "عيادة الزعفرانية الطبية",
+   "kind": "clinic",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "شارع 56, حي الزعفرانية",
+   "lat": 33.263545,
+   "lon": 44.477356,
+   "km": 15.3,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/5540358823",
    "name": "المركز الصحي في الامين الثانية",
    "nameEn": "Al-Amin 2 Primary Health Center",
@@ -780,9 +798,9 @@
   },
   {
    "id": "node/5830977985",
-   "name": "عيادة د نهلة غلام ص اشرف عبد القادر",
-   "nameEn": "Dr. Nahla Ghulam / Ashraf Abdul-Qadir Clinic",
-   "nameAr": "عيادة د نهلة غلام ص اشرف عبد القادر",
+   "name": "عيادة الدكتورة نهلة غلام",
+   "nameEn": "Dr. Nahla Gholam's clinic",
+   "nameAr": "عيادة الدكتورة نهلة غلام",
    "kind": "clinic",
    "own": "",
    "emergency": false,
@@ -793,6 +811,24 @@
    "lat": 33.298261,
    "lon": 44.49124,
    "km": 16.6,
+   "enAuto": true,
+   "spec": []
+  },
+  {
+   "id": "node/14265074003",
+   "name": "مجمع روعة بغداد الطبي / عيادة R&B",
+   "nameEn": "Rawa'at Baghdad Medical Complex / R&B Clinic",
+   "nameAr": "مجمع روعة بغداد الطبي / عيادة R&B",
+   "kind": "doctors",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "709-37, بغداد",
+   "lat": 33.300836,
+   "lon": 44.493394,
+   "km": 16.7,
    "enAuto": true,
    "spec": []
   },
@@ -1236,6 +1272,24 @@
    "min": 21
   },
   {
+   "id": "node/9124379419",
+   "name": "الدكتور محمد نصار كركوش",
+   "nameEn": "Dr. Muhammad Nassar Karkush",
+   "nameAr": "الدكتور محمد نصار كركوش",
+   "kind": "clinic",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.326132,
+   "lon": 44.493608,
+   "km": 18.8,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/8912994382",
    "name": "PHC in Al-Fudhailia",
    "nameEn": "PHC in Al-Fudhailia",
@@ -1304,6 +1358,24 @@
    "addr": "",
    "lat": 33.301357,
    "lon": 44.45857,
+   "km": 19.1,
+   "enAuto": true,
+   "spec": []
+  },
+  {
+   "id": "node/14129117301",
+   "name": "د محمد سعد الصفار",
+   "nameEn": "Dr. Mohammed Saad Al-Saffar Clinic",
+   "nameAr": "د محمد سعد الصفار",
+   "kind": "clinic",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.256609,
+   "lon": 44.427458,
    "km": 19.1,
    "enAuto": true,
    "spec": []
@@ -1506,7 +1578,7 @@
    "km": 19.6,
    "enAuto": true,
    "spec": [],
-   "roadKm": 29.3,
+   "roadKm": 29.2,
    "min": 25
   },
   {
@@ -1622,25 +1694,6 @@
    "min": 23
   },
   {
-   "id": "node/13443101203",
-   "name": "دكتور سرمد",
-   "nameEn": "طبيب اسنان  دكتور سرمد",
-   "nameAr": "دكتور سرمد",
-   "kind": "clinic",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.319755,
-   "lon": 44.463935,
-   "km": 20.1,
-   "spec": [
-    "치과"
-   ]
-  },
-  {
    "id": "node/5808971453",
    "name": "اسنان",
    "nameEn": "Dental Clinic",
@@ -1662,9 +1715,9 @@
   },
   {
    "id": "node/6301017485",
-   "name": "مؤسسة كنزي للجلدية،الشعر،التجميل والليزر",
-   "nameEn": "Kenzi Dermatology, Hair, Cosmetic & Laser Center",
-   "nameAr": "مؤسسة كنزي للجلدية،الشعر،التجميل والليزر",
+   "name": "مؤسسة كنزي",
+   "nameEn": "Kenzi Foundation",
+   "nameAr": "مؤسسة كنزي",
    "kind": "hospital",
    "own": "",
    "emergency": false,
@@ -1676,9 +1729,7 @@
    "lon": 44.466044,
    "km": 20.1,
    "enAuto": true,
-   "spec": [
-    "피부과"
-   ],
+   "spec": [],
    "roadKm": 26.7,
    "min": 22
   },
@@ -2261,9 +2312,9 @@
   },
   {
    "id": "node/11663199510",
-   "name": "د.علي الجميلي جراح عظام و كسور و مفاصل",
-   "nameEn": "Dr. Ali Al-Jumaili (Orthopedic & Fracture Surgeon)",
-   "nameAr": "د.علي الجميلي جراح عظام و كسور و مفاصل",
+   "name": "الدكتور علي الجميلي",
+   "nameEn": "Dr. Ali Al-Jumaili",
+   "nameAr": "الدكتور علي الجميلي",
    "kind": "doctors",
    "own": "",
    "emergency": false,
@@ -2275,29 +2326,7 @@
    "lon": 44.397008,
    "km": 21.4,
    "enAuto": true,
-   "spec": [
-    "정형외과"
-   ]
-  },
-  {
-   "id": "node/11990356969",
-   "name": "دكتور عبداللطيف كمونه اختصاص جلديه و زهريه",
-   "nameEn": "Dr. Abdul Latif Kammouna specializes in dermatology and venereology",
-   "nameAr": "دكتور عبداللطيف كمونه اختصاص جلديه و زهريه",
-   "kind": "clinic",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.296555,
-   "lon": 44.42389,
-   "km": 21.4,
-   "enAuto": true,
-   "spec": [
-    "피부과"
-   ]
+   "spec": []
   },
   {
    "id": "node/4506066789",
@@ -2402,9 +2431,9 @@
   },
   {
    "id": "node/8187782017",
-   "name": "عيادة الدكتور حيدر محسن الشمري دكتور اسنان",
-   "nameEn": "Dr. Haider Mohsen Al-Shammari Dental Clinic",
-   "nameAr": "عيادة الدكتور حيدر محسن الشمري دكتور اسنان",
+   "name": "عيادة الدكتور حيدر محسن الشمري",
+   "nameEn": "Dr. Haider Mohsen Al-Shammari's clinic",
+   "nameAr": "عيادة الدكتور حيدر محسن الشمري",
    "kind": "clinic",
    "own": "",
    "emergency": false,
@@ -2416,9 +2445,7 @@
    "lon": 44.430524,
    "km": 21.5,
    "enAuto": true,
-   "spec": [
-    "치과"
-   ]
+   "spec": []
   },
   {
    "id": "node/9384594058",
@@ -2461,10 +2488,28 @@
    ]
   },
   {
+   "id": "node/11917645669",
+   "name": "المركز الطبي الانكليزي",
+   "nameEn": "English Medical Center",
+   "nameAr": "المركز الطبي الانكليزي",
+   "kind": "clinic",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.311698,
+   "lon": 44.433869,
+   "km": 21.6,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/5141949522",
-   "name": "العيادة التخصصية لعلاج الاورام افيل نديم الحسيني",
+   "name": "العيادة التخصصية لعلاج الاورام",
    "nameEn": "Oncology cancer clinic Ofail Alhusseiny",
-   "nameAr": "العيادة التخصصية لعلاج الاورام افيل نديم الحسيني",
+   "nameAr": "العيادة التخصصية لعلاج الاورام",
    "kind": "clinic",
    "own": "",
    "emergency": false,
@@ -2557,24 +2602,6 @@
     "내과",
     "심장"
    ]
-  },
-  {
-   "id": "node/6350952385",
-   "name": "المستشفى العربي",
-   "nameEn": "Arab Hospital",
-   "nameAr": "المستشفى العربي",
-   "kind": "clinic",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.313849,
-   "lon": 44.434716,
-   "km": 21.7,
-   "enAuto": true,
-   "spec": []
   },
   {
    "id": "node/8332536317",
@@ -2780,28 +2807,8 @@
   },
   {
    "id": "node/2938108044",
-   "name": "Dr Ammar Clinic-Jenna Ophthalmic Center",
-   "nameEn": "Dr Ammar Eye Clinic",
-   "nameAr": "عيادة د. عمار فؤاد لطب وجراحة العيون",
-   "kind": "clinic",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "07712900700",
-   "website": "",
-   "addr": "شارع مستشفى ابن الهيثم, بغداد",
-   "lat": 33.312759,
-   "lon": 44.430446,
-   "km": 21.9,
-   "spec": [
-    "외과",
-    "안과"
-   ]
-  },
-  {
-   "id": "node/7750828185",
    "name": "عيادة د. عمار فؤاد لطب العيون",
-   "nameEn": "Dr. Ammar Eye Clinic",
+   "nameEn": "Dr Ammar Eye Clinic",
    "nameAr": "عيادة د. عمار فؤاد لطب العيون",
    "kind": "clinic",
    "own": "",
@@ -2835,22 +2842,23 @@
    "spec": []
   },
   {
-   "id": "node/9465086117",
-   "name": "الدكتور داوود العبيدي",
-   "nameEn": "Dr. Dawood Al-Obaidi Clinic",
-   "nameAr": "الدكتور داوود العبيدي",
-   "kind": "doctors",
+   "id": "node/8314247217",
+   "name": "(이름 없는 병원)",
+   "nameEn": "",
+   "nameAr": "",
+   "kind": "hospital",
    "own": "",
    "emergency": false,
    "beds": "",
    "phone": "",
    "website": "",
    "addr": "",
-   "lat": 33.300632,
-   "lon": 44.420413,
+   "lat": 33.312899,
+   "lon": 44.430508,
    "km": 21.9,
-   "enAuto": true,
-   "spec": []
+   "spec": [],
+   "roadKm": 25.1,
+   "min": 24
   },
   {
    "id": "node/11663306241",
@@ -3002,6 +3010,24 @@
    "spec": []
   },
   {
+   "id": "node/8757144817",
+   "name": "الدكتور داوود العبيدي",
+   "nameEn": "Dr. Dawood Al-Obaidi Clinic",
+   "nameAr": "الدكتور داوود العبيدي",
+   "kind": "doctors",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.301156,
+   "lon": 44.420462,
+   "km": 22.0,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/4665830490",
    "name": "المركز الصحي في النهروان /1",
    "nameEn": "PHC Center Al Nahrawan",
@@ -3056,9 +3082,9 @@
   },
   {
    "id": "node/5186242022",
-   "name": "دكتورة ثناء حكمت اختصاص إذن وأنف وحنجرة",
-   "nameEn": "Dr. Thanaa Hikmat (ENT)",
-   "nameAr": "دكتورة ثناء حكمت اختصاص إذن وأنف وحنجرة",
+   "name": "الدكتورة ثناء حكمت",
+   "nameEn": "Dr. Thanaa Hikmat",
+   "nameAr": "الدكتورة ثناء حكمت",
    "kind": "doctors",
    "own": "",
    "emergency": false,
@@ -3070,15 +3096,13 @@
    "lon": 44.423484,
    "km": 22.1,
    "enAuto": true,
-   "spec": [
-    "이비인후과"
-   ]
+   "spec": []
   },
   {
    "id": "node/9201781217",
-   "name": "مستوصف الصحه / العيادة الشعبية / مركز صحي حي الصحة الرئيسي",
-   "nameEn": "Al Seha Clinic / Popular Clinic / Main Al Seha District Health Center",
-   "nameAr": "مستوصف الصحه / العيادة الشعبية / مركز صحي حي الصحة الرئيسي",
+   "name": "مستوصف الصحه",
+   "nameEn": "Health dispensary",
+   "nameAr": "مستوصف الصحه",
    "kind": "clinic",
    "own": "",
    "emergency": false,
@@ -3182,8 +3206,8 @@
    "phone": "",
    "website": "",
    "addr": "",
-   "lat": 33.319098,
-   "lon": 44.433071,
+   "lat": 33.318987,
+   "lon": 44.433146,
    "km": 22.2,
    "enAuto": true,
    "spec": [
@@ -3259,9 +3283,7 @@
    "lat": 33.289063,
    "lon": 44.407961,
    "km": 22.3,
-   "spec": [],
-   "roadKm": 26.4,
-   "min": 25
+   "spec": []
   },
   {
    "id": "node/6350024285",
@@ -3746,6 +3768,24 @@
    "spec": []
   },
   {
+   "id": "node/11966151228",
+   "name": "مستشفى القصر الابيض 2",
+   "nameEn": "White Palace Hospital 2",
+   "nameAr": "مستشفى القصر الابيض 2",
+   "kind": "hospital",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.320536,
+   "lon": 44.421323,
+   "km": 23.1,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/6400917288",
    "name": "مركز الدورة الصحي (m&h)",
    "nameEn": "Al-Dora Primary Health Center (M&H)",
@@ -3759,24 +3799,6 @@
    "addr": "",
    "lat": 33.254395,
    "lon": 44.379101,
-   "km": 23.2,
-   "enAuto": true,
-   "spec": []
-  },
-  {
-   "id": "node/11966151228",
-   "name": "مستشفى القصر الابيض 2",
-   "nameEn": "White Palace Hospital 2",
-   "nameAr": "مستشفى القصر الابيض 2",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.320597,
-   "lon": 44.420954,
    "km": 23.2,
    "enAuto": true,
    "spec": []
@@ -3997,9 +4019,9 @@
    "spec": []
   },
   {
-   "id": "node/8566240817",
+   "id": "node/4439578689",
    "name": "مركز الصحي الزوية",
-   "nameEn": "Zoya Health Center",
+   "nameEn": "Alzeyaa health centre",
    "nameAr": "مركز الصحي الزوية",
    "kind": "clinic",
    "own": "",
@@ -4007,11 +4029,10 @@
    "beds": "",
    "phone": "",
    "website": "",
-   "addr": "",
+   "addr": "al jadiriya",
    "lat": 33.28599,
    "lon": 44.387369,
    "km": 23.8,
-   "enAuto": true,
    "spec": []
   },
   {
@@ -4126,9 +4147,9 @@
   },
   {
    "id": "node/8358849517",
-   "name": "علي سعود عبدالرزاق جراحة اورام الغدة النخامية بالناظور",
-   "nameEn": "Dr. Ali Saud Abdulrazzaq (Endoscopic Pituitary Surgery)",
-   "nameAr": "علي سعود عبدالرزاق جراحة اورام الغدة النخامية بالناظور",
+   "name": "الدكتور علي سعود عبدالرزاق",
+   "nameEn": "Dr. Ali Saud Abdul Razzaq",
+   "nameAr": "الدكتور علي سعود عبدالرزاق",
    "kind": "doctors",
    "own": "",
    "emergency": false,
@@ -4140,11 +4161,7 @@
    "lon": 44.420963,
    "km": 24.1,
    "enAuto": true,
-   "spec": [
-    "외과",
-    "암",
-    "신경"
-   ]
+   "spec": []
   },
   {
    "id": "node/6252152785",
@@ -4398,9 +4415,9 @@
   },
   {
    "id": "node/7087781485",
-   "name": "عيادة الدكتور سرمد عبد الباري لطب و تجميل الاسنان",
+   "name": "عيادة الدكتور سرمد عبد الباري",
    "nameEn": "Sarmad's dental clinic",
-   "nameAr": "عيادة الدكتور سرمد عبد الباري لطب و تجميل الاسنان",
+   "nameAr": "عيادة الدكتور سرمد عبد الباري",
    "kind": "clinic",
    "own": "",
    "emergency": false,
@@ -4537,17 +4554,17 @@
    "phone": "",
    "website": "",
    "addr": "",
-   "lat": 33.374742,
-   "lon": 44.458991,
+   "lat": 33.37482,
+   "lon": 44.459141,
    "km": 25.0,
    "enAuto": true,
    "spec": []
   },
   {
    "id": "way/83047293",
-   "name": "مستشفى القادسية",
-   "nameEn": "Qadisya Hospital",
-   "nameAr": "مستشفى القادسية",
+   "name": "مستشفى الصدر",
+   "nameEn": "shaheed alsader hospital",
+   "nameAr": "مستشفى الصدر",
    "kind": "hospital",
    "own": "",
    "emergency": false,
@@ -4580,9 +4597,9 @@
   },
   {
    "id": "node/4553939690",
-   "name": "المركز التخصصي لطب الاسنان في مدينة الصدر",
-   "nameEn": "Sadr City Specialized Dental Center",
-   "nameAr": "المركز التخصصي لطب الاسنان في مدينة الصدر",
+   "name": "المركز التخصصي لطب الاسنان",
+   "nameEn": "Specialized Dental Center",
+   "nameAr": "المركز التخصصي لطب الاسنان",
    "kind": "hospital",
    "own": "",
    "emergency": false,
@@ -4634,23 +4651,6 @@
    "lon": 44.392884,
    "km": 25.6,
    "enAuto": true,
-   "spec": []
-  },
-  {
-   "id": "node/8913876254",
-   "name": "Baghdad Hospital Al Shab",
-   "nameEn": "Baghdad Hospital Al Shab",
-   "nameAr": "",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.349969,
-   "lon": 44.416464,
-   "km": 25.6,
    "spec": []
   },
   {
@@ -4706,6 +4706,24 @@
    "lat": 33.357176,
    "lon": 44.422278,
    "km": 25.8,
+   "spec": []
+  },
+  {
+   "id": "node/6799188389",
+   "name": "الدكتور ضياء عبدالقادر جدوع",
+   "nameEn": "Dr. Diaa Abdel Qader Jadoua",
+   "nameAr": "الدكتور ضياء عبدالقادر جدوع",
+   "kind": "hospital",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.350519,
+   "lon": 44.414021,
+   "km": 25.8,
+   "enAuto": true,
    "spec": []
   },
   {
@@ -4776,8 +4794,8 @@
    "phone": "",
    "website": "",
    "addr": "",
-   "lat": 33.303004,
-   "lon": 44.367809,
+   "lat": 33.303428,
+   "lon": 44.367743,
    "km": 26.3,
    "spec": []
   },
@@ -4825,13 +4843,30 @@
    "own": "",
    "emergency": false,
    "beds": "",
-   "phone": "",
+   "phone": "0776 050 7060",
    "website": "",
    "addr": "",
    "lat": 33.305427,
    "lon": 44.364999,
    "km": 26.6,
    "enAuto": true,
+   "spec": []
+  },
+  {
+   "id": "node/7948982385",
+   "name": "مجمع مكنون الطبي",
+   "nameEn": "maknoon",
+   "nameAr": "مجمع مكنون الطبي",
+   "kind": "hospital",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "حارثية, Baghdad",
+   "lat": 33.311458,
+   "lon": 44.367927,
+   "km": 26.7,
    "spec": []
   },
   {
@@ -4869,6 +4904,24 @@
    "spec": []
   },
   {
+   "id": "node/14031050479",
+   "name": "مركز ابيض الطبي",
+   "nameEn": "Abyad Medical Center",
+   "nameAr": "مركز ابيض الطبي",
+   "kind": "hospital",
+   "own": "",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "",
+   "lat": 33.30861,
+   "lon": 44.366758,
+   "km": 26.7,
+   "enAuto": true,
+   "spec": []
+  },
+  {
    "id": "node/8916634838",
    "name": "BAGHDAD FACTORY SYRINGE",
    "nameEn": "BAGHDAD FACTORY SYRINGE",
@@ -4894,7 +4947,7 @@
    "own": "",
    "emergency": false,
    "beds": "",
-   "phone": "07838228069",
+   "phone": "",
    "website": "",
    "addr": "",
    "lat": 33.348857,
@@ -5068,9 +5121,9 @@
   },
   {
    "id": "way/954717506",
-   "name": "مركز الشهيد ابو منتظر المحمداوي للاطراف الصناعية و المساند الطبية",
-   "nameEn": "Martyr Abu Muntadhar Al-Mohammadawi Prosthetics & Orthotics Center",
-   "nameAr": "مركز الشهيد ابو منتظر المحمداوي للاطراف الصناعية و المساند الطبية",
+   "name": "مركز الشهيد ابو منتظر المحمداوي",
+   "nameEn": "Martyr Abu Muntadir al-Muhammadawi Centre",
+   "nameAr": "مركز الشهيد ابو منتظر المحمداوي",
    "kind": "hospital",
    "own": "",
    "emergency": false,
@@ -5082,9 +5135,7 @@
    "lon": 44.411849,
    "km": 27.7,
    "enAuto": true,
-   "spec": [
-    "재활·물리치료"
-   ]
+   "spec": []
   },
   {
    "id": "node/1966367994",
@@ -5105,13 +5156,13 @@
   },
   {
    "id": "node/4471592995",
-   "name": "مدينه الطب",
-   "nameEn": "BAGHDAD HOSPITAL MAIN TEACHING HUSAYN MEDICAL CITY",
-   "nameAr": "مدينه الطب",
+   "name": "مستشفى بغداد التعليمي - مدينة الطب",
+   "nameEn": "Baghdad Teaching Hospital - Medical City",
+   "nameAr": "مستشفى بغداد التعليمي - مدينة الطب",
    "kind": "hospital",
    "own": "public",
    "emergency": false,
-   "beds": "925",
+   "beds": "534",
    "phone": "",
    "website": "",
    "addr": "",
@@ -5179,9 +5230,9 @@
   },
   {
    "id": "node/6897087085",
-   "name": "مستشفى مرينا",
+   "name": "Marina Hospital",
    "nameEn": "Marina Hospital",
-   "nameAr": "مستشفى مرينا",
+   "nameAr": "مستشفى مرينا الاهلي",
    "kind": "hospital",
    "own": "",
    "emergency": false,
@@ -5691,7 +5742,7 @@
    "nameEn": "Dr Zubaida fahim",
    "nameAr": "دكتورة زبيدة فاهم",
    "kind": "hospital",
-   "own": "",
+   "own": "private",
    "emergency": false,
    "beds": "",
    "phone": "",
@@ -5772,24 +5823,6 @@
    "lat": 33.323486,
    "lon": 44.324184,
    "km": 30.9,
-   "spec": []
-  },
-  {
-   "id": "node/8327157217",
-   "name": "دكتوره مي شوقي",
-   "nameEn": "Dr. May Shawqi Clinic",
-   "nameAr": "دكتوره مي شوقي",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "",
-   "lat": 33.375871,
-   "lon": 44.365992,
-   "km": 31.0,
-   "enAuto": true,
    "spec": []
   },
   {
@@ -5919,6 +5952,24 @@
    "spec": [
     "외과"
    ]
+  },
+  {
+   "id": "node/10537462231",
+   "name": "مركز الرعاية الصحية الاولية في صليخ الجديد",
+   "nameEn": "Primary health care center in New Suleikh",
+   "nameAr": "مركز الرعاية الصحية الاولية في صليخ الجديد",
+   "kind": "hospital",
+   "own": "public",
+   "emergency": false,
+   "beds": "",
+   "phone": "",
+   "website": "",
+   "addr": "بغداد",
+   "lat": 33.38962,
+   "lon": 44.36167,
+   "km": 32.3,
+   "enAuto": true,
+   "spec": []
   },
   {
    "id": "node/9104986981",
@@ -6195,23 +6246,6 @@
    "spec": []
   },
   {
-   "id": "node/5141147329",
-   "name": "دكتورة سعاد الطائي",
-   "nameEn": "twety market",
-   "nameAr": "دكتورة سعاد الطائي",
-   "kind": "hospital",
-   "own": "",
-   "emergency": false,
-   "beds": "",
-   "phone": "",
-   "website": "",
-   "addr": "شارع الدولعي الرئيسي",
-   "lat": 33.364239,
-   "lon": 44.309358,
-   "km": 34.4,
-   "spec": []
-  },
-  {
    "id": "node/8145623217",
    "name": "iraq clince",
    "nameEn": "",
@@ -6240,8 +6274,8 @@
    "phone": "",
    "website": "",
    "addr": "",
-   "lat": 32.965105,
-   "lon": 44.355608,
+   "lat": 32.965119,
+   "lon": 44.355973,
    "km": 35.2,
    "spec": []
   },
