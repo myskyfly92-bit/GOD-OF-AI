@@ -1,13 +1,34 @@
 {
-  "generatedAt": "2026-12-21T00:23:42.176Z",
+  "generatedAt": "2026-12-22T02:40:44.273Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
-      "title": "보도자료 - [12.15.화.조간] 심근경색, 뇌졸중 발생 전년대비 감소, 뇌졸중 치명률은 증가",
+      "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmhzT3RreUV4NXpkQk85VnhEeWV6eUdOTUg5TlRCSjFFZ0VTS3hHbTQ4N2hnckR6dkhvQ2xaUlBKM3VqVFVTWEFIeDlyU0UwUUdJVVpwbTdzZHhjblJPbldTeGtXai1lbVVLWnZQelVRdk13bEZuc3NwdzdYNnZpYWo4TFVkOXIycEE?oc=5",
+      "date": "2026-12-20T03:05:00.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3B0dml5SkM5MFhkZXFfWi0ySmtWYXc1ZHZkQmNqQlZNRXczWFNNcHluZC1zX0JLNVh3XzJQUXU1MlJMV2ZnVE9PRC1xX3VoaXl6R3pTaXU4Y3llQXd5YjB3V1B1SXRJU2l5TWZ4eHoxNjRzbDFzTlN0ZW9IZW1UUjNPX0NKcThmNC1j?oc=5",
+      "date": "2026-12-21T22:33:37.000Z"
+    },
+    {
+      "title": "주간건강과질병",
       "source": "질병관리청",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vQnJucGp2ZUk0d01vVjBzZktTcEtQbU41czJSNjBBbVRiVi04UXZjdFRSNDNYR2ZMdEJLMWhjMnNDc1RSVEt2QVU0U1lRNHg0bENpcVF4NjBrNF9kT3BLYzZmc0M2azZQSlAtZ041SUVWdS1uUENreQ?oc=5",
-      "date": "2026-12-14T03:38:56.000Z"
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFk2djQ3eGlUWWxFOThqdkxveHNXUEQ3U0FlMnltRS0zSGZneFZ2MWxRUGNMYXFQd3IyRklaM0Y5NWtVTmlTLWtuSzBvSW05V2pqNHk2eTFLb3B1a1NjVlhIczNEV1hUT0paM2cwNGNfQWwzQldONW80QmJuNkdtbDczckJKU1NMT3BRYnZKejBSbGp2VGFyTC0zOVdCWDVROEhGSVgwN09EcmpTLUdsdUxTWXlUZko2dnFCNUVVMWNORXVBazFNZml0TmdXU3ZwV1U3WkVxeUJqdnAzOXpFcHhOTjlvTU5ZeFgxMDVXVmtfSXUxU1ZXSlYxVHdZR3pYSGVaUFlpWkM4eVdFcDJBeTV3cE85M2dadDdJcGtGMUNDUjcyLUlWeTNwcjQ1SnNuQjJBMElSdTNjclVKRWlFMU96WEp5dlZwQTRKTDIyc2JKQkU2bzZ1TlltZ2F6QQ?oc=5",
+      "date": "2026-12-21T09:16:28.000Z"
+    },
+    {
+      "title": "건강교육 자료실",
+      "source": "질병관리청 국가건강정보포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzRuZlpwNHVaTm5sUGVMOWpsVzNEU1czLVdFTGotZmtpOGlTWGhIWXIwc3k0NWV6Tzl4bDcyZWNSN3Bhakt6RHIzSWJRc2JkRjVlUTVwNmZ3RTRSMHhjQnBVcmREQ1JPSHFpN2wwNDN6eWsyWWwzWFVkRTRib3Fjek9Da3ZhdXFoOElTVXdqWXlmN2J3QWlWRUxnQmwwTE04endmd1pXdE9DTktGU2dQeWNicXdQNHVOREtOcA?oc=5",
+      "date": "2026-12-21T07:22:44.000Z"
     },
     {
       "title": "알기쉬운 건강용어",
@@ -41,15 +62,15 @@
       "title": "건강교육 자료실",
       "source": "질병관리청 국가건강정보포털",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWY3ZXdwQndtRWJYdzlTTjNkMHVOdGRtN2F5WlAzQklHN09jQWRIbHdYcHU1VkRjZjV5bDA4OC1tbGlCZWFrVkc3U3lQbGUxQXVGTVRyNTFVeTNyQWRvYk5sM1ExTUlxejJsdURleHMyR1UtOTJnWWs1NG9QX2FpaWRqdEEwc2RtdlZ6SUxVdHFVbHdjNEt4LUx6R2h1S1JXYlRHLVdEQ0ltNEEzOGp6TENmU3dIckc1M3BjM1BR?oc=5",
-      "date": "2026-12-19T00:29:34.000Z"
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3RZb2pVbDE4Z3JmRUg3cWNvZVBaZnFJaWk2VWtmX2pFSHE5a1JlZmFiTVhrMXh2R3VwcXlwcVZvNVd2OUdfdXE1QVZ6dVpvRWdkMDdVZGtIQ1ktVDZuc0R5V0NHX0M0Yjc3WUx0dlJ0d0FXTnZzeXdjSllDS2FYaFFZaEdUSGpJc0w1Z09kS0U2MTRxOGlEald3N2V6WEJKbExycml3MlJyV0JCeG1WTHUyR1dtUWViVTBtejNR?oc=5",
+      "date": "2026-12-20T10:33:49.000Z"
     },
     {
-      "title": "주요계획",
-      "source": "질병관리청",
+      "title": "건강교육 자료실",
+      "source": "질병관리청 국가건강정보포털",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVzlRZWFfckhHU2pEVVM1MldaV25zdUFkcUN5S3dLVVZmQkRzWW9IdFFRLWZaSmVMWjV0Wm5wOHhxV21aYWxaVHdNVWtTRkdULU1LUnhn?oc=5",
-      "date": "2025-12-16T12:34:32.000Z"
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWY3ZXdwQndtRWJYdzlTTjNkMHVOdGRtN2F5WlAzQklHN09jQWRIbHdYcHU1VkRjZjV5bDA4OC1tbGlCZWFrVkc3U3lQbGUxQXVGTVRyNTFVeTNyQWRvYk5sM1ExTUlxejJsdURleHMyR1UtOTJnWWs1NG9QX2FpaWRqdEEwc2RtdlZ6SUxVdHFVbHdjNEt4LUx6R2h1S1JXYlRHLVdEQ0ltNEEzOGp6TENmU3dIckc1M3BjM1BR?oc=5",
+      "date": "2026-12-19T00:29:34.000Z"
     },
     {
       "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
@@ -63,28 +84,7 @@
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-12-19T03:02:01.000Z"
-    },
-    {
-      "title": "국민건강영양조사",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JZXIzZHM1S3JPTVFfRHBmZndhcXZkdFRzbG9kQlVibk9vbTB1d1VnOHFXaVUxNWdnMEdDaTJSYzBRVFB0bGVxWEdoeGVfbTdU?oc=5",
-      "date": "2026-06-19T07:21:44.000Z"
-    },
-    {
-      "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
-      "source": "질병관리청 감염병포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNUZlS2tac19jbDlnTlhBX2dhZXFnalhnN0xtWW1pUGFXWW9SSGtiekRnY0xNOW56NEswakd6Q3FtcEpfUW1rc2w4T0I1cUU1TFltbXJ6SW8xVWJ0?oc=5",
-      "date": "2024-06-10T02:47:27.000Z"
-    },
-    {
-      "title": "이달의건강소식",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zYUVPbmFrNXgtMm5rLTlHVWdkTGlNSDFrcmduZHRnSVpvSlpVZk5fYndfNkNvLVg3aVhDMFctYlctRGQ3ZThyMXYyVDZ6Wkk3VVNubEt3?oc=5",
-      "date": "2025-12-16T15:46:51.000Z"
+      "date": "2026-12-22T00:10:27.000Z"
     }
   ]
 }
