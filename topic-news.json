@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-22T10:42:08.825Z",
+  "generatedAt": "2026-12-22T21:00:02.903Z",
   "sa": {
     "label": "중대재해·산업재해",
     "items": [
       {
-        "title": "경북개발공사, 겨울철 건설현장 안전관리 강화…한파·중대재해 예방 총력",
-        "source": "경상매일신문",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2bFhZT1VPdTdlRDBFbDVBVTR3bkgzc19aRTlfbXVGbkViNmNJNFJkbjFvQ3NXVEUwaExjT2pNdzE5dDhKN2tSRVVVTlRFNGJiekM2bkx0dHR3T0xOajRZ?oc=5",
-        "date": "2026-12-22T10:05:05.000Z"
-      },
-      {
-        "title": "‘회장 갑질’ DL이앤씨… 이번엔 ‘수목원 현장 추락사’ 압수수색",
-        "source": "서울신문",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iSG84OHdqSzNZb1pJY19LX1NWZmllandoOENSSkk4Vjc1bmt4eEN6SnYyRWhOMndad2U3SHl0NXpkaGdIMnlWZDR1MzZsR2hMaTdIcmVUMlZpX0g0dTR2RTVLQTIxLWlJZHNBVkczOA?oc=5",
-        "date": "2026-12-22T09:06:57.000Z"
-      },
-      {
-        "title": "노동부 서산지청, 겨울철 건설현장 불시 점검…산재 예방 강화",
-        "source": "뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKVmdWNWJ5NGJZUU1sS3VmV0YxLWNyN2d5NmpiTGE5WjB3SFA1QklUcTNfVXV4RkdaZVBsVHBNRW9TQmxLMlhWUURjb3RZNDVKNmZiYUNLWW1lTTNPM0w5YQ?oc=5",
-        "date": "2026-12-22T08:42:23.000Z"
-      },
-      {
-        "title": "경남안전문화 ‘중대재해 없는 안전포럼’ 개최",
-        "source": "경남신문",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGU0tOa2JPX29kbTZwZjZ0Q1lWQTdfZ2lua2ZNd09BWjBsbFluYjVvdzFvck53eGlLaUE2OWhTaGwtdlNfTWwtMHY0bVc3VVRCUk1TUXNETVZ1dw?oc=5",
-        "date": "2026-12-22T08:27:55.000Z"
-      },
-      {
-        "title": "강릉시 토목·도시계획직 공무원 대상 중대재해 예방 교육 실시",
-        "source": "엔디엔뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdkNvRWVWRWllaXo5OGp5clRQeEZ2Y2l5b2dpY19VX3JBNHlla3NYOUEyY1o1d3dOcnRvUVZHUnhTSzMyM0htWmRHNFcyZ0xlNUwwYjY0RGszY0Q2Z19xX1dNUFJlV0xWREliZGFn0gFyQVVfeXFMTlkwbk4xalNuTXAwNEtwRmlCbENyQ2FjOGRpRjRMRTVfN19jeGxvNHo1WnpFS1VLTkpuVHFXYWpVZGMzcHFPRm5tOTk0ZXl2N3BlQmQxTV9TLWE2SXRBQnNsZmR0dElIMHlxSTFmLThYM2Fn?oc=5",
-        "date": "2026-12-22T08:24:31.000Z"
-      },
-      {
-        "title": "한신공영 전재식 대표, 동절기 현장 점검…‘중대재해 제로’ 이어간다",
-        "source": "투데이신문",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adTl3d2hYUXR5NHNPLTVKYVl5YWRjQmZvVUNZRnU1TDVIa3B3RWJ1dWp2YjViXzlLNlo2OElfLTMxV21xcWt5UEZSWGYzQXdObWw4X3pSX0NXU3BpdGFXRmlrSTN2NHRjaFJZ0gFvQVVfeXFMTUJmU1lDQnZfQTI1Z2dqMVpBVVdFVWoxekVNeUpNWUV2RV85c0dnc2FHc3Zqc183dW4yLTZwRDlFNGl0bmtzRmY4MlZZTF9ZaUp4MDg2Nm1fb0Y2SVotd1dFeW03UmxUc244TXhiNlh3?oc=5",
-        "date": "2026-12-22T08:09:16.000Z"
-      },
-      {
-        "title": "용인시, 산재예방 지방정부 우수사례 ‘우수상’ 수상",
-        "source": "내외뉴스통신",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1meHd1eVpNZ0xnNGZKT1pZZFZoTUtLYmJMUkh2M2htbllGdUItMk1GRzBlMUNSX25ESG9PaE1NaFBfYVRSWEVodnJLTDZCSjM3RDdvSDhrWXM1YTlCSnhWRUhkSGZEdUMzNGE4b09n0gFwQVVfeXFMUEpWaHlqWUhmemhTWFhOX2Ftc3EwbnkzbDk5aXhXUTdqc2RqVUllal9YRTRHZzlOZnBBcDg5Zlp5alVXVlVPVlpmRllEN3RSaTdLdVNSSFY4QTI0Z0xvM3dVTzkyWE5STU1SSlVDRWpXTQ?oc=5",
-        "date": "2026-12-22T08:07:11.000Z"
-      },
-      {
-        "title": "DL이앤씨 중대재해 강제수사 착수…조직문화·현장 안전관리 ‘동시 시험대’",
-        "source": "https://www.ppss.kr/",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZeWY3Tk1HQmc5N1JpVktscEFZOTZzMktSY01uZEVJblZVVnhxMWphYzNjM1JKRGplc0VoTWhyRDBxX1Z6Ymo1bGJaZTI2NjdXVGVSZ0NwZk9YYjljTTJONUt2UXQ?oc=5",
-        "date": "2026-12-22T08:06:09.000Z"
-      },
-      {
-        "title": "지난해 인천 중대재해 사망자 28명…일상 작업서 기본 안전조치 미흡 잇따라",
-        "source": "중부일보",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtUDdsMjlfTFBIQndiLVNoMVlRbDlhMmY1VjdoMEg1dWEwYWVIS0l4WXp3eUNRUG1idHBQSzB3WkRtUlVQYXFXYkNRRkw2cWhPUzU3VTFjakhiLWl1Zi1lZkQ0cUJkdThZV2IxdG9B?oc=5",
-        "date": "2026-12-22T07:48:00.000Z"
-      },
-      {
-        "title": "현대건설 부산 교량 사고…부상자 요양 연장에 중대재해 판정",
-        "source": "스페셜경제",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WmgtT1BXeV9nZ3RzSjdlOUpWSVp2cmZhNXA5bk1RTE1CX21TclhXcVhHWkc3UW9PVlhYNFE1ZWN5WV83aHAzYXJXRDlvanFIUGtsUTJGTDctaWVxRDh3VWU1TnA4bXNQMTZ4dA?oc=5",
-        "date": "2026-12-22T07:43:25.000Z"
-      },
-      {
-        "title": "노동부·경찰, DL이앤씨 새만금수목원 현장 추락사 압수수색",
-        "source": "서울타임즈뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HZDIwejVFZWFKaTczbEs1dS1XV3BOTzBHVi1UVVJEU21JTWo0a3B6M1hqdmVZeG1CV3NSRldrbW50dmVsVDMwenRfTlB0Y3pwTzgzcnRnOU15RkFtVlpnenRmSV9YcnVUM01R?oc=5",
-        "date": "2026-12-22T07:29:37.000Z"
+        "title": "산업재해 예방, 근본 원인부터 살핀다",
+        "source": "대한급식신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11WVFqQ1lVcWZ5ekkxaXdMcUlaSmRvbktNSzNyUGpOb3ZTb29nb2IyV2FqeElxN1lyZUtGb1NSU2hsZmJGN1dWMVJZZWgxMXc0V2JaMUM1R0F5T1FVSmY2eWZISy1wcVREV3c?oc=5",
+        "date": "2026-12-22T17:01:07.000Z"
       },
       {
         "title": "‘인건비 줄이려 안전난간 제거’…세 번째 추락사에도 대표 집행유예",
         "source": "JTBC",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSGVfbFJBandzX0FRWE5WS05ZYjU3azg0bnFTZGVtdkxPTG5yd2tKd2hGNnFRZGRWbS0ybmNOcWI3NFNCSi1qb19Hb3g2RVQzOWVqUk9LWmNYTUtHakFkT0k2elFOU0JVUXc?oc=5",
-        "date": "2026-12-22T07:29:15.000Z"
+        "date": "2026-12-22T16:28:34.000Z"
+      },
+      {
+        "title": "경상북도개발공사, 동절기 근로자 보호 위한 현장 안전점검…중대재해 ZERO 실천",
+        "source": "시사뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZYVFXZmQ4c1RHX0RkR2Nwa3F2cTlEYnVIazE2d0QyZGQ4Z2JRcEtSRkNxVVNyVUtBbmFaM2ZWdTRYMFZrY1QyaTVhUnZuRjVqYW5ONXpJUkVSdXpoTld4Zm1qUQ?oc=5",
+        "date": "2026-12-22T15:32:51.000Z"
+      },
+      {
+        "title": "세종시교육청, ‘산업재해 제로’ 현장 안착에 총력",
+        "source": "충청뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQzZfUXp5Q2wzQkpOTVlXalpYRTBlbWxZemlSblRoSWtxTEc0U0d1UnNpTXg2NGZBZDZGdXNlQXIwT1Z0ZTJSb2U2QTVIeTNKeG1KWjZfVC1mUXlRZWZGOE1RX0NNNHZPalQxdw?oc=5",
+        "date": "2026-12-22T15:01:53.000Z"
+      },
+      {
+        "title": "고용노동부, 양주 건설현장 60대 노동자 추락사…작업중지·중대재해법 조사",
+        "source": "얼리어답터뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JakJNUHB2YmV5akNoeHdtWkxiaTdZSG90V1UxeGowbVBmTl8wa2tON3ZaclEtQm1yaC1FYzZna1lQc0EzX21qbVhn?oc=5",
+        "date": "2026-12-22T14:50:59.000Z"
+      },
+      {
+        "title": "‘회장 갑질’ DL이앤씨… 이번엔 ‘수목원 현장 추락사’ 압수수색",
+        "source": "서울신문",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53eF9jYUUwc1pSN2c0WVp5c2VBVXU0c3ZhODdUVDgtWEljdTh2dGJtZktzcUNjaXVwVl90TDJoUGtWbUg0b1UwQ29xTnRWUjBidUktcTFQRnFEVk5lYWxrYzRmYjJ3RnMtN1U2MGpIWQ?oc=5",
+        "date": "2026-12-22T14:03:30.000Z"
+      },
+      {
+        "title": "민간사업주·안전보건 관계자 대상 중대재해 예방 교육",
+        "source": "https://www.newfilenews.com/",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0WnhuMmZVQ2hrOUJMV2JjQmJnMDEtZi1sLVZKcE4wMjA0TVpxZ0dUMFE4LThDT0JoREQySElXYzVtelFXLVY0Q0JPS0tzVUdDUlhvZXUxeEw3N3FmRTV2bHdPQjdzS09LUXVsOVZB?oc=5",
+        "date": "2026-12-22T13:34:50.000Z"
+      },
+      {
+        "title": "화성특례시, 고용노동부 ‘2026년 산재예방 지방정부 우수사례’ 대상 수상 > 뉴스",
+        "source": "더코리아",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50cjRUZm0yOFZBM1ByYmtQSjBxb2QzUlNtVERvT0poc1JXSXZOYzF5ZmtueDlqWG9FQjF1X2sxMFhSZzJXNjNSZ3lvMA?oc=5",
+        "date": "2026-12-22T13:23:02.000Z"
+      },
+      {
+        "title": "새만금수목원 추락사 한 달…경찰 등 DL이앤씨 ‘강제수사’ 본격화",
+        "source": "공뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtazFoSWxibU9BNDBxTnZHWVR2MTBQb215cURtX2drNXZUeGpmR3dGQjk0bmg0bEJXdjE2X2l3Z0h4Q0Jic3NrQ1l3MTNEaHU0cy1QYTU0SnM4emVnelNxLXNvWnViRmNnY3IzUA?oc=5",
+        "date": "2026-12-22T12:36:55.000Z"
+      },
+      {
+        "title": "윤종오 의원, 고용·산재보험 지원제도 설명회",
+        "source": "울산제일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SRmxIaGs2R0VKNjVKZmpJRDRpVTRzWHA2a0JZX0RFVVNkWUZ4U3hfcGJHN1dDQlEzb1BRcG9XbGxfeU1QWTF5Vkt1aTI1QTJUUE9uYzBJSHlXaXZqTFAxdjNmT2pDZw?oc=5",
+        "date": "2026-12-22T12:24:00.000Z"
+      },
+      {
+        "title": "유아 교육에 용역업체 산재 예방까지…울산 병설유치원 교사 반발 - 울산매일",
+        "source": "울산최초, 최고의 조간신문",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9STUpnZDh5akZDQkowWVNHN3ZEcXJFWlJHNHlmazhjd3R5YTktWHVrMGI1ZWpOaFU4NE5TOFNPQ3ZKVWpBd1U0ZUp4MDVzUWlwN0FHXzk5VmFEQW5VSHJTTUJjZS1jNU1wUkHSAW5BVV95cUxNM3dDYko3NDlxQ3QwOVdoeDE1WTYwMmxjMzFiVkgzUzlkWHd5WExLR090WU5ZX3gyODViZEdYZV80TDlSeThrNXlQQ0RtRUE0eUJPUWJJcFl3d1ZrN3UzZ1E4dDVvUzNqQ3hKRVFUdw?oc=5",
+        "date": "2026-12-22T10:45:38.000Z"
+      },
+      {
+        "title": "2026 중대재해 백서의 경고",
+        "source": "공공뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhY1F0enVrblNrRlcteXNNVFRoNmhQN1pEcG93LVdBTkwyRjJ5OE8wbHlldWtLRVlBbHRPVGNMYUNTUHFTeFpGZEZrMmFIOFhQeU5JRnFZVXp3MnByYmNvOTE2Z3FYVU82WWfSAW5BVV95cUxONHE2RGRLczhjcERIMEkyanNrbmpnT05BUlhxZGpiTTBfVTFlMHMtZnRxaGVmOS0tSTV5TVBqWlFXOWlndnVRb3M4NHdFYjdRU1NRWGozVTEtRFBaN0p3ZHMwNGt2QmhMYXlYcUk5QQ?oc=5",
+        "date": "2026-12-22T09:31:45.000Z"
       }
     ]
   },
@@ -84,7 +84,13 @@
         "title": "이스라엘, 레바논 유엔 평화유지군 철수 촉구…정권 바뀌어도 ‘점령 유지’",
         "source": "한겨레",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV1ZCSEd1c2ZRUlV1Vk5DMGJaX2JIQzFBSEs0UUx6amJsRHFuYUJXcUxLTk43eGE3WDFBRlZxbVZFZ3BPUHhsU2ZMVXpvak13Rzg5QnNjWHNxdm1TOFBCX0NYVENFd09TS21aV3FIajZEUzA?oc=5",
-        "date": "2026-12-22T05:56:00.000Z"
+        "date": "2026-12-22T05:35:00.000Z"
+      },
+      {
+        "title": "프랑스는 유엔평화유지군(UNIFIL) 철수 이후 레바논에 새로운 국제군을 창설할 것을 제안했다.",
+        "source": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMDNDRE9ZN3pWeDkzVnpHY2wzS1RFS2VJcGJMNThNdXE3ZHdsREl6cUtEaUxBc3lBbFZWOVY4d1F2Xzl4bDBJTHNuc1dEWWtSclZ4U0NNREpSWjJkMjlqUXJ3aV9BNmNSMlJwcWVmR1BMZ2JmUXBVUlZMblpzMHRvVVRVejEzVjhRZllLMGhxVmJjeDhjSWF0MVR2TXQyX1dCT1E?oc=5",
+        "date": "2026-12-22T03:27:55.000Z"
       },
       {
         "title": "레바논 간 마크롱 \"이스라엘군, 레바논 남부 지역서 철수해야\"",
@@ -145,12 +151,6 @@
         "source": "제민일보",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHOWd5U0E3Um5FTEZGdzNoZGJZOGpUOFFCOGNPZDRoOVpHLXdrUTdoaVFNdjU1dE5Gcm5NRl9WN2RiYXMydFJvamdic2NiNTNCX1E3NV9FTjg0cDJLbFhONzQxTHI1OHc?oc=5",
         "date": "2026-12-19T09:03:30.000Z"
-      },
-      {
-        "title": "이스라엘군, 가자 ‘옐로라인’ 철수 않기로…주둔 장기화",
-        "source": "재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ITk42R1RlS1RQb0ZnN3kxT3J3cklxWTZ1bFUwaXNGendOcXU1V3B2TGJzOWE4VVVrc1MwRXVjamYzZW9BWEZnY0hhTQ?oc=5",
-        "date": "2026-12-19T05:56:00.000Z"
       }
     ]
   },
