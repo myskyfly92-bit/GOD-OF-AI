@@ -1,6 +1,440 @@
 {
-  "generatedAt": "2026-12-22T22:09:48.579Z",
+  "generatedAt": "2026-12-23T02:34:53.951Z",
   "items": [
+    {
+      "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
+      "source": "WSJ",
+      "link": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
+      "date": "2026-12-23T01:57:00.000Z",
+      "lang": "en",
+      "titleKo": "이라크와 쿠웨이트의 목표물을 타격하며 페르시아만 전역으로 공격이 확산",
+      "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "WSJ"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "WSJ"
+    },
+    {
+      "title": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFRleTRxaEdFOHBERWpaeUZpZDFzdW1EbDZaaWFJT21PMldlSFpJd09QMExfcnhMdjgzMjVjOFM0Q29iQmxGN1ljTXNMQWZQR09BbUNJOUZUT3BtSnRyZXMwYms1TnZDMElOaklhWXBKeFN5bWVDUXJxVEJVeURWUURQNlo3WDMweEZ5TVNXeEFSbnptX2NjZFIxaw?oc=5",
+      "date": "2026-12-23T01:23:46.000Z",
+      "lang": "ko",
+      "titleKo": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
+      "count": 10,
+      "sources": [
+        "Iran International",
+        "KOKH",
+        "Asia Times",
+        "Common Dreams",
+        "ABC7 Los Angeles",
+        "Vietnam.vn"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 총리, 미사일 공격으로 이란혁명수비대 사령관 3명 사망한 후 미국 특사에게 경고",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202612231428"
+        },
+        {
+          "titleKo": "이란, 이라크 드론 공격으로 이란인 3명을 포함한 4명이 사망한 데 대해 미국을 비난",
+          "source": "KOKH",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQdzRyVEx0X3lfanQwcGRLTW5KRUZaZFZlVWZQSFpIWXhTSkFHWmpLX3hZZUZXQ1RmSTZtVDl6NFhjZVROM2YzYklQNmFQck1SSE1mX3ltdFlNTEs1SnRNY196WGlOTUpaT2tEQ1BaekJ3YTRDR1BPTDhlYlJDUHJtcDd0dlJtUjN6ZzlDN255Y013ai1fTjJLT0NXcFhEemNCdmdudXotR3MzQW5MWERRM2MyWlpqenUxcTZNODBrMjZDclhHdHFvV1o0MTd1al9ieHV5MDVkUnM4R1JNSVh2TkI2UzAtTTdkeml4NFlxUVBZVzZCWWdSV1U3NWJkV045UXpCaXBfNWlNSzItS3RHM2RLdk5WN09ETm84M3ItR0gydHM2Q0NVbVlDVEtjN1o3YnpRUGJVYXBtcncxUmNCQkljelFsRkFF?oc=5"
+        },
+        {
+          "titleKo": "미국, 이란 지원 이라크 민병대장·혁명수비대 3명 사살",
+          "source": "Asia Times",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjdEbURGanZYS2ZYbFFLbjFRMmVVOWlQeldHb0tULXFxSEU3R3lYUm5BTjdBMkxKQVJ3S0FCR3B6RGhGcFN2b25WZ1I5TG5HblZCX2J3MjBsMzJSdnJLUTA3UXBpN3k0TWNZeUtNMWtVNXpVYlFSaEZQR2RuYVNPZ2RzeVQ2UUhjMlpnTkpOZ1dHMmJjcDNnTHBB?oc=5"
+        },
+        {
+          "titleKo": "이란, '미국 범죄자들의 테러 공격'으로 이라크에서 4명 사망 후 보복 다짐",
+          "source": "Common Dreams",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwYjdkcGRzLXdWV0VxSnpBM2pTYjI0YjZQTTQzNm1YUjFUenVTbDRRQzkyYTU0dDVnNHNtRmtBOTY1WUdLMU9qMTVZMEF2WTZ6NGVyWW54ckp4aTFCdi0zT1pR?oc=5"
+        },
+        {
+          "titleKo": "오늘 이라크 공격: 이란은 전쟁이 진행 중인 가운데 이란인 3명과 이라크인 1명이 사망한 디카르(Dhi Qar)에서 드문 드론 공격에 대해 미국을 비난합니다.",
+          "source": "ABC7 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQS12bTkxVE9tWHhSd3dTS2dXWUhXUkhSNWYtR241U1NHcTBpQnJraGdzZE5WT2hKX2FhWHdFS0xZdDcxaDlpOG9KRzJWZTFnU2ZOeGJYTVo4RlpnNk5qS0lOZjlhdDVFZmtkXzY1NjFnTG5oWXRhVWgxOWdILXRrMmtOaWU5ell5c2ZsSlBwNDBMaEV5dm5IT3ZQb1BUMjl5eFQ5OFhaN2tzVnRRNEFDSDNscjAxRTUwZElzTWNhUExZRjZsQ2xZT1ZjTjlTQ1hfQmfSAdIBQVVfeXFMTkEtdm05MVRPbVh4Und3U0tnV1lIV1JIUjVmLUduNVNTR3EwaUJya2hnc2ROVk9oSl9hYVh3RUtMWXQ3MWg5aThvSkcyVmUxZ1NmTnhiWE1aOEZaZzZOaktJTmY5YXQ1RWZrZF82NTYxZ0xuaFl0YVVoMTlnSC10azJrTmllOXpZeXNmbEpQcDQwTGhFeXZuSE92UG9QVDI5eXhUOThYWjdrc1Z0UTRBQ0gzbHIwMUU1MGRJc01jYVBMWUY2bENsWU9WY045U0NYX0Jn?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "먼 지역 치안 사건 (나시리야(디카르)) — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "나시리야(디카르)",
+        "km": 284
+      },
+      "sourceOrig": "Vietnam.vn"
+    },
+    {
+      "title": "Attack on Iranian nationals in Iraq ‘will not go unanswered’: Khamenei aide",
+      "source": "The New Region",
+      "link": "https://thenewregion.com/posts/7491",
+      "date": "2026-12-23T00:52:08.000Z",
+      "lang": "en",
+      "titleKo": "이라크에서 이란 국민에 대한 공격은 '답이 없을 수 없을 것': 하메네이 측근",
+      "url": "https://thenewregion.com/posts/7491",
+      "body": "Mokhber warned that the Iranian government will “deliver an appropriate and decisive response to these hostile actions.”\nERBIL, Kurdistan Region of Iraq - An advisor to Iran&rsquo;s supreme leader on Tuesday warned the recent drone strike in southern Iraq that killed several Iranian nationals will &ldquo;not go unanswered,&rdquo; stressing that Tehran expects Iraqi Prime Minister Ali al-Zaidi to &ldquo;safeguard&rdquo; relations between the two countries.\nA vehicle was struck on the Basra-Baghdad highway in Dhi Qar&rsquo;s Bathaa subdistrict on Monday evening, with Kataib Hezbollah, a pro-Iran Iraqi militia, later announcing that four were killed in the incident, three of whom were Iranian nationals.\nSeveral US media outlets reported that the US military orchestrated the killings, though the Department of Defense refused to comment on the matter when asked by The New Region.",
+      "bodyKo": "모크베르 총리는 이란 정부가 \"이러한 적대적 행동에 대해 적절하고 단호한 대응을 할 것\"이라고 경고했습니다.\n이라크 쿠르드 지역 에르빌 - 이란 최고 지도자의 고문은 화요일 최근 이라크 남부에서 이란 국민 여러 명이 사망한 드론 공격에 대해 \"대답하지 않을 수 없을 것\"이라고 경고하면서, 테헤란은 알리 알 자이디 이라크 총리가 양국 관계를 \"보호\"할 것으로 기대한다고 강조했습니다.\n월요일 저녁 디카르 바타 지역의 바스라-바그다드 고속도로에서 친이란 이라크 민병대인 카타이브 헤즈볼라와 함께 차량 한 대가 공격을 당했으며 나중에 이 사건으로 4명이 사망했으며 그 중 3명은 이란 국민이었다고 발표했습니다.\n여러 미국 언론 매체는 미군이 살인을 조율했다고 보도했지만 국방부는 The New Region의 질문에 이 문제에 대한 논평을 거부했습니다.",
+      "tried": true,
+      "count": 6,
+      "sources": [
+        "Reuters",
+        "Anadolu Ajansı",
+        "The New Region",
+        "Algemeiner.com",
+        "Oklahoma Energy Today"
+      ],
+      "related": [
+        {
+          "titleKo": "이란, 이라크에서 이란인 사망자를 낸 공격에 대해 대응하겠다고 밝혀",
+          "source": "Reuters",
+          "link": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/"
+        },
+        {
+          "titleKo": "이란 혁명수비대, 이라크 내 치명적 공격에 대해 미국에 '결정적인' 대응을 약속하다",
+          "source": "Anadolu Ajansı",
+          "link": "https://aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-vows-decisive-response-to-us-over-deadly-attack-in-iraq/4167934"
+        },
+        {
+          "titleKo": "이란, 이라크 자국민에 대한 치명적인 공격에 '단호한' 대응 다짐",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ0Q1MDRFVGxEZFg4eFBybzVrcFJfSjlCQ3A3TktxSVUxYkI1OTZ4NXVXRktIcUdoRTlnY0R1QndqdnpkbjJyVmVvUmxFVHI4bkdGbjZ6T2JLRzNrT2hWUFJoNXd5M29kZWtiRmFjUFZhMXlrZFZvbFRmV2dpeDkwcURiNE9IYUFVNmtWMW51T2tfOHBUY2lqRkd2Q1JLdUZfR0VSdHQycExIOEl1U2FN?oc=5"
+        },
+        {
+          "titleKo": "이란, 이라크에서 이란인들을 사망에 이르게 한 공격에 대해 보복하겠다고 밝혀",
+          "source": "Algemeiner.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjFubnlVWUhuSFZLcmZ4cFdJamJVWUJjbW1WbjBaM1ZOaVhGQ1lXQnd4d2tVR3k3ZHd5NWV0WmFKM0g2NXVpVU42VndzdkxpWFBCXzdWcHpMUGhtZUVOMWU2bDZGZEUxU1k1bVJmcnlmQUdlUkh1N2cwMzZmaU00bndqWlVEdHdRNjNvdGlHRDlPVmJVVzk3dmNR?oc=5"
+        },
+        {
+          "titleKo": "에너지 개요 – 미국 이란의 에너지 위기가 심화되는 동안 이라크에서 공격으로 4 명이 사망했습니다.",
+          "source": "Oklahoma Energy Today",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXdrR0U2MXVkTlpRcWctSnRUMDJWemhHZHNwLWM3WXpCN2o3cmh3eUtHbDlUeGdNRXdSNkNWMnZ1UVZNWU1wR0hhYlZMMFplcVlUbUtVQVdvYkxmNFRia3FmQ3p6SXc3X3pRMFUyXzY0d3h6SG5faHg1MmVQVmJ6MVJnbjYwMFh3TXdlUFVVQlZjZm9jTV9naXlXTE04LXdzSEFHZ0NQLWk3aHR4Z21SQUE1c1dYUQ?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "이란 원유, 이라크 경유 수출 추정…케이플러는 물류 제약",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/international/459160",
+      "date": "2026-12-23T00:30:34.000Z",
+      "lang": "ko",
+      "titleKo": "이란 원유, 이라크 경유 수출 추정…케이플러는 물류 제약",
+      "url": "https://www.tokenpost.kr/news/international/459160",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "토큰포스트"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "토큰포스트"
+    },
+    {
+      "title": "مستشار مجتبى يهدد: الهجوم على مواطنينا بالعراق لن يمر",
+      "source": "자드 알-우르둔 뉴스",
+      "link": "http://www.jordanzad.com/index.php?page=article&id=784252",
+      "date": "2026-12-22T23:55:44.000Z",
+      "lang": "ar",
+      "titleKo": "무자타바 고문이 위협합니다. 이라크에서 우리 국민을 공격하는 것은 용납되지 않을 것입니다.",
+      "url": "http://www.jordanzad.com/index.php?page=article&id=784252",
+      "body": "حذر مستشار المرشد الإيراني، مجتبى خامنئي، من استهداف لمواطنين والمصالح الإيرانية في العراق.وقال المستشار الإيراني محمد مخبر خلال لقائه السفير...",
+      "bodyKo": "이란 최고지도자의 고문인 모지타바 하메네이가 이라크 내 이란 국민과 이익을 겨냥한 공격에 대해 경고했습니다. 이란 고문인 모하마드 모하베르는 주이란 이라크 대사와의 회담에서 다음과 같이 말했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "자드 알-우르둔 뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "زاد الاردن الاخباري"
+    },
+    {
+      "title": "UK maritime agency confirms report of tanker attack near Iraq’s Basra Oil Terminal",
+      "source": "Anadolu Ajansı",
+      "link": "https://www.aa.com.tr/en/middle-east/uk-maritime-agency-confirms-report-of-tanker-attack-near-iraq-s-basra-oil-terminal/4167909",
+      "date": "2026-12-22T23:51:54.000Z",
+      "lang": "en",
+      "titleKo": "영국 해양청, 이라크 바스라 유전 터미널 인근 유조선 공격 보고 확인",
+      "url": "https://www.aa.com.tr/en/middle-east/uk-maritime-agency-confirms-report-of-tanker-attack-near-iraq-s-basra-oil-terminal/4167909",
+      "body": "No casualties or environmental impact reported following attack earlier announced by Iraqi authorities | Anadolu\nEDITION Middle East UK maritime agency confirms report of tanker attack near Iraq’s Basra Oil Terminal No casualties or environmental impact reported following attack earlier announced by Iraqi authorities Şahin Demir 23 December 2026 • Update : 23 December 2026 Archive İSTANBUL The UK Maritime Trade Operations (UKMTO) center confirmed receiving a report of an attack Tuesday on a tanker near Iraq’s Basra Oil Terminal, hours after Iraqi authorities announced the incident.\nIn a maritime security warning, UKMTO said an unidentified projectile struck the tanker’s starboard side at 0936GMT, citing a delayed report from a third party.\nNo casualties or environmental impact were reported.",
+      "bodyKo": "이라크 당국이 앞서 발표한 공격 이후 인명 피해나 환경 영향이 보고되지 않음 | 아나돌루\n에디션 중동 영국 해사청이 이라크 바스라 유전 터미널 인근에서 발생한 유조선 공격 사건을 확인했습니다. 이라크 당국이 앞서 발표한 공격 사건 이후 인명 피해나 환경 피해는 보고되지 않았습니다. 샤힌 데미르 2026년 12월 23일 • 업데이트: 2026년 12월 23일 아카이브 이스탄불 영국 해상 무역 운영 센터(UKMTO)는 이라크 당국이 사건을 발표한 지 몇 시간 만에 이라크 바스라 유전 터미널 인근에서 발생한 유조선 공격 사건 신고를 접수했다고 확인했습니다.\n영국해사무역기구(UKMTO)는 제3자로부터 늦게 접수된 신고를 인용해, 미확인 발사체가 그리니치 표준시(GMT) 기준 오전 9시 36분에 유조선의 우현을 강타했다고 해상 보안 경보를 통해 밝혔다.\n사상자나 환경 피해는 보고되지 않았습니다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "FXStreet",
+        "Anadolu Ajansı",
+        "Iran International"
+      ],
+      "related": [
+        {
+          "titleKo": "영국해사무역기구(UKMTO), 이라크 바스라 유전 터미널 인근 유조선 공격 보고 확인",
+          "source": "FXStreet",
+          "link": "https://www.fxstreet.com/news/ukmto-confirms-report-of-tanker-attack-near-iraqs-basra-oil-terminal-202612222351"
+        },
+        {
+          "titleKo": "영국해사무역기구(UKMTO), 이라크 바스라 유전 터미널 인근에서 유조선이 발사체에 피격당했다고 확인",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202612227284"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "Anadolu Ajansı"
+    },
+    {
+      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "date": "2026-12-22T23:46:00.000Z",
+      "lang": "en",
+      "titleKo": "미국의 공습으로 이라크 내 이란인 3명이 사망하자 테헤란이 '고통스러운 보복'을 다짐하다",
+      "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "The Guardian"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The Guardian"
+    },
+    {
+      "title": "حراك تركي إيراني لتسوية الخلاف بين أربيل وبغداد",
+      "source": "스카이뉴스 아라비아",
+      "link": "https://www.skynewsarabia.com/program/altasiea/1909627-%D8%AD%D8%B1%D8%A7%D9%83-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "date": "2026-12-22T23:45:42.000Z",
+      "lang": "ar",
+      "titleKo": "에르빌과 바그다드 간의 분쟁을 해결하기 위한 튀르키예-이란의 움직임",
+      "url": "https://www.skynewsarabia.com/program/altasiea/1909627-%D8%AD%D8%B1%D8%A7%D9%83-%D8%AA%D8%B1%D9%83%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D9%81-%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "body": "العراق أمام اختبار سيادي جديد، فبينما تحاول بغداد إعادة ضبط علاقتها بأربيل وحسم الملفات العالقة بشأن النفط والموازنة والمعابر الحدودية، تتحرك أنقرة وطهران على خط الأزمة، ولكل منهما حساباته ومصالحه.\nحراك تركي إيراني لتسوية الخلاف بين أربيل وبغداد l 7 ديسمبر 2026 العراق أمام اختبار سيادي جديد، فبينما تحاول بغداد إعادة ضبط علاقتها بأربيل وحسم الملفات العالقة بشأن النفط والموازنة والمعابر الحدودية، تتحرك أنقرة وطهران على خط الأزمة، ولكل منهما حساباته ومصالحه.",
+      "bodyKo": "이라크는 새로운 주권 시험에 직면해 있습니다. 바그다드가 에르빌과의 관계를 재정립하고 석유, 예산 및 국경 통행로와 관련된 미해결 사안을 해결하려고 시도하는 동안, 앙카라와 테헤란은 각각의 계산과 이익을 가지고 위기 선상에서 움직이고 있습니다.\n에르빌과 바그다드 간 분쟁 해결을 위한 터키-이란의 움직임 l 2026년 12월 7일 이라크가 새로운 주권 시험에 직면해 있습니다. 바그다드가 에르빌과의 관계를 재정립하고 석유, 예산, 국경 통행로와 관련한 미해결 사안을 해결하려는 가운데, 앙카라와 테헤란이 각자의 계산과 이익을 갖고 위기 전선에 나서고 있습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "스카이뉴스 아라비아"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "سكاي نيوز عربية"
+    },
+    {
+      "title": "Iraq orders tanker attack inquiry, seeks answers from Iran",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/en/Iraq/Iraq-orders-tanker-attack-inquiry-seeks-answers-from-Iran",
+      "date": "2026-12-22T23:17:55.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 이라크, 유조선 공격 조사 명령, 이란에 답변 요구",
+      "url": "https://shafaq.com/en/Iraq/Iraq-orders-tanker-attack-inquiry-seeks-answers-from-Iran",
+      "body": "Shafaq News- Baghdad Iraqi Prime Minister and Commander-in-Chief of the Armed Forces Ali Al-Zaidi ordered the formation of two committees to address attacks on Iraqi oil tankers, tasking one with vis\nUnder the directives issued at Tuesday&rsquo;s extraordinary session of the Ministerial Council for National Security, the first committee, headed by Badr Organization leader Hadi Al-Amiri, will monitor developments surrounding attacks on Iraqi oil shipments and visit Iran to establish the reasons and motives behind them. The second, led by National Security Advisor Qasim Al-Aboudi and comprising representatives of several security agencies, will investigate the nature of the attacks and identify those responsible, with findings due within 24 hours.\nWithout naming any party responsible for the incidents, Al-Zaidi stressed that Iraq would not tolerate attacks targeting its resources or the security of its citizens, declaring that &ldquo;the livelihood of the Iraqi people is a red line.&rdqu",
+      "bodyKo": "샤파크 뉴스 - 바그다드 이라크의 알리 알자이디 총리 겸 군 최고사령관은 이라크 유조선에 대한 공격에 대응하기 위해 두 개의 위원회를 구성하도록 지시했으며, 그중 한 위원회에는\n화요일에 열린 국가안보장관회의 특별 회의에서 발표된 지침에 따라, 바드르 조직의 지도자인 하디 알아미리가 이끄는 제1위원회는 이라크 석유 선적에 대한 공격과 관련된 상황을 모니터링하고 이란을 방문하여 그 배후에 있는 이유와 동기를 파악할 예정이다. 카심 알-아부디 국가안보보좌관이 이끄는 두 번째 위원회는 여러 보안 기관의 대표들로 구성되어 있으며,\n알자이디 장관은 사건의 책임 당사자를 특정하지 않은 채 이라크가 자국의 자원이나 국민의 안전을 겨냥한 공격을 용납하지 않을 것이라고 강조하며 \"이라크 국민의 생계는 넘을 수 없는 선\"이라고 선언했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "IRAQ-SECURITY/",
+      "source": "San Mateo Daily Journal",
+      "link": "https://www.smdailyjournal.com/iraq-security/image_23d448ee-42ff-49f5-99e3-1618c747e775.html",
+      "date": "2026-12-22T22:40:19.000Z",
+      "lang": "en",
+      "titleKo": "이라크-치안/",
+      "url": "https://www.smdailyjournal.com/iraq-security/image_23d448ee-42ff-49f5-99e3-1618c747e775.html",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "San Mateo Daily Journal"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "San Mateo Daily Journal"
+    },
+    {
+      "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+      "source": "Fox News",
+      "link": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+      "date": "2026-12-22T22:27:51.000Z",
+      "lang": "en",
+      "titleKo": "이란, 이라크·테헤란에서 이란혁명수비대(IRGC)를 겨냥한 '암살'에 대해 '고통스러운 복수'를 맹세하다",
+      "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+      "body": "Iran's IRGC and senior officials vow retaliation against Washington after a U.S. drone strike in Iraq and a blast near Tehran killed Iranians in less than 48 hours.\nVideo Keane warns of Iran's 'DANGEROUS' new move: 'They're digging in' Gen. Jack Keane warns the Iranian regime has been emboldened and determined, citing dangerous chemical weapons development.\nIranian officials threatened retaliation Tuesday following back-to-back vehicle strikes that killed Iranians outside Tehran and in southern Iraq.\nThe twin attacks — a drone strike on a highway in Iraq and a blast to the west of Tehran — appeared to rattle the regime, with its leadership blaming Washington for what it described as \"hasty assassinations.\"\n\"The enemies of the great Iranian nation, who have suffered a crushing defeat on the battlefield and have despaired of the economic blockade against the Iranian people succeeding, have resorted to hasty assassinations; a painful revenge awaits them, God willing,\" Mohsen Rezaei, a sen",
+      "bodyKo": "이라크에서 발생한 미국 드론 공격과 테헤란 인근에서 발생한 폭발로 48시간 이내에 이란인들이 사망한 후, 이란의 이슬람혁명수비대(IRGC)와 고위 관계자들이 워싱턴에 대한 보복을 서약했다.\n동영상 키언 장군, 이란의 '위험한' 새로운 움직임에 대해 경고: '이란이 준비를 갖추고 있다' 잭 키언(Jack Keane) 장군은 이란 정권이 대담해지고 결연해졌으며, 위험한 화학무기를 개발하고 있다고 경고합니다.\n이란 당국자들은 테헤란 외곽과 이라크 남부에서 이란인들이 사망한 연이은 차량 공격에 대해 화요일 보복을 경고했다.\n이라크 고속도로에 대한 드론 공격과 테헤란 서부에서의 폭발이라는 두 건의 공격은 정권을 동요시킨 것으로 보이며, 지도부는 이를 \"성급한 암살\"이라고 비난하며 워싱턴을 비난했습니다.\n고위 정치인 모센 레자이는 \"전장에서 참패를 당하고 이란 국민에 대한 경제 봉쇄가 성공하지 못할 것이라고 절망한 위대한 이란 민족의 적들은 서둘러 암살에 나섰다. 신의 뜻이라면 그들에게 고통스러운 복수가 기다리고 있을 것이다\"라고 말했다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Fox News"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Fox News"
+    },
+    {
+      "title": "بغداد تستكمل استعداداتها الأمنية والمرورية لإحياء ذكرى استشهاد الإمام الكاظم (عليه السلام)",
+      "source": "ShiaWaves",
+      "link": "https://shiawaves.com/arabic/uncategorized/204303-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B3%D8%AA%D9%83%D9%85%D9%84-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84/",
+      "date": "2026-12-22T22:04:25.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드가 이맘 카짐(평화가 그분에게 있기를) 순교 기념일을 맞아 치안 및 교통 관련 준비를 완료했습니다.",
+      "url": "https://shiawaves.com/arabic/uncategorized/204303-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B3%D8%AA%D9%83%D9%85%D9%84-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84/",
+      "body": "بغداد تستكمل استعداداتها الأمنية والمرورية لإحياء ذكرى استشهاد الإمام الكاظم (عليه السلام) باشرت قيادة عمليات بغداد، الأحد 20 ديسمبر/ كانون الأول 2026، استكمال استعداداتها الأمنية والمرورية والخدمية لتأمين الزيارة الرجبية، تزامناً مع قرب حلول ذكرى استشهاد الإمام موسى بن جعفر الكاظم (عليه السلام)، التي تشهد سنوياً توافد أعداد كبيرة من الزائرين إلى مدينة الكاظمية المقدّسة. &hellip;",
+      "bodyKo": "바그다드, 이맘 카짐(평화가 그분에게 깃들기를) 순교 기념일을 맞아 보안, 교통 및 서비스 준비를 완료합니다. 바그다드 작전 사령부는 2026년 12월 20일 일요일, 매년 많은 참배객이 성스러운 카지미야 시로 모여드는 이맘 무사 빈 자파르 카짐(평화가 그분에게 깃들기를) 순교 기념일을 맞아 라자브 참배를 안전하게 진행하기 위해 보안, 교통 및 서비스 준비를 완료했습니다. …",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "ShiaWaves"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "지난 사건 관련 보도 — 현장 직접 영향 없음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "ShiaWaves"
+    },
+    {
+      "title": "Iranians killed in Iraqi strike were IRGC members, officials say",
+      "source": "The National",
+      "link": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
+      "date": "2026-12-22T21:59:14.000Z",
+      "lang": "en",
+      "titleKo": "이란 당국자들, 이라크 공습으로 사망한 이란인들은 이란혁명수비대(IRGC) 대원이라고 밝혀",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
+      "body": "Coffins draped in Iranian flags at dawn funeral but questions remain over identities and roles of those killed\nThe Iranians killed in a drone attack on their car in southern Iraq on Monday were members of the Islamic Revolutionary Guard Corps, an Iraqi security official and a member of the Iran-backed Kataib Hezbollah militia told The National on Tuesday.\nIraqi security authorities said four bodies had been recovered from the vehicle after the drone attack in Al Batha district of the southern Dhi Qar province, on the road linking Baghdad and Basra. The driver was injured, they said.\nLater, Iran's consul general in Basra, Mustafa Al Tarfi, confirmed that three Iranian nationals were among the dead. A delegation from the consulate was sent to the scene to follow up on the incident, Mr Al Tarfi said.",
+      "bodyKo": "새벽 장례식에 이란 국기로 덮인 관이 놓였지만, 사망자들의 신원과 역할에 대한 의문은 여전히 남아 있다.\n지난 월요일 이라크 남부에서 차량에 대한 드론 공격으로 사망한 이란인들은 이란혁명수비대(IRGC) 소속이었다고 이라크 안보 관계자와 이란이 지원하는 카타이브 헤즈볼라 민병대 소속 대원이 화요일 The National에 밝혔습니다.\n이라크 보안 당국은 남부 디카르주 알바타 지구의 바그다드와 바스라를 연결하는 도로에서 드론 공격이 발생한 후 차량에서 시신 4구가 발견되었다고 밝혔다. 당국은 운전자가 부상을 입었다고 밝혔다.\n이후 바스라 주재 이란 총영사인 무스타파 알 타르피(Mustafa Al Tarfi)는 사망자 중 3명이 이란 국적자라고 확인했습니다. 알 타르피 총영사는 영사관 대표단을 현장으로 파견하여 사건을 조사했다고 밝혔다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "The National"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The National"
+    },
+    {
+      "title": "بغداد تصعّد الاحتجاج على واشنطن وترفض استباحة العراق",
+      "source": "알칼리즈 신문",
+      "link": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "date": "2026-12-22T21:21:54.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드는 워싱턴에 대한 항의를 확대하고 이라크 침공을 거부합니다.",
+      "url": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "알칼리즈 신문"
+      ],
+      "related": [],
+      "tag": "시위·통제",
+      "impact": {
+        "lv": "y",
+        "line": "바그다드권 시위·집회 (바그다드) — 시내·공항 이동 지연 가능",
+        "act": "시위 시간대 시내 이동 피하기",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "صحيفة الخليج"
+    },
     {
       "title": "Al-Zaidi to Washington: We Will Not Allow the Violation of Iraq’s Sovereignty",
       "source": "Yemen Online",
@@ -9,21 +443,14 @@
       "lang": "en",
       "titleKo": "알자이디, 워싱턴에 “우리는 이라크 주권 침해를 허용하지 않을 것”",
       "url": "https://yemenonline.info/middle-east/14945",
-      "body": "Baghdad &amp;mdash; Iraqi Prime Minister Ali al-Zaidi affirmed on Tuesday, in a meeting with the Charg&amp;eacute; d&amp;rsquo;Affaires of the United States Embassy in Baghdad, Steven Fagin\nBaghdad &mdash; Iraqi Prime Minister Ali al-Zaidi affirmed on Tuesday, in a meeting with the Charg&eacute; d&rsquo;Affaires of the United States Embassy in Baghdad, Steven Fagin, that the government will not permit the violation of Iraq&rsquo;s sovereignty, incursions into its territory, or attacks on its citizens He underscored the necessity of respecting Iraq&rsquo;s sovereignty, security, and stability.\nThe Prime Minister&rsquo;s Media Office stated, in a release published by the Iraqi News Agency, that \"Prime Minister Ali Falih al-Zaidi received the Charg&eacute; d&rsquo;Affaires of the United States Embassy in Iraq, Steven Fagin, in the presence of the Minister of Interior and the Director of the Office of the Commander-in-Chief of the Armed Forces.\"",
+      "body": "Baghdad &mdash; Iraqi Prime Minister Ali al-Zaidi affirmed on Tuesday, in a meeting with the Charg&eacute; d&rsquo;Affaires of the United States Embassy in Baghdad, Steven Fagin\nBaghdad &mdash; Iraqi Prime Minister Ali al-Zaidi affirmed on Tuesday, in a meeting with the Charg&eacute; d&rsquo;Affaires of the United States Embassy in Baghdad, Steven Fagin, that the government will not permit the violation of Iraq&rsquo;s sovereignty, incursions into its territory, or attacks on its citizens He underscored the necessity of respecting Iraq&rsquo;s sovereignty, security, and stability.\nThe Prime Minister&rsquo;s Media Office stated, in a release published by the Iraqi News Agency, that \"Prime Minister Ali Falih al-Zaidi received the Charg&eacute; d&rsquo;Affaires of the United States Embassy in Iraq, Steven Fagin, in the presence of the Minister of Interior and the Director of the Office of the Commander-in-Chief of the Armed Forces.\"",
       "bodyKo": "바그다드 &mdash; 알리 알 자이디 이라크 총리는 화요일 샤르제(Chargé)와의 회담에서 이를 확인했습니다. 바그다드 주재 미국 대사관 홍보담당자 스티븐 파긴\n바그다드 — 알리 알 자이디 이라크 총리는 화요일 바그다드 주재 미국 대사관 스티븐 파긴 대리와의 회담에서 정부는 이라크의 주권 침해, 자국 영토 침입, 자국민에 대한 공격을 허용하지 않을 것이라고 밝혔습니다. 그는 이라크의 주권, 안보, 안정을 존중할 필요성을 강조했습니다.\n총리실 미디어실은 이라크 통신이 발표한 보도자료에서 \"알리 팔리 알 자이디 총리가 내무부 장관과 국군 총사령관실 국장이 참석한 가운데 스티븐 파긴 이라크 주재 미국 대사관 대리대사를 영접했다\"고 밝혔습니다.",
       "tried": true,
-      "count": 2,
+      "count": 1,
       "sources": [
-        "Yemen Online",
-        "Kurdistan24"
+        "Yemen Online"
       ],
-      "related": [
-        {
-          "titleKo": "자이디, 미국에 \"이라크는 주권 침해를 허용하지 않을 것\"",
-          "source": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MY2xEdzNySmVFcVBYdk1yamEtSWg5NVROZmhXV3padVNhVExtaTZpTnhOeGZBV0Z5QXRPRFYwTHVMeTVOQ2I2MXFYa2Q3SUlkNXF5TlJR?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "기타",
       "impact": {
         "lv": "g",
@@ -33,59 +460,6 @@
         "km": null
       },
       "sourceOrig": "Yemen Online"
-    },
-    {
-      "title": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFRleTRxaEdFOHBERWpaeUZpZDFzdW1EbDZaaWFJT21PMldlSFpJd09QMExfcnhMdjgzMjVjOFM0Q29iQmxGN1ljTXNMQWZQR09BbUNJOUZUT3BtSnRyZXMwYms1TnZDMElOaklhWXBKeFN5bWVDUXJxVEJVeURWUURQNlo3WDMweEZ5TVNXeEFSbnptX2NjZFIxaw?oc=5",
-      "date": "2026-12-22T21:08:02.000Z",
-      "lang": "ko",
-      "titleKo": "이란은 미국의 이라크 공습으로 3명이 사망하자 보복을 다짐했다.",
-      "count": 20,
-      "sources": [
-        "Temple Daily Telegram",
-        "The New Region",
-        "Reuters",
-        "Asia Times",
-        "Anadolu Ajansı",
-        "Common Dreams"
-      ],
-      "related": [
-        {
-          "titleKo": "이란, 이라크에서 발생한 드론 공격으로 이란인 3명과 이라크인 1명이 사망한 사건에 대해 미국을 비난",
-          "source": "Temple Daily Telegram",
-          "link": "https://www.idahostatejournal.com/news/iran-blames-us-for-a-rare-drone-strike-in-iraq-killing-3-iranians-and-an/article_d5891bef-62bf-5f1f-98e2-d127bbf9089c.html"
-        },
-        {
-          "titleKo": "이라크에서 이란 국민에 대한 공격은 '답이 없을 수 없을 것': 하메네이 측근",
-          "source": "The New Region",
-          "link": "https://thenewregion.com/posts/7491"
-        },
-        {
-          "titleKo": "이란, 이라크에서 이란인 사망자를 낸 공격에 대해 대응하겠다고 밝혀",
-          "source": "Reuters",
-          "link": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/"
-        },
-        {
-          "titleKo": "미국, 이란 지원 이라크 민병대장·혁명수비대 3명 사살",
-          "source": "Asia Times",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjdEbURGanZYS2ZYbFFLbjFRMmVVOWlQeldHb0tULXFxSEU3R3lYUm5BTjdBMkxKQVJ3S0FCR3B6RGhGcFN2b25WZ1I5TG5HblZCX2J3MjBsMzJSdnJLUTA3UXBpN3k0TWNZeUtNMWtVNXpVYlFSaEZQR2RuYVNPZ2RzeVQ2UUhjMlpnTkpOZ1dHMmJjcDNnTHBB?oc=5"
-        },
-        {
-          "titleKo": "이란, 이라크 자국민에 대한 치명적인 공격에 '단호한' 대응 다짐",
-          "source": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFczNkRxNHdFZi12eGNZdG5oLVRYQlMwempYdE1ndk5zN0xiaUJCb05UQVQ2aGFyaFNOZDhib2hQMVdVNk9FbFRKLW01Nmh4b1lZQl84Y2hUdW1POTBFdE1rM3BvRHZoV3pmRkJKQXJLbE9OTUtTclpSVVp3RDN5VTVwMnk3YW1nc2xjdUNJOFpucWowaG9NSUd0RnNwLUlLUk9pTFFMWFNjWFVUTVhjdWNKd04?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 사건 — 발생 지역 확인 필요",
-        "act": "바그다드 인근이면 보안팀 확인",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Vietnam.vn"
     },
     {
       "title": "برئاسة الرئيس الزيدي .. مجلس الوزراء يتخذ جملة قرارات تخص عطلة الميلاد والزيارة الرجبية والنازحين وأطفال السكري ومطار الناصرية وملعب التاجيات وعدم اعفاء عميد طب البصرة",
@@ -176,14 +550,11 @@
       "body": "Iraq condemned a drone strike in southern Iraq on December 21 that reportedly killed three Iranian Qods Force commanders and a senior Kataib Hezbollah commander. The strike follows Iraqi Prime Minister Ali al Zaidi’s decision to dissolve three brigades affiliated with the Iran-backed militia and the restoration of government control over its longtime stronghold of Jurf al Sakhar.\nIraq’s Prime Minister’s Office condemned a reported US drone strike that killed three Iranians and an Iraqi traveling in a vehicle along the Basra-Baghdad highway in southern Iraq’s Dhi Qar Governorate on December 21. While Baghdad did not identify who carried out the attack, a US official confirmed American responsibility to The Jerusalem Post . Two regional officials briefed by Tehran told Reuters that the three Iranians were mid-ranking commanders of the Islamic Revolutionary Guard Corps-Qods Force who had traveled to Iraq to assist Kataib Hezbollah. Iranian state media identified the Iraqi killed in the st",
       "bodyKo": "이라크는 12월 21일 이라크 남부에서 발생한 드론 공격으로 이란 쿠드스군 사령관 3명과 카타이브 헤즈볼라 고위 사령관 1명이 사망한 것으로 알려졌습니다. 이번 공습은 알리 알 자이디 이라크 총리가 이란 지원 민병대 소속 여단 3개를 해산하고 오랜 거점인 주르프 알 사카르에 대한 정부 통제를 회복하기로 결정한 데 따른 것입니다.\n이라크 총리실은 12월 21일 이라크 남부 디카르 주의 바스라-바그다드 고속도로를 따라 차량을 타고 이동하던 이란인 3명과 이라크인 1명이 사망한 미국의 드론 공격을 비난했습니다. 바그다드는 공격을 수행한 사람이 누구인지 밝히지 않았지만 미국 관리는 예루살렘 포스트에 미국의 책임을 확인했습니다. 테헤란이 브리핑한 두 지역 관리는 로이터 통신에 이란인 3명이 카타이브 헤즈볼라를 지원하기 위해 이라크를 방문했던 이슬람 혁명수비대-쿠드스군의 중위 사령관이라고 말했습니다. 이란 국영 언론은 이번 테러에서 사망한 이라크인을 확인했다.",
       "tried": true,
-      "count": 6,
+      "count": 3,
       "sources": [
         "FDD's Long War Journal",
         "dw.com",
-        "Latin Times",
-        "Yahoo News Singapore",
-        "Kurdistan24",
-        "Anadolu Ajansı"
+        "Latin Times"
       ],
       "related": [
         {
@@ -195,21 +566,6 @@
           "titleKo": "치명적인 이라크 드론 공격으로 자이디 총리와 카타이브 헤즈볼라에 새로운 압력이 가해짐",
           "source": "Latin Times",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DWEZaYUZBdTVuNi05YmxqU0xkcjltRjc0el9uT1VVT0hKbXpLWmo2TUhacWJKWWhHc05iSHhfX0lSVnBzbWxxUGZGaV9tTlRtTE5wb0tmQzJ3QUZ2cl83ZDZxeE1CZkFFR1QtaXQwWFRjejMybWxGLVVpWFlaVms?oc=5"
-        },
-        {
-          "titleKo": "이라크 총리, 치명적인 드론 공격 이후 미국에 이웃 국가를 공격하는 데 이라크를 이용하지 말라고 촉구",
-          "source": "Yahoo News Singapore",
-          "link": "https://sg.news.yahoo.com/iraqi-pm-tells-us-not-153822032.html"
-        },
-        {
-          "titleKo": "카타이브 헤즈볼라와 이라크군 간에 총격전 발발",
-          "source": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW1BTlVSWVhHcVhKR0x0Y3ZKWi1lcG5zNEFBaXA0TVF0WTBQa0h5MERCWlFmV0cwYXBDRFJtaDFqeF9YVHhlUGhPYk0yNHh3VjdCemJpSWVaclZYOVVISXpOeDdHZ2xnTTJ6ZUxjZThSV3paekowSDVwMFZwWTFuV2Zub1dVYm1velFrQXRZY0NOY0JXdkhwWDdBT21jR2NlN3c?oc=5"
-        },
-        {
-          "titleKo": "이라크, 이웃 국가에 대한 공격을 막고 주권을 지키겠다고 다짐",
-          "source": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdExrcWpYMWVTM1pDWDZ3cFktMlgtZ2tKVXlZNUZJbTg5LUtDNTFVOVFkelkySjMwaV8xR2x0a3VUaTlfeDZQTXdtZTRuTEpvbXhPODQ5QU9BY3hhRkkwa05XZUZ5MVJheE1abnY1OWFrZG90aGlHRjVRMkZZUHdvQk1nRU1ISWRreTB6UHd6RDV3RE9VY1BsajhVUVNBMVVzMmM0Q1QzNFlkdkJYU2c?oc=5"
         }
       ],
       "tag": "치안·테러",
@@ -275,6 +631,54 @@
       "sourceOrig": "토큰포스트"
     },
     {
+      "title": "IRGC says all four killed in Iraq strike were Iranians, vows retaliation",
+      "source": "Iran International",
+      "link": "https://iranintl.com/en/202612225534",
+      "date": "2026-12-22T20:18:57.000Z",
+      "lang": "en",
+      "titleKo": "이란혁명수비대, 이라크 공습으로 사망한 4명 모두 이란인이라고 밝히고 보복을 다짐하다",
+      "url": "https://iranintl.com/en/202612225534",
+      "body": "Iran’s Revolutionary Guards said on Tuesday that all four people killed in Monday’s drone strike in southern Iraq were Iranian citizens, contradicting earlier reports that one of the victims was Iraqi.\nThe IRGC described the four as pilgrims returning from the holy city of Karbala and blamed the United States for their deaths, despite media reports identifying them as IRGC advisors.\n“Without a doubt, the aggressor United States will receive a decisive and harsh response within the framework of the right to legitimate self-defense,” it said in a statement.\nThe IRGC urged Baghdad to prosecute and punish those responsible and ensure the safety of Iranian nationals in Iraq. It also called for the swift expulsion of US forces from the region.",
+      "bodyKo": "이란 혁명수비대는 화요일, 월요일 남부 이라크에서 발생한 드론 공격으로 사망한 4명 전원이 이란 시민이라고 밝혔으며, 이는 앞서 피해자 중 한 명이 이라크인이라는 보도와 상충된다.\n혁명수비대는 이들 4명을 성지 카르발라에서 돌아오는 순례자라고 설명했으며, 언론 보도에서 이들이 혁명수비대 고문관으로 지목되었음에도 불구하고 이들의 사망에 대해 미국을 비난했다.\n성명은 \"의심할 여지 없이, 침략자인 미국은 정당한 자위권의 틀 안에서 단호하고 가혹한 대응을 받게 될 것\"이라고 밝혔다.\nIRGC는 바그다드에 책임자들을 기소하고 처벌하며 이라크 내 이란 국민의 안전을 보장할 것을 촉구했다. 또한 미군이 이 지역에서 신속히 철수할 것을 촉구했다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Iran International"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Iran International"
+    },
+    {
+      "title": "Tehran presses Iraq to take US strike to UN",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwVmxSOHU3UjdCMEJlVjhWTzFoVnI3VWJjMkNCbE83SzU1aFhnTEx0U1NDTHNDelV0ejdFaEdlNElTWk4wRF9xa1ZJdFB6NFRBcW9vZ3lZcVVxdDk1VF94MWpBRF9HYjBfVGVTMkM1Y2tHdGtIakozcTVaSQ?oc=5",
+      "date": "2026-12-22T20:16:04.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스..테헤란, 이라크에 미국 공습을 유엔에 제소할 것을 압박",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
       "title": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
       "source": "Yahoo",
       "link": "https://www.yahoo.com/news/world/articles/iraq-oil-smuggling-crackdown-could-200000607.html",
@@ -303,14 +707,10 @@
     {
       "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
       "source": "NBC News",
-      "link": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
       "date": "2026-12-22T19:59:00.000Z",
       "lang": "en",
       "titleKo": "미국이 이라크에서 차량을 공습해 이란인 다수가 사망했다고 미 관리가 밝혔습니다.",
-      "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886",
-      "body": "A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.\nU.S. airstrike in southern Iraq kills multiple Iranians 01:30 Get more news Live on Share Add NBC News to Google Dec. 21, 2026, 7:23 PM EST / Updated Dec. 22, 2026, 2:59 PM EST By Courtney Kube and Babak Dehghanpisheh A U.S. airstrike targeted a vehicle in southern Iraq early Monday, killing four people, according to officials in both Iraq and Iran.\nIran’s foreign ministry said in a statement that three of its citizens had been killed, along with one Iraqi citizen, in the strike which it called a “terrorist attack by American criminals.”\nThe powerful Tehran-backed Kataib Hezbollah militia confirmed the number of dead in a separate statement which said one of its senior commanders was among those killed.",
-      "bodyKo": "이라크와 이란 관리들에 따르면 미국은 월요일 오전 이라크 남부에서 차량을 공습해 4명이 사망했다고 밝혔습니다.\n이라크 남부에서 미국의 공습으로 이란인 여러 명 사망 이라크와 이란.\n이란 외무부는 성명을 통해 이번 공습으로 자국민 3명과 이라크 시민 1명이 숨졌다고 밝혔습니다. 이란은 이를 \"미국 범죄자들의 테러 공격\"이라고 불렀습니다.\n테헤란의 지원을 받는 강력한 카타이브 헤즈볼라 민병대는 별도의 성명을 통해 사망자 수를 확인했으며 사망자 중에는 고위 사령관 중 한 명이 포함됐다고 밝혔습니다.",
-      "tried": true,
       "count": 1,
       "sources": [
         "NBC News"
@@ -379,6 +779,32 @@
       "sourceOrig": "شبكة الساعة"
     },
     {
+      "title": "“عمليات بغداد” تضبط مخزناً لصيانة محولات الكهرباء وتلقي القبض على 7 متهمين في منطقة الشعب",
+      "source": "이라크 옵서버",
+      "link": "https://observeriraq.net/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B6%D8%A8%D8%B7-%D9%85%D8%AE%D8%B2%D9%86%D8%A7%D9%8B-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%85%D8%AD%D9%88%D9%84/",
+      "date": "2026-12-22T19:29:21.000Z",
+      "lang": "ar",
+      "titleKo": "'바그다드 작전', 변압기 유지보수 매장 압수, 알샤브 지역 피고인 7명 체포",
+      "url": "https://observeriraq.net/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B6%D8%A8%D8%B7-%D9%85%D8%AE%D8%B2%D9%86%D8%A7%D9%8B-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%85%D8%AD%D9%88%D9%84/",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "이라크 옵서버"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "عراق اوبزيرفر"
+    },
+    {
       "title": "الأنواء الجوية تحذر من ضباب كثيف في غرب ووسط العراق",
       "source": "알사아 네트워크",
       "link": "https://alssaa.com/post/show/74893-%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B6%D8%A8%D8%A7%D8%A8-%D9%83%D8%AB%D9%8A%D9%81-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D9%88%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
@@ -403,58 +829,6 @@
         "km": null
       },
       "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "“عمليات بغداد” تضبط مخزناً لصيانة محولات الكهرباء وتلقي القبض على 7 متهمين في منطقة الشعب",
-      "source": "이라크 옵서버",
-      "link": "https://observeriraq.net/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B6%D8%A8%D8%B7-%D9%85%D8%AE%D8%B2%D9%86%D8%A7%D9%8B-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%85%D8%AD%D9%88%D9%84/",
-      "date": "2026-12-22T19:08:09.000Z",
-      "lang": "ar",
-      "titleKo": "'바그다드 작전', 변압기 유지보수 매장 압수, 알샤브 지역 피고인 7명 체포",
-      "url": "https://observeriraq.net/%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B6%D8%A8%D8%B7-%D9%85%D8%AE%D8%B2%D9%86%D8%A7%D9%8B-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%85%D8%AD%D9%88%D9%84/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이라크 옵서버"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "عراق اوبزيرفر"
-    },
-    {
-      "title": "بغداد تصعّد الاحتجاج على واشنطن وترفض استباحة العراق",
-      "source": "알칼리즈 신문",
-      "link": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "date": "2026-12-22T18:42:08.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드는 워싱턴에 대한 항의를 확대하고 이라크 침공을 거부합니다.",
-      "url": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "알칼리즈 신문"
-      ],
-      "related": [],
-      "tag": "시위·통제",
-      "impact": {
-        "lv": "y",
-        "line": "바그다드권 시위·집회 (바그다드) — 시내·공항 이동 지연 가능",
-        "act": "시위 시간대 시내 이동 피하기",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "صحيفة الخليج"
     },
     {
       "title": "حكومة العراق تُصدر 12 قراراً جديداً تشمل دعم أطفال السكري وتأمين عودة النازحين",
@@ -501,44 +875,65 @@
       "sourceOrig": "Baird Maritime"
     },
     {
-      "title": "الإطاحة بشبكة تبيع المحوّلات الكهربائية القديمة على أنها جديدة في بغداد",
-      "source": "알사아 네트워크",
-      "link": "https://alssaa.com/post/show/74873-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D9%88-%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "title": "بمناسبة أعياد الميلاد.. تعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي",
+      "source": "샤파크나 이라크",
+      "link": "https://iraq.shafaqna.com/AR/683654/",
+      "date": "2026-12-22T17:43:24.000Z",
+      "lang": "ar",
+      "titleKo": "성탄절을 맞아 니네웨의 기독교인들을 위한 공휴일",
+      "url": "https://iraq.shafaqna.com/AR/683654/",
+      "body": "محافظ نينوى عبد القادر الدخيل يوجه بتعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي يومي 24 و25 كانون الأول 2026 بمناسبة أعياد الميلاد\nشفقنا العراق ــ وجّه محافظ نينوى، عبد القادر الدخيل، اليوم الثلاثاء، بقرار تعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي في جميع دوائر ومؤسسات المحافظة، يومي الأربعاء والخميس الموافقين 24 و25 كانون الأول 2026.",
+      "bodyKo": "니네웨 주지사 압둘 카디르 알-다힐은 성탄절을 맞아 2026년 12월 24일과 25일 이틀 동안 니네웨의 기독교 공동체 구성원들을 위해 공무원 근무를 중단하도록 지시했습니다.\n샤파크나 이라크 - 니네웨 주지사 압둘카디르 알다킬은 오늘(화요일) 니네웨의 모든 부처와 기관에서 기독교인 공무원들의 근무를 2026년 12월 24일과 25일 수요일과 목요일 이틀간 중단하라는 결정을 내렸습니다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "직접",
+        "샤파크나 이라크",
+        "RojNews.News"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 성탄절을 맞아 다음 주 목요일 공휴일로 지정",
+          "source": "직접",
+          "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPb3E4ZnhmdFZKVVRMeF9pUVBzcVlsTkFXUlV1OU1WdTc1aVExMENfZzI5UXV2c3lWbnVUVXdvR0taU0VUbDlkaTYtaE94OTc1NVJnVzdFb29fSVZCNnVmYllMM2tiNnZoamQtR01qNkVJbkg1VElYUlg0NXktdU5sanZJbTREOERMSV9WOHNLTGw4b0NoUzJMMUpMdmVWem5rQnRDZEN6bDJRdTZRWnJGZk94bG5heWlkNlRvc0tzQzVHQXUwck9la3dCenB0YWFWTVU5aGM3V2ZSYkxCUGpFc3lyQ3U4OGp4ZHFPN2Z1c2hsU0FFeUdldTg2ZXBQUUp5Mk1PdF94VnBaTmRRNWlUQXBoa0J6STE0bEVYMTRzNmhUaDhJa3A1ZkU4MmFDbzROY2xZNGJmX0k1NTVyeS1iVVpFTDRPOFFlbHBIdjZnN2V5YjVfOVQ3R1BiX3g4aDhSYWpoNXc3aDBTU0ZvelRUVXhLeVprdloxTmliT1RkOHZLMm0xVU9FOUluZ19JckVjeVVGM0xiTWFwazFqaUM1eEJXNXVxUUJPVm1oZlF3eGJmZ0ZROFJhWklIMDd2dHRENXVlWTBjMmRtREd2VkpqY01kZ2J4ZFJ3TzJVSGIwcWUxd1VlcHJURm1nQ1pvSDZ5enc3OE9ncU1WSXZQZWJseFBoeGE2MzF6eDdBc093Ri1EdENXd1dLemphV2F1ZU1vVlZsV2VleEM4UWxOMWc?oc=5"
+        },
+        {
+          "titleKo": "니네베, 성탄절을 맞아 기독교인들의 근무 중단",
+          "source": "RojNews.News",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nQkpxTU9wc3ZWRUg3aWtKSW1yRlJLYVZwM3BEMU03WkFuZVJqVm5RcHZ2dkNBcWw5WElGLW1Lcnc4eTB0VHR6SQ?oc=5"
+        }
+      ],
+      "tag": "휴일·행사",
+      "impact": {
+        "lv": "g",
+        "line": "모술 지역 휴무 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "모술",
+        "km": 375
+      },
+      "sourceOrig": "شفقنا العراق"
+    },
+    {
+      "title": "وزارة الكهرباء: ضبط شبكة تتلاعب بالمحوّلات الكهربائية القديمة وتسويقها على أنها جديدة في بغداد",
+      "source": "이라크 국영통신(INA)",
+      "link": "https://ina.iq/ar/local/283458-.html",
       "date": "2026-12-22T17:33:57.000Z",
       "lang": "ar",
-      "titleKo": "바그다드에서 오래된 변압기를 새것으로 속여 파는 조직 검거",
-      "url": "https://alssaa.com/post/show/74873-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D9%88-%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "titleKo": "전력부: 바그다드에서 오래된 변압기를 조작하여 새것으로 판매하는 네트워크 적발",
+      "url": "https://ina.iq/ar/local/283458-.html",
       "body": "",
       "bodyKo": "",
       "tried": true,
-      "count": 5,
+      "count": 2,
       "sources": [
         "하다 알야움",
-        "이라크 국영통신(INA)",
-        "알사아 네트워크",
-        "뉴스 영상 통신사",
-        "이라크 옵서버"
+        "이라크 국영통신(INA)"
       ],
       "related": [
         {
           "titleKo": "바그다드에서 오래된 변압기를 새 변압기로 판매하는 네트워크가 압수되어 피고인 7명이 체포되었습니다.",
           "source": "하다 알야움",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzaGs4Y3NZVTJJckdpX3lWWWpXWEJuU2U4TFQzaXJCdkY5OG02eTFrU0ljNlc2ZDdrZ2VVWDBpUnQxaGVsZzBXYnVfY19mdXFX0gFKQVVfeXFMUEF6MGZENmZUakd4MG00b3lfRHgwc0NwZ0ROd25lZEtEcWZvd2xBQVRpY0lpVG9qck90T1p3S29uY3MzVmIxa2dhenc?oc=5"
-        },
-        {
-          "titleKo": "전력부: 바그다드에서 오래된 변압기를 조작하여 새것으로 판매하는 네트워크 적발",
-          "source": "이라크 국영통신(INA)",
-          "link": "https://ina.iq/ar/local/283458-.html"
-        },
-        {
-          "titleKo": "이라크 정보기관, 중고 변압기를 신품으로 속여 판매하는 바그다드 조직 일망타진",
-          "source": "뉴스 영상 통신사",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnJQRWJES0Jsd3pfUFR5NkwtcERJbThvOVQxTEZkLU5waXpuTHZKb3k0VGEtamVQM18wUUh4X1Q2enRERUFnT09NZXBxcEVrZnU0UGI1OVZ0UTFPampZWmVFZ0VWLWwwZGN6WUpoRUhYekdYczF0VkwzekR2czVrek5UbnFuT3Y3dURGcDlJem9aR18xOVI0aG0wU2lqQzBQcDU1d3ZyMXR2XzVINS02Mg?oc=5"
-        },
-        {
-          "titleKo": "낡은 변압기를 새것으로 속여 판매하는 조직을 적발하고 바그다드에서 변압기 50대, 무기 및 마약을 압수했습니다.",
-          "source": "이라크 옵서버",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOTjVGUU1RS014Z0ZqSlpoYUdXRVBDVEFMa25aU3NUM1psRE1VYUtiTjRJSWxzYVI5cjdEME9xMVlCdzBTM3dya29qUWRVdU9ramxRU0FPamd1QmtyYVlIb181Y0VjLVd4eE9XQzBMZ19YYlFIUENIcWpYLUhmWWNWOWNHcHNTSDI2UVQtREpWSFJnRk9SLVh2ZzJ3dFJwcmlNNDJRLU5TOW41RUNYc0p3OWN6cGhWd2ZESHBiZjk0YnVkcUdMUHhiUUM4SjU1RU9XXzZWSy1vVTR3SlJ1aTJDeTc5ZWpBc1FhbW1uLU42YmJoZjd3ZnVqZm9fTDhlWjFocWY2OTNRZjBNZ0FLQmRwMERlUm9Ia0JFTENrUlJHbGxhc2VfODVzRHhCTjI5dWFNYndXRkJMdU9wTnNhMGV5cld2c2hMUQ?oc=5"
         }
       ],
       "tag": "치안·테러",
@@ -549,7 +944,29 @@
         "place": "바그다드",
         "km": 27
       },
-      "sourceOrig": "شبكة الساعة"
+      "sourceOrig": "وكالة الانباء العراقية (واع)"
+    },
+    {
+      "title": "فيديو شرح كيفية استخدام العدّاد الكهربائي الالكتروني في العراق وليس في سوريا",
+      "source": "확인 플랫폼",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRV9oS0p5dmxTUmQ2eXJ4UTQyeUJvbUZGMGpJXzJ4Zk9HVFBaVzl6R1Z0amYtVGpXSktuRDJXNjVNME0zZ18tVU41Yl83UkNhd2FfdnJ6YWwySDZIbEZNRFRST3c3MVlLWlNyMzlseWdDTG9UWktLYzNtRDVFRjRRcVN5OA?oc=5",
+      "date": "2026-12-22T17:03:07.000Z",
+      "lang": "ar",
+      "titleKo": "이라크에서 전자식 전기 계량기를 사용하는 방법을 설명하는 동영상으로, 시리아가 아닙니다.",
+      "count": 1,
+      "sources": [
+        "확인 플랫폼"
+      ],
+      "related": [],
+      "tag": "전력·생활",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "منصة تأكد"
     },
     {
       "title": "النجف تعطّل الدوام بذكرى ولادة الإمام علي",
@@ -574,6 +991,28 @@
       "sourceOrig": "Azzaman"
     },
     {
+      "title": "انهيار جزء من سقف مدرسة ابتدائية ببغداد",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPOWRpUURmV08zbkwxb1AxTF80Z3RFdXcySXdQMVE5QzNrY1pQNXZva0F0ZlRBQ0Y5Ylh6V3BxT2ljR3Y2YVZZUlFlVEpWbFY1dVh5MjBGUGxlY0tJamZmX0FNNkZVdDhvVDVpT1pWVGZxX0FRN3dXWVJzbmF0bElYWGF3ZlNPelhCQ0FrUkY2MHdSZVhFT0NFTjM0bFVIdUVfOGZhUS1lRjEwSG96MG1FQ0xqMU1pVUV0a2F4dnp6UmdCb3d1TUJEZU1NYUZQU3lkQzh2eDZhcDdYUVQ5UlREWExkRFNyUi1hMW94MmJLWnIwYWZINzQ4QWNZTDJiOVMwdnB0SG5uYWE3dzl0TTR1eXctNHJQeG9lT1hiaURodU5ZcVZiTWxsMXc3TUVVMjFfdHBXTjBrcmZ4UjlncDc2LWlKcUI4NDE2Y1B3OUhEY0dmQmlvOUNuZ3lNOA?oc=5",
+      "date": "2026-12-22T16:54:55.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드 초등학교 지붕 일부 붕괴",
+      "count": 1,
+      "sources": [
+        "알사아 네트워크"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شبكة الساعة"
+    },
+    {
       "title": "Security Alert: U.S. Mission Iraq",
       "source": "U.S. Embassy & Consulate in Iraq (.gov)",
       "link": "https://iq.usembassy.gov/security-alert-u-s-mission-iraq-december-22-2026/",
@@ -584,11 +1023,17 @@
       "body": "",
       "bodyKo": "",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
         "U.S. Embassy & Consulate in Iraq (.gov)"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "보안 경보: 주이라크 미국 대사관",
+          "source": "U.S. Embassy & Consulate in Iraq (.gov)",
+          "link": "https://iq.usembassy.gov/security-alert-u-s-mission-iraq-december-22-2026/"
+        }
+      ],
       "tag": "한국·외교",
       "impact": {
         "lv": "g",
@@ -620,6 +1065,32 @@
         "km": null
       },
       "sourceOrig": "Fana News -"
+    },
+    {
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+      "date": "2026-12-22T16:38:00.000Z",
+      "lang": "en",
+      "titleKo": "신원 미상의 드론 공격으로 이라크인 1명과 이란인 3명이 사망했습니다. 무엇을 알고 있나요?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+      "body": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By Al Jazeera Staff and AP Published On 22 Dec 2026 22 Dec 2026 A drone strike that killed four people in southern Iraq on Monday has shone a spotlight on Baghdad’s renewed push to limit the influence of Iranian-backed armed groups on its territory.\nThe attack reduced a vehicle on a highway in Dhi Qar province to a blazing wreck, killing four fighters, including three Iranian nationals.\nNo one has officially claimed responsibility, but Iran has blamed the United States.\nIraq has been caught between the two powers since the US, a close ally, invaded in 2003, and its redoubled campaign to finally gain a monopoly on arms in the country has been complicated by the US-Israel war on Iran.",
+      "bodyKo": "이라크는 주권을 강화하고자 하는 가운데 테헤란과 워싱턴의 경쟁적인 야망 사이에 끼어 있다.\nx whatsapp-stroke copylink google Google에 알자지라 추가 정보 Al Jazeera Staff 및 AP 작성 게시일: 2026년 12월 22일 2026년 12월 22일 월요일, 이라크 남부에서 발생한 드론 공격으로 4명이 사망하면서 이라크 정부가 자국 영토 내 이란의 지원을 받는 무장 단체의 영향력을 제한하기 위해 다시 나선 데 이목이 집중되고 있습니다.\n이번 공격으로 디카르주 고속도로에 있던 차량 한 대가 불타는 잔해로 변했으며, 이란인 3명을 포함한 전투원 4명이 사망했다.\n아직 공식적으로 책임 소재를 주장한 측은 없지만, 이란은 미국을 비난했습니다.\n이라크는 2003년 가까운 동맹국인 미국이 침공한 이래 두 강대국 사이에 낀 형국이며, 이라크 내 무기 독점권을 최종적으로 확보하기 위한 이란의 배가된 공세는 미국-이스라엘의 이란 전쟁으로 인해 복잡해졌다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Al Jazeera"
     },
     {
       "title": "Iraqi PM Tells U.S. No Attacks on Neighbors From Iraq After Strike",
@@ -668,32 +1139,6 @@
         "km": 27
       },
       "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "Iranians killed in Iraqi strike were IRGC members, officials say",
-      "source": "The National",
-      "link": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
-      "date": "2026-12-22T16:12:05.000Z",
-      "lang": "en",
-      "titleKo": "이란 당국자들, 이라크 공습으로 사망한 이란인들은 이란혁명수비대(IRGC) 대원이라고 밝혀",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/22/iraqi-anger-mounts-over-deadly-strike-on-iranian-operatives/",
-      "body": "Coffins draped in Iranian flags at dawn funeral but questions remain over identities and roles of those killed\nThe Iranians killed in a drone attack on their car in southern Iraq on Monday were members of the Islamic Revolutionary Guard Corps, an Iraqi security official and a member of the Iran-backed Kataib Hezbollah militia told The National on Tuesday.\nIraqi security authorities said four bodies had been recovered from the vehicle after the drone attack in Al Batha district of the southern Dhi Qar province, on the road linking Baghdad and Basra. The driver was injured, they said.\nLater, Iran's consul general in Basra, Mustafa Al Tarfi, confirmed that three Iranian nationals were among the dead. A delegation from the consulate was sent to the scene to follow up on the incident, Mr Al Tarfi said.",
-      "bodyKo": "새벽 장례식에 이란 국기로 덮인 관이 놓였지만, 사망자들의 신원과 역할에 대한 의문은 여전히 남아 있다.\n지난 월요일 이라크 남부에서 차량에 대한 드론 공격으로 사망한 이란인들은 이란혁명수비대(IRGC) 소속이었다고 이라크 안보 관계자와 이란이 지원하는 카타이브 헤즈볼라 민병대 소속 대원이 화요일 The National에 밝혔습니다.\n이라크 보안 당국은 남부 디카르주 알바타 지구의 바그다드와 바스라를 연결하는 도로에서 드론 공격이 발생한 후 차량에서 시신 4구가 발견되었다고 밝혔다. 당국은 운전자가 부상을 입었다고 밝혔다.\n이후 바스라 주재 이란 총영사인 무스타파 알 타르피(Mustafa Al Tarfi)는 사망자 중 3명이 이란 국적자라고 확인했습니다. 알 타르피 총영사는 영사관 대표단을 현장으로 파견하여 사건을 조사했다고 밝혔다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "The National"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 사건 — 발생 지역 확인 필요",
-        "act": "바그다드 인근이면 보안팀 확인",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The National"
     },
     {
       "title": "4 قتلى و30 مصاباً في حريق بمحطة كهرباء بالبصرة العراقية",
@@ -792,43 +1237,30 @@
       "sourceOrig": "جريدة المال"
     },
     {
-      "title": "بمناسبة أعياد الميلاد.. تعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي",
-      "source": "샤파크나 이라크",
-      "link": "https://iraq.shafaqna.com/AR/683654/",
-      "date": "2026-12-22T15:32:53.000Z",
+      "title": "الإطاحة بشبكة تبيع المحوّلات الكهربائية القديمة على أنها جديدة في بغداد",
+      "source": "알사아 네트워크",
+      "link": "https://alssaa.com/post/show/74873-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D9%88-%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "date": "2026-12-22T15:34:00.000Z",
       "lang": "ar",
-      "titleKo": "성탄절을 맞아 니네웨의 기독교인들을 위한 공휴일",
-      "url": "https://iraq.shafaqna.com/AR/683654/",
-      "body": "محافظ نينوى عبد القادر الدخيل يوجه بتعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي يومي 24 و25 كانون الأول 2026 بمناسبة أعياد الميلاد\nشفقنا العراق ــ وجّه محافظ نينوى، عبد القادر الدخيل، اليوم الثلاثاء، بقرار تعطيل الدوام الرسمي في نينوى لأبناء المكون المسيحي في جميع دوائر ومؤسسات المحافظة، يومي الأربعاء والخميس الموافقين 24 و25 كانون الأول 2026.",
-      "bodyKo": "니네웨 주지사 압둘 카디르 알-다힐은 성탄절을 맞아 2026년 12월 24일과 25일 이틀 동안 니네웨의 기독교 공동체 구성원들을 위해 공무원 근무를 중단하도록 지시했습니다.\n샤파크나 이라크 - 니네웨 주지사 압둘카디르 알다킬은 오늘(화요일) 니네웨의 모든 부처와 기관에서 기독교인 공무원들의 근무를 2026년 12월 24일과 25일 수요일과 목요일 이틀간 중단하라는 결정을 내렸습니다.",
+      "titleKo": "바그다드에서 오래된 변압기를 새것으로 속여 파는 조직 검거",
+      "url": "https://alssaa.com/post/show/74873-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B4%D8%A8%D9%83%D8%A9-%D8%AA%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D9%88-%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
+      "body": "",
+      "bodyKo": "",
       "tried": true,
-      "count": 3,
+      "count": 1,
       "sources": [
-        "샤파크나 이라크",
-        "964 네트워크",
-        "RojNews.News"
+        "알사아 네트워크"
       ],
-      "related": [
-        {
-          "titleKo": "니네베, 성탄절을 맞아 기독교인들의 근무를 이틀간 중단합니다.",
-          "source": "964 네트워크",
-          "link": "https://964media.com/749328/"
-        },
-        {
-          "titleKo": "니네베, 성탄절을 맞아 기독교인들의 근무 중단",
-          "source": "RojNews.News",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nQkpxTU9wc3ZWRUg3aWtKSW1yRlJLYVZwM3BEMU03WkFuZVJqVm5RcHZ2dkNBcWw5WElGLW1Lcnc4eTB0VHR6SQ?oc=5"
-        }
-      ],
-      "tag": "휴일·행사",
+      "related": [],
+      "tag": "기타",
       "impact": {
         "lv": "g",
-        "line": "모술 지역 휴무 — 현장 직접 영향 낮음",
+        "line": "현장 직접 영향 낮음",
         "act": "",
-        "place": "모술",
-        "km": 375
+        "place": "바그다드",
+        "km": 27
       },
-      "sourceOrig": "شفقنا العراق"
+      "sourceOrig": "شبكة الساعة"
     },
     {
       "title": "이라크 남부 차량 폭발로 이란인 3명 사망…美 공습 연관성 조사",
@@ -851,182 +1283,6 @@
         "km": null
       },
       "sourceOrig": "Dosya Haber"
-    },
-    {
-      "title": "محافظ نينوى يوجه بتعطيل الدوام يومي الأربعاء والخميس لأبناء المكون المسيحي » وكالة الانباء العراقية (واع)",
-      "source": "이라크 국영통신(INA)",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qcHNFZ2E5MThFaGtyNk5RZHFRRUNBVlNxVmh3Y1lZSGRLZXd4bE8xaWk2THFnSUJ6cjdjWTAzdkVpN3g0UnFwVUFrM3A?oc=5",
-      "date": "2026-12-22T15:04:19.000Z",
-      "lang": "ar",
-      "titleKo": "니네베 주지사, 기독교인들을 위해 수요일과 목요일 휴무 지시 » 이라크 통신(INA)",
-      "count": 1,
-      "sources": [
-        "이라크 국영통신(INA)"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "모술 지역 휴무 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "모술",
-        "km": 375
-      },
-      "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "العراق وإيران يبحثان تسهيل إجراءات تفويج الحجاج والمعتمرين",
-      "source": "알사아 네트워크",
-      "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPN0VCMkhnVWRUbmY1dnpVQmJyejVBRVROQ0kzT0JVVVdRNmRyTHBjX1cyY21lSTRXRnNiTHNQNmRPLVZJUi1acl9zZ2tUcVFudnpyUTl5UjdxZmh1YjZmcHZDRllUTjZSSVZpeFE3em96TUhHUkdxOGFUYXliMEdRVlM4VF9Ud0FwS0RaYVJReWdPX2tnM2swZTVLSktGZGhZYnRiRURGWEQ3N0lUUEYwcFV4bjgzQnoyTjlVTXc1Zk5UQS1FY05KMDJiQUZWU2ZZZE43NHlxSHVZS1dneDJSd1VpOFJiRWhqLUJReUN2MTQ0Rk0xUWF3ZXVPdlF5b0JRUTJRRHdfVjBFZ2FrdDFXc3ZkdVhOdVVoSjN4dmxqZkV2Vkw4TVFXX0JVVU5SclU5WXFrTTFCS2F3VEFSMUV0Nm1VZGtQdzNwTVdnQkk3NDlDMDZYalNDbmREQjZqb1NLb2xqMlE5MjdOTTVlM1hIZEVOUTN3N0lUSkVNLXhIWFRxNHB3VFpmcmh2ZWNoUXRTVDdjYWh4MDM1UFVvUHYyQm1MTGs2N0hZS2k3a1dtMTJOV2NxdllITVZXdXhTMDhZRWhqN0ZtOFFyLVBudDZ0UVA0NjdUNGtCWmpCNkxCVFZRZ3gwQm9rUHZSY0w?oc=5",
-      "date": "2026-12-22T15:00:52.000Z",
-      "lang": "ar",
-      "titleKo": "이라크와 이란, 순례자·움라 공연자 파견 절차 촉진 논의 중",
-      "count": 1,
-      "sources": [
-        "알사아 네트워크"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "\"بغداد اليوم\" تنشر جداول الامتحانات للمرحلتين الابتدائية والمتوسطة للعام الدراسي 2026–2027",
-      "source": "바그다드 투데이 뉴스 에이전시",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TTUpoVlJwOUgxVU1WUGhuaEF2TDBLLXlXbzBCMFpyc2l3VGZkNmJ5X19VeFFpNmdwWkhoTDhsblVVYXhOSWJ4dFZ1WWVTMlNxcXB0Y3NQMERNZw?oc=5",
-      "date": "2026-12-22T14:38:18.000Z",
-      "lang": "ar",
-      "titleKo": "\"바그다드 알-야움\"이 2026-2027학년도 초등 및 중등 과정의 시험 일정을 발표했습니다.",
-      "count": 1,
-      "sources": [
-        "바그다드 투데이 뉴스 에이전시"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "وكالة بغداد اليوم الاخبارية"
-    },
-    {
-      "title": "Zaidi rejects ‘violation of Iraq’s sovereignty’ in meeting with US diplomat",
-      "source": "The New Region",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85NGs5X2dNRHBVVFRnRG8wbGxrU1dWTFNzTXVTUFBjeC1WaVRsbHJTZjcwZ3duREY2S1N3RThpUzNYNmYxVWU0V0dHOA?oc=5",
-      "date": "2026-12-22T14:30:12.000Z",
-      "lang": "en",
-      "titleKo": "자이디, 미국 외교관과의 회담에서 '이라크 주권 침해' 거부",
-      "count": 1,
-      "sources": [
-        "The New Region"
-      ],
-      "related": [],
-      "tag": "한국·외교",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The New Region"
-    },
-    {
-      "title": "Revolutionary Guards, Kataib commander killed as US targets Iranians in Iraq |",
-      "source": "The Arab Weekly",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjRtUF9TcGJodlN2d19yeEU3UGFjQmNBM3Frc0dEbTA4Mkc5Ymd3dXdfTzU1OW44SHNaTy1GRkg2ZE5LUVZSbEUzUHFNLWw2MG80VFNhTDFUMnRDTDJJX204SkhnaGlVN2FtSDVyM215VE5jVjlJelplemMxVWEwckFWQWJjczUya2lYb0V2SVJhekhUWThYVXBzYw?oc=5",
-      "date": "2026-12-22T14:11:37.000Z",
-      "lang": "en",
-      "titleKo": "미국이 이라크 내 이란인들을 겨냥하면서 혁명수비대 카타이브 사령관이 사망했다.",
-      "count": 1,
-      "sources": [
-        "The Arab Weekly"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The Arab Weekly"
-    },
-    {
-      "title": "Live - Iran blames US for Iraq strike, vows revenge for assassinations",
-      "source": "Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
-      "date": "2026-12-22T14:02:07.000Z",
-      "lang": "en",
-      "titleKo": "라이브",
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
-    },
-    {
-      "title": "Iraq oil minister opens liquefied gas storage expansion in Nineveh",
-      "source": "뉴스 영상 통신사",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkprVWhZSnBHUTVvdWVZdmhFNmU0d1I5MWtDRGlPbzlKdmh5Zmp2WDFpZDc0N3RkdjRKMnJfNGJ2RlFOeFl4REgzYVNyZ0VJUlhqYlozSk9zOGgyYWEzZEtoeXpUM05BMGtnOEpoZ253TE10X3dIUXRzMlcwSWxtYTFKd2FuY2NGblc4ejQ1bWxCMkprTDhWdXBWeUE?oc=5",
-      "date": "2026-12-22T14:02:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 석유부 장관, 니네웨 주 액화가스 저장시설 확장 개소식 개최",
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "모술",
-        "km": 375
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "أسعار صرف الدولار في العراق ليوم الثلاثاء مع إغلاق البورصة",
-      "source": "칼리마 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VT3FGVmNtYmpQTEMwcDRnV3h4dnNJb0pHYThIYkNfOUktb3pPUEpBUkJXSGRXc0RYRDg2MDRiaVJzUU9ES2NUUTE2WkNSRmsw?oc=5",
-      "date": "2026-12-22T14:00:09.000Z",
-      "lang": "ar",
-      "titleKo": "화요일 증권거래소 마감 시점 이라크 달러 환율",
-      "count": 1,
-      "sources": [
-        "칼리마 뉴스"
-      ],
-      "related": [],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "موقع كلمة الإخباري"
     }
   ],
   "alerts": [],
@@ -1046,12 +1302,12 @@
   "brief": [
     {
       "lv": "y",
-      "titleKo": "이란은 바그다드에 안전보장이사회에 항의할 것을 촉구하고 디카르 표적에 대응하겠다고 위협했다.",
+      "titleKo": "바그다드는 워싱턴에 대한 항의를 확대하고 이라크 침공을 거부합니다.",
       "line": "바그다드권 시위·집회 (바그다드) — 시내·공항 이동 지연 가능",
       "act": "시위 시간대 시내 이동 피하기",
       "km": 27,
-      "link": "https://alssaa.com/post/show/74895-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%AA%D9%87%D8%AF%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1",
-      "date": "2026-12-22T19:30:26.000Z",
+      "link": "https://www.alkhaleej.ae/2026-12-22/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "date": "2026-12-22T21:21:54.000Z",
       "more": 1
     }
   ]
