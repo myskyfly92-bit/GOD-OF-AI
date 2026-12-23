@@ -6,7 +6,7 @@
     "WHO 소식": 0
   },
   "errors": {
-    "WHO 소식": "RSS: 500 Server Error: Internal Server Error for url: https://www.who.int/rss-feeds/news-english.xml"
+    "WHO 소식": "RSS: not well-formed (invalid token): line 3, column 347"
   },
   "items": [
     {
@@ -90,5 +90,5 @@
       "donId": "2026-DON628"
     }
   ],
-  "generatedAt": "2026-12-22T22:36:40.545007+00:00"
+  "generatedAt": "2026-12-23T03:57:11.589444+00:00"
 }
