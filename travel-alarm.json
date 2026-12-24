@@ -243,19 +243,13 @@
     {
      "level": 4,
      "levelName": "여행금지",
-     "region": "일부",
-     "remark": "수도 니아메 제외 전 지역"
-    },
-    {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "니아메"
+     "region": "전체",
+     "remark": "전 지역"
     }
    ],
    "written": "",
    "levelName": "여행금지",
-   "partial": true
+   "partial": false
   },
   "NI": {
    "iso2": "NI",
@@ -594,10 +588,10 @@
    "level": 3,
    "regions": [
     {
-     "level": 1,
-     "levelName": "여행유의",
+     "level": 3,
+     "levelName": "출국권고",
      "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
+     "remark": "사바주 동부도서 지역 및 동부해안"
     },
     {
      "level": 2,
@@ -606,10 +600,10 @@
      "remark": "사바주 동부 해안"
     },
     {
-     "level": 3,
-     "levelName": "출국권고",
+     "level": 1,
+     "levelName": "여행유의",
      "region": "일부",
-     "remark": "사바주 동부도서 지역 및 동부해안"
+     "remark": "3단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -911,13 +905,19 @@
     {
      "level": 3,
      "levelName": "출국권고",
-     "region": "전체",
-     "remark": "전 지역"
+     "region": "일부",
+     "remark": "2단계 지정 지역 외 전 지역"
+    },
+    {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "수도구(카라카스), 미란다주, 라과이아주, 카라보보주, 야라쿠이주, 팔콘주, 라라주, 코헤데스주, 포르투게사주, 트루히요주, 메리다주, 누에바에스파르타주, 안소아테기주"
     }
    ],
    "written": "",
    "levelName": "출국권고",
-   "partial": false
+   "partial": true
   },
   "VN": {
    "iso2": "VN",
@@ -1071,18 +1071,24 @@
    "iso2": "BF",
    "name": "부르키나파소",
    "nameEn": "Burkina Faso",
-   "level": 3,
+   "level": 4,
    "regions": [
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "3단계 지정 지역 외 전 지역"
+    },
     {
      "level": 3,
      "levelName": "출국권고",
-     "region": "전체",
-     "remark": "전 지역"
+     "region": "일부",
+     "remark": "와가두구, 보보디울라소"
     }
    ],
    "written": "",
-   "levelName": "출국권고",
-   "partial": false
+   "levelName": "여행금지",
+   "partial": true
   },
   "BT": {
    "iso2": "BT",
@@ -1415,12 +1421,6 @@
    "level": 4,
    "regions": [
     {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "아제르바이잔 접경 5km 구간"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
@@ -1431,6 +1431,12 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "2, 4단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "아제르바이잔 접경 5km 구간"
     }
    ],
    "written": "",
@@ -1883,6 +1889,12 @@
    "level": 3,
    "regions": [
     {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "다합•샴엘셰이크지역, 카이로 등 나일강 유역 도시지역, 마르트루~지중해 유역"
+    },
+    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -1893,12 +1905,6 @@
      "levelName": "여행자제",
      "region": "일부",
      "remark": "서부사막, 시나이반도 남부 일부지역(성캐더린•타바)"
-    },
-    {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "다합•샴엘셰이크지역, 카이로 등 나일강 유역 도시지역, 마르트루~지중해 유역"
     }
    ],
    "written": "",
@@ -2106,16 +2112,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 2,
-     "levelName": "여행자제",
-     "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
      "remark": "에리트레아•에티오피아•소말리아 국경 10km 이내 접경지역"
+    },
+    {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "3단계 지정 지역을 제외한 지역"
     }
    ],
    "written": "",
@@ -2229,19 +2235,19 @@
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
-     "remark": "캄보디아-태국 국경 50km 이내,시하누크빌 시 ,캄폿 주 보코산 지역, 바벳 시, 포이펫 시,"
+     "remark": "캄보디아-태국 국경 50km 이내, 보코산 지역, 포이펫시"
     },
     {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
-     "remark": "시하누크빌 주"
+     "remark": "시하누크빌주(시하누크빌시 포함), 바벳시"
     },
     {
      "level": 1,
      "levelName": "여행유의",
      "region": "일부",
-     "remark": "2․3 단계 발령 지역 외 전 지역"
+     "remark": "2단계 3단계 발령 지역 외 전역"
     }
    ],
    "written": "",
@@ -2338,13 +2344,13 @@
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
-     "remark": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
+     "remark": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
     },
     {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
+     "remark": "3단계 지정 지역 외 전 지역"
     }
    ],
    "written": "",
@@ -2361,13 +2367,13 @@
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
-     "remark": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*)  / 노르떼 데 산딴데르(Norte de Santander) 주"
+     "remark": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
     },
     {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
-     "remark": "3단계 지정 지역을 제외한 지역"
+     "remark": "3단계 지정 지역 외 전 지역"
     }
    ],
    "written": "",
@@ -2564,6 +2570,12 @@
    "level": 3,
    "regions": [
     {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "튀니스와 수도권 지역/비제르트 주/나불 주/수스 주/모나스티르 주 마흐디아 주/스팍스 주/제르바 주"
+    },
+    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -2574,12 +2586,6 @@
      "levelName": "여행자제",
      "region": "일부",
      "remark": "1, 3단계 지정 지역을 제외한 지역"
-    },
-    {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "튀니스와 수도권 지역/비제르트 주/나불 주/수스 주/모나스티르 주 마흐디아 주/스팍스 주/제르바 주"
     }
    ],
    "written": "",
@@ -2593,6 +2599,12 @@
    "level": 3,
    "regions": [
     {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
+    },
+    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
@@ -2603,12 +2615,6 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "2,3단계 및 특별여행주의보 지정 지역을 제외한 지역"
-    },
-    {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "빙괼, 바트만, 시이르트, 시르나크, 하카리, 시리아의 국경 10km 이내 지역"
     }
    ],
    "written": "",
@@ -2770,6 +2776,23 @@
    "levelName": "출국권고",
    "partial": true
   },
+  "PT": {
+   "iso2": "PT",
+   "name": "포르투갈",
+   "nameEn": "Portugal",
+   "level": 1,
+   "regions": [
+    {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "전체",
+     "remark": "전 지역"
+    }
+   ],
+   "written": "",
+   "levelName": "여행유의",
+   "partial": false
+  },
   "PL": {
    "iso2": "PL",
    "name": "폴란드",
@@ -2834,18 +2857,6 @@
    "level": 4,
    "regions": [
     {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
-    },
-    {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "팔라완섬 2단계 지역(아볼란, 나라, 케손) 이남, 민다나오섬 일부(2단계 및 4단계 지역 제외)"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
@@ -2856,6 +2867,18 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "수빅시, 보라카이섬, 보홀섬, 세부막탄섬(라푸라푸시)"
+    },
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "민다나오의 잠보앙가, 술루‧바실란 타위타위 군도"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "팔라완섬 2단계 지역(아볼란, 나라, 케손) 이남, 민다나오섬 일부(2단계 및 4단계 지역 제외)"
     }
    ],
    "written": "",
@@ -2880,5 +2903,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-12-23T07:56:26.055832+00:00"
+ "generatedAt": "2026-12-24T07:56:46.937075+00:00"
 }
