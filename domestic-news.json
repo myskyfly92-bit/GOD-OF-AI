@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-23T01:13:28.394Z",
+  "generatedAt": "2026-12-25T01:12:25.147Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "감염병 환자 병상, AI가 추천하고 시·도가 결정한다",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yYUM4aGdWS2YwWldxWG43a3ExY2llQkZGMUlGd2RCRDIxZHcwNDlrYmRiaG5qOUZEMG5ielkzVzJ4Z1A0bC1KTFZ5ZWJUR3FuY1BmQ1huZ012Q0IzSkNlWFJXLWxCNENrekVBYjRn?oc=5",
-      "date": "2026-12-23T00:42:37.000Z",
-      "summary": "간호사신문"
-    },
-    {
-      "title": "요양병원 6곳, 의료관련감염병 관리 우수기관 선정",
-      "source": "의료&복지뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMXlTNFVNQTNpeDFyV0pMUm9FMmRTQ0k0ZHFvRlRqbmE0WlduYjNtNFJXT0hzQmdIV1N6RklCLVRZbVZkYW4ya0p1dTFpVmtJODkyU0F3RXFvOVhTNFBNREd6WG13Z1lVUGdZ?oc=5",
-      "date": "2026-12-22T23:01:00.000Z",
-      "summary": "의료&복지뉴스"
-    },
-    {
-      "title": "질병관리, AI로 선제 대응한다",
-      "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zeFBNZ1pxN05yZ0pRZXRrQWozWGJ2NFpXdFFoblo2SFRVdkVXRlF2OHZkRWxJQnhWOG5TTmhFeGlTYllLTzlYNk5uRjRWczkza3VqZ3Z3N21hVzJRV2FaWFlWNVBNWEJTYnc?oc=5",
-      "date": "2026-12-23T00:41:57.000Z",
-      "summary": "병원신문"
-    },
-    {
-      "title": "의료취약지 병원 한자리에…필수의료 지원 확대 모색",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByeXlYMjlJanNMYmc0Y21fRURtTVhOMXd1Y1lkUTNZQ3VPaThJQ1dfdWpoLXZ2U0tyeFRidWpGcGpRT1FyWG9QOTh1ZUJGNGJRYkM2UXVSUEFsSXJzQXQwSEV2cWh5bGhIdEE?oc=5",
-      "date": "2026-12-23T00:33:27.000Z",
-      "summary": "의학신문"
-    },
-    {
-      "title": "연명의료 유보·중단 임종 말기로 조정···사전돌봄계획 도입",
-      "source": "메디칼업저버",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVllTV2RVYXFYNE5ZNzB2XzZCUklhX1AzNmwzcFVWcTIxV3dvc2Q4cG1walNLVlU4dkdERkQ0SER3LWZXMkVRN1I2V2FYYzNKRnRseEhoWVFqSmVQQklVbktHS3lRR3Q1OEdF?oc=5",
-      "date": "2026-12-22T21:05:06.000Z",
-      "summary": "메디칼업저버"
-    },
-    {
-      "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합)",
+      "title": "[건강포커스] \"안전한 의료 조언했던 AI, 환자 반박에 권고 철회\"",
       "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NnN4dldQRS1lTU40WGFnbkpsdkZoenVsZnY1aFNKUFUyS3c2V29QQTU4R3RicVdsYS1vWUtmUS1rY3BWa3JKc3dMUzlfVlpob01qVE1EUER6MFXSAWBBVV95cUxOdUZEZHBKLWpXRlU0NkEtdVExUGd2YnpBY2JaMVZpNmRGYjFCVGNac3hPWnVtWE12bFhGMlljVVdnZXBYLXdISHh0ZXl0Rkh4Uk5NSDNIcEtZeThtLUEtR1Y?oc=5",
-      "date": "2026-12-22T23:06:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wTWhMcEZPb04tYU5OcF80S01jdG03eVp1Qm5fN2htZXZ1Ty1EX2NmczZtcks4WWlXZlhPR1lKRjNGUklsRU5Qa2pqQk1WdGVkUUw1MEFPUzVYaXPSAWBBVV95cUxPa3FhNHlyQUhrTmJvQnlmelg1TW1UQ1EwS29UX3FGQ3BRZ1BYNzVCSFFnZmdKNGlzWFlKSHVJa3RqSUpDempNcENFaktObTFiUnlVWU5QQXFJSkdxRncyTzI?oc=5",
+      "date": "2026-12-24T19:00:01.000Z",
       "summary": "연합뉴스"
     },
     {
-      "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 정체",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lOE91V0RrZVBLcDllUW5fLXpBcEZsaDZRYjhPOGlfMEU2aDFPZEE4X3FiWlN1STFSOF9XRDgxeGhCUW1TcjZIYlFUejk3X1pVQzE3RUZBQlM1b0dlY2hWb0kyY0RKWXc?oc=5",
-      "date": "2026-12-23T00:20:00.000Z",
-      "summary": "연합뉴스TV"
+      "title": "우리아이들의료재단·김안과병원, 소아진료 협력 확대",
+      "source": "의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCMnNORy10aGtrRTFGSzNZX2Y1OU4xenlDalVNUE5scGxXXzUtVlJGSnhYcFZsdUVSYnB2cEw5WTU1ekNJR0t4U3JRTDNBb3pfTXMydVpWME80WU1aTVpIMDhqVlVCc2d1enc?oc=5",
+      "date": "2026-12-24T21:00:00.000Z",
+      "summary": "의학신문"
     },
     {
-      "title": "한국보건의료연구원·사회복지공동모금회 등 18개 기관 원주로⋯ “강원, 국민건강 지키는 보건의료 중심지로”",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcHNOU1dfc0lHcFdUc3JoZjd0VW9sV1NEbDh4TlZvci1oaS1xZkkwWEl5Z0NvVzNtNU1OdzVQX1NlRnRxUnBRUWMyMlg5WUZ6OEhZWnpiWlhxSVE?oc=5",
-      "date": "2026-12-23T01:00:02.000Z",
-      "summary": "강원일보"
-    },
-    {
-      "title": "\"AI로 감염병 조기 감지·200일 내 백신 개발\"…질병청, AX 전략 수립",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2VjhibkJWOXNFb1JyOWtLS1p6dGpqSF9ZNVgzTnAxT01MMGxyZ1pqdEx1bi10V1JtNkpfaVNWd3d4cjItMWZGeHdnaHZrRlJwNHJkbzZ2QnpQX042VW4yVzV5dzlod3Q0TFHSAW9BVV95cUxPcGJyVzRFdTlpa2hjSVB2Y0xMWEcxLXE5MEhFZjJXeTk3TlQ5azFySnBMRDJ1cnlZTy1IYUVZYW1LSWVJOWhvR0x5U2diR1hmNktId2lXUmZCOWxYOFBacDF2bWNhQlg2QlVRdk5seUU?oc=5",
-      "date": "2026-12-23T01:02:40.000Z",
-      "summary": "머니투데이"
-    },
-    {
-      "title": "질병관리청, 감염병 감시·예측부터 방역·만성질환 관리까지 AI 전환",
-      "source": "팍스메디컬뉴스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nbFJFS2RmS2YxYlZYMmx5NENYTExaWmtORGxXS2RtNHpKS2o4Z0daNy1IcXZNTndZUzc0Z1ZkdmVtREhLbkxoZl9vd2xmMk56MUc3NmxpOXVqVWQ1UXlCaDEzR01rMTNuYzhyTlpoeF8?oc=5",
-      "date": "2026-12-23T00:39:35.000Z",
-      "summary": "팍스메디컬뉴스"
-    },
-    {
-      "title": "보건의료연구원은 원주, 의약품안전관리원은 청주로",
+      "title": "프리필드시린지는 약일까 의료기기일까",
       "source": "히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LNWg1aFMxejVtb3lKYUFlOUVwbWh3d1FuYW9GQzZuOTV3QkdSRzMyWWxLWGZXaVdWdmF5OVN0VUFXMGN1VHNfUHptbkotTlRKZjE4SV93Z3N0TlZlZnpjVkIyRUl5bUotMWQ0?oc=5",
-      "date": "2026-12-23T01:03:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fNDJYYmtrRnhscm1UaGFVTzdTdUItbm1reklrNVdHeTJmbHNIQlhrbThnbUFLc0ZtQ2ZrOE5DVUdqekxEbHpLN1lUYjRWYnZYTW9wUDItRGVrZlUxeWNJcnFONVprS1BRY3Rj?oc=5",
+      "date": "2026-12-24T21:03:00.000Z",
       "summary": "히트뉴스"
     },
     {
-      "title": "디엠쉽핑·타이쿤쉽핑, 부산해사고 산학 장학생에 장학금 전달",
-      "source": "해사신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUWdjbGs2MmZpeWlEYi1QbWJVbHRJY25vbUlVSDF1QUdWcEJuTGlMcGs0QnhyWGc5N0hRa1FYaENuTGk5dXBkRkZfbnc2Y1c1bzViS05qWlJ5UFBkbWNRdEl6Mk1HVG9ObTc4?oc=5",
-      "date": "2026-12-22T23:41:00.000Z",
-      "summary": "해사신문"
+      "title": "인천서 교통사고 잇달아…6명 부상",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13UVBXSGhkR05ldnNFTnhaNkNQTFdjTEVvOW1HcFhRQlNSNjFTZm9JX0NNQzZZNV9qTHdQSXRSdTN2cW1OcDdqb0tjQkV2NUFJcEI0REpmNDh6WTQ?oc=5",
+      "date": "2026-12-25T00:45:00.000Z",
+      "summary": "KBS 뉴스"
+    },
+    {
+      "title": "바이오·의료·헬스케어 투자 양극화…‘폐업 급증’",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40S0EtMmExNmhNV3NJeXBucTRLaVZvUW02eXJhVEgwdXRDOVdOMHl2X3NwU3BZZmFGLTdyclhmbHRickhfRHc1X2NzN2VpRFRsWWl0azVBN3BtZnFjWVNqV1FDNW9lVmRF?oc=5",
+      "date": "2026-12-24T21:33:00.000Z",
+      "summary": "데일리메디"
+    },
+    {
+      "title": "[분석] 의료취약지 중증진료 부족 응답 79.8%…수도권 비취약지와 54.5%p 차",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56VjZGUTViNkxULWg0bTNFemVodi1OX21nRkMzRU14Tmxfb0lOYmY2QXlwSkJKZTBiS1VlSmRkUXBfNERUcmJxVUxUNEZ0WnZlLXUtQnhwTmJTUWFMbW9CaWdlbmc?oc=5",
+      "date": "2026-12-24T21:06:47.000Z",
+      "summary": "메디포뉴스"
+    },
+    {
+      "title": "RSV 감염증 표본감시기관 입원환자 500명 넘어",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSUFSZ013dlBtTUpBcEZDcmpvVjRuSGlBS0lCUHJTWWxtQnRrVWxXUjRjcnhmQjU5dkk2RjBBRl9kYjRIQk9JVWpnejdrazBSdlB4V29OTVBjN2NPV2lFcHJOZW9JV0ljclFEYVBNci00SHVHdHdDVQ?oc=5",
+      "date": "2026-12-25T00:59:05.000Z",
+      "summary": "부산일보"
+    },
+    {
+      "title": "우리은행, 베트남 현지법인서 10억 원대 금융사고",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lekVIUVdaclB6Z1NyeGhVQUk4bzVKVHEzV0NrbUVnaHF5RU94SGpvc01LaGtaTDgycjFCWkF2UUdlaGxNWl9pUkoweUt0YlAtZWx1Um1paDhlZDZzX2t1UDM3eGFhdEk?oc=5",
+      "date": "2026-12-24T15:41:00.000Z",
+      "summary": "연합뉴스TV"
+    },
+    {
+      "title": "이 대통령, 진도 인근 선박 충돌 사고에 “해양오염 확산 방지 총력” 지시",
+      "source": "경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9idk5SbUMtLXlZV1k2eGQyQlZxRUZRX3dHLVFscU1kVDlVcWVrWWdhSzZFMUQzNFNUV0o0Tkg3NTNMRXAwVXFOUXByVGQ1akJPWkk0bW5oY2lld9IBX0FVX3lxTE5QNTAxclZ6Zy1yYW9USnRZQ2pSWXE4MUhpZTE5NTBLSW52N0c0T0xMTFMwNkVXcU9sM3BYazRQTmdxaDVHcEdWLWJYN3pNaXBrTDdKazQ0ZzkzZ3gxZUQw?oc=5",
+      "date": "2026-12-24T22:07:00.000Z",
+      "summary": "경향신문"
+    },
+    {
+      "title": "고려대 의대 예방의학교실, 역사 심포지엄 개최",
+      "source": "MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiZC1qa1R5RkhCZVN0UlZHMHVtV09UblY1V1Z3SktVQVVuN1kyQnlVdXByOFhySWhPWmdNc0NGb2xNbm1MaG9rOVh5cVhZb3BHc2V0eXlPcw?oc=5",
+      "date": "2026-12-24T12:20:00.000Z",
+      "summary": "MEDI:GATE NEWS"
+    },
+    {
+      "title": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표",
+      "source": "한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wRVh6NG9WVUROVTR5ZllxWkd6Z3BDY3hCaHptT040Tmxic2RlUzEwY2VTckd4TUNNMzNOTld4ZEpacVJ3NEZuMmJWb1I5MHd2ZE9MdUhkb3FwNWNzUGc?oc=5",
+      "date": "2026-12-24T18:56:46.000Z",
+      "summary": "한국방송뉴스"
+    },
+    {
+      "title": "성탄절 인천서 교통사고 잇따라…신호위반 승용차에 탑차 전도",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TNlRXNWJzaWNMU0hOS2hZX0kxckJ1QTlhWnFBYmFhcmlhU1RhcjJpRVFWMjdhQm9YZlBYSDhWUVktdVJBekp5MDVsUHpKTXJnMjQwWF9rTkRQV2PSAWBBVV95cUxNS2Z5VWNCZXR6OUVMalR6cjVIalJ1UlBpR1BUSGxQR21UNHFlNEhUeXNMS2VwUlVtcnA2anBkX3NBRDg4WWpMT3hNVXVJd3FLNXAyMWZCZ1piS1owU3g2cmU?oc=5",
+      "date": "2026-12-24T23:34:44.000Z",
+      "summary": "연합뉴스"
     }
   ]
 }
