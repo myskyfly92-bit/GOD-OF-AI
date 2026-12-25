@@ -1,20 +1,462 @@
 {
-  "generatedAt": "2026-12-25T06:25:38.462Z",
+  "generatedAt": "2026-12-25T14:54:23.366Z",
   "items": [
     {
-      "title": "«الكتائب» تخطط لـ«شل بغداد»",
-      "source": "아샤르크 알아우사트",
-      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5356292-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D9%80%D8%B4%D9%84-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
-      "date": "2026-12-25T03:06:34.000Z",
+      "title": "Five Killed In Iraq Militia Incident As Authorities Dispute Cause",
+      "source": "Arise News",
+      "link": "https://www.arise.tv/five-killed-in-iraq-militia-incident-as-authorities-dispute-cause/",
+      "date": "2026-12-25T14:39:16.000Z",
+      "lang": "en",
+      "titleKo": "이라크 민병대 사건에서 당국 분쟁 원인으로 5명 사망",
+      "url": "https://www.arise.tv/five-killed-in-iraq-militia-incident-as-authorities-dispute-cause/",
+      "body": "Five people have died after vehicles linked to an Iran-backed militia caught fire south of Baghdad, although Iraqi authorities dispute claims of an attack.\nAt least five people have been killed in an incident involving vehicles belonging to the Iran-backed Kataib Hezbollah militia in southern Iraq, as authorities investigate the circumstances surrounding the incident. Two security sources described the development as an attack, but Iraqi officials said they had found no evidence that an airstrike had taken place.\nThe incident occurred on Thursday, December 24, in Jurf al-Sakhar, an area approximately 60 kilometres south of Baghdad that has long been associated with Kataib Hezbollah. The vehicles reportedly caught fire near an oil pipeline, although the precise cause of the blaze had not been established.",
+      "bodyKo": "이라크 당국이 공격 주장에 대해 이의를 제기하고 있지만 이란이 지원하는 민병대와 연계된 차량에 연결된 바그다드 남부에서 화재가 발생해 5명이 사망했습니다.\n이라크 남부에서 이란의 지원을 받는 카타이브 헤즈볼라 민병대 소속 차량과 관련된 사고로 최소 5명이 사망했다고 당국이 사건 주변 정황을 조사하고 있다. 두 명의 보안 소식통은 이번 사건을 공격으로 묘사했지만 이라크 관리들은 공습이 일어났다는 증거를 찾지 못했다고 말했습니다.\n사건은 12월 24일 목요일 카타이브 헤즈볼라와 오랫동안 연관되어 온 바그다드에서 남쪽으로 약 60km 떨어진 지역인 Jurf al-Sakhar에서 발생했습니다. 차량에서 송유관 근처에서 불이 붙은 것으로 알려졌지만, 정확한 화재 원인은 밝혀지지 않았습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Arise News"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Arise News"
+    },
+    {
+      "title": "Iraq Protest",
+      "source": "Bluefield Daily Telegraph",
+      "link": "https://www.bdtonline.com/sports/college_sports/iraq-protest/image_f8678255-5ac8-56fb-98c1-9afef8f47385.html",
+      "date": "2026-12-25T14:19:39.000Z",
+      "lang": "en",
+      "titleKo": "이라크 시위",
+      "url": "https://www.bdtonline.com/sports/college_sports/iraq-protest/image_f8678255-5ac8-56fb-98c1-9afef8f47385.html",
+      "body": "Iraqi security forces stand guard as supporters of the Iran-backed Kataib Hezbollah militia gather near a mosque on Palestine Street to protest an airstrike in southern Iraq, in Baghdad, Iraq,",
+      "bodyKo": "이라크 바그다드에서 이란의 지원을 받는 카타이브 헤즈볼라 민병대의 지지자들이 이라크 남부에 대한 공습에 항의하기 위해 팔레스타인 거리의 모스크 근처에 모이고 있는 가운데 이라크 보안군이 경비를 서고 있습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Bluefield Daily Telegraph"
+      ],
+      "related": [],
+      "tag": "시위·통제",
+      "impact": {
+        "lv": "g",
+        "line": "시위 소식 — 장소 확인 필요",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Bluefield Daily Telegraph"
+    },
+    {
+      "title": "이라크 영해에서 드론 공격을 받은 유조선이 추가로 발생했습니다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeGNpQnBSakJYYnhNbUNWc3pFOEJhUzFzNXBzVVRaT1RuS2VycFRBblloSlNFdHhMWllkblR2czcwVWdiWlQtU1JfZXNIZlYyay1oY0NQOUhsSVpTajdSNE9ZS2NHX2xKRk9RVWRzNWsycFZzVDJnWHl0SjZxdmlTLXJsLTQ3U0FIdW0waQ?oc=5",
+      "date": "2026-12-25T13:47:57.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 영해에서 드론 공격을 받은 유조선이 추가로 발생했습니다.",
+      "count": 14,
+      "sources": [
+        "Arab Times Kuwait News",
+        "Iran International",
+        "The New Arab",
+        "ClashReport",
+        "The Arab Weekly",
+        "Vietnam.vn"
+      ],
+      "related": [
+        {
+          "titleKo": "유조선 공격에 대한 이라크 계획 항의이란 대사관 밖에서",
+          "source": "Arab Times Kuwait News",
+          "link": "https://www.arabtimesonline.com/news/iraqis-plan-protest-outside-iranian-embassy-over-attacks-on-oil-tankers/"
+        },
+        {
+          "titleKo": "이라크인, 유조선 공격에 대해 바그다드 주재 이란 대사관에 항의 촉구",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202612255901"
+        },
+        {
+          "titleKo": "이란 강경파, 바그다드에 대한 처벌로 이라크 유조선 공격",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202612249004"
+        },
+        {
+          "titleKo": "이라크인, 유조선 공격에 이란 대사관 밖에서 항의",
+          "source": "The New Arab",
+          "link": "https://www.newarab.com/news/iraqis-protest-outside-iran-embassy-over-attacks-tankers"
+        },
+        {
+          "titleKo": "이라크, 바스라 인근 유조선 공격으로 7억 달러 이상의 손실 발생",
+          "source": "ClashReport",
+          "link": "https://clashreport.com/world/articles/iraq-says-tanker-attacks-near-basra-have-cost-it-more-than-700-million-n88dj1q2om"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Vietnam.vn"
+    },
+    {
+      "title": "Economic, security barriers threaten Iraq’s pledge to end displacement by 2027",
+      "source": "The New Region",
+      "link": "https://thenewregion.com/posts/7522",
+      "date": "2026-12-25T13:46:54.000Z",
+      "lang": "en",
+      "titleKo": "경제, 안보 장벽으로 인해 2027년까지 난민을 종식시키겠다는 이라크의 약속이 위협받고 있습니다.",
+      "url": "https://thenewregion.com/posts/7522",
+      "body": "More than half a million displaced Iraqis remain in the Kurdistan Region, where limited employment opportunities in their areas of origin, security screening, and inadequate public services continue to hinder their return.\nSULAIMANI, Kurdistan Region of Iraq - Along the crowded streets of Sulaimani, 18-year-old Fahd Muslih spends his days selling balloons to help his brother cover rent and living expenses. Originally from Ramadi, in western Iraq, he left school and moved north to the Kurdistan Region in search of work. The brothers now rent a house for 200,000 Iraqi dinars (around $130) a month.\nReturning to their hometown would mean leaving behind the limited livelihood they have established in the Kurdistan Region for a place where employment opportunities remain scarce.\n&ldquo;I am from Ramadi, but job opportunities are few there and here they are better,&rdquo; Muslih told The New Region. &ldquo;My brother and I are living in Sulaimani for work; our family are living in Ramadi.&rdq",
+      "bodyKo": "50만 명 이상의 이라크 난민이 쿠르드 지역에 남아 있으며, 출신 지역의 제한된 고용 기회, 보안 검색, 부적절한 공공 서비스로 인해 귀환이 계속 방해받고 있습니다.\n이라크 쿠르드 지역 술라이마니 - 18세의 파드 무슬리(Fahd Muslih)는 술라이마니의 혼잡한 거리에서 형의 임대료와 생활비를 충당하기 위해 풍선을 팔며 하루를 보낸다. 원래 이라크 서부의 라마디 출신인 그는 학교를 그만두고 일자리를 찾아 북쪽의 쿠르디스탄 지역으로 이주했습니다. 형제들은 현재 한 달에 20만 이라크 디나르(약 130달러)에 집을 임대하고 있습니다.\n고향으로 돌아온다는 것은 그들이 쿠르드 지역에서 확립한 제한된 생계를 고용 기회가 여전히 부족한 곳으로 떠나는 것을 의미합니다.\nMuslih는 The New Region에 “저는 Ramadi 출신이지만 그곳에서는 취업 기회가 거의 없고 여기가 더 좋습니다.”라고 말했습니다. “남동생과 저는 일 때문에 술라이마니에 살고 있고, 우리 가족은 라마디에 살고 있습니다.&rdq",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "The New Region"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "라마디",
+        "km": 125
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "Iraq’s Al-Zaidi Reveals Assassination Threats Amid Jurf al-Sakhar Tensions - ASHARQ AL-AWSAT English",
+      "source": "ASHARQ AL-AWSAT English",
+      "link": "https://english.aawsat.com/arab-world/5356808-iraq%E2%80%99s-al-zaidi-reveals-assassination-threats-amid-jurf-al-sakhar-tensions",
+      "date": "2026-12-25T13:37:42.000Z",
+      "lang": "en",
+      "titleKo": "이라크 알 자이디, 주르프 알 사카르 긴장 속에 암살 위협 폭로 - ASHARQ AL-AWSAT",
+      "url": "https://english.aawsat.com/arab-world/5356808-iraq%E2%80%99s-al-zaidi-reveals-assassination-threats-amid-jurf-al-sakhar-tensions",
+      "body": "Iraqi Prime Minister Ali al-Zaidi revealed on Friday that he had received threats, with some plotting his assassination, insisting that this would not deter him from implementing his government’s agenda. His remarks came amid renewed tensions in Jurf al-Sakhar, in northern Babil province, conflicting accounts of an explosion in the area and escalating disagreements between the government and Kataib Hezbollah.\n“Some are considering assassinating me, and this strengthens my determination rather than weakening it,” al-Zaidi said in a video released by his media office on the occasion of Christmas.\nHe added that challenges and threats would only strengthen the government’s resolve to pursue its agenda, without identifying those believed to be plotting his assassination.\nAl-Zaidi renewed his pledge to bring uncontrolled weapons under state authority within the next six months and sever armed factions’ ties with the Popular Mobilization Forces (PMF).",
+      "bodyKo": "알리 알 자이디 이라크 총리는 금요일 자신이 암살을 계획하는 등 위협을 받았다고 밝혔으며, 이것이 그의 정부 의제 이행을 방해하지 않을 것이라고 주장했습니다. 그의 발언은 바빌 북부 주르프 알 사카르에서 다시 긴장이 고조되고 이 지역 폭발에 대한 설명이 상충되고 정부와 카타이브 헤즈볼라 사이의 불일치가 고조되는 가운데 나왔습니다.\n알자이디는 자신의 미디어 사무실이 크리스마스를 맞아 공개한 영상에서 \"어떤 사람들은 나를 암살할 것을 고려하고 있는데 이것이 내 결단력을 약화시키기보다는 강화시켜준다\"고 말했다.\n그는 도전과 위협은 자신의 암살을 계획하고 있다고 여겨지는 사람들을 식별하지 못한 채 정부의 의제를 추구하려는 정부의 결의를 강화할 뿐이라고 덧붙였습니다.\n알자이디는 향후 6개월 이내에 통제되지 않는 무기를 국가 당국에 복속시키고 인민동원군(PMF)과 무장세력의 관계를 끊겠다는 약속을 재차 밝혔습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "ASHARQ AL-AWSAT English"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "힐라(바빌)",
+        "km": 81
+      },
+      "sourceOrig": "ASHARQ AL-AWSAT English"
+    },
+    {
+      "title": "Iraq Seizes 74 Rockets Left by ISIS - Fana News -",
+      "source": "Fana News -",
+      "link": "https://www.fananews.com/language/en/iraq-seizes-74-rockets-left-by-isis/",
+      "date": "2026-12-25T12:48:58.000Z",
+      "lang": "en",
+      "titleKo": "이라크, ISIS가 남긴 로켓 74개 압수 - Fana News -",
+      "url": "https://www.fananews.com/language/en/iraq-seizes-74-rockets-left-by-isis/",
+      "body": "Baghdad, December 25 (QNA) – The Iraqi Ministry of Defense announced today the seizure of a munitions cache...\nDevelopment Bank Approves Loans Worth More Than RO 1.7 Billion\nJordan’s Q2 2026 GDP Expands 3.0%, Outperforming Regional Headwinds, International Forecasts\nIn a statement, Iraqi Ministry of Defense Spokesperson Major General Yahya Rasool Abdullah said that a force affiliated with the Salah Al Din Operations Command had located the rocket cache based on precise intelligence information.\nHe noted that security forces continue to conduct search and inspection operations to uncover caches of weapons, ammunition and remnants of war, and prevent their use in acts threatening the security of citizens and the stability of the country.\nThe operation comes as part of the Iraqi authorities’ efforts to enhance security and stability and ensure that weapons remain exclusively under state control, amid intensified security and intelligence operations across several governorates to seize unl",
+      "bodyKo": "바그다드, 12월 25일(QNA) – 이라크 국방부는 오늘 군수품 보관소를 압수했다고 발표했습니다.\n개발은행, RO 17억 달러 이상의 대출 승인\n요르단의 2026년 2분기 GDP는 3.0% 증가하여 지역 역풍, 국제 예측을 능가했습니다.\n이라크 국방부 대변인 야히아 라술 압둘라(Yahya Rasool Abdullah) 소장은 성명을 통해 살라 알 딘 작전사령부 소속 부대가 정확한 정보 정보를 바탕으로 로켓 캐시를 찾아냈다고 말했습니다.\n그는 보안군이 무기, 탄약 및 전쟁 잔재의 은닉처를 찾아내고 시민의 안전과 국가의 안정을 위협하는 행위에 사용되는 것을 방지하기 위해 계속해서 수색 및 검사 작업을 수행하고 있다고 언급했습니다.\n이번 작전은 여러 주에 걸쳐 보안 및 정보 작전이 강화되는 가운데 보안과 안정성을 강화하고 무기가 독점적으로 국가 통제 하에 있도록 보장하려는 이라크 당국의 노력의 일환으로 이루어졌습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Fana News -"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Fana News -"
+    },
+    {
+      "title": "الكهرباء: إنتاج العراق يبلغ 19 ألف ميغاواط والطلب يصل إلى 60 ألفاً",
+      "source": "모와진 뉴스 통신사",
+      "link": "https://www.mawazin.net/Details.aspx?jimare=299676",
+      "date": "2026-12-25T12:48:06.000Z",
       "lang": "ar",
-      "titleKo": "'팔랑게', '바그다드 마비' 계획",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5356292-%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D9%80%D8%B4%D9%84-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
-      "body": "تعتزم «كتائب حزب الله» العراقية خلال الأيام القليلة المقبلة حشد نحو ألفي سيارة تجوب مناطق متفرقة من بغداد، في تحرك توعدت الحكومة بالتصدي له، وترى مصادر\nوقال مسؤول من فريق رئيس الوزراء علي الزيدي إن الحكومة أعدت خطة مرنة للتعامل مع محاولات الفصائل التصعيد، تشمل اتخاذ «إجراءات صارمة» بحق عناصر وصفها بـ«غير المنضبطة» من المنتمين لـ«الكتائب».\nوبعد مقتل عناصر في «الحرس الثوري» الإيراني في محافظة ذي قار، الاثنين الماضي، طلب مسؤولون في قيادة «الكتائب» من فصائل مسلحة، بما فيها المنضوية في تحالف «الإطار التنسيقي»، المشاركة في حملة تهدف إلى «الدفاع عن وجود المقاومة الإسلامية في العراق» التي تواجه ضغوطاً أميركية وحكومية متزايدة، وفق المصادر.\nوقال مسؤول أمني عراقي لـ«الشرق الأوسط» إن خطة «الكتائب» التي يبدو أنها نسخة محدَّثة من تكتيكات «حزب الله» اللبناني، تفتح الشارع على احتمالات خطيرة، مرجحاً أن «يؤدي نشر هذا العدد من المركبات إلى قطع طرق ومحاور، بينما تزداد فرص الاحتكاك مع قوات الأمن».",
+      "titleKo": "전기: 이라크의 생산량은 19,000MW에 달하고 수요는 60,000MW에 이릅니다.",
+      "url": "https://www.mawazin.net/Details.aspx?jimare=299676",
+      "body": "سياسية أمنية اقتصاد محلية دنيا و سمارت رياضة تقارير عالم النوافذ فيديو انفوجرافيك آراء",
+      "bodyKo": "정치, 안보, 경제, 지역, 세계와 스마트, 스포츠, 리포트, 월드오브윈도우, 영상, 인포그래픽, 오피니언",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "모와진 뉴스 통신사"
+      ],
+      "related": [],
+      "tag": "전력·생활",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة موازين نيوز"
+    },
+    {
+      "title": "Iraqi forces seize 100 rockets in Al-Anbar and Saladin",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/en/Security/Iraqi-forces-seize-100-rockets-in-Al-Anbar-and-Saladin",
+      "date": "2026-12-25T11:29:18.000Z",
+      "lang": "en",
+      "titleKo": "이라크군, 알안바르·살라딘서 로켓 100발 탈취",
+      "url": "https://shafaq.com/en/Security/Iraqi-forces-seize-100-rockets-in-Al-Anbar-and-Saladin",
+      "body": "Shafaq News- Al-Anbar/ Saladin Iraqi security forces on Friday seized 100 rockets in the provinces of Al-Anbar and Saladin, along with explosive devices in Maysan, the Interior and Defense ministri\nIn Saladin, a unit of the army's 95th Infantry Brigade found a cache of 74 Grad rockets, each three meters long, left behind by ISIS in the Jazirat Al-Siniya area. Army units continued searching for hidden weapons and war remnants to prevent their use in attacks.\nIn Al-Anbar, police found 26 rockets in a desert area after a resident reported them to the 911 emergency line, according to the Interior Ministry. Bomb disposal experts removed the rockets, and no casualties or damage were reported.\nIn the southern province of Maysan , bomb disposal teams seized and defused several explosive devices as part of the \"Fist of Justice\" security operation launched in the province this week.",
+      "bodyKo": "Shafaq News- 알 안바르/살라딘 이라크 보안군은 금요일 알 안바르와 살라딘 지역에서 로켓 100개와 마이산에서 폭발 장치를 압수했습니다.\n살라딘에서는 육군 제95보병여단 소속 부대가 ISIS가 자지라트 알 시니야(Jazirat Al-Siniya) 지역에 두고 간 길이 3미터짜리 그라드 로켓 74개의 보관함을 발견했습니다. 육군 부대는 공격에 사용되는 것을 방지하기 위해 숨겨진 무기와 전쟁 잔재를 계속 검색했습니다.\n내무부에 따르면 알안바르에서는 주민이 911 긴급전화에 신고한 후 경찰이 사막 지역에서 로켓 26개를 발견했다고 한다. 폭탄 처리 전문가들이 로켓을 제거했으며, 인명 피해나 피해는 보고되지 않았습니다.\n남부 마이산(Maysan) 지방에서는 이번 주 이 지역에서 시작된 \"정의의 주먹(Fist of Justice)\" 보안 작전의 일환으로 폭탄 처리반이 여러 개의 폭발 장치를 압수하고 해체했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "안바르",
+        "km": 198
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Iraq's Christian Population Falls to 150,000 Amid Continued Emigration",
+      "source": "Kurdistan24",
+      "link": "https://www.kurdistan24.net/en/story/962706",
+      "date": "2026-12-25T10:56:13.000Z",
+      "lang": "en",
+      "titleKo": "지속적인 이민으로 이라크 기독교인 인구 15만 명으로 감소",
+      "url": "https://www.kurdistan24.net/en/story/962706",
+      "body": "Once a prominent part of Iraq's religious and cultural landscape, the Christian community has been reduced to a fraction of its former size.\nERBIL (Kurdistan24) &ndash; Iraq's Christian community is facing an increasingly uncertain future, with decades of political instability, security challenges, and continued emigration contributing to a dramatic decline in its population, particularly since 2014.\nSpeaking to Kurdistan24, Christian activist Salwan Farid said Christians in Iraq do not feel completely safe, adding that their ability to live freely and practice their traditions has been affected by the country's political and security situation.\n\"Today, Christians in Iraq do not feel completely safe. The formation of Christian militias is also a distortion of the Christian faith,\" Farid said.",
+      "bodyKo": "한때 이라크의 종교 및 문화 경관에서 두드러진 부분을 차지했던 기독교 공동체는 이전 규모의 일부로 축소되었습니다.\nERBIL(쿠르디스탄24) – 이라크의 기독교 공동체는 수십 년간의 정치적 불안정, 안보 문제, 지속적인 이민으로 인해 특히 2014년 이후 인구가 급격히 감소하는 등 점점 더 불확실한 미래에 직면해 있습니다.\n기독교 활동가 살완 파리드(Salwan Farid)는 Kurdistan24와의 인터뷰에서 이라크의 기독교인들이 완전히 안전하다고 느끼지는 않는다고 말했습니다. 또한 그들의 자유롭게 생활하고 전통을 실천하는 능력은 국가의 정치 및 안보 상황에 의해 영향을 받았다고 덧붙였습니다.\n“오늘날 이라크의 기독교인들은 완전히 안전하다고 느끼지 않습니다. 기독교 민병대의 조직은 또한 기독교 신앙을 왜곡하는 것입니다.”라고 Farid는 말했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Kurdistan24"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "에르빌",
+        "km": 338
+      },
+      "sourceOrig": "Kurdistan24"
+    },
+    {
+      "title": "이라크 총리, 6개월 내 비통제 무기 문제 종식 선언…인민동원군 계파 분리도 추진",
+      "source": "뉴스N연합",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrNjVFWnZYanBCeUxGWW1lUFJFZHplMnlmTHhHU0ZTY014blh5a2NVVnpIZFRjei1RakRjUUhUV0pqbV9Xazlhb2xZYTZfeHc?oc=5",
+      "date": "2026-12-25T10:44:40.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 총리, 6개월 내 비통제 무기 문제 종식 선언…인민동원군 계파 분리도 추진",
+      "count": 4,
+      "sources": [
+        "TRT World",
+        "Middle East Online",
+        "Anadolu Ajansı",
+        "뉴스N연합"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크는 6개월 이내에 모든 무기를 국가 통제하에 두는 것을 목표로 하고 있습니다.",
+          "source": "TRT World",
+          "link": "https://www.trtworld.com/article/e3f8f0d0605f"
+        },
+        {
+          "titleKo": "이라크 총리, 6개월 내 모든 무기 국가통제 약속",
+          "source": "Middle East Online",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczRVejJsSTM1YUVBc1FsS3B1d0JiU2JOWVRSWF9ySy1yQlZBX0tCdExKNjlmWUFyNmxPZ2d5ZmJSTm13VEhkZ3ZuVFJxQV8zMzVwNk1mb0MxRks0OWZNWDNlczdWbGRNOWUyR01iNnhQQjdmbEN1d0xqWDR6SnRnOWJsa19RZ0NvcV8xSlpaRS1wcGF5aUsxR1I4eU9kTTQ4QjE0Q1FR?oc=5"
+        },
+        {
+          "titleKo": "이라크는 6개월 이내에 모든 무기를 국가 통제하에 두는 것을 목표로 하고 있습니다.",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVhnNzFKUzNxSTJTX1pQYmZ4dURmRDFvQWZlakU3cWJUM0ZtWmRQSXh5ZXVXcGppTVJXcFo1dUtWT0x2Tm5BTW9SZjQwc3dURzdRWGJvRENlOXRGVlFDX2lBdDZEczBON1lrUDdpdVluQWM3UlZ4aDVtNXphLVFmbmRlU3N2Y3JzWkNfWG94LWd4YnJRd0FSczJWT3VQX3V0THdtMklSN3lCc094NzJ2UWVON2VVTXNSNVFN?oc=5"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "뉴스N연합"
+    },
+    {
+      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "date": "2026-12-25T10:39:00.000Z",
+      "lang": "en",
+      "titleKo": "이라크의 전 카타이브 헤즈볼라 거점, 폭발로 흔들려",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "body": "Iraqi army reports ‘explosion’ in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.\nx whatsapp-stroke copylink google Add Al Jazeera on Google info By Al Jazeera Staff and Reuters Published On 24 Dec 2026 24 Dec 2026 Conflicting reports have emerged regarding explosions in Iraq involving vehicles in Jurf al-Sakhar, a longstanding stronghold of Kataib Hezbollah, an Iran-backed Iraqi armed group.\nThe Reuters news agency reported that five people were killed in the explosions on Thursday in the north of Iraq’s central Babil province, amid government efforts to reassert state control over the area.\nLieutenant General Saad Maan, head of Iraq’s Security Media Cell, denied Reuters report, telling Al Jazeera that there were no victims as of 2am local time in Baghdad (23:00 GMT).",
+      "bodyKo": "이라크군은 주르프 알사카르에서 '폭발'이 발생했다고 보고했으며, 안보 소식통은 카타이브 헤즈볼라 대원들이 사망했다고 전했습니다.\nx whatsapp-stroke copylink google Google에서 알자지라 추가 정보 Al Jazeera Staff 및 로이터 작성 게시일: 2026년 12월 24일 2026년 12월 24일 이란의 지원을 받는 이라크 무장단체 카타이브 헤즈볼라의 오랜 거점인 주르프 알사카르에서 차량이 연루된 폭발 사건과 관련해 상충하는 보도가 나오고 있습니다.\n로이터 통신은 이라크 정부가 바빌 주 북부 지역에 대한 국가 통제권을 재확립하기 위한 노력의 일환으로 지난 14일 폭발이 발생해 5명이 사망했다고 보도했다.\n이라크 보안 미디어 셀(Security Media Cell)의 책임자인 사드 마안(Saad Maan) 중장은 로이터 통신의 보도를 부인하며 알자지라에 바그다드 현지 시각으로 오전 2시(그리니치 표준시 기준 오후 11시) 현재 사망자가 없다고 밝혔습니다.",
+      "tried": true,
+      "count": 10,
+      "sources": [
+        "Al Jazeera",
+        "annahar.com",
+        "Howl.link",
+        "The Arab Weekly",
+        "BBC",
+        "Pajhwok Afghan News"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 정부와 바그다드의 카타이브 헤즈볼라 사이의 확대",
+          "source": "annahar.com",
+          "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxOTnRsMEFVY0J4S2N3Vy1xZm4wVmJySF9mTHFsZEZ0N3Rsdk1kZl9jY2V3emNlZnRvOTNKeXVCcy1aMnJaaEIzby1XRTNSdjhMZW5YMzJXNHdwbE5veldrTGZZMTNtdDF3cURObnRhRGRYY0xtWnBGelhlcm9zMWlyN3pRQXAzVFJaX2Z0bl9mZ0t4aDBNSE4zRWNaSUY4UnBEUFlVSUlKLUZCWG9rbE10c09tbkp6eFgxQ3VrcnBVNW80NGtERGVYTS01Vkg3TVRSeXh3MGlkdWI4eVdIOV9VdEVHcUl6QXFpME5oU3U0MVVOQ1hKcmhvcTBKbnNJdjlZZE9iMDQ4WTQ3MVNNSTB2OGJPU0xteEZFQ2E2eDBNTENnM2hlVWx0THM3U2lOZzZGSkxHR0pTMEFqOFVTRmVQS2Q4LXdVQ1drTjJsdWh4QUNqaDNZeWU1Qm5oYV82WFZHSXBkUFFtbkp2NEU2SC1YVHBabW1TSld4eEUtWHBUemRuQ1lvZE1zZUtvbG1PdEpwZFJRaGxFZFNhM3E5dXhlODlBTEhSY0FkdDBNbXNwTHhSeEpTbzFjd1hPZjdoMHlic1NTOFJRVW1UeDJNTU5Sak5UZGRwbVJncXFScVF5UXl1VnFIcUF2aFNhZkQ?oc=5"
+        },
+        {
+          "titleKo": "여기 레바논에서는 Jurf al-Sakhar에서 의문의 폭발이 일어나고... 헤즈볼라 여단은 바그다드에서 확대를 준비하고 있습니다.",
+          "source": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iVTUwY1h4bUhSaFFBR1pkOE9zSGd5dVY0ZXIwUHVVV3o2R2UzZFR3UUlSSndRS1BZemE4?oc=5"
+        },
+        {
+          "titleKo": "이라크 유르프 알사카르에서 카타이브 헤즈볼라 차량에 대한 명백한 공격으로 5명 사망",
+          "source": "The Arab Weekly",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXlLLXFkNEJFYWZoam5xRktWNFlRRDlYR0Utbjh0XzhYNkMwTGstcXVsM2lBLUs4NVdsZ0syc0pENlVFUzN4YVhrME5QZGNZN3hOZjFfUlloRF9NVmFET2I1WE1YekI3T1B6M3Nza0RSMXhGWnNocnNlUVdJV0FQLXQ0MjJGQm5OczdUQzNmQS1OcXEtdnRBeDVTb1E2eTVMRWc?oc=5"
+        },
+        {
+          "titleKo": "이라크 헤즈볼라 소속 차량 2대 폭발로 사망자 발생",
+          "source": "BBC",
+          "link": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo"
+        },
+        {
+          "titleKo": "이라크서 차량 2대 공격, 최소 6명 사망",
+          "source": "Pajhwok Afghan News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUtFcG5FLTJfVmpKVHpJcGY5ckc0TjVYY19KdVU2THJfc3JUcGl6Y2FFTW5pamhwb3N1TXJBR2R4cFdUd1I4WEc5ZXo0Vm5MZUVwdVFlTjFqUGRMdGkweE9HX3ZnTU5HeW1PSnB0SmZkRHh4Q204RW5qX1BKZk5DbUtkU3FqMW4zMFBUT0ZERWNYamQxVWtkQ0xn?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Al Jazeera"
+    },
+    {
+      "title": "Barzani rejects Iraqi army deployment in Kurdistan Region, sets conditions",
+      "source": "Middle East Monitor",
+      "link": "https://www.middleeastmonitor.com/20261225-barzani-rejects-iraqi-army-deployment-in-kurdistan-region-sets-conditions/",
+      "date": "2026-12-25T10:30:00.000Z",
+      "lang": "en",
+      "titleKo": "Barzani는 쿠르드 지역에 이라크 군대 배치를 거부하고 조건을 설정했습니다.",
+      "url": "https://www.middleeastmonitor.com/20261225-barzani-rejects-iraqi-army-deployment-in-kurdistan-region-sets-conditions/",
+      "body": "",
       "bodyKo": "",
       "tried": true,
       "count": 1,
       "sources": [
-        "아샤르크 알아우사트"
+        "Middle East Monitor"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Middle East Monitor"
+    },
+    {
+      "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261225020900009",
+      "date": "2026-12-25T10:03:47.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
+      "url": "https://www.yna.co.kr/view/AKR20261225020900009",
+      "body": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭...\n사건이 벌어진 곳은 이라크 수도 바그다드에서 남쪽으로 약 60㎞ 떨어진 주르프 알사카르로, 카타이브 헤즈볼라가 오랫동안 거점으로 삼아온 지역이다.\n보안 소식통 두 명은 로이터에 해당 사건을 공격으로 설명했지만 이라크군은 공격이 있었다는 주장을 부인했다.\nAP 통신에 따르면 이라크군은 처음에는 픽업트럭 두 대와 관련한 폭발이 있었다고 전했지만 이후 성명을 통해 공습이 있었거나 해당 차량이 공격 목표였다는 증거는 발견하지 못했다고 밝혔다.\n다만 이라크 국영 INA 통신은 원인은 불분명하나 송유관 인근에서 차량에 불이 불었다고 보도했다.\n이번 사건은 이라크 정부가 이라크 내 이란의 가장 강력한 우군인 민병대 카타이브 헤즈볼라의 무장해제를 추진하던 중 벌어졌다.\n7개월 전 집권한 알자이디 총리는 카타이브 헤즈볼라가 국영 송유관 원유를 빼돌리는 밀수 조직에 연루됐다는 조사 결과가 나온 후 도널드 트럼프 미국 행정부의 지지 속에 친이란 무장세력의 영향력을 억제하고 이라크 전역에서 정부 통제력을 강화하는 정책을 펴왔다.\n이달 15일에는 카타이브 헤즈볼라에 72시간 내에 주르프 알사카르에서 철수하고 무장해제 및 해산을 할 것을 명령했다.\n시한이 만료된 18일 알자이디 총리는 주르프 알사카르를 직접 찾아 무장 세력을 국가 통제 아래 두겠다고 선언했지만 같은 날 카타이브 헤즈볼라는 공개적으로 불복 의사를 표명해 긴장이 고조돼왔다.\n이런 가운데 21일에는 이라크 남부에서 드론 공습으로 이란인과 이라크인 등 4명이 사망했다. 이 중에는 이란 혁명수비대 대원도 포함됐다고 지역 당국자들은 전했다.",
+      "bodyKo": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭...\n사건이 벌어진 곳은 이라크 수도 바그다드에서 남쪽으로 약 60㎞ 떨어진 주르프 알사카르로, 카타이브 헤즈볼라가 오랫동안 거점으로 삼아온 지역이다.\n보안 소식통 두 명은 로이터에 해당 사건을 공격으로 설명했지만 이라크군은 공격이 있었다는 주장을 부인했다.\nAP 통신에 따르면 이라크군은 처음에는 픽업트럭 두 대와 관련한 폭발이 있었다고 전했지만 이후 성명을 통해 공습이 있었거나 해당 차량이 공격 목표였다는 증거는 발견하지 못했다고 밝혔다.\n다만 이라크 국영 INA 통신은 원인은 불분명하나 송유관 인근에서 차량에 불이 불었다고 보도했다.\n이번 사건은 이라크 정부가 이라크 내 이란의 가장 강력한 우군인 민병대 카타이브 헤즈볼라의 무장해제를 추진하던 중 벌어졌다.\n7개월 전 집권한 알자이디 총리는 카타이브 헤즈볼라가 국영 송유관 원유를 빼돌리는 밀수 조직에 연루됐다는 조사 결과가 나온 후 도널드 트럼프 미국 행정부의 지지 속에 친이란 무장세력의 영향력을 억제하고 이라크 전역에서 정부 통제력을 강화하는 정책을 펴왔다.\n이달 15일에는 카타이브 헤즈볼라에 72시간 내에 주르프 알사카르에서 철수하고 무장해제 및 해산을 할 것을 명령했다.\n시한이 만료된 18일 알자이디 총리는 주르프 알사카르를 직접 찾아 무장 세력을 국가 통제 아래 두겠다고 선언했지만 같은 날 카타이브 헤즈볼라는 공개적으로 불복 의사를 표명해 긴장이 고조돼왔다.\n이런 가운데 21일에는 이라크 남부에서 드론 공습으로 이란인과 이라크인 등 4명이 사망했다. 이 중에는 이란 혁명수비대 대원도 포함됐다고 지역 당국자들은 전했다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "The New Arab",
+        "연합뉴스",
+        "The New Region"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 친이란 단체 거점 공격 보도 부인",
+          "source": "The New Arab",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXl3NU1yWFhObm0xNk5vTU82bVNfeVVvZmpDREs1VEFEMllnZk9tWnRBSFdSbGZXTy11c3lMOW16UC1TZmZhaUtVeHVjUGlsNzAzSVB5LWFvYWNoeGF3QVRQVkEzTXVmUG9MaTNWUlpxZlNTTXFTSkNMV1VRZGl6T0JfNWlXdHVBSERF0gGQAUFVX3lxTE9reGtkbHd1bDhnYTFnWlhiMnI0TlVlQXlUekV0NXFWY2tLTHMzSVEzV2xpanlSM2JHRGZ0bmpZZW93TmdWazc5ZWNVVnNUd3BCLV85a0w2blU2RHVKRXRuS2ZycjFkekVOT3VUdnJwQ0JQcFFmQ2hUOXZuSGVPbTRTTGY2S0tGUWlxQW1TXzJaRw?oc=5"
+        },
+        {
+          "titleKo": "이라크 국영 언론은 Jurf al-Nasr에서 차량 두 대가 폭발했다는 친이란 단체에 대한 공습 보도를 부인했습니다.",
+          "source": "The New Region",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hVkYzdHdlU0FROUlJekt5YzdIUnlnaDZ5M3pkVS0waWxBZHdKQTBYdWdoU0JTNGZoamJ5S3N3ZUtyTkpTR0VIdVpfOA?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "연합뉴스"
+    },
+    {
+      "title": "Iraq’s prime minister says army to be deployed across country",
+      "source": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkxKOE4xZ2xtbEJERjY2TFlfVUNNa2tUUlBpUndPakJIU09sUDk3UUpKU21NWjRhZFVqckhlU004cUw4ZXNqNHRkdFkwQW9xTzlYWmVGVDVxdTBRd3lha1JSWDVSVVkxbWJYMktOWVpjMjBVdjdZWXlKT3hFU2hRMXJraU52R0Y3WXI2N2YxMG1JUEV5S3UzZU5maFBtZmVMVGlLUtIBqgFBVV95cUxQeXJLR3NYVDEyaWVEZWRHLURzemZWbXliUENyU0tWVUNqVlFBeVlpb3lVZEg3Y2o4cTZZZW5zQTlXWktsLWpHdE56aC1aOTZ6S21UbzFyWFVWNE5BSUN3NjhhSnhfbVdsTDVnNnJ5RW03SG1pSG9DNjNuMTdpYkxyajNOcjFId0dHMHVEbmpuelNnZDBKS0NmN0VKTXBPT0pDRFhra2ViUzVUZw?oc=5",
+      "date": "2026-12-25T09:53:06.000Z",
+      "lang": "en",
+      "titleKo": "이라크 총리 \"군은 전국에 배치될 것\"",
+      "count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Al Jazeera"
+    },
+    {
+      "title": "مسيحيو بغداد يحتفلون بالميلاد ويدعون لعودة أبناء المهجر",
+      "source": "rudawarabia.net",
+      "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQazdkWDNaOTlnUzJ3RkFHV0xndC10Ni1GSlljQTA0VDdzOTU3bGdSQWNXRGVvWXRPMEZmYXFndEhCU0o5VkdMVUVpbG9LNzF3VGZGcDdheDF1MnhQVGs5Zl95akQxV3VVSWRxSW5TcWxUVU9jVS1vMzB4dTlIZVZFTzZhMkdwUVUwdmZxNXJSVG45Yi1uck01N1pTdWloZGN0aVhHR3lPR0JndWlDcVB0SHdYX3JPNWk0aDEwNjkzWGM1b2NtWjJtaEhwYnJVNjNNYlZqZ2VveXBmN3cwRzJMTEt1NW1HRzhDVW9oU3RTVXRfbXBNTzJXY25hZjFvTjU3bVpjdkFiREZoQ0tnYXM4WDB1T1k2NndNdlZvMHFRTVkzUl9iVzZRdWVJV3pFMXYycjVaNks3NlBac0JWelh0Q0FnTUVPT0ZKeUtfSTBjaEtMRHVjRkh2amhxMDdzMGJyRDNKbGh3NEV6MmlNR1ljRzdJLXZhekU1RThiN0FUdVVzSzlvdHdfenFNWEpmbU9fUmFCZVZfMVJqb0dGTFU4VVFKMV9KclFoQk1NNXZLazM0UGZ1Z2g3WDJfUlRRczgxVkUwdDRvQm1IUHc2WkREeHVOOHhIMzc1VUhlZ3ZOby1sTUx2bm5xSWdLSUhCQkxnTk43bQ?oc=5",
+      "date": "2026-12-25T09:12:18.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드 기독교인들이 크리스마스를 축하하고 디아스포라의 귀환을 촉구하다",
+      "count": 1,
+      "sources": [
+        "rudawarabia.net"
       ],
       "related": [],
       "tag": "기타",
@@ -25,7 +467,480 @@
         "place": "바그다드",
         "km": 27
       },
+      "sourceOrig": "rudawarabia.net"
+    },
+    {
+      "title": "بغداد وأربيل.. من يملك قرار انتشار الجيش في كردستان؟",
+      "source": "스카이뉴스 아라비아",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOb2RJM0RUUGhxWWtCWkhpcEhjeko4eFpGWGg0dGdwRDB5bUFPdmdyQzVBMTZIbC1sSjUybmszSzUwYjB5WEdVVXlzQUxvSGIyZDVmTUhjNTQ2dnVwcjRuZWxNNFRlcXNEQzBBQWlwZWxiQThicE16V3lkelcxZzN6Zm9MN1kyRTF1Y1pGRHI5TS12U3lLYzNrN1N0THIxbW1zbHYyOEpCWk5WY2FvUzZLV29oLW5NTnpUYlh1UGdaNkY5ZjB1Xy1MT2xfTWJTazFxMktNam1wQzAwaDlVWURpMTZIMjZiTUt2dkRrbm5odTdBY2lkMVl4VHdrUG96S29BZEptXzdjZEV3UGh2U09VZWFJWVdxc2kzdGtYYWt6djBsaTh2ZzYzWnpaSnhTWGlsMEhBZHJjSmRWSThBX0M2ZkFXeXhWeXhiRF9xdzhZejAyd1dMTHVHUHhHWF9VdVB6X1ZNWG5OMC1BMk1HQjE3aGl1Vy1oalpya016R1llVS13cC11OUk4OS1MM3FBZGx0NmVGX2tn?oc=5",
+      "date": "2026-12-25T09:07:09.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드와 아르빌.. 쿠르디스탄에 군대를 배치하기로 결정한 사람은 누구입니까?",
+      "count": 1,
+      "sources": [
+        "스카이뉴스 아라비아"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "سكاي نيوز عربية"
+    },
+    {
+      "title": "‘Some are plotting to kill me’: Iraqi PM reveals assassination threats",
+      "source": "Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTR1Yi1SS003aUk3a2w0VFR3UVRLS01DQ1Q2WWdhY2haOExseEs5RkUyZGV5Tmh2dFRmTUxlMEQ3RDFCOUE1d21mY2hIazJlU1QxR2Zab1pOWlF5VTNjV1JKRG1VZUV2Y0M0TktJVUdKTVJRb2Fmb2tWNlpFM3dFZlVEYUJpLVE1UUVlOGNGdDJuNHppMENkNFNMM2FkcEdrSmNCdUp5aFByLUNWLWVOOQ?oc=5",
+      "date": "2026-12-25T08:58:41.000Z",
+      "lang": "en",
+      "titleKo": "'어떤 사람들은 나를 죽이려고 음모를 꾸미고 있다': 이라크 총리, 암살 위협 폭로",
+      "count": 1,
+      "sources": [
+        "Türkiye Today"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Türkiye Today"
+    },
+    {
+      "title": "الإعمار والتنمية يحذّر من مخطط لجرّ العراق إلى ساحة الصراع!",
+      "source": "오벨리스크 사건이 발생한 그대로",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxc240SUJGM0M5RG1YNG43VFUxUU5pZXQwWldpMlVkOUtORnlDOEFra3ViRl9mTl96RHRzMl96YU1TeDhGNm84NllZd1JtQQ?oc=5",
+      "date": "2026-12-25T08:45:20.000Z",
+      "lang": "ar",
+      "titleKo": "재건과 개발은 이라크를 분쟁의 장으로 끌어들이려는 계획을 경고합니다!",
+      "count": 1,
+      "sources": [
+        "오벨리스크 사건이 발생한 그대로"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "المسلة الحدث كما حدث"
+    },
+    {
+      "title": "Christian lawmakers form unified bloc in Kurdistan Parliament",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRl9rQ1hLV2VuSTV4SVRSZW1leGNzOWFJQjhKbno0TWc0VTVOVVhjRU1JTnFKazFtZkhMSW1TUDQ4VkhqRG1fbUNlSVdnMWlpUG5IRl9saVVmUURMNnZlYXkwWW5LOGl3aXJESWNUOHV5YWNVeUdYSVlXUVhVU2xSNzUzQ2kzb1FMVDJTXzJyUWJfNHVtY2ZrRQ?oc=5",
+      "date": "2026-12-25T08:26:44.000Z",
+      "lang": "en",
+      "titleKo": "기독교 국회의원들, 쿠르드 의회에서 단일 블록 형성",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Iranian analyst urges tougher Iraq policy, warns against another strategic loss",
+      "source": "Rudaw",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDlpdlZOLWo3T0FadU1RRzRWRkpKeG1ic1hnSXMtbjd3MkFsVTJJbklqN0NuaVdhbzdwaHZ0RC1Ta2c2X29QNE1WdE54ZnV5OTFaeFhPS3BkVzB6dUJMOVNpamJrSEtvelRVYXJzQ1UteVozeTlhbXRpVmNRZXN3VFB1Z2oyUlh5WUlXcENZc0xfc2FwQ2Mxa0E3ZDNwVVdGMExIX2FzN1J2UUhsMkZXbE1KeE91OWNORDluV3YyZGFOMTVaY0REeklmUHZ2cXZKWDNQUQ?oc=5",
+      "date": "2026-12-25T08:24:33.000Z",
+      "lang": "en",
+      "titleKo": "이란 분석가는 이라크 정책 강화를 촉구하고 또 다른 전략적 손실에 대해 경고했습니다.",
+      "count": 1,
+      "sources": [
+        "Rudaw"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Rudaw"
+    },
+    {
+      "title": "Iraqi security source denies reported strike in Jurf al-Nasr",
+      "source": "Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejYtZDItWXpPSzh5UFpmLW5VU09OVmtKSG9UMW9FXzRSUnppYS1NdkczNjBmTm5PX0t1RldIYmNLYURMSmVCMmpWek1oMHAxT1h1Q0Y2T0VaNFVFQTR3R2QtOEtEd21ZT3EzYVNEMW5tRTF0WnZabVFwNkZaeDNYTjVRM2xqRzJHMVYxMmlqU0pwcnRlSVo3OXBUU2p5TjJ4?oc=5",
+      "date": "2026-12-25T08:19:35.000Z",
+      "lang": "en",
+      "titleKo": "이라크 보안 소식통은 Jurf al-Nasr에서 공습 보도를 부인했습니다.",
+      "count": 5,
+      "sources": [
+        "Yeni Safak English",
+        "Elaph",
+        "NewsCord",
+        "rudawarabia.net",
+        "Kurdistan24"
+      ],
+      "related": [
+        {
+          "titleKo": "두 대의 불타는 자동차와 세 개의 이야기.. 그리고 바그다드: Jurf al-Nasr에서 \"폭격은 입증되지 않았습니다\"",
+          "source": "Elaph",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EYnBHMmJwYlJjQ3hSbUFsS01RQ1dYYzB3MHNTS2p3cXRDNlhySUdMa0tmM0x0QTlKdE40QzU3X1lkTEVJR3pEcUNYSG8zYjJIc1phQ2s5bFpKWnc?oc=5"
+        },
+        {
+          "titleKo": "이라크, Jurf Al-Sakhar의 차량 두 대를 겨냥한 공습: 5개 매장에서 이를 프레임한 방법에 대한 증거 없음 발견",
+          "source": "NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWWgxWWJsNE5NMEVIRHpGUndzTlEyR3d0QmVycHVLelZZbEVkb0lGRHRyMmVCRldBR3ZNNEdJSjBjQk9Ia0RQdkZ5aWx1bXRGNFBBZUhOX05pOVdzYTlqeXZKcHhGd1ZBT3BFZ0ZDbkV3T0pfbmpRYWxMcTdMaDNFSktpeHI1cFd2MXdKR3Nac3lYUEhJcGtWN1BWVDFodEhNeElRcFRnVzlTdmxyVGRMNi14TDl1NV9sX0owOHZESldGSGJ1QU9XS1Z6M1VBWi1oVzRZcDNyQmZlQUdWdkNB?oc=5"
+        },
+        {
+          "titleKo": "Jurf al-Nasr 폭발에 관한 Tom Barrack: 일부는 이라크인들 사이에 분열을 일으키기 위해 사건을 조작하려고 합니다.",
+          "source": "rudawarabia.net",
+          "link": "https://news.google.com/rss/articles/CBMixgVBVV95cUxNQ3VmTWNRbE9jYVU3YmRXM3Vqa2NwOEhNS1k5ZS01dUtQdTdaRURxQ0ZmQWotS0FYOEZsNzYxY3NPd1hOQUY2UnBrY3c3MXhlajktenNOa0czUmw1S0xvVk5JdlVaQTB5eDdvTnFYLVhsbEl1dDR6LVk0eW5vNXNpd2xwbmRrSzd0M0JWUVFnZ3VnQnpRRjJUQ20tRUo2eER5aDdjdzdWWTRENWYwaHdReGVreE5xUTFwOTBSRmkzNFFCQ0xzcGZGbFhlUWJFLTN1enZ6b3dod2NnSU1tYklzT0VDQnBrYTNMV0ZmLTRuT19fQWRBcXkwM01od04xOURJbS01c0VlZ0VaUHN2Wi1TVUFzYTQteTU5RzhSWlktbm9WRUpsdHpuY0dVSWZkMFhLYUlFUWxsN2VvR0JmdXd1LUZ3Rm9UX3p5WUFGSUxHTjJxZG1CMXljUW50MURfQmNTUjNjcFAtX1NDc3FLelR1TEVoNmptTlFpYXpiQ05Yc0k5RW1oenBrdVQ4QVJfUVlUM2NzS2d2WEtsOTNQVDB3dHd5bGxmaEktb1duRTVMR0dkT3VJS0tpek5IMTVHQkFYamZycmxUa0llQjFXU3VZWkpTT2NwTVFHWDlTZFp5Ymg3T0RXcEZQX2dNYlNLNk9lNFY2X1hWQnYtYzNvM1dBU1FFQlVySXZYdFFSRGgtckR0dkFUUExicmpwekdHajdXOTNMd2xXZXpjaXd2TkZwajJjVDlpV2ZjZmsxb1NleW12Z0JZSEZqb1RBMXlZNFR6TS1GUUdHbWhoYWdSUTBiWXI1ZnMtRWNNejVYNVVkMnZBVzlJb2FRYVY1TWp3a1ZGcGF1ODFhSEx6TjBjS1ZCeUcxV1ItV0lIUnMyOFJTWWk2Y2JMa3NVYmd3WEFCYnFfODBlSXA1cjQxLXlGV2owdV95VDVwdw?oc=5"
+        },
+        {
+          "titleKo": "미국은 Jurf al-Sakhar를 공격하지 않았다고 이라크 보안 소식통이 AFP에 전했습니다.",
+          "source": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83azduSk1XNVpCajVhR0c2dV82VFdRMTFCY3FpSC1RMkwxTWxRenJhbHBYc1l2VTlXbE9ORU5EdkZuc3h3UUtSUzJELXlLT2ozdUpTNmJn?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Yeni Safak English"
+    },
+    {
+      "title": "Did the US Leave Iraq or Take Baghdad’s Sovereignty Hostage?",
+      "source": "이슬람 타임즈",
+      "link": "https://nournews.ir/en/news/377339/did-the-us-leave-iraq-or-take-baghdad-s-sovereignty-hostage",
+      "date": "2026-12-25T08:18:20.000Z",
+      "lang": "en",
+      "titleKo": "미국은 이라크를 떠났는가 아니면 바그다드의 주권을 인질로 잡았는가?",
+      "url": "https://nournews.ir/en/news/377339/did-the-us-leave-iraq-or-take-baghdad-s-sovereignty-hostage",
+      "body": "NOURNEWS – The US drone strike in Dhi Qar and the martyrdom of a senior Iraqi resistance commander and three Iranian nationals have once again exposed the reality of Washington’s presence and intervention in Iraq. This crime, alongside the project to disarm the resistance, underscores the need for regional security independence and Iran’s right to respond.\nThe US drone strike in Iraq’s Dhi Qar province, which killed a senior resistance commander and three Iranian nationals, was an act of Washington’s state terrorism and an overt violation of Iraq’s sovereignty and independence. The crime occurred as Baghdad’s officials, under US pressure, moved to close border crossings with Iran and implement a plan to disarm the resistance in Jurf al-Nasr. This coincidence, while exposing the endless nature of US demands, points to a new US-Israeli scheme to destabilize regional security—a scheme that once again vindicates Iran’s position on the need to localize security and leverage the region’s geo",
+      "bodyKo": "NOURNEWS – 미국의 디카르(Dhi Qar) 드론 공격과 이라크 저항군 고위 사령관과 이란 국민 3명의 순교는 미국의 이라크 주둔과 개입의 현실을 다시 한번 폭로했습니다. 이 범죄는 저항세력의 무장해제 프로젝트와 함께 지역 안보 독립의 필요성과 이란의 대응 권리를 강조합니다.\n이라크 디카르 지방에서 미군의 드론 공격으로 고위 저항군 사령관 1명과 이란 국민 3명이 사망한 것은 워싱턴의 국가 테러 행위이자 이라크의 주권과 독립에 대한 노골적인 침해였다. 이번 범죄는 미국의 압력을 받은 바그다드 관리들이 이란과의 국경을 폐쇄하고 주르프 알나스르의 저항세력을 무장해제하려는 계획을 실행하면서 발생했습니다. 이러한 우연의 일치는 미국 요구의 끝없는 성격을 드러내는 동시에 지역 안보를 불안정하게 만들려는 미국-이스라엘의 새로운 계획을 지적합니다. 이는 안보를 지역화하고 지역의 지리적 이점을 활용할 필요성에 대한 이란의 입장을 다시 한 번 입증하는 계획입니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "이슬람 타임즈"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "اسلام تايمز"
+    },
+    {
+      "title": "US Drone Attack Puts Iraqi Govt.’s National Sovereignty and Authority to the Test",
+      "source": "이슬람 타임즈",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLWlITmQ0ZmhpTWVTdkdqeUY5OXJHZUdhektHeVlVVU5zMnU2LVZBZmtqTlZEajdjalpoVmNqekEzZVBMUEZ2THJYNjdzSk8tQVFfM0Fzc05BNlJLQkl2dGtGa2QxWC1NYzhyazNjdXFvREFiRWhGQ1dXUVFfdExreGV3TWlVV1BMVzZYenNqLWJYelVWYXpQTmEzV3lUZGlRQlFzMlVMMHFYbVNya3I5YjRxYy1BVEliRGpEMUxHSUp3ejJS?oc=5",
+      "date": "2026-12-25T08:18:19.000Z",
+      "lang": "en",
+      "titleKo": "미국의 드론 공격으로 이라크 정부의 국가 주권과 권위가 시험대에 올랐습니다.",
+      "count": 1,
+      "sources": [
+        "이슬람 타임즈"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "اسلام تايمز"
+    },
+    {
+      "title": "Iraq and Turkey Sign \"Development Road\" Financing Plan",
+      "source": "이슬람 타임즈",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3pxZng2dEZFeUk4bGlOdHkxSE1iNFRTbnNiNHZwcDFSWGtXckU3eG5tNVQtb25DZGl1VGxVNmFxMl85enJMSVRxc0Mtck5GV243WWU2dnBvdmEzMkRxY3kxVUdSYXBkQjlUYVZPSzh4ZEFscGpvYUtfaFV0NTVDbXRPWS1Hc2xxeFdRR2xPbExWQnROTFNUWklNTQ?oc=5",
+      "date": "2026-12-25T08:18:19.000Z",
+      "lang": "en",
+      "titleKo": "이라크와 터키, '개발 도로' 자금 조달 계획 서명",
+      "count": 1,
+      "sources": [
+        "이슬람 타임즈"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "اسلام تايمز"
+    },
+    {
+      "title": "العراق يشتبه بمسيّرة «فجرت مخزون دبابات» وسط «معركة صامتة» مع الفصائل",
+      "source": "아샤르크 알아우사트",
+      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
+      "date": "2026-12-25T07:44:48.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 파벌과의 '침묵의 전투' 속에서 '탱크 비축량을 폭파한' 드론을 의심",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
+      "body": "قالت مصادر أمنية واستخبارية إن السلطات العراقية تشتبه في أن انفجاراً طال مخزناً استراتيجياً في شمال بغداد، مطلع أغسطس (آب) الجاري، كان نتيجة هجوم بطائرة مسيرة.\nوتعود الحادثة إلى حريق، قالت السلطات الرسمية في وقت سابق إنه «ناجم عن ارتفاع درجات الحرارة».\nويعتقد محققون، حسب المصادر، أن «طائرة مسيّرة، لم يحدد طرازها بعد، كانت تحلق فوق المعسكر قبل انفجار مخزن الذخائر التابع للفرقة المدرعة التاسعة، ما أدى إلى تدمير عدد كبير من قذائف مدرعات ودبابات أبرامز الأميركية».\nوقال ضابطان لـ«الشرق الأوسط» إن المحققين «أفرغوا محتويات كاميرات حرارية في المعسكر، وأظهرت لقطات جسماً طائراً في الموقع قادماً من الجهة الجنوبية للمعسكر، قبل انفجار مخزن الذخائر، وقذائف الدبابات».\nوقال أحد الضابطين: «خسرنا غالبية عتادنا الخاص بالدبابات (...)، الآن الفرقة المدرعة التاسعة لا تملك خزيناً من القذائف (ولا حتى قذيفة واحدة)، باستثناء الأسلحة الموجودة داخل الدبابات حالياً».",
+      "bodyKo": "8월 초 바그다드 북부의 전략적 창고에서 발생한 폭발이 드론 공격의 결과라고 이라크 당국이 의심하고 있다고 보안 및 정보 소식통이 전했습니다.\n이 사건은 앞서 당국이 '고온으로 인한 것'이라고 밝힌 화재로 거슬러 올라갑니다.\n소식통에 따르면 수사관들은 \"아직 모델이 확인되지 않은 드론이 제9기갑사단의 탄약고가 폭발하기 전에 기지 상공을 비행했으며, 이로 인해 다수의 기갑 포탄과 미제 에이브럼스 전차가 파괴되었다\"고 믿고 있습니다.\n두 명의 장교가 '중동'에 말하길, 수사관들이 \"탄약고와 전차 포탄이 폭발하기 전, 기지의 열화상 카메라 내용을 다운로드했으며, 그 영상에는 기지의 남쪽에서 날아오는 비행체가 있었다\"고 했습니다.\n두 장교 중 한 명이 말했습니다. \"우리는 전차 장비의 대부분을 잃었습니다. (...) 이제 제9기갑사단은 현재 전차 내부에 있는 무기를 제외하고는 포탄(심지어 한 발도)을 보유하고 있지 않습니다.\"",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "아샤르크 알아우사트"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
       "sourceOrig": "الشرق الأوسط"
+    },
+    {
+      "title": "Iraq vows nationwide security deployment, sets six-month disarmament target",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUxYckQ0bU5XTjFBakRCWEU5WXNmZzgwTmc0eUV3aktnQnRzazc0bDZCUTNhNWRhOXlhaFNDaXFETW00MzhKT0x5blVXX1N4SS0tUUstR1I4a25Uc05DeUtQT3RoMmNXMS1iU3otdTYyckhkZmpDTnFkN3hFWW1tYmtoaXpMeVljUHJtQmxXdktydk5jVUp0ZU54RllEeHAtVFlnWFJFSUtoUQ?oc=5",
+      "date": "2026-12-25T07:16:30.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 전국적인 보안 배치를 약속하고 6개월간 군축 목표 설정",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Iraq PM vows nationwide security forces deployment, crackdown on illegal arms",
+      "source": "Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRnlHQVR6aFhYdnh5ZVZTWHlRNEN3QlhQOWw3R25vWFJtWXJSSmNFYmpYUnNIUjk1M3R4QllFel9sQ19JcjNoZUFOWVhVZ25ZN1h2VFVBcWNvSW0wQi1XRlhXb3hITnU2RlJRZkc2UEx5N2lVR2NZcVRIcjFMLWI0aUpFb21ORWtzeXlyX1hQRll6T1ZUV1JiZ0tvNjBGQQ?oc=5",
+      "date": "2026-12-25T07:15:51.000Z",
+      "lang": "en",
+      "titleKo": "이라크 총리, 전국적인 보안군 배치 및 불법무기 단속 약속",
+      "count": 1,
+      "sources": [
+        "Latest news from Azerbaijan"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Latest news from Azerbaijan"
+    },
+    {
+      "title": "Iraq: The Cost of a War It Did Not Choose",
+      "source": "CounterPunch.org",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjllNHJYMkZteXJ6TEppcGFPd093d1VLQzBaNTBDTW16Z3F1R0FzMHo0WlY5VFpVS1MtQUNWOHVlV2trNTFMbWFTbVFzbnpKaEc1S0dYcENJbGo0WVZmUWpFN3JKdTQxWExLSEpGbzVMdG9HSll1ZXdJQmdXSElRUkphekp3OW43?oc=5",
+      "date": "2026-12-25T07:07:12.000Z",
+      "lang": "en",
+      "titleKo": "이라크: 이라크가 선택하지 않은 전쟁의 비용",
+      "count": 1,
+      "sources": [
+        "CounterPunch.org"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "CounterPunch.org"
+    },
+    {
+      "title": "Tehran recalls three turning points in its support for Iraq · Near East News",
+      "source": "Yakın Doğu Haber",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREptM1dLSW11Q183eDZ4Sk4wcElyMXdPS0NOMi1wNHlXZGJlekR3a3FrTHRmejdJVkdCbW5mRm82cW03VHlrRjQ1Q043M2MxZlV5ejlGQklJdmw0NGM4X3BEMFlfbWhUdnlXdjVNQWN4Vk56N3lWNXQtYWFtMlBVM2htVzNIQllFeVZiWWNPUUEtME0?oc=5",
+      "date": "2026-12-25T06:49:53.000Z",
+      "lang": "en",
+      "titleKo": "테헤란, 이라크 지원 세 가지 전환점 회상 · 근동뉴스",
+      "count": 1,
+      "sources": [
+        "Yakın Doğu Haber"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Yakın Doğu Haber"
+    },
+    {
+      "title": "Iraq released over 13,500 inmates under amnesty law in 2026: Justice ministry",
+      "source": "The New Region",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxUU9XaTFLY2JfeXB3WlhocWxMY0w4QzVYd1kzTE1ZdjllNmdiU3dRQUZBblM4bkpucFllWkNBbEs4T3JyWXlleXJObw?oc=5",
+      "date": "2026-12-25T06:48:42.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 2026년 사면법에 따라 13,500명 이상의 수감자 석방: 법무부",
+      "count": 1,
+      "sources": [
+        "The New Region"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The New Region"
+    },
+    {
+      "title": "سعر الدولار مقابل الدينار العراقي في العراق اليوم الجمعة 25/12/2026.. حذر بالسوق السوداء",
+      "source": "오늘의 세계 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOZGhTX1hpVXRGTE5vMVNGNWk2eUppZ3hlU2RYM3pYZXkzdU03aHFNZVJxMkJLZm43RXU4dTFnQUpPeVN2amtkcFU1eUlfa2x0VmNTa2N4Sm52dm9hNXhGcjU3aTIxeVRVbjNkNWdUOS1aX2dvZno5V0hCUHNuVkx6RW40QnhpdE1FbUtVTjVsczJyYVZmUkdEUjZYdFN4dk82eUdBTDhNdTFFY19iWEVGM21hY2V4TGNad2phaDZsS0lyUnppcnJCLVhqNmlpbHUxcWVlZzhyMEhhdjNVTjlOMUxNVW5JR2hhRWhvX3AxQ1VDamFRUjJ2V1IxX0J2c2g4X241clJYLXVONlNmUUNaSm16dTRJVEZJY245cF9vNjNqbnVMejBYMGRkYzE1cmFNRi05a1BTX2ZEQmFaQnZ1LWMxSEpVNGZCTGxoUWR6eW5hbHVUbW4wM2J4eUpWQmc1YmVCaFFWdmJSZlhkMmpLYkgzSnRVODJlR2dGZGlqWjZjSnBnWkNjUndnZGplZDRidEJBUmpsNUdnNC1NemozRGNGdEhRSXRhRlJ4ekU2UG1yM05BT1BUWjItSEo3ZW01bC1VanFGeU5vV3hGNkdZWVFtS01lZ0otcmN0SEU2eFd2U1Ywb0xRTUNXTW93c2hLeGFibks2WjdjRzcxS3JENWlvQ1Vkd3pzeVd5bjJZT1JFaFZva3RibDl3NUdhSDFIbGlrdjJnVXgxQjB2MG52Q3JsVDNCbWxSZE0yT1JEa0FyalZZeVVSMVNyNV9WSWU1X0NmSHhWMXhvSklSUjdjdVZQa0NxUmRqTlF1WUZTTVFOdXNabFBSdkdzc0tpWGZtdlFqNkZNQ2otMnhuRjBXOTJoQURseUdVa1c40gGgBUFVX3lxTE1MeGdQUmpodUcwRm9PUi1tbnNlQ1dHMExFcnkzSEJnSmxrZ1NzcktXdWo0RjVxbXNWbGpEVHRyUjdLMmZsaURuZVYxcm5ka1l0LVg3WWtfcTcyYjBBSmdmRjZiVFV6d0lJWFQyLXpXUU1FZ0ZqVUswNXM1eWN0RzR3U21tWjVhNVBSV2tuQllQZm5HRE1namFVSFVHMlRBbTZfbTFGQVI4Mm5MYjVqQ244dGVxNmhPenZWc1hpVnFqRzctTnQ1aWh6cTcwRWxNZWdxNmZ2SXJSclNnZ0dOV2pTSjFWaTdVZlc0aTZLN2hRQ3B3S1NpRlBvTmFnNU8yS21IREFLWEdnRnRLb1JYZW1IRDJucU44YnFHeGVld3poMHVuVTdZRV9lakVuS1FkTTZ2N3dpSFZJcnVwdDVWUWFvRno2Y0k0U0tTdFFGa2xSQTFqSjRTQllTVVAxSGhsbnJzRC00MWpKX1oyVzhrMlFleUdzZ1lzODhrbUR1TGt1dlJUZUxGbjdVYlphcElrTUVWLXRfVFdCVjVJbjl6QWR1MkVRU0xuWUVHOUxCV0JjSmdpeFBWdm5pdE9zMU5GR0RtX1JqWmhRaVZFNTdDa3JBZnRXdDVCR2VuZEN0YWJteE56bHN5N2hVMXJSS1NoTDd0b1Btek5SU0tRUExDU2pKSVd3aHFIcXpsQkNKeEpMUHhXWnl6ZzVoU19lZndhTkNVTTVNM1VVcTkzaEs2Z1VHMmUxMkozV3dvR1F0TjJVYWFtRmI2a3Q1WkxxUDNiVDVVNmFEMUZMUXNpanBRX1N1NTdYN21wUHFlc1NFSF9yRlowYnc2dXFlY0NQZm02UEdDRnUyYUdNb3ZQVTBYSkNReGpQaXVZa29ETkNFV3Y1Uw?oc=5",
+      "date": "2026-12-25T06:45:54.000Z",
+      "lang": "ar",
+      "titleKo": "2026년 12월 25일 금요일 오늘 이라크의 이라크 디나르 대비 달러 가격.. 암시장을 조심하세요 - Al-Mashhad 채널 및 플랫폼",
+      "count": 1,
+      "sources": [
+        "오늘의 세계 뉴스"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "أخبار العالم اليوم"
+    },
+    {
+      "title": "Iraq noise pollution exceeds 100 decibels, rights group warns",
+      "source": "샤팍뉴스",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkRkNEZ1U3BlQ1RiZk85ZTlWMTktTk5kY0EtVVM5S0pQS294WkhQRjFtaU9HQkZvZERUeXBvaFdaVk9uV3lHRzJtOWxNeVJBSmt3LTE4QXVJOU1HRWx0UFNwRThQV0ZQNlBGSjRWellndUpZZnU3bnFRM1BzOGVXV19lUUhxcDJxNWt5T0ZFeW1mNEQx?oc=5",
+      "date": "2026-12-25T06:03:52.000Z",
+      "lang": "en",
+      "titleKo": "이라크 소음공해 100데시벨 넘었다고 인권단체 경고",
+      "count": 1,
+      "sources": [
+        "샤팍뉴스"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "Iraq finds no evidence of Jurf al-Sakhar airstrike",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWpvQTBER0JKdmNsQlhVZWpYMDVJYXBkcmJxVXBMeWhGcW42dTVFQ29kVm84WTZOSS10YXRPcE1ibTFaeFZsOEFvajk2TTdMaktLNzFfZUZvc2hpTWhvSU5vMTEtVVoyWndLMXAyOTUxWm5GWEZWWEpVZHBjOFhhOUN3bmFQYmlVdWc?oc=5",
+      "date": "2026-12-25T05:22:32.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 주르프 알사카르 공습 증거 찾지 못해",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Türkiye, Iraq sign financing deal for joint water projects",
+      "source": "Hürriyet Daily News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOFVlcDZfN3ZuaEZPWlpLNk1WYXZQTDlwY3g0SjR0VHpCc1plMmtYRGdtWXpmYk9CWXV4Nm5hTDkxU1o1eVdqQUpDa3RFZDNVOE9Id1BqTHNZcmczUHdvUmJidFBxMm9OakYtZDlXaXRJcjNheEVXWERiNVh3TmFZejdtdWJnaElJdmotb0RuWkh4Ukd4VThjODlqTzRxQnM?oc=5",
+      "date": "2026-12-25T03:44:26.000Z",
+      "lang": "en",
+      "titleKo": "투르키예, 이라크와 공동 수자원 프로젝트 자금 조달 계약 체결",
+      "count": 1,
+      "sources": [
+        "Hürriyet Daily News"
+      ],
+      "related": [],
+      "tag": "전력·생활",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Hürriyet Daily News"
+    },
+    {
+      "title": "Why disarming Iraq’s militias just got more complicated",
+      "source": "Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXUnhmYzhmVWwwN3NNQ3l3OWJNUGUycFdkRVBEaFlMbi1hazEyREpydG10UmxDTURHbF94enE5Z0pES19ydVB2R2U3VktHWFBZUWc?oc=5",
+      "date": "2026-12-25T02:57:52.000Z",
+      "lang": "en",
+      "titleKo": "이라크 민병대 무장 해제가 더 복잡해진 이유",
+      "count": 1,
+      "sources": [
+        "Iran International"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Iran International"
     },
     {
       "title": "이라크 친이란 무장세력 거점서 폭발…무장해제 갈등 고조",
@@ -54,94 +969,26 @@
       "sourceOrig": "서울경제TV"
     },
     {
-      "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
-      "source": "연합뉴스",
-      "link": "https://www.yna.co.kr/view/AKR20261225020900009",
-      "date": "2026-12-25T02:14:47.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
-      "url": "https://www.yna.co.kr/view/AKR20261225020900009",
-      "body": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭...\n사건이 벌어진 곳은 이라크 수도 바그다드에서 남쪽으로 약 60㎞ 떨어진 주르프 알사카르로, 카타이브 헤즈볼라가 오랫동안 거점으로 삼아온 지역이다.\n보안 소식통 두 명은 로이터에 해당 사건을 공격으로 설명했지만 이라크군은 공격이 있었다는 주장을 부인했다.\nAP 통신에 따르면 이라크군은 처음에는 픽업트럭 두 대와 관련한 폭발이 있었다고 전했지만 이후 성명을 통해 공습이 있었거나 해당 차량이 공격 목표였다는 증거는 발견하지 못했다고 밝혔다.\n다만 이라크 국영 INA 통신은 원인은 불분명하나 송유관 인근에서 차량에 불이 불었다고 보도했다.\n이번 사건은 이라크 정부가 이라크 내 이란의 가장 강력한 우군인 민병대 카타이브 헤즈볼라의 무장해제를 추진하던 중 벌어졌다.\n7개월 전 집권한 알자이디 총리는 카타이브 헤즈볼라가 국영 송유관 원유를 빼돌리는 밀수 조직에 연루됐다는 조사 결과가 나온 후 도널드 트럼프 미국 행정부의 지지 속에 친이란 무장세력의 영향력을 억제하고 이라크 전역에서 정부 통제력을 강화하는 정책을 펴왔다.\n이달 15일에는 카타이브 헤즈볼라에 72시간 내에 주르프 알사카르에서 철수하고 무장해제 및 해산을 할 것을 명령했다.\n시한이 만료된 18일 알자이디 총리는 주르프 알사카르를 직접 찾아 무장 세력을 국가 통제 아래 두겠다고 선언했지만 같은 날 카타이브 헤즈볼라는 공개적으로 불복 의사를 표명해 긴장이 고조돼왔다.\n이런 가운데 21일에는 이라크 남부에서 드론 공습으로 이란인과 이라크인 등 4명이 사망했다. 이 중에는 이란 혁명수비대 대원도 포함됐다고 지역 당국자들은 전했다.",
-      "bodyKo": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭...\n사건이 벌어진 곳은 이라크 수도 바그다드에서 남쪽으로 약 60㎞ 떨어진 주르프 알사카르로, 카타이브 헤즈볼라가 오랫동안 거점으로 삼아온 지역이다.\n보안 소식통 두 명은 로이터에 해당 사건을 공격으로 설명했지만 이라크군은 공격이 있었다는 주장을 부인했다.\nAP 통신에 따르면 이라크군은 처음에는 픽업트럭 두 대와 관련한 폭발이 있었다고 전했지만 이후 성명을 통해 공습이 있었거나 해당 차량이 공격 목표였다는 증거는 발견하지 못했다고 밝혔다.\n다만 이라크 국영 INA 통신은 원인은 불분명하나 송유관 인근에서 차량에 불이 불었다고 보도했다.\n이번 사건은 이라크 정부가 이라크 내 이란의 가장 강력한 우군인 민병대 카타이브 헤즈볼라의 무장해제를 추진하던 중 벌어졌다.\n7개월 전 집권한 알자이디 총리는 카타이브 헤즈볼라가 국영 송유관 원유를 빼돌리는 밀수 조직에 연루됐다는 조사 결과가 나온 후 도널드 트럼프 미국 행정부의 지지 속에 친이란 무장세력의 영향력을 억제하고 이라크 전역에서 정부 통제력을 강화하는 정책을 펴왔다.\n이달 15일에는 카타이브 헤즈볼라에 72시간 내에 주르프 알사카르에서 철수하고 무장해제 및 해산을 할 것을 명령했다.\n시한이 만료된 18일 알자이디 총리는 주르프 알사카르를 직접 찾아 무장 세력을 국가 통제 아래 두겠다고 선언했지만 같은 날 카타이브 헤즈볼라는 공개적으로 불복 의사를 표명해 긴장이 고조돼왔다.\n이런 가운데 21일에는 이라크 남부에서 드론 공습으로 이란인과 이라크인 등 4명이 사망했다. 이 중에는 이란 혁명수비대 대원도 포함됐다고 지역 당국자들은 전했다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "연합뉴스",
-        "Arab News"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 안보 소식통, 친이란 단체에 대한 공격 보도 부인",
-          "source": "Arab News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazRoTXRyZHYxQXpNX1JncmZxY1cwcms2WVg2b2d6RTlPUkMzeWJvYmdHMXlTaXdFYjdEaG5QeGVKM3F2YTN6SUtIRjFBMUV0WGJHMXM1Vi1qTGVxb3B6bHl1SWVDUEEtNUR2dHB0Ym9aUXN2MHNvSnRpTGt6MkdDOTZPcEFhVkkyLUROVUw3SWpmWk5oMVdKaXpwNUotb0RzdEtNemo3XzRzUQ?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "연합뉴스"
-    },
-    {
-      "title": "قتلى في انفجار مركبتين تابعتين لحزب الله العراقي",
-      "source": "BBC",
-      "link": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo",
-      "date": "2026-12-25T02:12:41.000Z",
+      "title": "خطة بغداد لحماية حدود إقليم كوردستان بـ10 ألوية على امتداد ألف كيلومتر",
+      "source": "알아라비야",
+      "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxObmtNZ25pQkc1cTRveGxWb2VqTTJjc3g3N3BGZWhfWGJHUDE5dFNucHNDdEhxRXNDN01qd3k2N2d3MzNSazlFcFRxMldoMFg0UU9lRnF1WkhKR1BHNURxWVNjNDc4Y3JPdFZ2U3BDQU1lZ0F5ekRmbmF2d1VhdVZkZTI0MU40Sm1MaURVUG5qMTU4eHhqY2M2Z3FYWHY3UDVmazUtWXNmbWNFVktZOGdGQl9WYVJZdy1TSUxNOUpkV2twdVRvT0k4T1Z0Q2pWY25DNXdBTk01YXVlbVhjYTh1VmJ0VTR0UlZUOXFtY2U1d2FxaFBMUzAtRm5GUHdBRmJNSEVOajNYNTUzQlFmb1hSdmlTSV9tZk1GQVJySWl5RVQ1TUxuQ2tfeE55N3g0dHBKdHNzVjNQWGlwRGY3NXN1blpPaUk4cHdYVkZGZlptUFZxTWh4Q0tyNExOMDN6X2x5SV9kQUs1MTRXTTNZcXVSYlJmOGdJU09GSWpJUmFZeVlhd2J4akg2akM1RXZYb2NNTkhWYkZ6VE8yQTlHNnljNzFVQUV6MjlfYnNlenFfNXo1dWFQVTI1X2doS2MtcGRXRi1lWmRzYmJ3dGNkN01fZV9xX0E5LVZ4NWN4cG5RLXgzTHEzdXBDbS1mVGVBMVh5V19OUWd6d2xaaGlHRkZUV1BqR0ZlOUpGd0ZFS0pIUjBEdXRuWEJqdTNDeXBHSU1RX0pJUXBReVhTbGFVdGlVNG9jWjhBdU4yS0lwQdIBwgRBVV95cUxQMmJLWFg5ZmUzaGdVS2lieFRMVUExaldMdnhqV2piT213ck1WbGJ2eWRFTGU3bjVkTVFDZ2ZlblVhWWVVNFRPbXZEbW1JbzRyZVA5RUpHdXYzSVJRcFdnT2gxaTRUbkhIVFg3OUVaSzRwV0FCeW1wVmtmRUd6bkhFRzljb3dKX3NwQWh6SmlaazUwTUdHZGJPWUdtRGFDcHA0TzRoaHJxSThPTXFaeXJKbjFGUF8wNlV2Nm96MExZRDBLSWJHYk5LSjhxYWtGN1Nsd2xRRy10UnVxOVdKYzZYUGkwVU83cTNTYmZ3QW5yMTM1RFJzSFcwX3VtaHlYcVQ5T2tMa3B0UVhnRFUtUmhZLVd5d2NQTmhUQS0tOGk3ZGpoc3pnNWZwNWtMNWpLVUhvUE1jTW9Qck0yMk92bGh2TERzMllwR3BaU0Rid1lMQ1RaVWtyNlcwNnVEblVPT2lGcGNFT0RHaDcxUHZScWs0VDBaYmNUbW1La2dSUjlBbXR4eE52Tmd6TkVNTDFoVzZFbUxlNGNVRjFBUGxsaFAybUVJTENuSjBzVEdScnVlR2RXM2lBbGRrdEp4XzVCY08wZlBNTVhoVVdWcEM0dU5HUGpiczhoUW13eklmX3hlS0J0Tjg1ODBxcWlFWVBnZjBPNjhFZnl6U3NUbUNQS3c3RDduZURRQ1Q3ZGNhTWc3ZDEtdlBLV25WaTQ2ckxrN0lsQWFDOXM2ODV4LUpvOFlLWlZYWmstTG5PQzloVUtXWjhUUQ?oc=5",
+      "date": "2026-12-25T02:04:00.000Z",
       "lang": "ar",
-      "titleKo": "이라크 헤즈볼라 소속 차량 2대 폭발로 사망자 발생",
-      "url": "https://www.bbc.com/arabic/articles/cmlyyg6q1vpzo",
-      "body": "قتلى في انفجار وقع الخميس، في مركبتين تابعتين لحزب الله العراقي المدعوم من إيران في منطقة جرف النصر، المعروفة سابقاً باسم جرف الصخر.\nقال مصدران أمنيان إن ما لا يقل عن خمسة أشخاص قُتلوا الخميس في انفجار وقع في مركبتين تابعتين لكتائب حزب الله العراقية المدعومة من إيران في منطقة جرف النصر، المعروفة سابقاً باسم جرف الصخر.\nوتعد المنطقة معقلاً سابقاً للكتائب في جنوب العاصمة بغداد.\nوأعلن الإعلام الأمني التابع لمكتب القائد العام للقوات المسلحة العراقية، مساء الخميس، وقوع انفجار في سيارتين ضمن قاطع اللواء 72 في الحشد الشعبي، في ناحية جرف النصر، شمالي محافظة بابل.\nوأوضح في بيان أن أسباب الانفجار لا تزال مجهولة، دون الكشف عن حصيلة الضحايا، مشيراً إلى أنه سيعلن عن مزيد من التفاصيل لاحقاً.\nكما أفاد مصدر أمني في وقت سابق بمقتل عنصرين من الحشد الشعبي وإصابة ستة آخرين، في حصيلة أولية للحادث، فيما لم تؤكد السلطات العراقية رسمياً هذه الحصيلة.",
-      "bodyKo": "목요일 이란이 지원하는 이라크 헤즈볼라의 차량 2대가 자르프 알-나스르(이전 명칭 자르프 알-사크르) 지역에서 폭발로 사망했습니다.\n두 명의 안보 소식통이 목요일 이란의 지원을 받는 이라크 카타이브 헤즈볼라에 소속된 차량 두 대가 폭발하여 적어도 5명이 사망했다고 밝혔습니다.\n이 지역은 바그다드 남부의 카타이브의 전 거점입니다.\n이라크군 총사령부의 안보 언론은 목요일 저녁 바빌 주 북부의 자르프 알-나스르 지역에 있는 하시드 알-샤아비의 제72여단 구역 내에서 두 대의 차량이 폭발했다고 발표했습니다.\n그는 성명에서 폭발 원인은 아직 밝혀지지 않았으며 사상자 수는 공개하지 않고 추후 자세한 내용을 발표하겠다고 밝혔습니다.\n앞서 한 보안 소식통은 사고의 초기 사망자 수로 PMF 대원 2명이 사망하고 6명이 부상당했다고 밝혔지만, 이라크 당국은 이 수치를 공식적으로 확인하지 않았습니다.",
-      "tried": true,
-      "count": 10,
+      "titleKo": "천 킬로미터에 걸쳐 10개 여단을 배치하여 쿠르드 지역 국경을 보호하려는 바그다드의 계획",
+      "count": 1,
       "sources": [
-        "BBC",
-        "Al Jazeera",
-        "The Media Line",
-        "Middle East Eye",
-        "오늘의 세계 뉴스",
-        "무료"
+        "알아라비야"
       ],
-      "related": [
-        {
-          "titleKo": "이라크의 전 카타이브 헤즈볼라 거점, 폭발로 흔들려",
-          "source": "Al Jazeera",
-          "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
-        },
-        {
-          "titleKo": "바그다드 남부에서 의심되는 공습으로 카타이브 헤즈볼라 대원 6명 사망",
-          "source": "The Media Line",
-          "link": "https://themedialine.org/headlines/6-kataib-hezbollah-members-killed-in-suspected-airstrike-south-of-baghdad/"
-        },
-        {
-          "titleKo": "이라크 안보 소식통, 카타이브 헤즈볼라 거점 공습 보도 부인",
-          "source": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold"
-        },
-        {
-          "titleKo": "바그다드, 자르프 알나스르 공습 보도 부인",
-          "source": "오늘의 세계 뉴스",
-          "link": "https://www.almashhad.com/article/773112298002792-News/208271777295697-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%86%D9%81%D9%8A-%D9%88%D9%82%D9%88%D8%B9-%D9%82%D8%B5%D9%81-%D8%AC%D9%88%D9%8A-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1/"
-        },
-        {
-          "titleKo": "소식통에 따르면 이라크에서 카타이브 헤즈볼라 차량을 겨냥한 공격으로 최소 5명이 사망했다고 합니다.",
-          "source": "Middle East Eye",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say"
-        }
-      ],
-      "tag": "치안·테러",
+      "related": [],
+      "tag": "기타",
       "impact": {
         "lv": "g",
-        "line": "치안 사건 — 발생 지역 확인 필요",
-        "act": "바그다드 인근이면 보안팀 확인",
-        "place": "",
-        "km": null
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
       },
-      "sourceOrig": "BBC"
+      "sourceOrig": "العربية"
     },
     {
       "title": "베트남 여행객 8명, 보안 경보 속 이라크·시리아 28일 여행",
@@ -170,41 +1017,15 @@
       "sourceOrig": "씬짜오베트남"
     },
     {
-      "title": "غموض يلف انفجار جرف النصر.. واشنطن تنفي لرووداو مسؤوليتها وبغداد تنكر القصف الجوي",
-      "source": "rudawarabia.net",
-      "link": "http://www.rudawarabia.net/arabic/categories/iraq/1370523/%D8%BA%D9%85%D9%88%D8%B6-%D9%8A%D9%84%D9%81-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%86%D9%81%D9%8A-%D9%84%D8%B1%D9%88%D9%88%D8%AF%D8%A7%D9%88-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%86%D9%83%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%AC%D9%88%D9%8A",
-      "date": "2026-12-25T00:19:11.000Z",
+      "title": "العراق 2027: الذكاء الاصطناعي إحالات عراقية",
+      "source": "미들 이스트 온라인",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNX1ZoN3pnU1N5NGhfRkFMajN0cVhPTjdBZ1JTU0FiQl9FR05adnk5OU0wbmJXUm1DaHZzaGlnWnRMX3JaRXhraEVrOU1TVzlfTm00NDNndTVIcGZHYVV0SmlIVmtrZVRKWFYtaXUyTmxCQTBRd25OUXdxVGdjSU1zUjhuZ1UxamhGN1pvMU13UFFKUTJ2YXBhY2paekptblBmb0VFQldoZm9KZ0U1OU9kMUFYUkRlc2Y4d0Q0STRUZl82MElFSEN1RDNwSERnVzZ1clhQT3E2ZEhjVGxmVVJDMGh4WWtnNmFObExBbnhVNFdCVUhYbU4wX0N2YXYxLXdlbjdBdmpKRXhQTGNkMnlMb2RKdEpvRnlzZDgyc2w3V1hwMDFXR1ZXaVZhSk9EUlJCVm4xdHUwVzRWUW9nSXRIblY1cjM4dUxqY1J1aWE4NGdlNzZsOEczcjd3?oc=5",
+      "date": "2026-12-25T00:07:38.000Z",
       "lang": "ar",
-      "titleKo": "알-나스르 절벽 폭발 사건을 둘러싼 미스터리. 워싱턴은 루다우에 대한 책임이 없다고 부인하고 바그다드는 공습 사실을 부인합니다.",
-      "url": "http://www.rudawarabia.net/arabic/categories/iraq/1370523/%D8%BA%D9%85%D9%88%D8%B6-%D9%8A%D9%84%D9%81-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%86%D9%81%D9%8A-%D9%84%D8%B1%D9%88%D9%88%D8%AF%D8%A7%D9%88-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%AA%D9%87%D8%A7-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%86%D9%83%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%AC%D9%88%D9%8A",
-      "body": "نفى مسؤول أميركي، في تصريح خاص لشبكة رووداو الإعلامية، وقوف الولايات المتحدة وراء الهجوم الذي وقع في ناحية جرف النصر (الصخر) بمحافظة بابل مساء اليوم الخميس، في وقت تتضارب فيه الأنباء حول طبيعة الحادث.",
-      "bodyKo": "미국 관리 한 명이 루다우 미디어 네트워크에 전한 독점 성명에서, 목요일 저녁 바빌론 주 자르프 알 나스르(사크르) 지역에서 발생한 공격 배후에 미국이 있다는 것을 부인했습니다. 사건의 성격에 대한 보도가 엇갈리고 있는 시점입니다.",
-      "tried": true,
+      "titleKo": "이라크 2027: 인공지능 이라크 추천",
       "count": 1,
       "sources": [
-        "rudawarabia.net"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "rudawarabia.net"
-    },
-    {
-      "title": "이라크 이어 이란도...GTA6 판매 금지",
-      "source": "게임와이",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PVTJSdG1ZVUloYzVfMEcwOHFFcG1OR2RjTjFaaUlPc2xGa2pVZnFIYTZWOWdzOE5VZzdhZS1QeXd1RlY3S3hYaVhET194Tk9IYURkdmRhRk5TOHdFZjllNUg4RGtuVEHSAWtBVV95cUxNN0d6MmpuSmJaZFBfWFdZM3dVemgyUmxiQUtBRFZGNGlvZVVQVTRramJpeEd4aG5YbGdZMi0zZ3NNazQ4blRENkZMM3BwYUtudFV1Q19OZmlta1dJSEhPcWVHT1dneThnMXVxbw?oc=5",
-      "date": "2026-12-24T22:27:34.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 이어 이란도...GTA6 판매 금지",
-      "count": 1,
-      "sources": [
-        "게임와이"
+        "미들 이스트 온라인"
       ],
       "related": [],
       "tag": "기타",
@@ -215,466 +1036,7 @@
         "place": "",
         "km": null
       },
-      "sourceOrig": "게임와이"
-    },
-    {
-      "title": "Iraqi Prime Minister Meets Minister of State At Ministry of Foreign Affairs",
-      "source": "카타르 외무부",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXEtN1pmclpRTUwzVm5qd0wtWURBV056WU9GbzhaM2hzTkxkZ0F0bG1oVUZjUVFSWl9mZV9YTzk1dkZzUEpMMHZIbkZvV2t5MkM3OExVWHVlLV94RnYwSk1tZU5ic3dWN2FJQ0NKVWdsRWRITmNuWnJBdTdhNHQ5Si1OWjBITVV1bktMb0Zfc3d0cktYVnloQ29GOG05UGRGWmM1SHVZYktoWjBiem1jZjhPSkFvRWhNOGU3TXB6aXNtZkY1MWRxNmNXUEl2UkhGYUEySGl1c0gycDRZeGoxU19VMWVKQQ?oc=5",
-      "date": "2026-12-24T22:06:51.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리, 외교부 장관과 회담 - Fana News -",
-      "count": 1,
-      "sources": [
-        "카타르 외무부"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "وزارة الخارجية القطرية"
-    },
-    {
-      "title": "انفجار دمشق.. خلاف بغداد وهدنة أوكرانيا #بالثلاثة #مالك_علاوي - المشهد",
-      "source": "오늘의 세계 뉴스",
-      "link": "https://www.almashhad.com/mashahidz/239239288482907/",
-      "date": "2026-12-24T21:44:16.000Z",
-      "lang": "ar",
-      "titleKo": "다마스쿠스 폭발, 바그다드 분쟁, 우크라이나 휴전 #3가지 #말리크_알라위 - 알-마샤드 - 알-마샤드 채널 및 플랫폼",
-      "url": "https://www.almashhad.com/mashahidz/239239288482907/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "오늘의 세계 뉴스"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "أخبار العالم اليوم"
-    },
-    {
-      "title": "العراق يشتبه بمسيّرة «فجرت مخزون دبابات» وسط «معركة صامتة» مع الفصائل",
-      "source": "아샤르크 알아우사트",
-      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "date": "2026-12-24T21:31:54.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 파벌과의 '침묵의 전투' 속에서 '탱크 비축량을 폭파한' 드론을 의심",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "body": "قالت مصادر أمنية واستخبارية إن السلطات العراقية تشتبه في أن انفجاراً طال مخزناً استراتيجياً في شمال بغداد، مطلع أغسطس (آب) الجاري، كان نتيجة هجوم بطائرة مسيرة.\nوتعود الحادثة إلى حريق، قالت السلطات الرسمية في وقت سابق إنه «ناجم عن ارتفاع درجات الحرارة».\nويعتقد محققون، حسب المصادر، أن «طائرة مسيّرة، لم يحدد طرازها بعد، كانت تحلق فوق المعسكر قبل انفجار مخزن الذخائر التابع للفرقة المدرعة التاسعة، ما أدى إلى تدمير عدد كبير من قذائف مدرعات ودبابات أبرامز الأميركية».\nوقال ضابطان لـ«الشرق الأوسط» إن المحققين «أفرغوا محتويات كاميرات حرارية في المعسكر، وأظهرت لقطات جسماً طائراً في الموقع قادماً من الجهة الجنوبية للمعسكر، قبل انفجار مخزن الذخائر، وقذائف الدبابات».\nوقال أحد الضابطين: «خسرنا غالبية عتادنا الخاص بالدبابات (...)، الآن الفرقة المدرعة التاسعة لا تملك خزيناً من القذائف (ولا حتى قذيفة واحدة)، باستثناء الأسلحة الموجودة داخل الدبابات حالياً».",
-      "bodyKo": "8월 초 바그다드 북부의 전략적 창고에서 발생한 폭발이 드론 공격의 결과라고 이라크 당국이 의심하고 있다고 보안 및 정보 소식통이 전했습니다.\n이 사건은 앞서 당국이 '고온으로 인한 것'이라고 밝힌 화재로 거슬러 올라갑니다.\n소식통에 따르면 수사관들은 \"아직 모델이 확인되지 않은 드론이 제9기갑사단의 탄약고가 폭발하기 전에 기지 상공을 비행했으며, 이로 인해 다수의 기갑 포탄과 미제 에이브럼스 전차가 파괴되었다\"고 믿고 있습니다.\n두 명의 장교가 '중동'에 말하길, 수사관들이 \"탄약고와 전차 포탄이 폭발하기 전, 기지의 열화상 카메라 내용을 다운로드했으며, 그 영상에는 기지의 남쪽에서 날아오는 비행체가 있었다\"고 했습니다.\n두 장교 중 한 명이 말했습니다. \"우리는 전차 장비의 대부분을 잃었습니다. (...) 이제 제9기갑사단은 현재 전차 내부에 있는 무기를 제외하고는 포탄(심지어 한 발도)을 보유하고 있지 않습니다.\"",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "아샤르크 알아우사트"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "الشرق الأوسط"
-    },
-    {
-      "title": "Explosion, gunfire reported in Iraq’s Jurf Al-Sakhr",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Security/Explosion-gunfire-reported-in-Iraq-s-Jurf-Al-Sakhr",
-      "date": "2026-12-24T21:26:47.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스.. 이라크 주르프 알사크르에서 폭발 및 총격 사건 발생 신고",
-      "url": "https://shafaq.com/en/Security/Explosion-gunfire-reported-in-Iraq-s-Jurf-Al-Sakhr",
-      "body": "Shafaq News- Babil An air strike hit two vehicles in Jurf Al-Sakhr, in Iraq's northern Babil province, on Thursday, a security source told Shafaq News. Both vehicles were completely burned, the sour\nThe strike comes a week after large numbers of Kataib Hezbollah fighters withdrew from Jurf Al-Sakhr, the Iran-aligned faction's longtime stronghold, as Iraqi forces took over security there on the orders of Prime Minister Ali Al-Zaidi.",
-      "bodyKo": "샤팍 뉴스 - 바빌 이라크 북부 바빌주 주르프 알사크르에서 목요일 공습으로 차량 2대가 파괴되었다고 한 보안 소식통이 샤팍 뉴스에 전했다. 두 차량 모두 완전히 불에 탔다고 소식통은 전했다.\n이번 공습은 이란계 파벌의 오랜 거점인 주르프 알사크르에서 카타이브 헤즈볼라 전투원 다수가 철수한 지 일주일 만에 이뤄졌으며, 이라크군은 알리 알자이디 총리의 명령에 따라 해당 지역의 치안을 인수했습니다.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "샤파크 뉴스.. 이라크, 주르프 알사크르 폭발 사건 확인, 원인은 여전히 불명",
-          "source": "샤팍뉴스",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVW1xbUFBWUtZLWF2UUYzVWFhSVFMbnZPbmF1cVc5c2ZLRWFkel9jcGtJbHhfQ2ZPRWRsSVdBTHFuaDM2TW10UWZvWkdBb2psWHJ2bzBOUUQxM0RSNDNvWFBQN0VLUkZjNnlLTVpRMDdCd0ViYUVJQlRwdGNjMUtPVGpVVUFfQWRodHdVS0hvdS03X1Yt?oc=5"
-        },
-        {
-          "titleKo": "샤파크 뉴스.. 이라크 주르프 알사크르에서 폭발 및 총격 사건 발생 신고",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Security/Explosion-gunfire-reported-in-Iraq-s-Jurf-Al-Sakhr"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "힐라(바빌)",
-        "km": 81
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Tanker attacks cost Iraq $700 million, government says",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says",
-      "date": "2026-12-24T21:05:26.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스.. 이라크 정부, 유조선 공격으로 7억 달러의 피해가 발생했다고 밝힘",
-      "url": "https://shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says",
-      "body": "Shafaq News- Baghdad Drone attacks on oil tankers in Iraqi waters have cost the country $700 million, government spokesperson Haider al-Aboudi said on Thursday, adding that 13 drones had been used\nAl-Aboudi did not provide a breakdown of the losses.\nSpeaking to Dijlah TV, al-Aboudi said an Iraqi delegation would travel to Iran within two days to convey Baghdad's rejection of attacks on its economy and infrastructure, warning that continued threats to tankers were driving up shipping and insurance costs and making buyers hesitant to purchase Iraqi crude.\nHe also revealed that the investigative committee had submitted its recommendations to the commander-in-chief of the armed forces.\nSince December 15, drones have repeatedly struck tankers near the Basra Oil Terminal and in the ship-to-ship loading area, including the SHT2 and the OPHELIA1, with a new attack reported on Thursday in the tanker waiting area off Basra. Earlier in the day, Aqeel al-Freiji, head of the Basra Provincial Counci",
-      "bodyKo": "샤파크 뉴스 - 바그다드 이라크 해역에서 발생한 유조선 드론 공격으로 인해 이라크가 7억 달러의 손실을 입었다고 정부 대변인 하이데르 알-아부디가 14일 밝혔다. 그는 이번 공격에 13대의 드론이 동원되었다고 덧붙였다.\n알아부디 장관은 손실 내역을 상세히 밝히지 않았다.\n알아부디 장관은 디즐라 TV와의 인터뷰에서 이틀 내에 이라크 대표단이 이란을 방문해 자국 경제와 인프라에 대한 공격을 거부한다는 바그다드의 입장을 전달할 것이라고 밝혔다. 또한, 유조선에 대한 위협이 지속됨에 따라 운송 및 보험 비용이 상승하고 구매자들이 이라크 원유 구매를 주저하게 만들고 있다고 경고했다.\n그는 또한 조사위원회가 군 최고사령관에게 권고안을 제출했다고 밝혔다.\n12월 15일 이후, 드론이 바스라 석유 터미널 근처와 SHT2호와 OPHELIA1호를 포함한 선박 간 화물 적재 구역에서 유조선을 반복적으로 공격했으며, 목요일에는 바스라 연안의 유조선 대기 구역에서 새로운 공격이 발생한 것으로 보고되었다. 이날 이른 시간, 바스라 주 의회 의장인 아킬 알프레이지(Aqeel al-Freiji)는",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스",
-        "무료"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 유조선 공격 목표",
-          "source": "무료",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAydUtZeGx1UlhSQTlNREk3d01MZEFsd0hzbHJrd1djZDRvZ2pWc0Z2eUVaRU5SZ2xjU21ZWGwtdjExQQ?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Baghdad Provincial Council chairman arrested",
-      "source": "IraqiNews",
-      "link": "https://www.iraqinews.com/iraq/baghdad-provincial-council-chairman-arrested/",
-      "date": "2026-12-24T20:42:29.000Z",
-      "lang": "en",
-      "titleKo": "바그다드 주 의회 의장 체포",
-      "url": "https://www.iraqinews.com/iraq/baghdad-provincial-council-chairman-arrested/",
-      "body": "Baghdad Provincial Council chairman arrested\nBaghdad (IraqiNews.com) – According to reports, Iraqi security forces detained Baghdad Provincial Council Chairman Ammar Al-Hamdani on Thursday as part of a Federal Commission of Integrity investigation.\nSecurity officials stated that the arrest took place in Baghdad’s Al-Mansour area.\nAccording to a source quoted by the Iraqi News Agency (INA), the operation was carried out in response to a legal judgment issued by a judge at the Central Anti-Corruption Criminal Court.\nSubsequent local media reports indicated that the inquiry involved potential bribery; however, the appropriate authorities have yet to formally acknowledge all the facts of the case.\nOn February 8, 2025, Al-Hamdani was elected Chairman of the Baghdad Provincial Council, replacing Ammar Al-Qaisi.",
-      "bodyKo": "바그다드 주 의회 의장 체포\n바그다드(IraqiNews.com) – 보도에 따르면, 이라크 보안군은 지난 10일 연방 청렴위원회의 수사 일환으로 바그다드 주 의회 의장인 아마르 알함다니를 체포했다.\n안보 당국은 바그다드 알만수르 지역에서 체포가 이뤄졌다고 밝혔다.\n이라크 뉴스 통신(INA)이 인용한 소식통에 따르면, 이번 작전은 중앙 반부패 형사법원 판사가 내린 법적 판결에 따라 이뤄졌다.\n이후 현지 언론 보도에 따르면, 이 조사는 잠재적인 뇌물 수수와 관련이 있는 것으로 나타났습니다. 그러나 관련 당국은 아직 이 사건의 모든 사실을 공식적으로 인정하지 않았습니다.\n2025년 2월 8일, 알함다니는 암마르 알카이시(Ammar Al-Qaisi)의 뒤를 이어 바그다드 지방의회 의장으로 선출되었다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "الخطوط الجوية السورية تبدأ رحلاتها إلى أربيل وبغداد مطلع 2027",
-      "source": "rudawarabia.net",
-      "link": "http://www.rudawarabia.net/arabic/categories/news/1370519/%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%85%D8%B7%D9%84%D8%B9-2027",
-      "date": "2026-12-24T20:40:38.000Z",
-      "lang": "ar",
-      "titleKo": "시리아 항공, 2027년 초 에르빌 및 바그다드 취항 시작",
-      "url": "http://www.rudawarabia.net/arabic/categories/news/1370519/%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%B7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D9%88%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%85%D8%B7%D9%84%D8%B9-2027",
-      "body": "تستعد الخطوط الجوية السورية لبدء رحلاتها إلى مدينتي أربيل وبغداد في شهر كانون الثاني من عام 2027، وذلك في إطار خطتها الاستراتيجية لتوسيع شبكة رحلاتها وتعزيز الربط الجوي الإقليمي.",
-      "bodyKo": "시리아항공은 2027년 1월부터 에르빌과 바그다드 노선을 취항할 준비를 하고 있으며, 이는 취항 네트워크를 확대하고 지역 항공 연결성을 강화하기 위한 전략적 계획의 일환입니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "rudawarabia.net"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "rudawarabia.net"
-    },
-    {
-      "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-      "source": "The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5",
-      "date": "2026-12-24T20:40:16.000Z",
-      "lang": "en",
-      "titleKo": "이라크 공격으로 5명 사망, 쿠웨이트를 겨냥한 드론 공격, 오만 해안에서 유조선 피격",
-      "count": 1,
-      "sources": [
-        "The Jerusalem Post"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 사건 — 발생 지역 확인 필요",
-        "act": "바그다드 인근이면 보안팀 확인",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The Jerusalem Post"
-    },
-    {
-      "title": "Iraq reports deaths in airstrike blamed on US, Israel then backtracks",
-      "source": "Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuOGxqdlNZNE1FYmRHRlhkcmU4SHRIaXFob0tIZHdMWkVYM3dZOGtLbVBCR01leUxfdTVrSnVYN2V0dXB4dlBVY1ljYmp2NndSNDktTUZNTQ?oc=5",
-      "date": "2026-12-24T20:20:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 미국과 이스라엘 탓으로 돌린 공습 사망자 발생 보고 후 번복",
-      "count": 1,
-      "sources": [
-        "Ynetnews"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 사건 — 발생 지역 확인 필요",
-        "act": "바그다드 인근이면 보안팀 확인",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Ynetnews"
-    },
-    {
-      "title": "Syrian Airlines to launch Baghdad and Erbil flights",
-      "source": "IraqiNews",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTJlcXFxanZFRVZENERkR0QyWmJUYWY3aDJZbThfSUZ3aFdDNGtPLVpxODdsQk9yMEN5TlBfTGxGbVNfdXpRVDFLQm1aZFhEZlRyZ2lNS0RLOGxRRUJOcXJFMnROVmVFWjNkYmRZQkZObGdxRGVINGhsLW9WUzdFekxBeFlCbVdiLUow?oc=5",
-      "date": "2026-12-24T20:06:36.000Z",
-      "lang": "en",
-      "titleKo": "시리아항공, 바그다드 및 에르빌행 항공편 취항 예정",
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "Iraqi coffee chain The Grinders to open first drive-through branch in Baghdad",
-      "source": "IraqiNews",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHVvLUFTTEhENFZUTGZDZDUtcEF0ZkFsTG1jc1Exb1BlNWRCRkRjUGFVaGN5SWVNSEVaYWJpNTl5NGhIYS1BZno4cjVNV0E4c1pRMnpJTlYwZ2F4R21HY3BOT0VaVk1PZEVtcVgzNU1VbEkxc2tYeFBma1ZiSGZFaGY0TlVhbERKTlIwSXlRVF9MdlN2YU1PcHN0WDhvMXA4eTVFV2ZKSnRER1RLeXc?oc=5",
-      "date": "2026-12-24T19:57:28.000Z",
-      "lang": "en",
-      "titleKo": "이라크 커피 체인 '더 그라인더스', 바그다드에 첫 드라이브 스루 매장 개점",
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "كردستان تعطل الدوام الرسمي أسبوعاً بمناسبة رأس السنة",
-      "source": "알사아 네트워크",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNYlhNNldSWHhrTjYwSGRKb3l4VHhRZzFmRjRfUmg3dGtZYjlmaXI4WEhZdjFrSjRhdVdLcE5wc181QS1FNUZ3Z3JTMGhJeENOZ2U4SDJiYXNGZDNYTmpWWUVEVjduamRfTUs0MU5aZGpGckVvMGh0d2tqZnVKYURoMXpEUHYtUF9aNXBNZWVoS0QtQXpWcW9iSWdyc3V3eDg0aDhNamdDUFBRRDhlQjJERkdWTHc5WUhZeWJqVzAwTDNyd1JlVm1jYndPWVgyNHRuV3J2U2FXRGczNzV4bS1Yd3BpVkMzbTQ0OThiMUNSM3pVV3c3bm5FUVpSakNib0FLR1FCVmJuVWYtcS1UcVdTX2phd09fbTdvYndlOC0zRWxqWDNEaklUS3o3VFNTTnRvSGVqNGMwSlFLQmJnMXY0ZkNSQ3JiQzc4NDY2bmh1bVBzR0RQaUhSMW11QU15elJPdjNpSjMwX1dxQkZQLUJmemY4TDFyS1c5VzRPTU5ZMEg5YldSTE8xM1JCSUJVWHF3RkljbVdjSVpfTEtCR1BRYk1NaHdISFV4d01FS3J0UlRRMkFR?oc=5",
-      "date": "2026-12-24T19:13:19.000Z",
-      "lang": "ar",
-      "titleKo": "쿠르디스탄, 새해를 맞아 일주일간 공무원 근무 중단",
-      "count": 2,
-      "sources": [
-        "알사아 네트워크",
-        "이라크 국영통신(INA)"
-      ],
-      "related": [
-        {
-          "titleKo": "쿠르드 자치정부, 새해를 맞아 일주일간 공휴일 지정 » 이라크 통신(INA)",
-          "source": "이라크 국영통신(INA)",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xdzkwX1dSdXYzY0Z6aDhsSlZOaFNDSVBrN3JoTEtPRWJkODFoMU4wOWRFaHAzMTBhZDJXR291ZFhabk1Fby1VMkVrZmM?oc=5"
-        }
-      ],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "y",
-        "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-        "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "Iraq’s crackdown on Iran-backed militias tests ties with Tehran",
-      "source": "Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56S3pfVFRBRFJZZ20yNnJvUGEtYThuelRoNEFxa19VOXJWSWFaSHE5VkMxbEJpY01oRmxLUll2QkNtVWlfMTd6cDNIRFh2WWN2NHc?oc=5",
-      "date": "2026-12-24T19:12:11.000Z",
-      "lang": "en",
-      "titleKo": "이라크의 이란 지원 민병대 단속이 테헤란과의 관계를 시험대에 올리다",
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
-    },
-    {
-      "title": "A Message to the Iraqi Government: The Dinar and Budget Crisis Between Economic Realities and Global Experiences",
-      "source": "전략 및 정치 연구를 위한 알리왓 센터",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WcEw0YU55X1dsUklzendNZnZXYW04N3RlX29JeHdJSG5Ram56Nm9BekYzbWtaWUFrWWdUWXdja2ZhX01vbFRuS0JfYmlIZw?oc=5",
-      "date": "2026-12-24T18:06:08.000Z",
-      "lang": "en",
-      "titleKo": "이라크 정부에 보내는 메시지: 경제적 현실과 글로벌 경험 사이의 디나르 및 예산 위기",
-      "count": 1,
-      "sources": [
-        "전략 및 정치 연구를 위한 알리왓 센터"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "مركز الروابط للدراسات الاستراتيجية والسياسية"
-    },
-    {
-      "title": "Iran’s embassy pledges support for Iraqis amid protest calls",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Iraq/Iran-s-embassy-pledges-support-for-Iraqis-amid-protest-calls",
-      "date": "2026-12-24T18:02:07.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스.. 이란 대사관, 시위 촉구 속 이라크인들에 대한 지원 약속",
-      "url": "https://shafaq.com/en/Iraq/Iran-s-embassy-pledges-support-for-Iraqis-amid-protest-calls",
-      "body": "Shafaq News- BaghdadThe Iranian Embassy in Baghdad pledged on Thursday to &ldquo;continue to stand by the Iraqi people&rdquo; as activists called for a protest outside the embassy over attacks on tank\nThe embassy said Iran continued supplying Iraq with energy from 2018 through 2026 despite overdue payments for natural gas and electricity. It also recalled Tehran&rsquo;s support for Iraqis during the food crisis of the US blockade of the 1990s, as well as during the rise of ISIS and the ensuing displacement crisis.\n#إيران⁩، التي وقفت إلى جانب الشعب ⁧#العراق العزیز خلال الحصار الأمريكي والأزمة الغذائية في تسعينيات وعند ظهور داعش وأزمة النزوح وواصلت من 2018 حتى 2026 تزويد العراق بالطاقة، رغم التعثر في سداد مستحقات الكهرباء والغاز ستبقى إلى جانب الشعب العراقي https://t.co/Ydypwgec2F\nIn their appeals on social media, activists urged Iraqis to gather on December 26 to defend the country&rsquo;s resources, economic security, and national sovereignty.",
-      "bodyKo": "샤파크 뉴스 - 바그다드 이란 대사관은 14일(목) 활동가들이 유조차 공격에 항의하며 대사관 밖에서 시위를 촉구하자 \"이라크 국민을 계속 지지하겠다\"고 밝혔다.\n대사관은 천연가스 및 전기에 대한 연체 대금에도 불구하고 이란이 2018년부터 2026년까지 이라크에 에너지 공급을 계속했다고 밝혔다. 또한 1990년대 미국이 봉쇄한 식량 위기 당시와 이슬람국가(ISIS)의 부상 및 그에 따른 이재민 위기 당시 이란이 이라크인들을 지원한 사실을 상기시켰다.\n#이란⁩, 1990년대 미국 제재와 식량 위기, 이슬람국가(IS)의 출현과 난민 위기 동안 ⁧#이라크⁩ 국민을 지지했으며, 전기 및 가스 요금 미납에도 불구하고 2018년부터 2026년까지 이라크에 에너지를 계속 공급해 왔으며, 앞으로도 이라크 국민을 지지할 것입니다. https://t.co/Ydypwgec2F\n활동가들은 소셜 미디어에 올린 호소문에서 이라크인들에게 12월 26일 집결하여 국가의 자원, 경제 안보, 국가 주권을 지키라고 촉구했다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "샤파크 뉴스.. 이란 대사관, 시위 촉구 속 이라크인들에 대한 지원 약속",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/Iran-s-embassy-pledges-support-for-Iraqis-amid-protest-calls"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "시위 소식 — 장소 확인 필요",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "أربيل يخطف فوزاً قاتلاً من الطلبة.. وكربلاء وديالى يقتسمان النقاط",
-      "source": "하다 알야움",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uU2hXSldPd2ZnS2VqUHktWlVHUzFhMWhtQ1dBSUdiRHhzNlROLXdVS2ItOHhzUXdsMExnQWVGYzRXQ1FzX2JBR2oyR2Y3ZmRj0gFKQVVfeXFMTW5wVDZkX01Ed2hPSWgwcEhMMTZ5QTY3ZnF5c2p3bVFQbk1NN1c5VW40ejhCdng1emR5QnBGeFE1LV9JaE1Wck5BeHc?oc=5",
-      "date": "2026-12-24T17:57:58.000Z",
-      "lang": "ar",
-      "titleKo": "에르빌이 탈라바를 상대로 극적인 승리를 거두고, 카르발라와 디얄라는 승점을 나눠 가졌습니다.",
-      "count": 1,
-      "sources": [
-        "하다 알야움"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "디얄라주",
-        "km": 91
-      },
-      "sourceOrig": "هذا اليوم"
-    },
-    {
-      "title": "Iraqi Shia leader calls Iranian attacks on Iraq ‘shameful’",
-      "source": "Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ONmZiZDlCaHJEU29TY1c1ME9mUWxlbjRldHdxSmx5Tmg3NEZBYVNKOFpBMVJ2ZGtXSUVZZzcwTXl4MVNBZTFzMlFnVHk?oc=5",
-      "date": "2026-12-24T17:54:24.000Z",
-      "lang": "en",
-      "titleKo": "이라크 시아파 지도자, 이란의 이라크 공격을 '부끄러운 일'이라고 비판",
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
-    },
-    {
-      "title": "US presses Iraq to shut down Iranian oil smuggling",
-      "source": "Iran International",
-      "link": "https://www.iranintl.com/en/202612242569",
-      "date": "2026-12-24T17:40:58.000Z",
-      "lang": "en",
-      "titleKo": "미국, 이라크에 이란 석유 밀수 중단 촉구",
-      "url": "https://www.iranintl.com/en/202612242569",
-      "body": "The United States is pressing Iraq to stop the smuggling of Iranian oil and tighten customs controls along its border with Iran, part of its campaign to cut off Tehran's revenue, The Wall Street Journal reported on Wednesday, citing US and Iraqi officials.",
-      "bodyKo": "미국은 테헤란의 수입을 차단하기 위한 캠페인의 일환으로 이란산 석유 밀수를 중단하고 이란과의 국경을 따라 세관 통제를 강화하라고 이라크에 압력을 가하고 있다고 월스트리트저널(WSJ)이 미국과 이라크 관리들을 인용해 수요일 보도했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
+      "sourceOrig": "ميدل ايست اونلاين"
     }
   ],
   "alerts": [],
@@ -691,16 +1053,5 @@
       "link": "https://altaakhi.net/2026/09/287088/"
     }
   ],
-  "brief": [
-    {
-      "lv": "y",
-      "titleKo": "쿠르디스탄, 새해를 맞아 일주일간 공무원 근무 중단",
-      "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
-      "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
-      "km": null,
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNYlhNNldSWHhrTjYwSGRKb3l4VHhRZzFmRjRfUmg3dGtZYjlmaXI4WEhZdjFrSjRhdVdLcE5wc181QS1FNUZ3Z3JTMGhJeENOZ2U4SDJiYXNGZDNYTmpWWUVEVjduamRfTUs0MU5aZGpGckVvMGh0d2tqZnVKYURoMXpEUHYtUF9aNXBNZWVoS0QtQXpWcW9iSWdyc3V3eDg0aDhNamdDUFBRRDhlQjJERkdWTHc5WUhZeWJqVzAwTDNyd1JlVm1jYndPWVgyNHRuV3J2U2FXRGczNzV4bS1Yd3BpVkMzbTQ0OThiMUNSM3pVV3c3bm5FUVpSakNib0FLR1FCVmJuVWYtcS1UcVdTX2phd09fbTdvYndlOC0zRWxqWDNEaklUS3o3VFNTTnRvSGVqNGMwSlFLQmJnMXY0ZkNSQ3JiQzc4NDY2bmh1bVBzR0RQaUhSMW11QU15elJPdjNpSjMwX1dxQkZQLUJmemY4TDFyS1c5VzRPTU5ZMEg5YldSTE8xM1JCSUJVWHF3RkljbVdjSVpfTEtCR1BRYk1NaHdISFV4d01FS3J0UlRRMkFR?oc=5",
-      "date": "2026-12-24T19:13:19.000Z",
-      "more": 0
-    }
-  ]
+  "brief": []
 }
