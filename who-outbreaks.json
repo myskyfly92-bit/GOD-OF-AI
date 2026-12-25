@@ -9,6 +9,14 @@
   "items": [
     {
       "kind": "WHO 소식",
+      "title": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
+      "date": "2026-12-24T11:52:56Z",
+      "summary": "On 23 December 2026, WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review the latest scientific evidence following the recent detection of three laboratory-confirmed human cases of Middle East respiratory syndrome (MERS), caused by MERS-Coronavirus (MERS-CoV), in Urumqi, Xinjiang, China.",
+      "link": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+      "newsType": "Statement"
+    },
+    {
+      "kind": "WHO 소식",
       "title": "Update to COVID-19 vaccine composition",
       "date": "2026-12-23T08:55:24Z",
       "summary": "The World Health Organization (WHO) Technical Advisory Group on COVID-19 Vaccine Composition (TAG-CO-VAC) continues to recommend the use of the monovalent LP.8.1 antigen in COVID-19 vaccines, following its latest consultation. Other antigens, such as XFG and NB.1.8.1, or approaches that demonstrate strong and broad neutralizing antibody responses or effectiveness against currently circulating variants could also be used.",
@@ -160,14 +168,6 @@
       "newsType": "News release"
     },
     {
-      "kind": "WHO 소식",
-      "title": "WHO launches first global report on food safety, highlighting progress and priorities for action towards 2030",
-      "date": "2026-12-15T23:00:00Z",
-      "summary": "The World Health Organization (WHO) has released its first WHO global report on food safety: progress and pathways towards stronger food safety systems and global cooperation.",
-      "link": "https://www.who.int/news/item/15-12-2026-who-launches-first-global-report-on-food-safety--highlighting-progress-and-priorities-for-action-towards-2030",
-      "newsType": "Departmental update"
-    },
-    {
       "kind": "감염병 발생",
       "title": "WHO’s Global Public Health Intelligence Activities – 2025",
       "date": "2026-12-15T09:41:35Z",
@@ -208,5 +208,5 @@
       "donId": "2026-DON628"
     }
   ],
-  "generatedAt": "2026-12-24T22:19:03.531481+00:00"
+  "generatedAt": "2026-12-25T03:47:31.741494+00:00"
 }
