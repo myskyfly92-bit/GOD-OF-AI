@@ -1,11 +1,94 @@
 {
-  "generatedAt": "2026-12-26T18:59:08.800Z",
+  "generatedAt": "2026-12-26T22:51:58.626Z",
   "items": [
+    {
+      "title": "Iraq's crackdown on Kataib Hezbollah threatens Iran's influence",
+      "source": "The Jerusalem Post",
+      "link": "https://www.jpost.com/middle-east/article-919400",
+      "date": "2026-12-26T22:00:14.000Z",
+      "lang": "en",
+      "titleKo": "이라크의 카타이브 헤즈볼라 탄압으로 이란의 영향력 위협",
+      "url": "https://www.jpost.com/middle-east/article-919400",
+      "body": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
+      "bodyKo": "이란의 지원을 받는 이라크의 카타이브 헤즈볼라(Kataib Hezbollah)는 토요일 바그다드 주재 미국 대사관 근처 주민들에게 떠나라고 경고하고 알리 알 자이디 총리의 사업 파트너를 위협했습니다.",
+      "tried": true,
+      "count": 5,
+      "sources": [
+        "ASHARQ AL-AWSAT English",
+        "NewsCord",
+        "Anadolu Ajansı",
+        "The Jerusalem Post",
+        "PrimeXBT"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 보안군과 카타이브 헤즈볼라 간의 임박한 충돌 우려",
+          "source": "ASHARQ AL-AWSAT English",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXBZVW5ySTZueTFzLVJkODJwR3JrOUNxNHJzZzA4OFNSVTRBWGpFbGxpdm9ydGV2blZEbGJXRWFQLWpXV1NBYUhYTUt4dEdIMmJ2RHRxRmc4V2lHQjNBTEstVjRhS1IwWW9EamxNSHBTZ2syR1ZWUEtRYnh4VlRnVkRta2h6RzUybHZManZ3MWRDdkRmZ2YyMEQ0cDFteXZwZDBHUEgtWktZNndOeGtqclVIQklBcHFq?oc=5"
+        },
+        {
+          "titleKo": "카타이브 헤즈볼라의 위협 이후 이라크, 전국적으로 보안군 최고 경계 태세 발령: 47개 매체 비교",
+          "source": "NewsCord",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUmlsOUUxNm9Udk5OVnZvOUxkX1FJQ2ktcXVOa3paNVdtVVo3MnpWVW1HaFJkTmw0MG0yVWFnai1YdlhJeVRTRG9xOWpTUF9xZ3NKdDNFMFAxWUNwQ0R1bFhjY05FM2IzMy1CYkdaQ2JDajBPaXd2NzBPeFh2OTVaU1FaOGs5bkUwUTZsbmtLcFFadWdSOXNVUU5Yb013bHRoVEM5S29QSkNPdDYwZ1I1czVidE5lWV9jUnJXTGIzZEdTYTk2U3dabnB2RWFjaE92X2ZIcjhyOUtQT3Qtd2F2V3paandUUEI1dlE?oc=5"
+        },
+        {
+          "titleKo": "이라크, 카타이브 헤즈볼라의 위협에 군·안보 부대 최고 경계 태세 발령",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQUZjVUhEaHFMd092dEUxYUZYWDl1cHVFSDIxM1FQSUdWcTVlcGw1VFp6WnExeVM2TWlQa3FnQURSVkFtdVZNQ3lfajBVUTQ2a0hSc2FlTjYxcVVnMlJtUmFONDRHTUk2UXM3Y3hyM2FLcGFxdUlCR285NnhsYXNjRjlUMF9zLXJFa2JpYU9tNmllNldTa3g1dnFJaUh0OFdaZE5PdDNHUUwtSE9UcXBadWR2NTh0RnRCR1JPOVAwdnV0VVBjUWc?oc=5"
+        },
+        {
+          "titleKo": "이라크, 미 대사관 인근 카타이브 헤즈볼라의 경고 후 바그다드 전역에 보안군 배치",
+          "source": "PrimeXBT",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHh3dFFwRGo3RFFYYmpyenJYaks5SkQzVW1BV2pxUFREWno0bi1PNkFlaXVPa3JFM0V1RUEwOHhnbTAzRnJPdmJVdGx1X2xDVG9icHRXNnpPOHJpUzF2cGtpdkJwSGhxb2dUUHlHeGRNNXN6azQwZXNhdERfSUFlVFNKZFpnazVPR2pJUTZaY0tqZ1U0WDI4NmNaZXlhOVNBcUtwT2hhY0Y3dw?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The Jerusalem Post"
+    },
+    {
+      "title": "Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief",
+      "source": "Iran International",
+      "link": "https://www.iranintl.com/en/liveblog/202612267802",
+      "date": "2026-12-26T21:22:56.000Z",
+      "lang": "en",
+      "titleKo": "라이브 - 이라크가 민병대에 맞서 반격을 가하면서 이란의 지원을 받는 단체들이 지역 긴장을 고조시키고 있습니다.",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802",
+      "body": "According to a directive obtained by Iran International, Iran’s National Security Council has instructed media outlets and social media activists to shape Iraqi public opinion by blaming the United States for instability, while avoiding language that could suggest Iranian interference.\nThe Gulf Cooperation Council (GCC) chief called on Saturday for urgent international action to halt attacks by Yemen’s Iran-backed Houthis following a deadly missile attack on Saudi Arabia’s Riyadh region.\nGCC Secretary-General Jasem Mohamed Albudaiwi said in a statement that the attacks constituted grave violations of international humanitarian law and demanded “urgent and decisive international action” to hold those responsible accountable.\nTwo women were killed and 24 people injured when debris from an intercepted Houthi cruise missile fell in the Riyadh region earlier on Saturday, according to Saudi Civil Defense.",
+      "bodyKo": "이란 인터내셔널(Iran International)이 입수한 지침에 따르면, 이란 국가안보회의는 언론 매체와 소셜 미디어 활동가들에게 불안정의 원인을 미국에 돌려 이라크 여론을 형성하되, 이란의 개입을 암시할 수 있는 표현은 피하라고 지시했습니다.\n걸프협력회의(GCC) 의장은 사우디아라비아 리야드 지역에 대한 치명적인 미사일 공격이 발생한 후인 지난 19일, 이란의 지원을 받는 예멘 후티 반군의 공격을 중단시키기 위한 긴급한 국제적 조치를 촉구했습니다.\n자셈 모하메드 알부다이위 GCC 사무총장은 성명을 통해 이러한 공격이 국제 인도주의법을 심각하게 위반한 것이라며 책임자들을 처벌하기 위해 \"긴급하고 단호한 국제적 조치\"를 취할 것을 요구했다.\n사우디아라비아 민방위 당국에 따르면, 지난 19일 토요일 이른 아침 리야드 지역에 요격된 후티족 순항미사일의 파편이 떨어져 여성 2명이 사망하고 24명이 부상을 입었다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "Iran International"
+      ],
+      "related": [
+        {
+          "titleKo": "라이브 - 이라크가 민병대에 맞서 반격을 가하면서 이란의 지원을 받는 단체들이 지역 긴장을 고조시키고 있습니다.",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/liveblog/202612267802"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Iran International"
+    },
     {
       "title": "Iraqi Delegation Returns From Tehran After 'In-Depth' Talks",
       "source": "Kurdistan24",
       "link": "https://www.kurdistan24.net/en/story/963001/iraqi-delegation-returns-from-tehran-after-in-depth-talks",
-      "date": "2026-12-26T18:45:11.000Z",
+      "date": "2026-12-26T20:15:16.000Z",
       "lang": "en",
       "titleKo": "이라크 대표단, '심도 있는' 회담 후 테헤란에서 귀국",
       "url": "https://www.kurdistan24.net/en/story/963001/iraqi-delegation-returns-from-tehran-after-in-depth-talks",
@@ -14,20 +97,20 @@
       "tried": true,
       "count": 3,
       "sources": [
+        "WANA News Agency",
         "Kurdistan24",
-        "Tehran Times",
-        "WANA News Agency"
+        "Tehran Times"
       ],
       "related": [
-        {
-          "titleKo": "고위급 이라크 대표단, 지역 안보 및 양국 관계 논의를 위해 테헤란 방문",
-          "source": "Tehran Times",
-          "link": "https://www.tehrantimes.com/news/533505/High-level-Iraqi-delegation-visits-Tehran-for-talks-on-regional"
-        },
         {
           "titleKo": "이라크 정치·안보 대표단, 테헤란 방문",
           "source": "WANA News Agency",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLYkIxd1J0by0zTWhxNTlyd0VvcXd1OHA4UDB1Wi16eEYycldLbEtldHZudFRRWVViY0k4WTBacDFYNnhRTjJnSU10eXRIMXcyN2VjSmFQM2V3M2lZdDhiRms2bHhwbGxRalhTM3lkWk1oODljQWJ4ZVVYN1VMZw?oc=5"
+        },
+        {
+          "titleKo": "고위급 이라크 대표단, 지역 안보 및 양국 관계 논의를 위해 테헤란 방문",
+          "source": "Tehran Times",
+          "link": "https://www.tehrantimes.com/news/533505/High-level-Iraqi-delegation-visits-Tehran-for-talks-on-regional"
         }
       ],
       "tag": "기타",
@@ -41,22 +124,27 @@
       "sourceOrig": "Kurdistan24"
     },
     {
-      "title": "이라크 내무부, 바그다드 전역에 보안부대 배치",
-      "source": "토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PX2tqLUxIMktKWDgzbDFBcWpsOFRNcFd2UEZubWFGVU1LYnJ5djVzaDYxdzdvbk9xRnExMG5oQ3VlYXhGNjlReGU2d203MW1HMFRQOVRvYmRiR0JRWVhZ0gFkQVVfeXFMTm54aVhjd3BRazdncFJQYXJoY3dmX2UybWtXQlJDQnZWandlZnhlV0NYaHJPX24tQ01IODZvSmdVeW10T1p1bzdWa28yS1ZOZWFIUUlnZ09iUXFpLUpoemZ4bXdtZQ?oc=5",
-      "date": "2026-12-26T18:35:44.000Z",
+      "title": "이라크, 미국 대사관 위협에 바그다드 전역 병력 배치",
+      "source": "재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tWlp5T095a3k2UkFMLTMwTjl1QXk3ZnA4QXpRRGlLalJGdDNiYVp4M0dfWWkwRXJOY3BZeGhPVUdhT01qTnVfQVFPaw?oc=5",
+      "date": "2026-12-26T18:59:39.000Z",
       "lang": "ko",
-      "titleKo": "이라크 내무부, 바그다드 전역에 보안부대 배치",
-      "count": 31,
+      "titleKo": "이라크, 미국 대사관 위협에 바그다드 전역 병력 배치",
+      "count": 14,
       "sources": [
+        "CBC",
         "알말 신문",
         "Investing.com",
-        "WANA News Agency",
         "Palestine Chronicle",
         "Kurdistan24",
         "Washington Examiner"
       ],
       "related": [
+        {
+          "titleKo": "이라크, 민병대 위협 후 전국 보안군 최고 경계 태세 돌입",
+          "source": "CBC",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IRXFKallHbVl4N0FtbkJjemo5ai1CNUhFSDJQUG85OEc0NERCN0FJS1l3RE1GdlBlMVhtTldnbDNGd19qV21vWktVd3NvTWdTdWlCTmlkdnJyVGdFSFVsQ1RfNjVvUUhFWC03cDRYTGZ0WDdzb0NaTVZ0Q3U?oc=5"
+        },
         {
           "titleKo": "이라크, 무장 민병대의 위협에 따라 최고 수준의 보안 경계 태세 발령",
           "source": "알말 신문",
@@ -66,11 +154,6 @@
           "titleKo": "이라크, 민병대 위협 후 보안군 최고 경계 태세 돌입 로이터 통신",
           "source": "Investing.com",
           "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146"
-        },
-        {
-          "titleKo": "카타이브 헤즈볼라의 위협 이후 바그다드, 최고 경계 태세에 돌입",
-          "source": "WANA News Agency",
-          "link": "https://wanaen.com/baghdad-on-high-alert-after-kataib-hezbollah-threat/"
         },
         {
           "titleKo": "미국 대사관의 경고 후 최고 경계 태세에 들어간 이라크",
@@ -91,7 +174,7 @@
         "place": "바그다드",
         "km": 27
       },
-      "sourceOrig": "토큰포스트"
+      "sourceOrig": "재경일보"
     },
     {
       "title": "Iraq on high alert as Kataib Hezbollah challenges government",
@@ -139,28 +222,16 @@
       "date": "2026-12-26T17:58:10.000Z",
       "lang": "ko",
       "titleKo": "이라크 친이란 무장 단체, 바그다드 美 대사관 공격 위협",
-      "count": 4,
+      "count": 2,
       "sources": [
         "A News",
-        "뉴스1",
-        "The Times of Israel",
-        "Il Sole 24 ORE"
+        "뉴스1"
       ],
       "related": [
         {
           "titleKo": "이라크 당국, 친이란 단체의 위협에 '철권'으로 대응하겠다고 선언",
           "source": "A News",
           "link": "https://www.anews.com.tr/world/2026/12/26/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats"
-        },
-        {
-          "titleKo": "이라크 당국, 친이란 단체의 미국 대사관 위협에 '철권'으로 대응하겠다고 선언",
-          "source": "The Times of Israel",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRWMyZURablpMb2YwV0VDbk1KV1RERWRpQzA3REllUW1wbzY2ak5sTGpBU0tDYWdVWEI3RkY0LVhCb25xQ3hsSUg2UHJOM1RCWDdtdG9ydXZkSUJFSllET2FVZ1dXdUpwaEJXb09QM2c5X3ZFWldBUGRUVVFVWlh6TU5ndUY2ZlFySlEwZEtFN2FMOEpYbXNndUxzRDBWSEFZT0NTVDJpSVc2aXBWVU1yLWdJWEJqQTZvdVBN0gHAAUFVX3lxTE05YlFKX3c1TEgwUTdqWGRueEJJaHBUTDBPM1B5SjZDakFMdDB6LUJQWTVDQjlpbk12UGJMdGZKLU1BWjJ3S3c4ckFPNkJMNEhkWWZUNGFzTndrNnlpS09VZEdfSW1lbE5xN0xyakNEV2JFdlNSQWhEbFBydVM0UjBRQ2xxV2phaW80TFNJbzVqVHRrTlljTFA5R0lWLU5FbEt5Q09qWEVSemZ6V0JWWWVWT2VxUW8zUVdkVUJWa2JLUg?oc=5"
-        },
-        {
-          "titleKo": "중동 전쟁, 최신 뉴스. 쿠웨이트: 친이란 이라크 단체가 미군기지 공격이 자신들의 소행이라고 주장",
-          "source": "Il Sole 24 ORE",
-          "link": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-kuwait-pro-iranian-iraqi-group-claims-responsibility-for-attack-on-us-base-AJytLMxC"
         }
       ],
       "tag": "치안·테러",
@@ -172,32 +243,6 @@
         "km": 27
       },
       "sourceOrig": "뉴스1"
-    },
-    {
-      "title": "Live - Iran-backed groups raise regional tensions as Iraq pushes back against militias",
-      "source": "Iran International",
-      "link": "https://www.iranintl.com/en/liveblog/202612267802",
-      "date": "2026-12-26T17:37:51.000Z",
-      "lang": "en",
-      "titleKo": "라이브 - 이라크가 민병대에 맞서 반격을 가하면서 이란의 지원을 받는 단체들이 지역 긴장을 고조시키고 있습니다.",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802",
-      "body": "According to a directive obtained by Iran International, Iran’s National Security Council has instructed media outlets and social media activists to shape Iraqi public opinion by blaming the United States for instability, while avoiding language that could suggest Iranian interference.\nThe Gulf Cooperation Council (GCC) chief called on Saturday for urgent international action to halt attacks by Yemen’s Iran-backed Houthis following a deadly missile attack on Saudi Arabia’s Riyadh region.\nGCC Secretary-General Jasem Mohamed Albudaiwi said in a statement that the attacks constituted grave violations of international humanitarian law and demanded “urgent and decisive international action” to hold those responsible accountable.\nTwo women were killed and 24 people injured when debris from an intercepted Houthi cruise missile fell in the Riyadh region earlier on Saturday, according to Saudi Civil Defense.",
-      "bodyKo": "이란 인터내셔널(Iran International)이 입수한 지침에 따르면, 이란 국가안보회의는 언론 매체와 소셜 미디어 활동가들에게 불안정의 원인을 미국에 돌려 이라크 여론을 형성하되, 이란의 개입을 암시할 수 있는 표현은 피하라고 지시했습니다.\n걸프협력회의(GCC) 의장은 사우디아라비아 리야드 지역에 대한 치명적인 미사일 공격이 발생한 후인 지난 19일, 이란의 지원을 받는 예멘 후티 반군의 공격을 중단시키기 위한 긴급한 국제적 조치를 촉구했습니다.\n자셈 모하메드 알부다이위 GCC 사무총장은 성명을 통해 이러한 공격이 국제 인도주의법을 심각하게 위반한 것이라며 책임자들을 처벌하기 위해 \"긴급하고 단호한 국제적 조치\"를 취할 것을 요구했다.\n사우디아라비아 민방위 당국에 따르면, 지난 19일 토요일 이른 아침 리야드 지역에 요격된 후티족 순항미사일의 파편이 떨어져 여성 2명이 사망하고 24명이 부상을 입었다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
     },
     {
       "title": "المتحدث باسم القائد العام: أي تهديد لأمن العراق أو سيادته سيُقابل برد قانوني رادع",
@@ -236,11 +281,18 @@
       "body": "[서울=뉴시스] 문예성 기자 = 이라크 친이란 무장세력 카타이브 헤즈볼라가 수도 바그다드 주재 미국대사관 인근 주민들에게 대피할 것을 경고했다. 아울러 미국의 지지를 받는 알리 알자이디 이라크 총리와 연계된 기업들에도 위협을 가했다.26일(현지 시간) 알자지라 등에 따르면 카타이브 헤즈볼라는 이날 성명을 통해 바그다드 주재 미국대사관 인근에 거주하는 주민들..",
       "bodyKo": "[서울=뉴시스] 문예성 기자 = 이라크 친이란 무장세력 카타이브 헤즈볼라가 수도 바그다드 주재 미국대사관 인근 주민들에게 대피할 것을 경고했다. 아울러 미국의 지지를 받는 알리 알자이디 이라크 총리와 연계된 기업들에도 위협을 가했다.26일(현지 시간) 알자지라 등에 따르면 카타이브 헤즈볼라는 이날 성명을 통해 바그다드 주재 미국대사관 인근에 거주하는 주민들..",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
-        "뉴시스"
+        "뉴시스",
+        "KBS 뉴스"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "이라크 친이란 무장조직, 바그다드 미국 대사관 위협…긴장 고조",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YN1lWWWUyX1p6aFVfT0lCTmtYRFplanItMXprbjh3NjBJaGlHakMyY09qZ1J6cUFqcDlPcGpvcG91ako1MTUtd09SZm9vVWRVdnk0T0Z6RjZ2bFE?oc=5"
+        }
+      ],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -250,28 +302,6 @@
         "km": 27
       },
       "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "Fears of Imminent Clash Between Iraqi Security Forces and Kataib Hezbollah - ASHARQ AL-AWSAT English",
-      "source": "ASHARQ AL-AWSAT English",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXBZVW5ySTZueTFzLVJkODJwR3JrOUNxNHJzZzA4OFNSVTRBWGpFbGxpdm9ydGV2blZEbGJXRWFQLWpXV1NBYUhYTUt4dEdIMmJ2RHRxRmc4V2lHQjNBTEstVjRhS1IwWW9EamxNSHBTZ2syR1ZWUEtRYnh4VlRnVkRta2h6RzUybHZManZ3MWRDdkRmZ2YyMEQ0cDFteXZwZDBHUEgtWktZNndOeGtqclVIQklBcHFq?oc=5",
-      "date": "2026-12-26T17:15:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 보안군과 카타이브 헤즈볼라 간의 임박한 충돌 우려",
-      "count": 1,
-      "sources": [
-        "ASHARQ AL-AWSAT English"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "ASHARQ AL-AWSAT English"
     },
     {
       "title": "Barrack reaffirms US support for Iraq’s sovereignty, warns against destabilisation",
@@ -321,7 +351,7 @@
       "title": "이란의 지원을 받는 무장 단체가 이라크 주재 미국 대사관에 즉시 접근하지 말라고 경고했다.",
       "source": "Vietnam.vn",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOenVXZWxqVGhucU5feE9HVklsMmQzTTZpUUlHQ2NfSUo4U3ZsbTJwTWFNbEVEZUppeGVaNzIwaHJicGtleFBUZE95bVJ1cC1aM25USEFKTS1PaHZrUHIwNXV4aU5qT0dHYW85eTM2VW02RFFxcHFRX0RPcUhtNVpISEs5RkhISnZpZ1FlNnFDQnZ2ZkExU1VOMlBvNnNjVnpBU2p6d0o3S1VZdlk?oc=5",
-      "date": "2026-12-26T16:53:01.000Z",
+      "date": "2026-12-26T16:53:02.000Z",
       "lang": "ko",
       "titleKo": "이란의 지원을 받는 무장 단체가 이라크 주재 미국 대사관에 즉시 접근하지 말라고 경고했다.",
       "count": 3,
@@ -359,18 +389,11 @@
       "date": "2026-12-26T16:45:55.000Z",
       "lang": "en",
       "titleKo": "이라크 정보국, 외국인과 국가 기관 보호를 약속",
-      "count": 2,
+      "count": 1,
       "sources": [
-        "IraqiNews",
-        "Kurdistan24"
+        "IraqiNews"
       ],
-      "related": [
-        {
-          "titleKo": "이라크 국가정보국, 국가 기관을 위협하는 불법 단체에 대한 강력한 조치 약속",
-          "source": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zbFlabGNsWDJrVVJONENrR1puVW82Mjg0THRXZ0hlc1ZLb2N6dFk3U3puOUYzYkNtdkRmT0Q3dWJGaENzTFgyZjFxRlZCX0xvV2VFRk1B?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "기타",
       "impact": {
         "lv": "g",
@@ -569,178 +592,6 @@
         "km": 27
       },
       "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "Iraqi Prime Minister Ali al-Zaidi to visit Jurf al-Sakhar, in Babil province",
-      "source": "The Lufkin Daily News",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcU1rUGM4RE9JdTNsWnBvUHJuWjJYbENGbDQ5YXF5eTN3NjhobjRneEY3YjEtMVMwMk1WdUxncXpjTndBSnJpUXo5X0FON24tcjEtZWQwckxtY3VySFFncHFiOWx3N2VQWk9sSm45Y3d6UlAzVnhEVWt3MTVQMkx6dDY0S0VNNUNteGFfaWpQR0dXY2k4LWhYS3I3TTJUR3FlNVJaZl9ac1VUX21HZVZPbzJDMzlQbTRjdDFRbUVSNklKajBfaGVHUEpMbXlUWHdMbGo3ZFdUUUZSZlVlamxIS2xST3FUREh5ZVdwM3JNaG8yTkhXbEplRExGWGJmNXJIUnRr?oc=5",
-      "date": "2026-12-26T14:54:40.000Z",
-      "lang": "en",
-      "titleKo": "이라크의 알리 알자이디 총리가 바빌 주르프 알사카르를 방문할 예정이다.",
-      "count": 1,
-      "sources": [
-        "The Lufkin Daily News"
-      ],
-      "related": [],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "힐라(바빌)",
-        "km": 81
-      },
-      "sourceOrig": "The Lufkin Daily News"
-    },
-    {
-      "title": "Iraq vows to confront groups targeting PM amid Iran-backed militia threats",
-      "source": "Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91Tmp1cTg2M2szaG1TTWpoRl9UenBLaWVaNWhaWDByMkNQTlVmMTljOVRqYkgtOEYwTEthbzJmVFZEZXlXTkJxcTZPWU8?oc=5",
-      "date": "2026-12-26T14:46:22.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 이란 지원 민병대의 위협 속에서 총리를 겨냥한 단체에 맞서겠다고 다짐",
-      "count": 1,
-      "sources": [
-        "Iran International"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Iran International"
-    },
-    {
-      "title": "'Relying on America is relying on a wall of paper,' Iranian official warns Iraq",
-      "source": "Türkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDYtUHFlRk5sVDBpaWhoMVZwdUt3X0w4cGtzdmJrWnJMZVEtUnRubUhOVzFDT19GU1VXaE4xR0dPaXpTUVZpLU1jTGhBUkM0cGRqTXdrQmJycEt6ZUdzR1lLVl81b2lNanoxdnlHNldxcHBmelU3NG9UQWVmY0VVRzdGd3BxcFZyVjVfMEhSU2M3UkxSVFAtWGtxckRoRDVWOHA5NmtfOFlVbTlWb1hMSnpXdm51Wk9wX0lzOQ?oc=5",
-      "date": "2026-12-26T14:30:02.000Z",
-      "lang": "en",
-      "titleKo": "이란 고위 관계자, \"미국을 믿는 것은 종이벽을 믿는 것\"이라고 이라크에 경고",
-      "count": 1,
-      "sources": [
-        "Türkiye Today"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Türkiye Today"
-    },
-    {
-      "title": "Baghdad Tension: KH-Linked Source Warns Of Military Confrontation",
-      "source": "Kurdistan24",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY2FMbmdkMlBqVnhEOV8xd3hVTFBFMjNaUnNBR1ZWc0lhdkN3SmNnMV9GVzhxNVBHWFNDdFlnbjktdDhMSldEYnYycVY0dDByXzNoN3NKcWY3UG9nSUdtT1RPazBrMUUtR2hlaE14S2dVUmp1ejljMUd4U1Jtc0hnSXBSZEpkZVRaQWpVWGhFZnJ2Wm1VQ1hLaHJ1YmwyRHVYcWZNRzhDbDZCYlZI?oc=5",
-      "date": "2026-12-26T14:28:29.000Z",
-      "lang": "en",
-      "titleKo": "바그다드 긴장 고조: 카타르 히즈불라(KH)와 연계된 소식통, 군사적 대치 가능성 경고",
-      "count": 1,
-      "sources": [
-        "Kurdistan24"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "Kurdistan24"
-    },
-    {
-      "title": "العراق يشتبه بمسيّرة «فجرت مخزون دبابات» وسط «معركة صامتة» مع الفصائل",
-      "source": "아샤르크 알아우사트",
-      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "date": "2026-12-26T14:24:52.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 파벌과의 '침묵의 전투' 속에서 '탱크 비축량을 폭파한' 드론을 의심",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "body": "قالت مصادر أمنية واستخبارية إن السلطات العراقية تشتبه في أن انفجاراً طال مخزناً استراتيجياً في شمال بغداد، مطلع أغسطس (آب) الجاري، كان نتيجة هجوم بطائرة مسيرة.\nوتعود الحادثة إلى حريق، قالت السلطات الرسمية في وقت سابق إنه «ناجم عن ارتفاع درجات الحرارة».\nويعتقد محققون، حسب المصادر، أن «طائرة مسيّرة، لم يحدد طرازها بعد، كانت تحلق فوق المعسكر قبل انفجار مخزن الذخائر التابع للفرقة المدرعة التاسعة، ما أدى إلى تدمير عدد كبير من قذائف مدرعات ودبابات أبرامز الأميركية».\nوقال ضابطان لـ«الشرق الأوسط» إن المحققين «أفرغوا محتويات كاميرات حرارية في المعسكر، وأظهرت لقطات جسماً طائراً في الموقع قادماً من الجهة الجنوبية للمعسكر، قبل انفجار مخزن الذخائر، وقذائف الدبابات».\nوقال أحد الضابطين: «خسرنا غالبية عتادنا الخاص بالدبابات (...)، الآن الفرقة المدرعة التاسعة لا تملك خزيناً من القذائف (ولا حتى قذيفة واحدة)، باستثناء الأسلحة الموجودة داخل الدبابات حالياً».",
-      "bodyKo": "8월 초 바그다드 북부의 전략적 창고에서 발생한 폭발이 드론 공격의 결과라고 이라크 당국이 의심하고 있다고 보안 및 정보 소식통이 전했습니다.\n이 사건은 앞서 당국이 '고온으로 인한 것'이라고 밝힌 화재로 거슬러 올라갑니다.\n소식통에 따르면 수사관들은 \"아직 모델이 확인되지 않은 드론이 제9기갑사단의 탄약고가 폭발하기 전에 기지 상공을 비행했으며, 이로 인해 다수의 기갑 포탄과 미제 에이브럼스 전차가 파괴되었다\"고 믿고 있습니다.\n두 명의 장교가 '중동'에 말하길, 수사관들이 \"탄약고와 전차 포탄이 폭발하기 전, 기지의 열화상 카메라 내용을 다운로드했으며, 그 영상에는 기지의 남쪽에서 날아오는 비행체가 있었다\"고 했습니다.\n두 장교 중 한 명이 말했습니다. \"우리는 전차 장비의 대부분을 잃었습니다. (...) 이제 제9기갑사단은 현재 전차 내부에 있는 무기를 제외하고는 포탄(심지어 한 발도)을 보유하고 있지 않습니다.\"",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "아샤르크 알아우사트"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "الشرق الأوسط"
-    },
-    {
-      "title": "بغداد وأربيل.. اتفاق على تسوية ملفات خلافية",
-      "source": "스카이뉴스 아라비아",
-      "link": "https://www.skynewsarabia.com/program/newsroom/1908787-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%81%D9%8A%D8%A9",
-      "date": "2026-12-26T14:19:05.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드와 에르빌, 분쟁 사안 해결 합의",
-      "url": "https://www.skynewsarabia.com/program/newsroom/1908787-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%81%D9%8A%D8%A9",
-      "body": "توجه نحو التهدئة والحل بين بغداد وأربيل بعد اجتماع الحوار الوطني حيث أعلن رئيس حكومة الإقليم، مسرور بارزاني، التوصل لاتفاق مع بغداد يهدف لحماية حقوق الأكراد.\nبغداد وأربيل.. اتفاق على تسوية ملفات خلافية l 2 ديسمبر 2026 توجه نحو التهدئة والحل بين بغداد وأربيل بعد اجتماع الحوار الوطني حيث أعلن رئيس حكومة الإقليم، مسرور بارزاني، التوصل لاتفاق مع بغداد يهدف لحماية حقوق الأكراد.",
-      "bodyKo": "국민 대화 회의 후 바그다드와 에르빌 간의 긴장 완화와 해결을 향한 움직임이 있었으며, 쿠르드 자치정부 총리 마수르 바르자니는 쿠르드족의 권리를 보호하기 위한 목적으로 바그다드와 합의에 도달했다고 발표했습니다.\n바그다드와 에르빌.. 분쟁 사안 해결을 위한 합의 l 2026년 12월 2일 전국 대화 회의 후 바그다드와 에르빌 간의 긴장 완화와 해결을 향한 움직임이 있었습니다. 쿠르드 자치정부 총리인 마수르 바르자니는 쿠르드족의 권리를 보호하기 위한 목적으로 바그다드와 합의에 도달했다고 발표했습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "스카이뉴스 아라비아"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "سكاي نيوز عربية"
-    },
-    {
-      "title": "US dollar steadies in Baghdad, rises in Erbil",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Economy/US-dollar-steadies-in-Baghdad-rises-in-Erbil",
-      "date": "2026-12-26T14:09:00.000Z",
-      "lang": "en",
-      "titleKo": "바그다드 달러 안정, 아르빌 강세",
-      "url": "https://shafaq.com/en/Economy/US-dollar-steadies-in-Baghdad-rises-in-Erbil",
-      "body": "Shafaq News- Baghdad/ErbilThe US dollar closed Saturday's trading unchanged at around 168,500 dinars per $100 in Baghdad, while exchange rates edged higher in Erbil.According to a Shafaq News market s\nAccording to a Shafaq News market survey, the Al-Kifah and Al-Harithiya exchanges in Baghdad recorded 168,400 dinars per $100, unchanged from the morning session.\nCurrency exchange shops in Baghdad sold the dollar at 169,000 dinars and bought it at 168,000 dinars per $100.\nIn Erbil, the dollar traded at 168,450 dinars for selling and 168,350 dinars for buying per $100.",
-      "bodyKo": "Shafaq News- Baghdad/Erbil미국 달러는 토요일 바그다드에서 100달러당 약 168,500디나르로 변동 없이 거래를 마감했으며, 아르빌에서는 환율이 소폭 상승했습니다. Shafaq News 시장에 따르면\nShafaq News의 시장 조사에 따르면 바그다드의 Al-Kifah 및 Al-Harithiya 거래소는 오전 세션과 변함없이 $100당 168,400디나르를 기록했습니다.\n바그다드의 환전소에서는 달러를 169,000디나르에 팔았고, 100달러당 168,000디나르에 샀다.\n아르빌에서 달러는 100달러당 판매 168,450디나르, 구매 168,350디나르에 거래되었습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "바그다드 달러 안정, 아르빌 강세",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Economy/US-dollar-steadies-in-Baghdad-rises-in-Erbil"
-        }
-      ],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "شفق نيوز"
     }
   ],
   "alerts": [
