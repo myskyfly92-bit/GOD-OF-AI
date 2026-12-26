@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-25T01:12:25.147Z",
+  "generatedAt": "2026-12-26T01:01:33.546Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "[건강포커스] \"안전한 의료 조언했던 AI, 환자 반박에 권고 철회\"",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wTWhMcEZPb04tYU5OcF80S01jdG03eVp1Qm5fN2htZXZ1Ty1EX2NmczZtcks4WWlXZlhPR1lKRjNGUklsRU5Qa2pqQk1WdGVkUUw1MEFPUzVYaXPSAWBBVV95cUxPa3FhNHlyQUhrTmJvQnlmelg1TW1UQ1EwS29UX3FGQ3BRZ1BYNzVCSFFnZmdKNGlzWFlKSHVJa3RqSUpDempNcENFaktObTFiUnlVWU5QQXFJSkdxRncyTzI?oc=5",
-      "date": "2026-12-24T19:00:01.000Z",
-      "summary": "연합뉴스"
-    },
-    {
-      "title": "우리아이들의료재단·김안과병원, 소아진료 협력 확대",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCMnNORy10aGtrRTFGSzNZX2Y1OU4xenlDalVNUE5scGxXXzUtVlJGSnhYcFZsdUVSYnB2cEw5WTU1ekNJR0t4U3JRTDNBb3pfTXMydVpWME80WU1aTVpIMDhqVlVCc2d1enc?oc=5",
-      "date": "2026-12-24T21:00:00.000Z",
-      "summary": "의학신문"
-    },
-    {
-      "title": "프리필드시린지는 약일까 의료기기일까",
-      "source": "히트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fNDJYYmtrRnhscm1UaGFVTzdTdUItbm1reklrNVdHeTJmbHNIQlhrbThnbUFLc0ZtQ2ZrOE5DVUdqekxEbHpLN1lUYjRWYnZYTW9wUDItRGVrZlUxeWNJcnFONVprS1BRY3Rj?oc=5",
-      "date": "2026-12-24T21:03:00.000Z",
-      "summary": "히트뉴스"
-    },
-    {
-      "title": "인천서 교통사고 잇달아…6명 부상",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13UVBXSGhkR05ldnNFTnhaNkNQTFdjTEVvOW1HcFhRQlNSNjFTZm9JX0NNQzZZNV9qTHdQSXRSdTN2cW1OcDdqb0tjQkV2NUFJcEI0REpmNDh6WTQ?oc=5",
-      "date": "2026-12-25T00:45:00.000Z",
-      "summary": "KBS 뉴스"
-    },
-    {
-      "title": "바이오·의료·헬스케어 투자 양극화…‘폐업 급증’",
-      "source": "데일리메디",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40S0EtMmExNmhNV3NJeXBucTRLaVZvUW02eXJhVEgwdXRDOVdOMHl2X3NwU3BZZmFGLTdyclhmbHRickhfRHc1X2NzN2VpRFRsWWl0azVBN3BtZnFjWVNqV1FDNW9lVmRF?oc=5",
-      "date": "2026-12-24T21:33:00.000Z",
-      "summary": "데일리메디"
-    },
-    {
-      "title": "[분석] 의료취약지 중증진료 부족 응답 79.8%…수도권 비취약지와 54.5%p 차",
-      "source": "메디포뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56VjZGUTViNkxULWg0bTNFemVodi1OX21nRkMzRU14Tmxfb0lOYmY2QXlwSkJKZTBiS1VlSmRkUXBfNERUcmJxVUxUNEZ0WnZlLXUtQnhwTmJTUWFMbW9CaWdlbmc?oc=5",
-      "date": "2026-12-24T21:06:47.000Z",
-      "summary": "메디포뉴스"
-    },
-    {
-      "title": "RSV 감염증 표본감시기관 입원환자 500명 넘어",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSUFSZ013dlBtTUpBcEZDcmpvVjRuSGlBS0lCUHJTWWxtQnRrVWxXUjRjcnhmQjU5dkk2RjBBRl9kYjRIQk9JVWpnejdrazBSdlB4V29OTVBjN2NPV2lFcHJOZW9JV0ljclFEYVBNci00SHVHdHdDVQ?oc=5",
-      "date": "2026-12-25T00:59:05.000Z",
-      "summary": "부산일보"
-    },
-    {
-      "title": "우리은행, 베트남 현지법인서 10억 원대 금융사고",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lekVIUVdaclB6Z1NyeGhVQUk4bzVKVHEzV0NrbUVnaHF5RU94SGpvc01LaGtaTDgycjFCWkF2UUdlaGxNWl9pUkoweUt0YlAtZWx1Um1paDhlZDZzX2t1UDM3eGFhdEk?oc=5",
-      "date": "2026-12-24T15:41:00.000Z",
-      "summary": "연합뉴스TV"
-    },
-    {
-      "title": "이 대통령, 진도 인근 선박 충돌 사고에 “해양오염 확산 방지 총력” 지시",
-      "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9idk5SbUMtLXlZV1k2eGQyQlZxRUZRX3dHLVFscU1kVDlVcWVrWWdhSzZFMUQzNFNUV0o0Tkg3NTNMRXAwVXFOUXByVGQ1akJPWkk0bW5oY2lld9IBX0FVX3lxTE5QNTAxclZ6Zy1yYW9USnRZQ2pSWXE4MUhpZTE5NTBLSW52N0c0T0xMTFMwNkVXcU9sM3BYazRQTmdxaDVHcEdWLWJYN3pNaXBrTDdKazQ0ZzkzZ3gxZUQw?oc=5",
-      "date": "2026-12-24T22:07:00.000Z",
-      "summary": "경향신문"
-    },
-    {
-      "title": "고려대 의대 예방의학교실, 역사 심포지엄 개최",
+      "title": "의료에 대한 형사재판에서 의사가 바라는 공정한 판결",
       "source": "MEDI:GATE NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiZC1qa1R5RkhCZVN0UlZHMHVtV09UblY1V1Z3SktVQVVuN1kyQnlVdXByOFhySWhPWmdNc0NGb2xNbm1MaG9rOVh5cVhZb3BHc2V0eXlPcw?oc=5",
-      "date": "2026-12-24T12:20:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1taWV2a3hnMERGb2ZIQlpkNkliZU55LUVkWXRtMFpZUE1lVHJzNVhiVEpZT1l2RklVOVFabE9PaEw4RzRKVVpnRDU5bURUQ1pXRC1FM2RuYw?oc=5",
+      "date": "2026-12-26T00:37:00.000Z",
       "summary": "MEDI:GATE NEWS"
     },
     {
-      "title": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표",
-      "source": "한국방송뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wRVh6NG9WVUROVTR5ZllxWkd6Z3BDY3hCaHptT040Tmxic2RlUzEwY2VTckd4TUNNMzNOTld4ZEpacVJ3NEZuMmJWb1I5MHd2ZE9MdUhkb3FwNWNzUGc?oc=5",
-      "date": "2026-12-24T18:56:46.000Z",
-      "summary": "한국방송뉴스"
+      "title": "오산서 20대 음주운전 사고…차량 5대 피해",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTaFNxTFR6d01yYVBiUU1ENHdyNmcwVHUxVEJxbDFUX2FQa2ZjVU1yamx0eXJjbkxSakdSdmcxTG9SMTFMTVVoUjE4M0VVdDVSVDk0MUlDSmxrdUnSAWBBVV95cUxOazhSSS00d0ZWSXhQQjB3dFMtYjk5YlhyZXZjV1Z3YUhkZkU0UFg3dTdsOXhSaVlUM1J5RGFUUVhIaVhRaURmUlE4NldSdF9SVS04ZXpwWXd6U1lsT2h5ZmI?oc=5",
+      "date": "2026-12-25T21:50:28.000Z",
+      "summary": "연합뉴스"
     },
     {
-      "title": "성탄절 인천서 교통사고 잇따라…신호위반 승용차에 탑차 전도",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TNlRXNWJzaWNMU0hOS2hZX0kxckJ1QTlhWnFBYmFhcmlhU1RhcjJpRVFWMjdhQm9YZlBYSDhWUVktdVJBekp5MDVsUHpKTXJnMjQwWF9rTkRQV2PSAWBBVV95cUxNS2Z5VWNCZXR6OUVMalR6cjVIalJ1UlBpR1BUSGxQR21UNHFlNEhUeXNMS2VwUlVtcnA2anBkX3NBRDg4WWpMT3hNVXVJd3FLNXAyMWZCZ1piS1owU3g2cmU?oc=5",
-      "date": "2026-12-24T23:34:44.000Z",
-      "summary": "연합뉴스"
+      "title": "보건의료 AI 공정전환…기술보다 ‘업무 재설계’",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NZzJieGgyd3A3eUZqUVhsMEdPY29lbWRUUlVWN0tyUEVRNjVNLUlqTi1WWG1PcE9VYUZYelQwcG5yT2tmYmlTaHV1NDE3dGlleUw2QXZPNUVYeXVlbjZSOXdaN1huNWNx?oc=5",
+      "date": "2026-12-25T22:22:00.000Z",
+      "summary": "데일리메디"
+    },
+    {
+      "title": "해상 충돌 화물선 목포 입항…사고 원인 등 중점 조사",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96dkNiVTk2TENULTlHdXpIdi1mSjhvWDJUR0QwdEJlcTloQVU5ZEhhcVhnWmY4WThDVUZETHBIQzhBTTJpcW5Hc0JTaU9SN3FTeExzSE8tSU94ZHhidzhXejZSSkNqSVE?oc=5",
+      "date": "2026-12-26T00:13:00.000Z",
+      "summary": "연합뉴스TV"
+    },
+    {
+      "title": "사고 내고 소주 원샷…음주측정 피하려던 30대 최후",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Rm0zYTh4WFlUV1NvZC04bm4tWVBpc0k1ZnZsb2p6clpBc3ItRG5uSXFNX1Y5OHF3TWFVdFZwbmZhVllPWloxSlctVWNINjN4bXpaOXc0X1k3Zw?oc=5",
+      "date": "2026-12-26T00:06:49.000Z",
+      "summary": "한국경제"
+    },
+    {
+      "title": "식약처, 의료기기 영업자 회수 보고 안내서 개정…대상량 판단 기준 구체화",
+      "source": "메디포뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TUTBuVjZVMjUxbG5leFlPeXJqem1uMWtfS3JKWENOckZrLVlDbFVEcnQ4TURiemo2Skk3UkpyQS1FRS1PQ3RNa01WTWk0U0pQZWtzRm1jSEV0a1duTXotR012ak4?oc=5",
+      "date": "2026-12-25T22:04:07.000Z",
+      "summary": "메디포뉴스"
+    },
+    {
+      "title": "[결산] 상급종병 지정 너머…지역의료를 지탱하는 2차병원",
+      "source": "메디파나뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EYjVTRGQtVG9QbUJ3M0lrWTFxc2w4MnpObzFDR2oyMnF4U3lSSk05cnlJQUdxbTNJd3RXTExtTk5neXRTQjA2SnBQcGx5aF9sdnU2S2FscUVDdy1VMFFLYjhUMHBUZ24zdW9r?oc=5",
+      "date": "2026-12-25T21:02:00.000Z",
+      "summary": "메디파나뉴스"
+    },
+    {
+      "title": "밤새 13.7㎝ 쌓인 광주…눈길 사고·차량 고립 잇따라",
+      "source": "전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkbUlodnNVSm55S1FfOU1VWkhPcXRqZXBPS1VfaTh3elViZDJfNlNmaDJlQThKXzRqM3ExWHcyeHlnMmdqbElPZWt6d3RkSk5tZjZIcXFmRU1oQ0hKSWRQOF9CQ2JCaHVYQnRRN3F5aw?oc=5",
+      "date": "2026-12-25T22:12:28.000Z",
+      "summary": "전남일보|진일보"
+    },
+    {
+      "title": "[속보] 무면허 오토바이 음주운전 충돌사고 낸 뒤 소주 ‘술타기’ 집행유예",
+      "source": "국제신문",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFVMc29JbHNyd3pPa3VJbXBtUDVHYTVGLVdpS1hCWmR6X25famUzUE5VLXAwRlR6ZVl6X2l6NlNUcm9UU0ZzS3k5MEltTEEwa1BhMkZzYVhPb2tFOTdFVEFkUnN6b3Z0NEljdmRDMXV0ZlNYOW0zd1dmQXRydFUxSGVJY0ptQ0FXYUNF?oc=5",
+      "date": "2026-12-26T00:17:00.000Z",
+      "summary": "국제신문"
+    },
+    {
+      "title": "中 주요 도시 신년맞이 행사 줄줄이 취소, 압사 사고 우려...",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKd1EzQjdSVEh3ZkdWQzNmQ0RYNFN2UVJRd2RVY2dzNkc4eEhyNnR6bk1NQ3ZUTkNfVGNJN3NnOVBkMWZIRF83bDQ2WXNuLWVRQnRWcWcxRVlzVVZI?oc=5",
+      "date": "2026-12-25T23:30:00.000Z",
+      "summary": "뉴스핌"
+    },
+    {
+      "title": "음주사고 뒤 소주 한 병 더 ‘술타기’ 30대 집행유예",
+      "source": "강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SbWhVWk1WQ0hqb0kyREticFJnSEM4cVc0U1pDd1hpRlJIRldxd3lnODN6VEdLRWFhQW9ySmo2VE9BWE1Cb0tiOUtDamFpTW92bHhPb05HWHpiSHVyV1RXU0xzNVRMNXdD?oc=5",
+      "date": "2026-12-26T00:27:47.000Z",
+      "summary": "강원도민일보"
+    },
+    {
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "source": "데일리시큐",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92OHRFcXNIdHgtX1JJZ0oxb2IxbUowYUZRMlRMVVJocXc4Qk1iTHJSSnJIQUFSZWxXNFI5aVFGcDlfWE5tZG92cGE3OEM3WGRlYy1vWVE4Y3lYRTN5bjRBSklQSG1qczVJeFQtRA?oc=5",
+      "date": "2026-12-25T08:32:22.000Z",
+      "summary": "데일리시큐"
     }
   ]
 }
