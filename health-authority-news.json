@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T01:19:55.354Z",
+  "generatedAt": "2026-12-27T00:48:54.781Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
-      "title": "보도자료",
-      "source": "질병관리청",
+      "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
+      "source": "보건복지부 대표홈페이지",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbkxnM2hWUVBna3QwVTFONlF1T3dYQ0huTm1KdXZRbllybGlyQ2xZcmxEMXU4QnhHUGkwZGgyNWdRVlJzMjZXR1hleTktcmtNclVVdEhhSkhfak54cHVINGlYLTUtRzNUY3ZVdE42YjNvVGY2cVlxejZMVy1kcHNvQUVxeGdkcHpoR2ZLZFlzeS1XUFdrYjRKN05uVVZnc2NZdkd0Q0hiaDhNdDc3cWJiQmZfOWZxZlMwdmRRZw?oc=5",
-      "date": "2026-12-21T07:41:15.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmhzT3RreUV4NXpkQk85VnhEeWV6eUdOTUg5TlRCSjFFZ0VTS3hHbTQ4N2hnckR6dkhvQ2xaUlBKM3VqVFVTWEFIeDlyU0UwUUdJVVpwbTdzZHhjblJPbldTeGtXai1lbVVLWnZQelVRdk13bEZuc3NwdzdYNnZpYWo4TFVkOXIycEE?oc=5",
+      "date": "2026-12-20T03:05:00.000Z"
     },
     {
       "title": "제6기(’27~’29) 상급종합병원 47개소 지정",
@@ -20,8 +20,22 @@
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0NIekdNajQzN0dNdGk5RG1CUnNvam5CWkZaM1F2cm1oNk9ELUJSOWZNaU05U1ZMX2xVNUdwc1h5WWI1eVhobUlmcVcyZlQ2cHhjWW83RkMxTmU5X0p4dWdwYU5XR2p0UWxsTEhxcmJ4T3piT29LREdxN1FQN1JHQVRiWjNreFJ1OVp3d1R3cF9CZ01lRFRxcXFPVQ?oc=5",
+      "date": "2026-12-26T07:33:46.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFNCaGd4akRHVVJzWC1PUkwxUzJhajl2aHZsUGJqcU9Lb1ZmYlNzT2lBOUtZQ0pEeFZJYmQ5Q0FmRnluOFpLbDdDazhQdFZhNXdGbGM1MWlYVDFVYy1YaHV4SGZHSU9vWE9CNDJzaWVhc2J0MWFSck0zSnBtWWN4anRMMnZZMFZGZ0Y4?oc=5",
       "date": "2026-12-24T09:11:41.000Z"
+    },
+    {
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ19MdV8teTk5dzZaNktSVS05bDdfMU9CelhUTmczQmxjWjRjTy1FVUh3bTRiWnU3T0ZrZFdndjJUZTdxQ1lqanVTcllMV085UWRRT3RvVFZTMmg2VFEzbjhKMEUzZ1h4TTRuQjBnMTA0YmI2S2dDVkhSWW5tWk1WVWI2MUQxQ0hycUJr?oc=5",
+      "date": "2026-12-24T16:53:03.000Z"
     },
     {
       "title": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보",
@@ -29,27 +43,6 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlAyNGxBS0V0SWZQU1c5bkcyX3FaMG1rMW8zT09BVkwzLTdsdEF5MnhuTm50NWc4NHlRSmFHTFk1dmktbFFnbHFsamVhZ05MMEJ0dWpzeUZZb0ZQdUlFbWs3ZkxZZmppT1FmZVJhbWtTV0FxNml1OUVXUjdQazJhODhzQ0FLMlNzSGdhY3JJXzZfNDNWOUNFN08tbw?oc=5",
       "date": "2026-12-22T04:29:00.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0NIekdNajQzN0dNdGk5RG1CUnNvam5CWkZaM1F2cm1oNk9ELUJSOWZNaU05U1ZMX2xVNUdwc1h5WWI1eVhobUlmcVcyZlQ2cHhjWW83RkMxTmU5X0p4dWdwYU5XR2p0UWxsTEhxcmJ4T3piT29LREdxN1FQN1JHQVRiWjNreFJ1OVp3d1R3cF9CZ01lRFRxcXFPVQ?oc=5",
-      "date": "2026-12-22T22:12:59.000Z"
-    },
-    {
-      "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
-      "source": "보건복지부 대표홈페이지",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmZKVnRSUmZOaUlETTlMbEFyTV9EaWlnR3JfaDdTVWZwOFFweVBtTEdpUU5rS0NRMlJyazMwc256SWMwcHFUZTEyWlBNaXUzTU5sRU5pREdPT0otMUpyeWxFUV9qRTE1NWl6N01ob3lnOGRxVldKdkRGcFlpS0RwUWktcDZya014ZGxhdEdhUXNQbjJGalFFZmExaw?oc=5",
-      "date": "2026-12-20T03:05:00.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3B0dml5SkM5MFhkZXFfWi0ySmtWYXc1ZHZkQmNqQlZNRXczWFNNcHluZC1zX0JLNVh3XzJQUXU1MlJMV2ZnVE9PRC1xX3VoaXl6R3pTaXU4Y3llQXd5YjB3V1B1SXRJU2l5TWZ4eHoxNjRzbDFzTlN0ZW9IZW1UUjNPX0NKcThmNC1j?oc=5",
-      "date": "2026-12-21T22:33:37.000Z"
     },
     {
       "title": "건강보험 검체검사 위·수탁 제도 27년 만에 개편",
@@ -62,22 +55,8 @@
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVFxS2hrbThsb1JVWjJlcE82dlZmbHNhNUprRUtoeU8yaGhlNC1oUkc3T3lXVFZBaUlNZVZhMlNYdFJ3RkQxMWIzOHJQWXMwcUJBV0NKMEJOa3JRS1pHemV3TXFFU3lpQkpaLXdmZkhrbjdSRGxZM1ZuUXh1OUU4Um1ia21nWTRJeWNpWVgxNk93dFBsY201eWt4MA?oc=5",
-      "date": "2026-12-24T07:07:27.000Z"
-    },
-    {
-      "title": "주간건강과질병",
-      "source": "질병관리청",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOFk2djQ3eGlUWWxFOThqdkxveHNXUEQ3U0FlMnltRS0zSGZneFZ2MWxRUGNMYXFQd3IyRklaM0Y5NWtVTmlTLWtuSzBvSW05V2pqNHk2eTFLb3B1a1NjVlhIczNEV1hUT0paM2cwNGNfQWwzQldONW80QmJuNkdtbDczckJKU1NMT3BRYnZKejBSbGp2VGFyTC0zOVdCWDVROEhGSVgwN09EcmpTLUdsdUxTWXlUZko2dnFCNUVVMWNORXVBazFNZml0TmdXU3ZwV1U3WkVxeUJqdnAzOXpFcHhOTjlvTU5ZeFgxMDVXVmtfSXUxU1ZXSlYxVHdZR3pYSGVaUFlpWkM4eVdFcDJBeTV3cE85M2dadDdJcGtGMUNDUjcyLUlWeTNwcjQ1SnNuQjJBMElSdTNjclVKRWlFMU96WEp5dlZwQTRKTDIyc2JKQkU2bzZ1TlltZ2F6QQ?oc=5",
-      "date": "2026-12-21T09:16:28.000Z"
-    },
-    {
-      "title": "건강교육 자료실",
-      "source": "질병관리청 국가건강정보포털",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkdET0VmS2JOeDhPZDB3Tjk2bEplNkozeG5OSTRvNWc3VWg4WHhmWGRpSjR5ZnhrUFVfV0Mzc1ZWT3V3dUJzaVI1Tmo4cW93UTNHd3JBa2QxS3h6ck9lSmZsMlRfYTNEYmo4R3hVY191QWQtMjIyXzBYY0xrUFh6cjU3ZXd5WVUxR0FkYVJMRUNob0JfQllqb0VTUkhiaDhjRFJSQk1XbjU3NnI1c3ZBNW5VR1lMY0RBOTZRbnp3?oc=5",
-      "date": "2026-12-19T23:23:59.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3B0dml5SkM5MFhkZXFfWi0ySmtWYXc1ZHZkQmNqQlZNRXczWFNNcHluZC1zX0JLNVh3XzJQUXU1MlJMV2ZnVE9PRC1xX3VoaXl6R3pTaXU4Y3llQXd5YjB3V1B1SXRJU2l5TWZ4eHoxNjRzbDFzTlN0ZW9IZW1UUjNPX0NKcThmNC1j?oc=5",
+      "date": "2026-12-21T22:33:37.000Z"
     },
     {
       "title": "건강교육 자료실",
@@ -85,6 +64,27 @@
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzRuZlpwNHVaTm5sUGVMOWpsVzNEU1czLVdFTGotZmtpOGlTWGhIWXIwc3k0NWV6Tzl4bDcyZWNSN3Bhakt6RHIzSWJRc2JkRjVlUTVwNmZ3RTRSMHhjQnBVcmREQ1JPSHFpN2wwNDN6eWsyWWwzWFVkRTRib3Fjek9Da3ZhdXFoOElTVXdqWXlmN2J3QWlWRUxnQmwwTE04endmd1pXdE9DTktGU2dQeWNicXdQNHVOREtOcA?oc=5",
       "date": "2026-12-21T07:22:44.000Z"
+    },
+    {
+      "title": "건강교육 자료실",
+      "source": "질병관리청 국가건강정보포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3RZb2pVbDE4Z3JmRUg3cWNvZVBaZnFJaWk2VWtmX2pFSHE5a1JlZmFiTVhrMXh2R3VwcXlwcVZvNVd2OUdfdXE1QVZ6dVpvRWdkMDdVZGtIQ1ktVDZuc0R5V0NHX0M0Yjc3WUx0dlJ0d0FXTnZzeXdjSllDS2FYaFFZaEdUSGpJc0w1Z09kS0U2MTRxOGlEald3N2V6WEJKbExycml3MlJyV0JCeG1WTHUyR1dtUWViVTBtejNR?oc=5",
+      "date": "2026-12-20T10:33:49.000Z"
+    },
+    {
+      "title": "주요계획",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVzlRZWFfckhHU2pEVVM1MldaV25zdUFkcUN5S3dLVVZmQkRzWW9IdFFRLWZaSmVMWjV0Wm5wOHhxV21aYWxaVHdNVWtTRkdULU1LUnhn?oc=5",
+      "date": "2025-12-16T12:34:32.000Z"
+    },
+    {
+      "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
+      "source": "질병관리청 감염병포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQ1Y5MHcxX3FQYWVIZ0xzdEU0bTNablRqWTV6QzZsVWZWeFNmSGEtRG9HYkJXR2xYbFVqR3RaTEIySGR0dGlGd3RIbUVya1dnZUhfQ1NpdFpGQU0?oc=5",
+      "date": "2024-06-10T03:38:59.000Z"
     }
   ]
 }
