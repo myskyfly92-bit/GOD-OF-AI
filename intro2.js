@@ -687,10 +687,10 @@
   };
 
   /* ---------------- ⚙ 설정 › 인트로 고르기 ---------------- */
-  const OPTS = [["boot", "🛰 관제 시스템 부팅"], ["board", "✈ 출발 안내판 (시험)"], ["off", "인트로 안 보기"]];   // 다른 인트로(위성·필름·조립)는 숨김 — 주소 ?intro= 로만 볼 수 있음
+  const OPTS = [["boot", "🛰 관제 시스템 부팅"], ["board", "✈ 출발 안내판 (시험)"], ["drone", "🚁 드론 비행 (시험)"], ["crane", "🏗 타워크레인 (시험)"], ["sky", "🌅 지금 이 순간의 하늘 (시험)"], ["pledge", "✋ 오늘의 안전 다짐 (시험)"], ["kinetic", "🔤 키네틱 타이포 (시험)"], ["off", "인트로 안 보기"]];   // 다른 인트로(위성·필름·조립)는 숨김 — 주소 ?intro= 로만 볼 수 있음
   const addMenu = () => {
     const menu = document.getElementById("setMenu"); if (!menu || menu.querySelector(".set-intro")) return;
-    let cur = "boot"; try { const v = localStorage.getItem("hseIntroPick"); cur = v === "off" || v === "board" ? v : "boot"; } catch (e) {}
+    let cur = "boot"; try { const v = localStorage.getItem("hseIntroPick"); cur = OPTS.some((x) => x[0] === v) ? v : "boot"; } catch (e) {}
     const h = document.createElement("div"); h.className = "set-h"; h.textContent = "인트로";
     const row = document.createElement("div"); row.className = "set-intro";
     row.innerHTML = `<select aria-label="인트로 고르기">${OPTS.map((o) => `<option value="${o[0]}"${o[0] === cur ? " selected" : ""}>${o[1]}</option>`).join("")}</select><button type="button" class="set-item" style="width:auto;padding:6px 10px">▶ 지금 보기</button>`;

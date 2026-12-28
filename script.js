@@ -5704,7 +5704,8 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     const unhide = () => document.documentElement.classList.remove("intro-pending");
     let seen = false;
     try { seen = sessionStorage.getItem("hseIntroSeen") === "1"; } catch (e) {}
-    const forced = ["1", "day", "city", "film", "classic", "boot", "build", "board"].includes(params.get("intro") || "");
+    const NEWI = { boot: "hseBootIntro", build: "hseBuildIntro", board: "hseBoardIntro", drone: "hseDroneIntro", crane: "hseCraneIntro", sky: "hseSkyIntro", pledge: "hsePledgeIntro", kinetic: "hseKineticIntro" };   // intro2.js · intro3.js
+    const forced = ["1", "day", "city", "film", "classic"].concat(Object.keys(NEWI)).includes(params.get("intro") || "");
     let pick = "auto"; try { pick = localStorage.getItem("hseIntroPick") || "auto"; } catch (e) {}   // ⚙ 설정 › 인트로 (intro2.js)
     if ((seen && !forced) || reduce || (pick === "off" && !forced)) { unhide(); return; }
     // '봤음' 표시는 인트로가 끝난 뒤에 남긴다 (준비 중에 새로고침하면 다시 처음부터 보이게)
@@ -5745,12 +5746,12 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     el.appendChild(skip);
     // 인트로 고르기: ?intro=city → '도시가 지어지는 미니어처', ?intro=classic → 기존 인트로, 그 밖에는 날짜에 따라 번갈아
     // 기본 인트로 = 관제 시스템 부팅 (다른 인트로는 숨김 — ?intro=classic / film / city / build 로만 볼 수 있음)
-    const im = (params.get("intro") && params.get("intro") !== "1") ? params.get("intro") : (pick === "board" ? "board" : "boot");
+    const im = (params.get("intro") && params.get("intro") !== "1") ? params.get("intro") : (NEWI[pick] ? pick : "boot");
     const doy = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
     const mode = im === "film" ? "film" : (im === "city" || im === "day") ? "city" : im === "classic" ? "classic" : (doy % 2 === 0 ? "film" : "classic");
     // 새 인트로 (intro2.js — script.js 다음에 읽히므로, 아직이면 페이지 읽기가 끝난 뒤 시작)
-    if (im === "boot" || im === "build" || im === "board") {
-      const fn = { boot: "hseBootIntro", build: "hseBuildIntro", board: "hseBoardIntro" }[im];
+    if (NEWI[im]) {
+      const fn = NEWI[im];
       const go = () => { if (typeof window[fn] === "function") window[fn](el, done, timers); else done(); };
       if (typeof window[fn] === "function") go(); else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go, { once: true }); else setTimeout(go, 0);
       return;
