@@ -522,66 +522,128 @@
   };
 
   /* =====================================================
-     5) 키네틱 타이포 — 오늘의 숫자를 큰 글자 연출로
+     5) 키네틱 타이포 (기본 인트로) — 오늘의 숫자를 큰 글자 연출로
+        숫자는 계기판처럼 굴러 올라가고, 장면마다 다른 전환 (밀어 올림 · 쓸어내림 · 위아래로 갈라짐 · 확대 통과)
      ===================================================== */
   css(`
   .hse-intro.kinetic-mode { background:#050607; display:block; overflow:hidden; }
+  .kt-root { position:absolute; inset:0; z-index:5; }
+  .kt-ghost { position:absolute; left:0; right:0; white-space:nowrap; font:900 clamp(120px,22vw,340px)/1 'Noto Sans KR','JetBrains Mono',sans-serif; color:transparent;
+    -webkit-text-stroke:1px rgba(61,255,160,.10); pointer-events:none; animation:ktGhost 12s linear infinite; }
+  .kt-ghost.g2 { -webkit-text-stroke:1px rgba(255,255,255,.06); animation-duration:16s; animation-direction:reverse; }
+  .kt-grain { position:absolute; inset:-50%; pointer-events:none; opacity:.06; background-image:radial-gradient(rgba(255,255,255,.9) 1px, transparent 1px); background-size:3px 3px; animation:ktGrain .3s steps(3) infinite; }
+  .kt-hud { position:absolute; inset:24px 30px; pointer-events:none; font:700 11px 'JetBrains Mono',monospace; letter-spacing:.24em; color:rgba(255,255,255,.55); }
+  .kt-hud .tl { position:absolute; left:0; top:0; } .kt-hud .tr { position:absolute; right:0; top:0; } .kt-hud .bl { position:absolute; left:0; bottom:0; } .kt-hud .br { position:absolute; right:0; bottom:0; }
+  .kt-hud b { color:#3dffa0; }
+  .kt-prog { position:absolute; left:30px; right:30px; bottom:14px; height:2px; background:rgba(255,255,255,.08); pointer-events:none; }
+  .kt-prog i { display:block; height:100%; width:0; background:#3dffa0; box-shadow:0 0 8px #3dffa0; }
+  .kt-line { position:absolute; left:50%; top:50%; height:2px; width:0; background:#3dffa0; transform:translate(-50%,-50%); box-shadow:0 0 14px #3dffa0; pointer-events:none; }
+  .kt-line.go { animation:ktLine .7s cubic-bezier(.7,0,.2,1) forwards; }
   .kt-sc { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; opacity:0; pointer-events:none; }
   .kt-sc.on { opacity:1; }
-  .kt-l { display:inline-block; transform:translateY(110%); opacity:0; }
-  .kt-sc.on .kt-l { animation:ktUp .7s cubic-bezier(.2,.9,.2,1) forwards; }
-  .kt-sc.off { animation:ktOff .45s cubic-bezier(.7,0,.8,.3) forwards; }
-  .kt-mask { overflow:hidden; display:block; line-height:1; padding:.06em 0; }
+  .kt-mask { overflow:hidden; display:inline-block; line-height:1; padding:.06em .02em; vertical-align:bottom; }
+  .kt-l { display:inline-block; transform:translateY(110%) rotateX(-70deg); opacity:0; filter:blur(4px); transform-origin:50% 100%; }
+  .kt-sc.on .kt-l { animation:ktUp .75s cubic-bezier(.2,.9,.2,1) forwards; }
   .kt-big { font:900 clamp(90px,17vw,260px)/.95 'Noto Sans KR','JetBrains Mono',sans-serif; letter-spacing:-.02em; color:#fff; }
-  .kt-mid { font:900 clamp(50px,8vw,120px)/1 'Noto Sans KR',sans-serif; letter-spacing:.02em; color:#fff; }
-  .kt-sub { margin-top:18px; font:700 clamp(13px,1.4vw,19px) 'JetBrains Mono','Noto Sans KR',monospace; letter-spacing:.32em; color:#3dffa0; opacity:0; transform:translateY(10px); }
-  .kt-sc.on .kt-sub { animation:ktFade .6s .45s forwards; }
-  .kt-acc { color:#3dffa0; }
-  .kt-sc.teal { background:#3dffa0; } .kt-sc.teal .kt-big, .kt-sc.teal .kt-mid { color:#04140c; } .kt-sc.teal .kt-sub { color:#04140c; }
-  .kt-wipe { position:absolute; inset:0; background:#3dffa0; transform:scaleX(0); transform-origin:left; pointer-events:none; }
-  .kt-wipe.go { animation:ktWipe .55s cubic-bezier(.7,0,.2,1) forwards; }
-  .kt-row { display:flex; align-items:baseline; gap:.25em; }
-  .kt-unit { font:800 clamp(26px,4vw,60px) 'Noto Sans KR',sans-serif; color:#fff; opacity:.9; }
-  .kt-sc.teal .kt-unit { color:#04140c; }
-  .kt-bars { position:absolute; inset:0; display:flex; pointer-events:none; }
+  .kt-mid { font:900 clamp(54px,8.5vw,128px)/1 'Noto Sans KR',sans-serif; letter-spacing:.03em; color:#fff; }
+  .kt-sub { margin-top:20px; font:700 clamp(13px,1.4vw,19px) 'JetBrains Mono','Noto Sans KR',monospace; letter-spacing:.32em; color:#3dffa0; opacity:0; transform:translateY(10px); text-align:center; }
+  .kt-sc.on .kt-sub { animation:ktFade .6s .5s forwards; }
+  .kt-acc { color:#3dffa0; } .kt-warn { color:#ffb340; }
+  .kt-row { display:flex; align-items:baseline; gap:.22em; }
+  .kt-unit { font:800 clamp(26px,4vw,60px) 'Noto Sans KR',sans-serif; color:#fff; opacity:0; transform:translateX(-14px); }
+  .kt-sc.on .kt-unit { animation:ktFade .5s .55s forwards; }
+  /* 계기판 숫자: 0~9 기둥이 굴러가 목표 숫자에 멈춤 */
+  .kt-odo { display:inline-flex; align-items:flex-end; line-height:1.2; }
+  .kt-dg { display:inline-block; height:1.2em; overflow:hidden; -webkit-mask-image:linear-gradient(transparent 0, #000 16%, #000 90%, transparent 100%); mask-image:linear-gradient(transparent 0, #000 16%, #000 90%, transparent 100%); }
+  .kt-odo .kt-sep { height:1.2em; line-height:1.2em; }
+  .kt-dg > span { display:flex; flex-direction:column; transition:transform 1.25s cubic-bezier(.15,.85,.15,1); }
+  .kt-dg > span > i { display:block; font-style:normal; height:1.2em; line-height:1.04em; padding-top:.06em; box-sizing:border-box; text-align:center; }
+  .kt-sep { display:inline-block; }
+  .kt-sc.teal { background:#3dffa0; } .kt-sc.teal .kt-big, .kt-sc.teal .kt-mid, .kt-sc.teal .kt-unit, .kt-sc.teal .kt-sub { color:#04140c; }
+  .kt-sc.off { animation:ktOff .42s cubic-bezier(.7,0,.8,.3) forwards; }
+  .kt-sc.off-split { animation:ktSplit .45s cubic-bezier(.7,0,.2,1) forwards; }
+  .kt-sc.off-zoom { animation:ktZoom .5s cubic-bezier(.6,0,.9,.4) forwards; }
+  .kt-wipe { position:absolute; inset:0; background:#3dffa0; transform:scaleX(0); pointer-events:none; z-index:3; }
+  .kt-wipe.go { animation:ktWipe .6s cubic-bezier(.7,0,.2,1) forwards; }
+  .kt-echo { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+  .kt-echo b { font:900 clamp(90px,17vw,260px)/.95 'Noto Sans KR',sans-serif; color:transparent; -webkit-text-stroke:2px #3dffa0; opacity:0; }
+  .kt-sc.on .kt-echo b { animation:ktEcho 1.4s .6s ease-out forwards; } .kt-sc.on .kt-echo b:nth-child(2) { animation-delay:.85s; } .kt-sc.on .kt-echo b:nth-child(3) { animation-delay:1.1s; }
+  .kt-echo { flex-direction:column; } .kt-echo b { position:absolute; }
+  .kt-flash { position:absolute; inset:0; background:#3dffa0; opacity:0; pointer-events:none; z-index:4; }
+  .kt-flash.go { animation:ktFlash .5s ease-out forwards; }
+  .kt-bars { position:absolute; inset:0; display:flex; pointer-events:none; z-index:4; }
   .kt-bars i { flex:1; background:#050607; transform-origin:top; }
-  .hse-intro.kinetic-mode.kt-open .kt-bars i { animation:ktBar .6s cubic-bezier(.7,0,.2,1) forwards; }
+  .hse-intro.kinetic-mode.kt-open .kt-bars i { animation:ktBar .65s cubic-bezier(.7,0,.2,1) forwards; }
   .hse-intro.kinetic-mode.kt-open { background:transparent; }
-  @keyframes ktUp { to { transform:none; opacity:1; } }
+  .hse-intro.kinetic-mode.kt-open .kt-root { opacity:0; transition:opacity .25s; }
+  @keyframes ktUp { to { transform:none; opacity:1; filter:none; } }
   @keyframes ktFade { to { opacity:1; transform:none; } }
-  @keyframes ktOff { to { opacity:0; transform:scale(1.06); filter:blur(6px); } }
-  @keyframes ktWipe { 0% { transform:scaleX(0); transform-origin:left; } 50% { transform:scaleX(1); transform-origin:left; } 51% { transform-origin:right; } 100% { transform:scaleX(0); transform-origin:right; } }
+  @keyframes ktOff { to { opacity:0; transform:translateY(-40px); filter:blur(6px); } }
+  @keyframes ktSplit { 0% { clip-path:inset(0 0 0 0); } 100% { clip-path:inset(50% 0 50% 0); opacity:.4; } }
+  @keyframes ktZoom { to { transform:scale(3.2); opacity:0; filter:blur(10px); } }
+  @keyframes ktWipe { 0% { transform:scaleX(0); transform-origin:left; } 50% { transform:scaleX(1); transform-origin:left; } 51% { transform:scaleX(1); transform-origin:right; } 100% { transform:scaleX(0); transform-origin:right; } }
+  @keyframes ktLine { 0% { width:0; } 70% { width:70vw; height:2px; } 100% { width:70vw; height:0; opacity:0; } }
+  @keyframes ktEcho { 0% { opacity:.8; transform:scale(1); } 100% { opacity:0; transform:scale(1.6); } }
+  @keyframes ktFlash { 0% { opacity:.85; } 100% { opacity:0; } }
   @keyframes ktBar { to { transform:scaleY(0); } }
+  @keyframes ktGhost { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes ktGrain { 33% { transform:translate(1%,2%); } 66% { transform:translate(-2%,1%); } }
   `);
   window.hseKineticIntro = function (el, done, timers) {
     el.classList.add("kinetic-mode");
     const at = (ms, fn) => timers.push(setTimeout(fn, ms));
     let stop = false; el.__onDone = () => { stop = true; };
     const L = (txt, cls, d0) => `<span class="kt-mask"><span class="${cls}">${[...txt].map((c, i) => `<span class="kt-l" style="animation-delay:${(d0 || 0) + i * 0.045}s">${c === " " ? "&nbsp;" : c}</span>`).join("")}</span></span>`;
-    const box = document.createElement("div"); box.style.cssText = "position:absolute;inset:0;z-index:5";
-    el.appendChild(box);
-    const scene = (html, cls) => { const d = document.createElement("div"); d.className = "kt-sc " + (cls || ""); d.innerHTML = html; box.appendChild(d); return d; };
+    // 계기판 숫자 (예: "5,326") — 자리마다 0~9 두 바퀴를 굴려 멈춘다
+    const ODO = (txt, cls) => `<span class="${cls} kt-odo">${[...txt].map((c, i) => /\d/.test(c) ? `<span class="kt-dg" data-d="${c}" data-i="${i}"><span>${Array.from({ length: 20 }, (_, k) => `<i>${k % 10}</i>`).join("")}<i>${c}</i></span></span>` : `<span class="kt-sep">${c}</span>`).join("")}</span>`;
+    const roll = (sc) => sc.querySelectorAll(".kt-dg").forEach((d, k, all) => { const n = 20; d.firstChild.style.transitionDelay = (0.08 * (all.length - 1 - k)) + "s"; requestAnimationFrame(() => { d.firstChild.style.transform = `translateY(-${n * 1.2}em)`; }); });
+    const root = document.createElement("div"); root.className = "kt-root";
+    const now = new Date();
+    const dstr = now.toLocaleDateString("en-GB", { timeZone: "Asia/Baghdad", year: "numeric", month: "short", day: "2-digit" }).toUpperCase();
+    root.innerHTML = `<div class="kt-ghost" style="top:8%">ZERO INCIDENT · ZERO INCIDENT · ZERO INCIDENT · ZERO INCIDENT · </div><div class="kt-ghost g2" style="bottom:6%">BISMAYAH · SAFETY FIRST · BISMAYAH · SAFETY FIRST · </div><div class="kt-grain"></div>
+      <div class="kt-hud"><span class="tl"><b>●</b> BISMAYAH HSE</span><span class="tr">${dstr} · <span class="kt-clk"></span></span><span class="bl kt-idx">01 / 06</span><span class="br">SITUATION ROOM</span></div>
+      <div class="kt-prog"><i></i></div><div class="kt-line"></div>`;
+    el.appendChild(root);
+    const $ = (q) => root.querySelector(q);
+    const clk = () => { $(".kt-clk").textContent = new Date().toLocaleTimeString("en-GB", { timeZone: "Asia/Baghdad", hour12: false }); };
+    clk(); const ci = setInterval(clk, 1000); timers.push(ci);
+    const prev = el.__onDone; el.__onDone = () => { prev(); clearInterval(ci); };
+    const scene = (html, cls) => { const d = document.createElement("div"); d.className = "kt-sc " + (cls || ""); d.innerHTML = html; root.appendChild(d); return d; };
     const wipe = document.createElement("div"); wipe.className = "kt-wipe";
-    site().then((S) => {
+    const flash = document.createElement("div"); flash.className = "kt-flash";
+    at(60, () => $(".kt-line").classList.add("go"));
+    Promise.all([site(), getJson("fires.json", 3000)]).then(([S, F]) => {
       if (stop) return;
+      const fireKm = typeof FIRE_ALERT_KM !== "undefined" ? FIRE_ALERT_KM : 10;
+      const fires = F && F.fires ? F.fires.filter((x) => !x.persistent && x.hoursAgo <= 24 && x.distanceKm <= fireKm).length : null;
       const free = S.free == null ? "--" : String(S.free), day = S.day.toLocaleString("en-US");
       const wx = S.wx ? `${Math.round(S.wx.temperature_2m)}℃` : "--℃", wind = S.wx ? `${S.wx.wind_speed_10m.toFixed(1)} m/s` : "";
-      const sc = [
-        scene(`${L("BISMAYAH", "kt-mid")}<div class="kt-sub">HSE SITUATION ROOM · 안전보건환경 상황실</div>`),
-        scene(`<div class="kt-row">${L(free, "kt-big kt-acc")}<span class="kt-unit">DAYS</span></div><div class="kt-sub">무재해 연속 · ZERO INCIDENT</div>`),
-        scene(`<div class="kt-row">${L(day, "kt-big")}<span class="kt-unit">일째</span></div><div class="kt-sub">착공 후 · DAY OF CONSTRUCTION</div>`, "teal"),
-        scene(`<div class="kt-row">${L(wx, "kt-big")}</div><div class="kt-sub">${wind ? "바람 " + wind + " · " : ""}SITE WEATHER NOW</div>`),
-        scene(`${L("SAFE.", "kt-big kt-acc")}<div class="kt-sub">오늘도 모두 무사히 · GO HOME SAFE</div>`),
-      ];
-      box.appendChild(wipe);
-      const bars = document.createElement("div"); bars.className = "kt-bars"; bars.innerHTML = Array.from({ length: 8 }, (_, i) => `<i style="animation-delay:${i * 0.05}s"></i>`).join(""); el.insertBefore(bars, el.firstChild);
-      const T = [150, 1500, 2950, 4300, 5650];
-      sc.forEach((d, i) => {
-        at(T[i], () => d.classList.add("on"));
-        if (i < sc.length - 1) at(T[i + 1] - 260, () => { d.classList.add("off"); if (i === 1 || i === 2) { wipe.classList.remove("go"); void wipe.offsetWidth; wipe.classList.add("go"); } });
+      // 12월 15일부터는 새해 카운트다운 장면
+      const ym = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Baghdad" }), [yy, mm, dd] = ym.split("-").map(Number);
+      const newYear = mm === 12 && dd >= 15 ? 32 - dd : 0;
+      const list = [
+        { html: `${L("BISMAYAH", "kt-mid")}<div class="kt-sub">HSE SITUATION ROOM · 안전보건환경 상황실</div>`, off: "off" },
+        { html: `<div class="kt-row">${ODO(free, "kt-big kt-acc")}<span class="kt-unit">DAYS</span></div><div class="kt-sub">무재해 연속 · ZERO INCIDENT</div>`, off: "wipe", odo: true },
+        { html: `<div class="kt-row">${ODO(day, "kt-big")}<span class="kt-unit">일째</span></div><div class="kt-sub">착공 후 · DAY OF CONSTRUCTION</div>`, cls: "teal", off: "off-split", odo: true },
+        { html: `<div class="kt-row">${L(wx, "kt-big")}</div><div class="kt-sub">${wind ? "바람 " + wind + " · " : ""}SITE WEATHER NOW</div>`, off: "off" },
+        fires == null ? null : { html: `<div class="kt-row">${ODO(String(fires), "kt-big " + (fires ? "kt-warn" : "kt-acc"))}<span class="kt-unit">${fires === 1 ? "FIRE" : "FIRES"}</span></div><div class="kt-sub">${fires ? "주의 · " : ""}현장 ${fireKm} km · 최근 24시간 화재</div>`, off: "off-zoom", odo: true },
+        newYear ? { html: `<div class="kt-row"><span class="kt-unit" style="opacity:1;transform:none">D-</span>${ODO(String(newYear), "kt-big kt-acc")}</div><div class="kt-sub">HAPPY ${yy + 1} · 새해까지</div>`, off: "off-zoom", odo: true } : null,
+        { html: `<div class="kt-echo"><b>SAFE.</b><b>SAFE.</b><b>SAFE.</b></div>${L("SAFE.", "kt-big kt-acc")}<div class="kt-sub">오늘도 모두 무사히 · GO HOME SAFE</div>`, off: null, last: true },
+      ].filter(Boolean);
+      const sc = list.map((x) => scene(x.html, x.cls));
+      root.appendChild(wipe); root.appendChild(flash);
+      const bars = document.createElement("div"); bars.className = "kt-bars"; bars.innerHTML = Array.from({ length: 10 }, (_, i) => `<i style="animation-delay:${i * 0.04}s"></i>`).join(""); el.appendChild(bars);
+      const STEP = 1350, T0 = 650, N = list.length, END = T0 + N * STEP + 250;
+      const prog = $(".kt-prog i"); prog.style.transition = `width ${END / 1000}s linear`; requestAnimationFrame(() => (prog.style.width = "100%"));
+      list.forEach((x, i) => {
+        at(T0 + i * STEP, () => { sc[i].classList.add("on"); if (x.odo) roll(sc[i]); $(".kt-idx").textContent = String(i + 1).padStart(2, "0") + " / " + String(N).padStart(2, "0"); if (x.last) { flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); } });
+        if (x.off) at(T0 + (i + 1) * STEP - 280, () => {
+          if (x.off === "wipe") { wipe.classList.remove("go"); void wipe.offsetWidth; wipe.classList.add("go"); at(300, () => sc[i].classList.add("off")); }
+          else sc[i].classList.add(x.off);
+        });
       });
-      at(7300, () => { sc[4].classList.add("off"); el.classList.add("kt-open"); });
-      at(8000, done);
+      at(END, () => el.classList.add("kt-open"));
+      at(END + 800, done);
     });
   };
 })();
