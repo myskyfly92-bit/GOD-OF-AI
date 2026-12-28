@@ -5744,7 +5744,8 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     skip.addEventListener("click", (e) => { e.stopPropagation(); done(); });
     el.appendChild(skip);
     // 인트로 고르기: ?intro=city → '도시가 지어지는 미니어처', ?intro=classic → 기존 인트로, 그 밖에는 날짜에 따라 번갈아
-    const im = params.get("intro") || (["boot", "build", "classic", "film"].includes(pick) ? pick : "");
+    // 기본 인트로 = 관제 시스템 부팅 (다른 인트로는 숨김 — ?intro=classic / film / city / build 로만 볼 수 있음)
+    const im = (params.get("intro") && params.get("intro") !== "1") ? params.get("intro") : "boot";
     const doy = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
     const mode = im === "film" ? "film" : (im === "city" || im === "day") ? "city" : im === "classic" ? "classic" : (doy % 2 === 0 ? "film" : "classic");
     // 새 인트로 (intro2.js — script.js 다음에 읽히므로, 아직이면 페이지 읽기가 끝난 뒤 시작)

@@ -80,7 +80,41 @@
   .bt-ln .s { transition:background .3s, color .3s; } .bt-ln.set .v { animation:btSet .4s ease; }
   .bt-green.warn b { color:#ffb340; text-shadow:0 0 28px rgba(255,179,64,.55), 0 0 2px #fff; }
   .hse-intro.boot-mode.fin .bt-lock span { opacity:0 !important; transition:opacity .4s; animation:none; }
+  .hse-intro.boot-mode.reveal .bt-green { animation:none; }
   .hse-intro.boot-mode.reveal .bt-green, .hse-intro.boot-mode.reveal .bt-panel { opacity:0; transition:opacity .4s; }
+  .bt-stage { position:absolute; inset:0; transition:transform 1.4s cubic-bezier(.2,.8,.2,1); }
+  .bt-root.tilt .bt-stage { transform:perspective(1300px) rotateX(34deg) scale(1.12); }
+  .bt-gl, .bt-fx { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+  .bt-gl { opacity:0; transition:opacity .6s ease; } .bt-gl.on { opacity:1; } .bt-gl.off { opacity:0; transition:opacity .35s ease; }
+  .bt-cv { transition:opacity .45s ease; }
+  .bt-uplink { position:absolute; left:36%; top:88px; transform:translateX(-50%); text-align:center; opacity:0; transition:opacity .4s; white-space:nowrap; }
+  .bt-uplink.on { opacity:1; } .bt-uplink.out { opacity:0; }
+  .bt-uplink b { display:block; font:800 15px 'JetBrains Mono',monospace; letter-spacing:.26em; color:#ffd666; animation:btBlink .8s steps(2) infinite; }
+  .bt-uplink.ok b { color:#3dffa0; animation:none; }
+  .bt-uplink span { display:block; margin-top:6px; font:600 11px 'JetBrains Mono',monospace; letter-spacing:.18em; color:#6fb9e8; }
+  @media (max-width:820px) { .bt-uplink { left:50%; } }
+  .bt-locktxt { position:absolute; white-space:nowrap; font:800 11px 'JetBrains Mono',monospace; letter-spacing:.14em; color:#3dffa0; background:rgba(3,14,10,.78); padding:3px 7px; border:1px solid rgba(61,255,160,.5); opacity:0; pointer-events:none; }
+  .bt-root.locked .bt-locktxt { animation:btShow 1.1s .45s forwards; }
+  .hse-intro.boot-mode.fin .bt-locktxt { opacity:0 !important; animation:none; transition:opacity .4s; }
+  .glitch { position:relative; } .bt-locktxt.glitch { position:absolute; }
+  .bt-panel { opacity:0; transition:opacity .5s ease; } .bt-root.pon .bt-panel { opacity:1; }
+  .glitch::before, .glitch::after { content:attr(data-text); position:absolute; left:0; top:0; right:0; opacity:0; pointer-events:none; background:inherit; }
+  .bt-green.on .glitch::before, .bt-root.locked .bt-locktxt::before { color:#ff2a6d; text-shadow:none; animation:glA .7s steps(7) .05s 1; }
+  .bt-green.on .glitch::after, .bt-root.locked .bt-locktxt::after { color:#00e5ff; text-shadow:none; animation:glB .7s steps(7) .05s 1; }
+  .bt-root.locked .bt-locktxt::before, .bt-root.locked .bt-locktxt::after { padding:3px 7px; animation-delay:.5s; }
+  .bt-green.on b { animation:glMain .7s steps(7) 1; }
+  @keyframes glA { 0% { opacity:.9; transform:translate(-5px,1px); clip-path:inset(8% 0 62% 0); } 30% { transform:translate(4px,-1px); clip-path:inset(55% 0 18% 0); } 60% { transform:translate(-3px,0); clip-path:inset(28% 0 44% 0); } 99% { opacity:.9; } 100% { opacity:0; } }
+  @keyframes glB { 0% { opacity:.9; transform:translate(5px,-1px); clip-path:inset(60% 0 10% 0); } 30% { transform:translate(-4px,1px); clip-path:inset(12% 0 66% 0); } 60% { transform:translate(3px,0); clip-path:inset(40% 0 30% 0); } 99% { opacity:.9; } 100% { opacity:0; } }
+  @keyframes glMain { 0%,40% { transform:translate(2px,0) skewX(-6deg); } 20%,60% { transform:translate(-2px,0) skewX(4deg); } 80%,100% { transform:none; } }
+  .bt-sig { display:inline-flex; align-items:center; gap:10px; }
+  .bt-sig em { font-style:normal; color:#5f9cc4; font-size:11px; }
+  .bt-spec { display:inline-flex; align-items:flex-end; gap:2px; height:16px; }
+  .bt-spec i { width:3px; height:4px; background:linear-gradient(#3dffa0,#1e8f6a); opacity:.85; transition:height .1s; }
+  .bt-gauge { width:26px; height:26px; vertical-align:middle; margin-right:8px; transform:rotate(-90deg); }
+  .bt-gauge circle { fill:none; stroke-width:4; }
+  .bt-gauge .gv { stroke-linecap:round; animation:btGauge 1.1s ease-out forwards; }
+  @keyframes btGauge { to { stroke-dashoffset:var(--to); } }
+  .hse-intro.boot-mode.fin .bt-fx, .hse-intro.boot-mode.fin .bt-feed { opacity:.25; transition:opacity .6s; }
   @keyframes btNoise { 33% { background-position:1px 2px; } 66% { background-position:2px 0; } }
   @keyframes btKen { from { transform:scale(1.25); } to { transform:scale(1); } }
   @keyframes btFeedScan { to { top:100%; } }
@@ -134,23 +168,29 @@
     const days = Math.floor((Date.now() - START) / 864e5);
     const box = document.createElement("div");
     box.className = "bt-root";
-    box.innerHTML = `<canvas class="bt-cv"></canvas><div class="bt-vig"></div><div class="bt-scan"></div><div class="bt-noise"></div>
+    box.innerHTML = `<div class="bt-stage"><canvas class="bt-cv"></canvas><div class="bt-lock"><div class="bt-lock-b"><i></i><i></i><i></i><i></i></div></div></div>
+      <canvas class="bt-gl"></canvas><canvas class="bt-fx"></canvas>
+      <div class="bt-vig"></div><div class="bt-scan"></div><div class="bt-noise"></div>
       <div class="bt-hud"><i></i><i></i><i></i><i></i></div>
-      <div class="bt-top"><span><b>BISMAYAH HSE</b> · SITUATION ROOM</span><span class="bt-clock"></span><span class="rec">LIVE</span></div>
+      <div class="bt-top"><span><b>BISMAYAH HSE</b> · SITUATION ROOM</span><span class="bt-clock"></span><span class="bt-sig"><span class="bt-spec">${"<i></i>".repeat(14)}</span><em>SIG −61 dBm</em><span class="rec">LIVE</span></span></div>
+      <div class="bt-uplink"></div>
+      <div class="bt-locktxt glitch" data-text="TARGET LOCKED · BISMAYAH NEW CITY">TARGET LOCKED · BISMAYAH NEW CITY</div>
       <div class="bt-log"></div>
       <div class="bt-coord"></div>
       <div class="bt-feed"><div class="bt-feed-img"></div><div class="bt-feed-ret"></div><div class="bt-feed-scan"></div>
         <div class="bt-feed-h"><span>● SAT FEED</span><span>BISMAYAH NEW CITY</span></div><div class="bt-feed-f"><span class="bt-feed-t"></span><span>EO · 0.5 m</span></div></div>
-      <div class="bt-lock"><div class="bt-lock-b"><i></i><i></i><i></i><i></i></div><span>TARGET LOCKED · BISMAYAH NEW CITY</span></div>
       <div class="bt-panel"><div class="bt-ttl"></div><div class="bt-lines"></div></div>
       <div class="bt-tick"><b>INTEL</b><div class="bt-tick-in"><span></span></div></div>
-      <div class="bt-green"><b>ALL SYSTEMS GREEN</b><span>비스마야 안전보건환경 상황실 · 오늘도 무사히</span></div>`;
+      <div class="bt-green"><b class="glitch" data-text="ALL SYSTEMS GREEN">ALL SYSTEMS GREEN</b><span>비스마야 안전보건환경 상황실 · 오늘도 무사히</span></div>`;
     el.appendChild(box);
-    const cv = box.querySelector(".bt-cv"), ctx = cv.getContext("2d");
     const $ = (s) => box.querySelector(s);
+    const cv = $(".bt-cv"), ctx = cv.getContext("2d"), gl = $(".bt-gl"), gctx = gl.getContext("2d"), fx = $(".bt-fx"), fctx = fx.getContext("2d");
     const clock = () => { try { const t = new Date().toLocaleString("en-GB", { timeZone: "Asia/Baghdad", hour12: false }).replace(",", ""); $(".bt-clock").textContent = t + " AST"; $(".bt-feed-t").textContent = "REC " + t.slice(-8); } catch (e) {} };
     clock(); const ck = setInterval(clock, 1000);
-    el.__onDone = () => { stop = true; clearInterval(ck); };
+    // 신호 스펙트럼 (장식)
+    const spec = [...box.querySelectorAll(".bt-spec i")];
+    const sp = setInterval(() => spec.forEach((b, i) => { b.style.height = 3 + Math.round(Math.random() * (6 + 8 * Math.sin((i / spec.length) * Math.PI))) + "px"; }), 120);
+    el.__onDone = () => { stop = true; clearInterval(ck); clearInterval(sp); };
 
     // ---- 부팅 기록 (실제로 받는 자료의 결과와 걸린 시간) ----
     const logEl = $(".bt-log");
@@ -166,74 +206,136 @@
     // ---- 데이터 (동시에 받는다) ----
     const D = {};
     const P = {
+      world: getJson("world-map.json?v=iso2", 6000).then((w) => { D.world = w; buildLand(); }),
       geo: track("GIS layer  iraq-map", getJson("iraq-map.json", 5000), (g) => g).then((g) => (D.geo = g)),
       data: track("Site record  data.json", getJson("data.json"), (d) => d).then((d) => { const s0 = d && d.site && d.site.lastIncidentDate; D.free = s0 ? Math.max(0, Math.floor((Date.now() - new Date(s0 + "T00:00:00")) / 864e5)) : null; }),
-      wx: track("Weather  Open-Meteo", getJson(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,wind_speed_10m,wind_direction_10m&wind_speed_unit=ms&timezone=Asia%2FBaghdad`, 3500), (w) => w && w.current)
+      wx: track("Weather  Open-Meteo", getJson(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,wind_speed_10m,wind_direction_10m&wind_speed_unit=ms&timezone=Asia%2FBaghdad`, 3500), (w) => w && w.current)
         .then((w) => { D.wx = w && w.current ? w.current : null; }),
       fires: track("Fire  NASA FIRMS", getJson("fires.json"), (f) => f && f.fires).then((f) => { D.fires = (f && f.fires) || []; D.fireNew = D.fires.filter((x) => !x.persistent && x.hoursAgo <= 24 && x.distanceKm <= FIRE_KM).length; }),
       planes: track("Air  OpenSky ADS-B", getJson("planes.json"), (p) => p && p.planes).then((p) => { D.planes = ((p && p.planes) || []).filter((x) => x.lat != null); }),
       ships: track("Sea  AIS stream", getJson("ships.json"), (s) => s).then((s) => { D.ships = s ? (s.liveCount != null ? s.liveCount : s.count) : null; }),
       news: getJson("iraq-issues.json").then((n) => { D.news = ((n && n.items) || []).slice(0, 8).map((x) => x.titleKo || x.title).filter(Boolean); }),
     };
-    // 위성 창 사진 (오늘 연도 → 없으면 가장 최근)
-    (async () => {
+    (async () => {   // 위성 창 사진 (가장 최근 연도)
       for (let y = new Date().getFullYear(); y >= 2020; y--) {
         const ok = await new Promise((r) => { const im = new Image(); im.onload = () => r(im.src); im.onerror = () => r(null); im.src = `assets/sat-${y}.webp`; });
-        if (ok) { $(".bt-feed-img").style.backgroundImage = `url('${ok}')`; D.satYear = y; return; }
+        if (ok) { $(".bt-feed-img").style.backgroundImage = `url('${ok}')`; return; }
       }
     })();
 
-    // ---- 지도 ----
+    // ---- 화면 크기 ----
     let W = 0, H = 0, dpr = 1;
-    const size = () => { dpr = Math.min(2, window.devicePixelRatio || 1); W = el.clientWidth; H = el.clientHeight; cv.width = W * dpr; cv.height = H * dpr; };
-    size(); window.addEventListener("resize", size);
+    const size = () => { dpr = Math.min(2, window.devicePixelRatio || 1); W = el.clientWidth; H = el.clientHeight; [cv, gl, fx].forEach((c) => { c.width = W * dpr; c.height = H * dpr; }); };
     const wide = () => W > 820;
-    const cam = { lon: 44.2, lat: 33.2, k: 0 };   // k = 화면 px / 경도 1도
-    const camFrom = () => ({ lon: 44.0, lat: 33.0, k: Math.min(W * 0.62, H * 1.1) / 13 });   // 이라크 전체
-    const camTo = () => ({ lon: LON, lat: LAT, k: Math.min(W, H) * 1.9 });                    // 비스마야 주변 (반경 약 30 km)
-    let zoomT0 = 0, zoomDur = 3600, zooming = false, showFires = false, showPlanes = false, locked = false, revealR = -1;
     const cx = () => (wide() ? W * 0.36 : W * 0.5), cy = () => (wide() ? H * 0.52 : H * 0.36);
-    const proj = (lon, lat) => [cx() + (lon - cam.lon) * cam.k * Math.cos((cam.lat * Math.PI) / 180), cy() - (lat - cam.lat) * cam.k];
+    const stage = $(".bt-stage");
+    const size2 = () => { size(); stage.style.transformOrigin = `${cx()}px ${cy()}px`; };
+    size2(); window.addEventListener("resize", size2);
+    const D2R = Math.PI / 180;
+
+    /* ===== 1막: 점으로 된 홀로그램 지구본 → 이라크로 확대 ===== */
+    const land = [];   // [lon, lat, iraq?]
+    function buildLand() {
+      const w = D.world; if (!w || !w.features) return;
+      const polys = [];
+      w.features.forEach((f) => {
+        const iq = (f.properties || {}).iso === "IRQ", g = f.geometry; if (!g) return;
+        const add = (rings) => { const r = rings[0]; let x0 = 999, x1 = -999, y0 = 999, y1 = -999; r.forEach((p) => { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); }); polys.push({ r, x0, x1, y0, y1, iq }); };
+        if (g.type === "Polygon") add(g.coordinates); else if (g.type === "MultiPolygon") g.coordinates.forEach(add);
+      });
+      const inside = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const a = r[i], b = r[j]; if ((a[1] > y) !== (b[1] > y) && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
+      for (let lat = -58; lat <= 78; lat += 1.6) {
+        const st = 1.6 / Math.max(0.2, Math.cos(lat * D2R));
+        for (let lon = -180; lon < 180; lon += st) {
+          for (const p of polys) { if (lon < p.x0 || lon > p.x1 || lat < p.y0 || lat > p.y1) continue; if (inside(lon, lat, p.r)) { land.push([lon, lat, p.iq]); break; } }
+        }
+      }
+    }
+    let glK = 1, glOn = true;
+    const g0 = performance.now();
+    const drawGlobe = (now) => {
+      const t = now - g0, p = ease(Math.min(1, t / 2300));
+      const lam0 = -25 + (LON + 25) * p, phi0 = 8 + (LAT - 8) * p;
+      const R = Math.min(W, H) * 0.34 * glK * (0.86 + 0.14 * Math.min(1, t / 900));
+      const X = cx(), Y = cy(), sl = Math.sin(phi0 * D2R), cl = Math.cos(phi0 * D2R);
+      const pr = (lon, lat) => { const f = lat * D2R, l = (lon - lam0) * D2R, cf = Math.cos(f); const cc = sl * Math.sin(f) + cl * cf * Math.cos(l); return [X + R * cf * Math.sin(l), Y - R * (cl * Math.sin(f) - sl * cf * Math.cos(l)), cc]; };
+      gctx.setTransform(dpr, 0, 0, dpr, 0, 0); gctx.clearRect(0, 0, W, H);
+      // 대기 빛
+      const ag = gctx.createRadialGradient(X, Y, R * 0.9, X, Y, R * 1.25); ag.addColorStop(0, "rgba(60,180,255,.25)"); ag.addColorStop(1, "rgba(60,180,255,0)");
+      gctx.fillStyle = ag; gctx.beginPath(); gctx.arc(X, Y, R * 1.25, 0, 7); gctx.fill();
+      gctx.fillStyle = "rgba(4,18,30,.85)"; gctx.beginPath(); gctx.arc(X, Y, R, 0, 7); gctx.fill();
+      gctx.strokeStyle = "rgba(110,200,255,.5)"; gctx.lineWidth = 1; gctx.stroke();
+      // 경위선
+      gctx.strokeStyle = "rgba(90,180,240,.16)";
+      for (let lo = -180; lo < 180; lo += 30) { gctx.beginPath(); let pen = false; for (let la = -90; la <= 90; la += 4) { const q = pr(lo, la); if (q[2] > 0) { pen ? gctx.lineTo(q[0], q[1]) : gctx.moveTo(q[0], q[1]); pen = true; } else pen = false; } gctx.stroke(); }
+      for (let la = -60; la <= 60; la += 30) { gctx.beginPath(); let pen = false; for (let lo = -180; lo <= 180; lo += 4) { const q = pr(lo, la); if (q[2] > 0) { pen ? gctx.lineTo(q[0], q[1]) : gctx.moveTo(q[0], q[1]); pen = true; } else pen = false; } gctx.stroke(); }
+      // 육지 점
+      const ds = Math.max(1.2, Math.min(3.2, R / 160));
+      for (const L of land) {
+        const q = pr(L[0], L[1]); if (q[2] <= 0.02) continue;
+        if (q[0] < -5 || q[1] < -5 || q[0] > W + 5 || q[1] > H + 5) continue;
+        gctx.fillStyle = L[2] ? `rgba(61,255,160,${0.55 + 0.45 * q[2]})` : `rgba(110,200,255,${0.18 + 0.6 * q[2]})`;
+        gctx.fillRect(q[0] - ds / 2, q[1] - ds / 2, ds, ds);
+      }
+      if (!land.length) { for (let la = -80; la <= 80; la += 8) for (let lo = -180; lo < 180; lo += 8) { const q = pr(lo, la); if (q[2] > 0) { gctx.fillStyle = `rgba(110,200,255,${0.12 + 0.4 * q[2]})`; gctx.fillRect(q[0] - 1, q[1] - 1, 2, 2); } } }
+      // 위성 궤도 + 업링크
+      if (glK < 1.5) {
+        const th = t / 900, rx = R * 1.45, ry = R * 0.42, rot = -0.35;
+        gctx.save(); gctx.translate(X, Y); gctx.rotate(rot);
+        gctx.strokeStyle = "rgba(255,214,102,.45)"; gctx.setLineDash([4, 6]); gctx.beginPath(); gctx.ellipse(0, 0, rx, ry, 0, 0, 7); gctx.stroke(); gctx.setLineDash([]);
+        const satX = Math.cos(th) * rx, satY = Math.sin(th) * ry;
+        gctx.restore();
+        const sx = X + satX * Math.cos(rot) - satY * Math.sin(rot), sy = Y + satX * Math.sin(rot) + satY * Math.cos(rot);
+        gctx.fillStyle = "#ffd666"; gctx.beginPath(); gctx.moveTo(sx, sy - 5); gctx.lineTo(sx + 5, sy); gctx.lineTo(sx, sy + 5); gctx.lineTo(sx - 5, sy); gctx.fill();
+        gctx.fillRect(sx - 12, sy - 1, 6, 2); gctx.fillRect(sx + 6, sy - 1, 6, 2);
+        gctx.font = "600 10px 'JetBrains Mono',monospace"; gctx.fillText("NOAA-20 · VIIRS", sx + 14, sy - 6);
+        if (t > 1100) {   // 업링크 빔: 위성 ↔ 현장, 데이터 알갱이가 오간다
+          const s = pr(LON, LAT);
+          gctx.strokeStyle = "rgba(255,214,102,.55)"; gctx.lineWidth = 1.2; gctx.beginPath(); gctx.moveTo(sx, sy); gctx.lineTo(s[0], s[1]); gctx.stroke();
+          for (let k = 0; k < 4; k++) { const u = ((t / 600 + k / 4) % 1); gctx.fillStyle = "#fff1c2"; gctx.fillRect(sx + (s[0] - sx) * u - 1.5, sy + (s[1] - sy) * u - 1.5, 3, 3); }
+        }
+      }
+      // 현장 표시
+      const s = pr(LON, LAT);
+      if (s[2] > 0) { const pu = (now / 700) % 1; gctx.strokeStyle = `rgba(61,255,160,${1 - pu})`; gctx.lineWidth = 2; gctx.beginPath(); gctx.arc(s[0], s[1], 4 + pu * 18, 0, 7); gctx.stroke(); gctx.fillStyle = "#3dffa0"; gctx.beginPath(); gctx.arc(s[0], s[1], 3, 0, 7); gctx.fill(); }
+      return R;
+    };
+
+    /* ===== 2막: 레이더 지도 ===== */
+    const cam = { lon: 44.0, lat: 33.0, k: 0 };   // k = 화면 px / 경도 1도
+    const camFrom = () => ({ lon: 44.0, lat: 33.0, k: Math.min(W * 0.62, H * 1.1) / 13 });
+    const camTo = () => ({ lon: LON, lat: LAT, k: Math.min(W, H) * 1.9 });
+    let mapOn = false, zoomT0 = 0, zoomDur = 3400, zooming = false, showFires = false, showPlanes = false, locked = false, revealR = -1;
+    const proj = (lon, lat) => [cx() + (lon - cam.lon) * cam.k * Math.cos(cam.lat * D2R), cy() - (lat - cam.lat) * cam.k];
     const kmPx = () => cam.k / 111;
     const line = (pts) => pts.forEach((p, i) => { const [x, y] = proj(p[0], p[1]); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
-    const drawGeom = (g) => {
-      if (!g) return;
-      if (g.type === "Polygon") g.coordinates.forEach(line);
-      else if (g.type === "MultiPolygon") g.coordinates.forEach((pp) => pp.forEach(line));
-      else if (g.type === "LineString") line(g.coordinates);
-      else if (g.type === "MultiLineString") g.coordinates.forEach(line);
-    };
+    const drawGeom = (g) => { if (!g) return; if (g.type === "Polygon") g.coordinates.forEach(line); else if (g.type === "MultiPolygon") g.coordinates.forEach((pp) => pp.forEach(line)); else if (g.type === "LineString") line(g.coordinates); else if (g.type === "MultiLineString") g.coordinates.forEach(line); };
     const CITIES = [["바그다드", 44.366, 33.315, 1], ["바스라", 47.78, 30.51], ["모술", 43.13, 36.34], ["에르빌", 44.01, 36.19], ["키르쿠크", 44.39, 35.47], ["나자프", 44.33, 32.0], ["카르발라", 44.02, 32.62], ["라마디", 43.3, 33.42], ["쿠트", 45.82, 32.5], ["사마라", 43.87, 34.2]];
-    const glow = {};   // 레이더가 지나간 점의 잔광 (id → 밝기)
-    let ang = -Math.PI / 2, last = performance.now();
-    const t0 = performance.now();
+    const glow = {};
     const norm = (a) => ((a % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
-    const frame = (now) => {
-      if (stop) return;
-      const dt = Math.min(50, now - last); last = now;
-      const prev = ang; ang += dt * 0.0024;
-      if (zooming) {
-        const a = camFrom(), b = camTo(), p = ease(Math.min(1, (now - zoomT0) / zoomDur));
-        cam.k = Math.exp(Math.log(a.k) + (Math.log(b.k) - Math.log(a.k)) * p);   // 로그 비율로 확대 (일정한 속도감)
-        cam.lon = a.lon + (b.lon - a.lon) * p; cam.lat = a.lat + (b.lat - a.lat) * p;
-      } else if (!zoomT0) { const a = camFrom(); cam.lon = a.lon; cam.lat = a.lat; cam.k = a.k * (1 + (now - t0) / 40000); }
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, W, H);
-      // 경위도 격자
-      ctx.lineWidth = 1; ctx.strokeStyle = "rgba(80,160,220,.09)";
-      const step = cam.k > 900 ? 0.1 : cam.k > 250 ? 0.5 : 1;
-      const lonA = Math.floor((cam.lon - W / cam.k) / step) * step, lonB = cam.lon + W / cam.k, latA = Math.floor((cam.lat - H / cam.k) / step) * step, latB = cam.lat + H / cam.k;
-      ctx.beginPath();
-      for (let x = lonA; x <= lonB; x += step) { const [px] = proj(x, cam.lat); ctx.moveTo(px, 0); ctx.lineTo(px, H); }
-      for (let y = latA; y <= latB; y += step) { const [, py] = proj(cam.lon, y); ctx.moveTo(0, py); ctx.lineTo(W, py); }
-      ctx.stroke();
+    let ang = -Math.PI / 2, last = performance.now();
+    const beams = [];   // 데이터 링크 빔 {from:el, t0}
+    const siteScreen = () => { const r = $(".bt-lock").getBoundingClientRect(), b = el.getBoundingClientRect(); return [r.left - b.left, r.top - b.top]; };
+    const drawMap = (now, dt, prev) => {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      const [sx, sy] = proj(LON, LAT), kp = kmPx();
+      // 육각 점 격자: 레이더 선 근처는 밝게 (물결)
+      const HX = 24, HY = HX * 0.866;
+      for (let r = 0, y = 0; y < H + HY; r++, y += HY) {
+        for (let x = (r % 2) * HX / 2; x < W + HX; x += HX) {
+          let a = norm(Math.atan2(y - sy, x - sx) - ang); a = 2 * Math.PI - a;   // 레이더 선 뒤쪽 거리
+          const b = a < 1.2 ? (1 - a / 1.2) : 0;
+          ctx.fillStyle = b ? `rgba(61,255,160,${0.08 + 0.5 * b})` : "rgba(90,170,230,.09)";
+          ctx.fillRect(x - 1, y - 1, b ? 2.2 : 1.6, b ? 2.2 : 1.6);
+        }
+      }
       const g = D.geo;
       if (g) {
         ctx.lineWidth = 1; ctx.strokeStyle = "rgba(90,150,200,.2)";
         (g.countries || []).forEach((f) => { ctx.beginPath(); drawGeom(f.geometry); ctx.stroke(); });
         (g.governorates || []).forEach((f) => {
           const bag = /Baghdad/i.test((f.properties || {}).en || "");
-          ctx.fillStyle = bag ? "rgba(61,255,160,.06)" : "rgba(40,120,180,.06)"; ctx.strokeStyle = bag ? "rgba(61,255,160,.45)" : "rgba(110,200,255,.45)"; ctx.lineWidth = bag ? 1.6 : 1.1;
+          ctx.fillStyle = bag ? "rgba(61,255,160,.07)" : "rgba(40,120,180,.06)"; ctx.strokeStyle = bag ? "rgba(61,255,160,.5)" : "rgba(110,200,255,.45)"; ctx.lineWidth = bag ? 1.6 : 1.1;
           ctx.beginPath(); drawGeom(f.geometry); ctx.fill(); ctx.stroke();
         });
         ctx.strokeStyle = "rgba(70,170,255,.6)"; ctx.lineWidth = 1.8;
@@ -243,32 +345,27 @@
           (g.governorates || []).forEach((f) => { const p = f.properties || {}; if (p.labelLon) { const [x, y] = proj(p.labelLon, p.labelLat); ctx.fillText(p.ko || p.en, x, y + 14); } });
         }
       }
-      // 도시
       ctx.textAlign = "left";
       CITIES.forEach((c) => { if (!c[3] && cam.k > 400) return; const [x, y] = proj(c[1], c[2]); ctx.fillStyle = "rgba(220,240,255,.85)"; ctx.beginPath(); ctx.arc(x, y, c[3] ? 3 : 2, 0, 7); ctx.fill(); ctx.font = (c[3] ? "700 12px" : "500 10.5px") + " 'Noto Sans KR',sans-serif"; ctx.fillText(c[0] + (c[3] ? " BAGHDAD" : ""), x + 6, y - 5); });
-      const [sx, sy] = proj(LON, LAT), kp = kmPx();
-      // 거리 고리 + 방위 눈금
       ctx.font = "10px 'JetBrains Mono',monospace";
       [5, 10, 25, 50].forEach((km) => { const r = km * kp; if (r < 14 || r > Math.max(W, H)) return; ctx.strokeStyle = km === FIRE_KM ? "rgba(255,120,90,.5)" : "rgba(110,200,255,.26)"; ctx.setLineDash(km === FIRE_KM ? [5, 4] : []); ctx.beginPath(); ctx.arc(sx, sy, r, 0, 7); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = km === FIRE_KM ? "rgba(255,150,120,.8)" : "rgba(140,210,250,.6)"; ctx.fillText(km + " km" + (km === FIRE_KM ? " · FIRE ALERT" : ""), sx + r * 0.71 + 4, sy - r * 0.71 - 2); });
       const RB = 25 * kp;
       if (RB > 60 && RB < Math.max(W, H)) {
         ctx.strokeStyle = "rgba(110,200,255,.45)"; ctx.fillStyle = "rgba(150,215,250,.75)"; ctx.textAlign = "center";
         for (let d = 0; d < 360; d += 10) {
-          const a = ((d - 90) * Math.PI) / 180, l = d % 30 ? 5 : 10;
+          const a = (d - 90) * D2R, l = d % 30 ? 5 : 10;
           ctx.beginPath(); ctx.moveTo(sx + Math.cos(a) * RB, sy + Math.sin(a) * RB); ctx.lineTo(sx + Math.cos(a) * (RB + l), sy + Math.sin(a) * (RB + l)); ctx.stroke();
           if (d % 30 === 0) ctx.fillText(d === 0 ? "N" : d === 90 ? "E" : d === 180 ? "S" : d === 270 ? "W" : String(d).padStart(3, "0"), sx + Math.cos(a) * (RB + 20), sy + Math.sin(a) * (RB + 20) + 4);
         }
         ctx.textAlign = "left";
       }
-      // 레이더 훑기 (꼬리가 남는 녹색 부채꼴)
       const R = Math.max(W, H) * 0.9;
       if (ctx.createConicGradient) {
         const grd = ctx.createConicGradient(ang - 1.1, sx, sy);
         grd.addColorStop(0, "rgba(61,255,160,0)"); grd.addColorStop(0.17, "rgba(61,255,160,.17)"); grd.addColorStop(0.175, "rgba(61,255,160,0)");
         ctx.fillStyle = grd; ctx.beginPath(); ctx.arc(sx, sy, R, 0, 7); ctx.fill();
       }
-      ctx.strokeStyle = "rgba(61,255,160,.8)"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + Math.cos(ang) * R, sy + Math.sin(ang) * R); ctx.stroke();
-      // 이번 프레임에 레이더 선이 지나간 점은 밝게, 그 뒤로 서서히 어두워진다 (잔광)
+      ctx.strokeStyle = "rgba(61,255,160,.85)"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + Math.cos(ang) * R, sy + Math.sin(ang) * R); ctx.stroke();
       const swept = (x, y) => { const a = norm(Math.atan2(y - sy, x - sx)), p0 = norm(prev), p1 = norm(ang); return p0 <= p1 ? a >= p0 && a <= p1 : a >= p0 || a <= p1; };
       const blip = (id, x, y) => { if (swept(x, y)) glow[id] = 1; else glow[id] = Math.max(0.12, (glow[id] || 0.12) - dt / 2600); return glow[id]; };
       const onScr = (x, y) => x > -10 && y > -10 && x < W + 10 && y < H + 10;
@@ -277,55 +374,91 @@
         const a = blip("f" + i, x, y), hot = !f.persistent && f.hoursAgo <= 24;
         ctx.fillStyle = `rgba(255,${hot ? 80 : 150},60,${a})`; ctx.shadowColor = "rgba(255,90,60,.9)"; ctx.shadowBlur = a > 0.6 ? 10 : 0;
         ctx.beginPath(); ctx.arc(x, y, hot ? 3.4 : 2, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
+        if (a > 0.9) { ctx.strokeStyle = `rgba(255,120,80,${a - 0.5})`; ctx.strokeRect(x - 7, y - 7, 14, 14); }
       });
       if (showPlanes && D.planes) {
         const mv = (now - (D.planeT || now)) / 1000;
-        const pos = D.planes.map((p) => {
-          const hd = ((p.heading || 0) * Math.PI) / 180, d = (((p.speed || 200) * mv) / 111000) * 30;   // 30배 빠르게 움직여 보이게
-          return { p, hd, lon: p.lon + (Math.sin(hd) * d) / Math.cos((p.lat * Math.PI) / 180), lat: p.lat + Math.cos(hd) * d };
-        });
+        const pos = D.planes.map((p) => { const hd = (p.heading || 0) * D2R, d = (((p.speed || 200) * mv) / 111000) * 30; return { p, hd, lon: p.lon + (Math.sin(hd) * d) / Math.cos(p.lat * D2R), lat: p.lat + Math.cos(hd) * d }; });
         pos.forEach((q, i) => {
           const [x, y] = proj(q.lon, q.lat); if (!onScr(x, y)) return;
           const a = blip("p" + i, x, y);
           ctx.strokeStyle = `rgba(200,235,255,${a * 0.5})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - Math.sin(q.hd) * 10, y + Math.cos(q.hd) * 10); ctx.stroke();
           ctx.fillStyle = `rgba(235,248,255,${a})`; ctx.fillRect(x - 1.6, y - 1.6, 3.2, 3.2);
         });
-        // 현장에서 가까운 항공기 3대에 호출부호 · 고도
         if (!D.near) D.near = pos.map((q, i) => ({ i, d: Math.hypot(q.p.lon - LON, q.p.lat - LAT) })).sort((a, b) => a.d - b.d).slice(0, 3).map((x) => x.i);
         ctx.font = "600 10px 'JetBrains Mono',monospace";
         D.near.forEach((i) => {
           const q = pos[i]; const [x, y] = proj(q.lon, q.lat); if (!onScr(x, y)) return;
           ctx.strokeStyle = "rgba(200,235,255,.5)"; ctx.beginPath(); ctx.moveTo(x + 3, y - 3); ctx.lineTo(x + 14, y - 14); ctx.lineTo(x + 70, y - 14); ctx.stroke();
-          ctx.fillStyle = "rgba(225,245,255,.92)"; ctx.fillText(`${(q.p.callsign || q.p.icao24 || "").trim()}  FL${Math.round((q.p.altitude || 0) * 3.281 / 100)}`, x + 16, y - 17);
+          ctx.fillStyle = "rgba(225,245,255,.92)"; ctx.fillText(`${(q.p.callsign || q.p.icao24 || "").trim()}  FL${Math.round(((q.p.altitude || 0) * 3.281) / 100)}`, x + 16, y - 17);
         });
       }
-      // 바람 화살표 (현장 기준, 불어 가는 쪽)
       if (locked && D.wx && D.wx.wind_direction_10m != null) {
-        const a = ((D.wx.wind_direction_10m + 180 - 90) * Math.PI) / 180, L = 46;
+        const a = (D.wx.wind_direction_10m + 90) * D2R, L = 46;
         const ax = sx + Math.cos(a) * 22, ay = sy + Math.sin(a) * 22, bx = ax + Math.cos(a) * L, by = ay + Math.sin(a) * L;
         ctx.strokeStyle = "rgba(255,214,102,.9)"; ctx.fillStyle = "rgba(255,214,102,.9)"; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
         ctx.beginPath(); ctx.moveTo(bx + Math.cos(a) * 8, by + Math.sin(a) * 8); ctx.lineTo(bx + Math.cos(a + 2.5) * 8, by + Math.sin(a + 2.5) * 8); ctx.lineTo(bx + Math.cos(a - 2.5) * 8, by + Math.sin(a - 2.5) * 8); ctx.fill();
         ctx.font = "700 10.5px 'JetBrains Mono',monospace"; ctx.fillText(`WIND ${D.wx.wind_speed_10m.toFixed(1)} m/s`, bx + 10, by + 4);
       }
-      // 현장 표시
       const pulse = (now / 900) % 1;
       ctx.strokeStyle = `rgba(61,255,160,${1 - pulse})`; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(sx, sy, 6 + pulse * 26, 0, 7); ctx.stroke();
       ctx.fillStyle = "#3dffa0"; ctx.beginPath(); ctx.arc(sx, sy, 4.5, 0, 7); ctx.fill();
       ctx.fillStyle = "#e9fff4"; ctx.font = "800 13px 'Noto Sans KR',sans-serif";
-      const windRight = locked && D.wx && D.wx.wind_direction_10m != null && Math.cos(((D.wx.wind_direction_10m + 90) * Math.PI) / 180) > 0;
+      const windRight = locked && D.wx && D.wx.wind_direction_10m != null && Math.cos((D.wx.wind_direction_10m + 90) * D2R) > 0;
       if (windRight) { ctx.textAlign = "right"; ctx.fillText("비스마야 현장 BISMAYAH", sx - 14, sy + 26); ctx.textAlign = "left"; } else ctx.fillText("비스마야 현장 BISMAYAH", sx + 14, sy + 26);
-      // 자물쇠 표시 위치 (HTML)
-      const lk = $(".bt-lock"); if (lk) { lk.style.left = sx + "px"; lk.style.top = sy + "px"; }
-      // 끝: 현장에서부터 둥글게 열리며 상황실 화면이 드러난다
+      const lk = $(".bt-lock"); lk.style.left = sx + "px"; lk.style.top = sy + "px";
+      $(".bt-coord").textContent = `LAT ${cam.lat.toFixed(4)}°N  LON ${cam.lon.toFixed(4)}°E  ·  RANGE ${Math.round(W / 2 / kp)} km  ·  SCALE 1:${Math.round((111000 / cam.k) * 3780).toLocaleString("en-US")}`;
+    };
+    // 데이터 링크 빔 (상태판 줄 → 현장): 기울어진 지도 위에서도 맞도록 화면 좌표로 그린다
+    const drawFx = (now) => {
+      fctx.setTransform(dpr, 0, 0, dpr, 0, 0); fctx.clearRect(0, 0, W, H);
+      if (!beams.length || !mapOn) return;
+      const [tx, ty] = siteScreen(), b0 = el.getBoundingClientRect();
+      for (let i = beams.length - 1; i >= 0; i--) {
+        const bm = beams[i], u = (now - bm.t0) / 1400; if (u > 1) { beams.splice(i, 1); continue; }
+        const r = bm.from.getBoundingClientRect(), fx0 = r.left - b0.left - 6, fy0 = r.top - b0.top + r.height / 2;
+        const mx = (fx0 + tx) / 2, my = Math.min(fy0, ty) - 60;
+        const al = u < 0.2 ? u / 0.2 : 1 - (u - 0.2) / 0.8;
+        fctx.strokeStyle = `rgba(88,200,255,${0.55 * al})`; fctx.lineWidth = 1.2; fctx.setLineDash([3, 5]); fctx.lineDashOffset = -now / 30;
+        fctx.beginPath(); fctx.moveTo(fx0, fy0); fctx.quadraticCurveTo(mx, my, tx, ty); fctx.stroke(); fctx.setLineDash([]);
+        for (let k = 0; k < 3; k++) {
+          const v = Math.min(1, u * 1.6 - k * 0.12); if (v < 0) continue;
+          const px = (1 - v) * (1 - v) * fx0 + 2 * (1 - v) * v * mx + v * v * tx, py = (1 - v) * (1 - v) * fy0 + 2 * (1 - v) * v * my + v * v * ty;
+          fctx.fillStyle = `rgba(200,245,255,${al})`; fctx.beginPath(); fctx.arc(px, py, 2.4, 0, 7); fctx.fill();
+        }
+        fctx.fillStyle = `rgba(88,200,255,${al})`; fctx.beginPath(); fctx.arc(fx0, fy0, 3, 0, 7); fctx.fill();
+      }
+    };
+    let glZoomT0 = 0;
+    const frame = (now) => {
+      if (stop) return;
+      const dt = Math.min(50, now - last); last = now;
+      const prev = ang; ang += dt * 0.0024;
+      // 지구본 → 지도 확대 (지구본 1도의 크기가 지도 첫 화면과 같아질 때 넘긴다)
+      if (glOn) {
+        if (glZoomT0) { const u = Math.min(1, (now - glZoomT0) / 1000); glK = Math.exp(Math.log(1) + u * u * Math.log(14)); }
+        const R = drawGlobe(now);
+        if (glZoomT0 && (R * D2R >= camFrom().k || now - glZoomT0 > 1100)) { glOn = false; mapOn = true; gl.classList.add("off"); cv.classList.add("on"); }
+      }
+      if (mapOn) {
+        if (zooming) {
+          const a = camFrom(), b = camTo(), p = ease(Math.min(1, (now - zoomT0) / zoomDur));
+          cam.k = Math.exp(Math.log(a.k) + (Math.log(b.k) - Math.log(a.k)) * p);
+          cam.lon = a.lon + (b.lon - a.lon) * p; cam.lat = a.lat + (b.lat - a.lat) * p;
+        } else { const a = camFrom(); cam.lon = a.lon; cam.lat = a.lat; cam.k = a.k; }
+        drawMap(now, dt, prev);
+      }
+      drawFx(now);
+      if (locked) { const [x, y] = siteScreen(), lt = $(".bt-locktxt"); lt.style.left = x + 40 + "px"; lt.style.top = y - 62 + "px"; }
       if (revealR >= 0) {
-        revealR += dt * Math.max(W, H) / 900;
+        const [sx, sy] = siteScreen();
+        revealR += (dt * Math.max(W, H)) / 900;
         const m = `radial-gradient(circle at ${sx}px ${sy}px, transparent ${revealR}px, #000 ${revealR + 2}px)`;
         el.style.webkitMaskImage = m; el.style.maskImage = m;
-        ctx.strokeStyle = "rgba(61,255,160,.9)"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(sx, sy, revealR + 1, 0, 7); ctx.stroke();
+        fctx.strokeStyle = "rgba(61,255,160,.9)"; fctx.lineWidth = 3; fctx.beginPath(); fctx.arc(sx, sy, revealR + 1, 0, 7); fctx.stroke();
         if (revealR > Math.hypot(W, H)) { revealR = -1; done(); return; }
       }
-      $(".bt-coord").textContent = `LAT ${cam.lat.toFixed(4)}°N  LON ${cam.lon.toFixed(4)}°E  ·  RANGE ${Math.round(W / 2 / kp)} km  ·  SCALE 1:${Math.round((111000 / cam.k) * 3780).toLocaleString("en-US")}`;
       requestAnimationFrame(frame);
     };
     requestAnimationFrame(frame);
@@ -335,30 +468,42 @@
     const type = (node, text, ms) => { let i = 0; const iv = setInterval(() => { node.textContent = text.slice(0, ++i); if (i >= text.length || stop) clearInterval(iv); }, ms || 24); timers.push(iv); };
     const count = (node, to, ms) => { const s = performance.now(); const st = (n) => { const p = Math.min(1, (n - s) / ms), v = to * (1 - Math.pow(1 - p, 4)); node.textContent = Math.round(v).toLocaleString("en-US"); if (p < 1 && !stop) requestAnimationFrame(st); }; requestAnimationFrame(st); };
     const addLine = (ko, en) => { const d = document.createElement("div"); d.className = "bt-ln"; d.innerHTML = `<span class="k">${esc(ko)}<small>${esc(en)}</small></span><span class="v"><i class="bt-bar"></i></span><span class="s">SCAN</span>`; lines.appendChild(d); requestAnimationFrame(() => d.classList.add("on")); return d; };
-    const setLine = (d, html, st, cls) => { d.querySelector(".v").innerHTML = html; const s = d.querySelector(".s"); s.textContent = st; s.className = "s " + (cls || "ok"); d.classList.add("set"); };
+    const setLine = (d, html, st, cls) => { d.querySelector(".v").innerHTML = html; const s = d.querySelector(".s"); s.textContent = st; s.className = "s " + (cls || "ok"); d.classList.add("set"); beams.push({ from: d, t0: performance.now() }); };
     const after = (pr, fn, min) => Promise.all([pr, new Promise((r) => setTimeout(r, min || 550))]).then(() => !stop && fn()).catch(() => {});
     const num = (d, n, unit, st) => { setLine(d, `<span>0</span><small>${unit}</small>`, st || "ONLINE"); count(d.querySelector(".v span"), n, 1100); };
+    // HSE 위험지수 (참고용 자동 계산: 체감온도 · 바람 · 현장 근처 화재)
+    const risk = () => {
+      const w = D.wx || {}, T = w.apparent_temperature != null ? w.apparent_temperature : w.temperature_2m;
+      const heat = T == null ? 0 : Math.max(0, Math.min(45, (T - 28) * 3)), wind = w.wind_speed_10m == null ? 0 : Math.max(0, Math.min(30, (w.wind_speed_10m - 6) * 4)), fire = Math.min(30, (D.fireNew || 0) * 15);
+      return Math.round(Math.min(100, heat + wind + fire));
+    };
+    const gauge = (v) => { const c = v >= 60 ? "#ff6b5b" : v >= 30 ? "#ffb340" : "#3dffa0", L = 2 * Math.PI * 13; return `<svg class="bt-gauge" viewBox="0 0 34 34"><circle cx="17" cy="17" r="13" stroke="rgba(110,190,240,.2)"/><circle class="gv" cx="17" cy="17" r="13" stroke="${c}" stroke-dasharray="${L}" stroke-dashoffset="${L}" style="--to:${L * (1 - Math.max(0.03, v / 100))}"/></svg>`; };
 
-    at(100, () => { cv.classList.add("on"); type($(".bt-ttl"), "▸ SYSTEM BOOT · HSE MONITORING NETWORK"); });
-    at(900, () => { zoomT0 = performance.now(); zooming = true; const d = addLine("현장 위치 확인", "LOCATE"); at(1900, () => setLine(d, `${LAT.toFixed(3)}°N <small>${LON.toFixed(3)}°E</small>`, "LOCKED")); });
-    at(1700, () => { const d = addLine("무재해", "ZERO-INCIDENT"); after(P.data, () => (D.free == null ? setLine(d, "—", "N/A", "idle") : num(d, D.free, "일 days"))); });
-    at(2500, () => { const d = addLine("착공 후", "CONSTRUCTION"); after(Promise.resolve(), () => { setLine(d, `<small>D+</small><span>0</span>`, "ONLINE"); count(d.querySelector(".v span"), days, 1100); }); });
-    at(3300, () => { const d = addLine("현장 날씨", "WEATHER"); after(P.wx, () => { if (!D.wx) return setLine(d, "—", "NO DATA", "idle"); const w = D.wx.wind_speed_10m; setLine(d, `${Math.round(D.wx.temperature_2m)}<small>℃</small> · ${w.toFixed(1)}<small>m/s</small>`, w >= 10 ? "WIND" : "ONLINE", w >= 10 ? "warn" : "ok"); }); });
-    at(4500, () => { locked = true; box.classList.add("locked"); });
-    at(4700, () => { box.classList.add("feed-on"); });
-    at(4100, () => { showFires = true; const d = addLine(`화재 감시 (${FIRE_KM} km · 24 h)`, "FIRE WATCH"); after(P.fires, () => setLine(d, `${D.fireNew || 0}<small>건</small>`, D.fireNew ? "ALERT" : "CLEAR", D.fireNew ? "warn" : "ok")); });
-    at(4900, () => { D.planeT = performance.now(); showPlanes = true; const d = addLine("중동 상공 항공기", "AIR TRAFFIC"); after(P.planes, () => (D.planes.length ? num(d, D.planes.length, "대", "TRACKING") : setLine(d, "—", "STANDBY", "idle"))); });
-    at(5700, () => { const d = addLine("걸프만 선박", "MARITIME"); after(P.ships, () => setLine(d, D.ships ? `${D.ships}<small>척</small>` : "—", D.ships ? "TRACKING" : "STANDBY", D.ships ? "ok" : "idle")); });
-    at(2200, () => P.news.then(() => { if (stop || !D.news || !D.news.length) return; const t = $(".bt-tick"); t.querySelector("span").textContent = D.news.join("   ·   "); t.classList.add("on"); }));
-    // 마무리: 화재 경보가 있으면 초록 대신 주황 문구
-    at(7400, () => {
+    const G = 2500;   // 지구본 장면 길이 — 지도 장면은 이만큼 늦게 시작
+    gl.classList.add("on");
+    at(80, () => { const u = $(".bt-uplink"); u.innerHTML = `<b>▸ ESTABLISHING SATELLITE UPLINK</b><span>GEO-SYNC · NOAA-20 / VIIRS · OPENSKY · AIS</span>`; u.classList.add("on"); });
+    at(1300, () => { $(".bt-uplink").classList.add("ok"); $(".bt-uplink b").textContent = "▸ UPLINK ESTABLISHED"; });
+    at(G - 900, () => { glZoomT0 = performance.now(); $(".bt-uplink").classList.add("out"); });
+    at(G, () => { box.classList.add("pon"); type($(".bt-ttl"), "▸ SYSTEM BOOT · HSE MONITORING NETWORK"); });
+    at(G + 250, () => { zoomT0 = performance.now(); zooming = true; const d = addLine("현장 위치 확인", "LOCATE"); at(1900, () => setLine(d, `${LAT.toFixed(3)}°N <small>${LON.toFixed(3)}°E</small>`, "LOCKED")); });
+    at(G + 900, () => { const d = addLine("무재해", "ZERO-INCIDENT"); after(P.data, () => (D.free == null ? setLine(d, "—", "N/A", "idle") : num(d, D.free, "일 days"))); });
+    at(G + 1600, () => { const d = addLine("착공 후", "CONSTRUCTION"); after(Promise.resolve(), () => { setLine(d, `<small>D+</small><span>0</span>`, "ONLINE"); count(d.querySelector(".v span"), days, 1100); }); });
+    at(G + 2300, () => { const d = addLine("현장 날씨", "WEATHER"); after(P.wx, () => { if (!D.wx) return setLine(d, "—", "NO DATA", "idle"); const w = D.wx.wind_speed_10m; setLine(d, `${Math.round(D.wx.temperature_2m)}<small>℃</small> · ${w.toFixed(1)}<small>m/s</small>`, w >= 10 ? "WIND" : "ONLINE", w >= 10 ? "warn" : "ok"); }); });
+    at(G + 3000, () => { showFires = true; const d = addLine(`화재 감시 (${FIRE_KM} km · 24 h)`, "FIRE WATCH"); after(P.fires, () => setLine(d, `${D.fireNew || 0}<small>건</small>`, D.fireNew ? "ALERT" : "CLEAR", D.fireNew ? "warn" : "ok")); });
+    at(G + 3700, () => { locked = true; box.classList.add("locked"); });
+    at(G + 4000, () => { box.classList.add("feed-on", "tilt"); });
+    at(G + 3900, () => { D.planeT = performance.now(); showPlanes = true; const d = addLine("중동 상공 항공기", "AIR TRAFFIC"); after(P.planes, () => (D.planes.length ? num(d, D.planes.length, "대", "TRACKING") : setLine(d, "—", "STANDBY", "idle"))); });
+    at(G + 4600, () => { const d = addLine("걸프만 선박", "MARITIME"); after(P.ships, () => setLine(d, D.ships ? `${D.ships}<small>척</small>` : "—", D.ships ? "TRACKING" : "STANDBY", D.ships ? "ok" : "idle")); });
+    at(G + 5100, () => { const d = addLine("HSE 위험지수 (참고)", "RISK INDEX"); after(Promise.all([P.wx, P.fires]), () => { const v = risk(); setLine(d, `${gauge(v)}<span>${v}</span><small>/100</small>`, v >= 60 ? "HIGH" : v >= 30 ? "MODERATE" : "LOW", v >= 60 ? "warn" : v >= 30 ? "warn" : "ok"); }, 700); });
+    at(G + 1500, () => P.news.then(() => { if (stop || !D.news || !D.news.length) return; const t = $(".bt-tick"); t.querySelector("span").textContent = D.news.join("   ·   "); t.classList.add("on"); }));
+    at(G + 7000, () => {
       const alert = (D.fireNew || 0) > 0 || (D.wx && D.wx.wind_speed_10m >= 10);
       const g = $(".bt-green");
-      if (alert) { g.classList.add("warn"); g.querySelector("b").textContent = "SYSTEMS ONLINE"; g.querySelector("span").textContent = (D.fireNew ? `현장 ${FIRE_KM} km 안 화재 ${D.fireNew}건 · ` : "") + (D.wx && D.wx.wind_speed_10m >= 10 ? "강풍 주의 · " : "") + "상황실에서 확인하세요"; }
-      el.classList.add("fin"); g.classList.add("on");
+      if (alert) { g.classList.add("warn"); const b = g.querySelector("b"); b.textContent = "SYSTEMS ONLINE"; b.dataset.text = "SYSTEMS ONLINE"; g.querySelector("span").textContent = (D.fireNew ? `현장 ${FIRE_KM} km 안 화재 ${D.fireNew}건 · ` : "") + (D.wx && D.wx.wind_speed_10m >= 10 ? "강풍 주의 · " : "") + "상황실에서 확인하세요"; }
+      box.classList.remove("tilt"); el.classList.add("fin"); g.classList.add("on");
     });
-    at(9700, () => { el.classList.add("reveal"); revealR = 0; });
-    at(13000, done);   // 만일을 위해
+    at(G + 9100, () => { el.classList.add("reveal"); revealR = 0; });
+    at(G + 12500, done);   // 만일을 위해
   };
 
   /* ---------------- 2) 화면 조립 ---------------- */
@@ -407,10 +552,10 @@
   };
 
   /* ---------------- ⚙ 설정 › 인트로 고르기 ---------------- */
-  const OPTS = [["auto", "자동 (날마다 번갈아)"], ["boot", "🛰 관제 시스템 부팅 (새)"], ["build", "🧩 화면 조립 (새)"], ["classic", "🛰 위성 타임랩스 (기존)"], ["film", "🎬 필름 (기존)"], ["off", "인트로 안 보기"]];
+  const OPTS = [["boot", "🛰 관제 시스템 부팅"], ["off", "인트로 안 보기"]];   // 다른 인트로(위성·필름·조립)는 숨김 — 주소 ?intro= 로만 볼 수 있음
   const addMenu = () => {
     const menu = document.getElementById("setMenu"); if (!menu || menu.querySelector(".set-intro")) return;
-    let cur = "auto"; try { cur = localStorage.getItem("hseIntroPick") || "auto"; } catch (e) {}
+    let cur = "boot"; try { cur = localStorage.getItem("hseIntroPick") === "off" ? "off" : "boot"; } catch (e) {}
     const h = document.createElement("div"); h.className = "set-h"; h.textContent = "인트로";
     const row = document.createElement("div"); row.className = "set-intro";
     row.innerHTML = `<select aria-label="인트로 고르기">${OPTS.map((o) => `<option value="${o[0]}"${o[0] === cur ? " selected" : ""}>${o[1]}</option>`).join("")}</select><button type="button" class="set-item" style="width:auto;padding:6px 10px">▶ 지금 보기</button>`;
@@ -419,7 +564,7 @@
     sel.addEventListener("click", (e) => e.stopPropagation());
     row.querySelector("button").addEventListener("click", (e) => {
       e.stopPropagation();
-      const v = sel.value === "auto" || sel.value === "off" ? "1" : sel.value;
+      const v = "boot";
       const u = new URL(location.href); u.searchParams.set("intro", v); location.href = u.toString();
     });
     const first = menu.querySelector(".set-h:nth-of-type(2)");
