@@ -25,7 +25,9 @@
     var p = new URLSearchParams(location.search);
     var seen = sessionStorage.getItem("hseIntroSeen") === "1";
     var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if ((!seen || ["1", "day", "city", "film", "classic"].indexOf(p.get("intro") || "") >= 0) && !reduce) {
+    var forced = ["1", "day", "city", "film", "classic", "boot", "build"].indexOf(p.get("intro") || "") >= 0, off = false;
+    try { off = localStorage.getItem("hseIntroPick") === "off"; } catch (e) {}
+    if (((!seen && !off) || forced) && !reduce) {
       document.documentElement.classList.add("intro-pending");
       setTimeout(function () { document.documentElement.classList.remove("intro-pending"); }, 90000);
     }
@@ -1302,9 +1304,10 @@ html.intro-pending::after {
   <span id="lastUpdated">마지막 갱신: –</span>
 </footer>
 
-<script src="script.js?v=20261220d"></script>
+<script src="script.js?v=20261228a"></script>
 <script src="console.js?v=20261220a"></script>
 <script src="seasonal.js?v=20261220a"></script>
+<script src="intro2.js?v=20261228a"></script>
 
 <!-- 구글 웹사이트 번역 위젯 -->
 <script type="text/javascript">

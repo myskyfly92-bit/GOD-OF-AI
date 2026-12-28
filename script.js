@@ -5704,8 +5704,9 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     const unhide = () => document.documentElement.classList.remove("intro-pending");
     let seen = false;
     try { seen = sessionStorage.getItem("hseIntroSeen") === "1"; } catch (e) {}
-    const forced = ["1", "day", "city", "film", "classic"].includes(params.get("intro") || "");
-    if ((seen && !forced) || reduce) { unhide(); return; }
+    const forced = ["1", "day", "city", "film", "classic", "boot", "build"].includes(params.get("intro") || "");
+    let pick = "auto"; try { pick = localStorage.getItem("hseIntroPick") || "auto"; } catch (e) {}   // ⚙ 설정 › 인트로 (intro2.js)
+    if ((seen && !forced) || reduce || (pick === "off" && !forced)) { unhide(); return; }
     // '봤음' 표시는 인트로가 끝난 뒤에 남긴다 (준비 중에 새로고침하면 다시 처음부터 보이게)
     const el = document.createElement("div");
     el.className = "hse-intro";
@@ -5724,6 +5725,7 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
       finished = true;
       try { sessionStorage.setItem("hseIntroSeen", "1"); } catch (e) {}
       timers.forEach(clearTimeout);
+      try { if (el.__onDone) el.__onDone(); } catch (e) {}
       el.classList.add("out");
       setTimeout(() => el.remove(), 1100);
       // 숫자를 0부터 다시 올린다 (인트로에 가려 처음 올라가는 걸 못 봤으므로)
@@ -5742,9 +5744,16 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
     skip.addEventListener("click", (e) => { e.stopPropagation(); done(); });
     el.appendChild(skip);
     // 인트로 고르기: ?intro=city → '도시가 지어지는 미니어처', ?intro=classic → 기존 인트로, 그 밖에는 날짜에 따라 번갈아
-    const im = params.get("intro");
+    const im = params.get("intro") || (["boot", "build", "classic", "film"].includes(pick) ? pick : "");
     const doy = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 864e5);
     const mode = im === "film" ? "film" : (im === "city" || im === "day") ? "city" : im === "classic" ? "classic" : (doy % 2 === 0 ? "film" : "classic");
+    // 새 인트로 (intro2.js — script.js 다음에 읽히므로, 아직이면 페이지 읽기가 끝난 뒤 시작)
+    if (im === "boot" || im === "build") {
+      const fn = im === "boot" ? "hseBootIntro" : "hseBuildIntro";
+      const go = () => { if (typeof window[fn] === "function") window[fn](el, done, timers); else done(); };
+      if (typeof window[fn] === "function") go(); else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go, { once: true }); else setTimeout(go, 0);
+      return;
+    }
     if (mode === "film" && typeof hseFilmIntro === "function") { hseFilmIntro(el, done, timers); return; }
     if (mode === "city" && typeof hseCityIntro === "function") { hseCityIntro(el, done, timers); return; }
     // 로고 장면: '한화'를 용접으로 새긴 뒤 → 글자·제목이 나타나고 → 2.3초 뒤 끝
