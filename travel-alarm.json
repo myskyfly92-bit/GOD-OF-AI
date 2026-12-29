@@ -686,16 +686,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 2,
-     "levelName": "여행자제",
-     "region": "일부",
-     "remark": "누악쇼트, 누아디브, 인시리, 트라르자 및 아다르(우아단까지 일부지역)"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
      "remark": "2단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "누악쇼트, 누아디브, 인시리, 트라르자 및 아다르(우아단까지 일부지역)"
     }
    ],
    "written": "",
@@ -1148,6 +1148,12 @@
    "level": 3,
    "regions": [
     {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "남부 지역"
+    },
+    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -1158,12 +1164,6 @@
      "levelName": "여행자제",
      "region": "일부",
      "remark": "1, 3단계 지정 지역을 제외한 지역"
-    },
-    {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "남부 지역"
     }
    ],
    "written": "",
@@ -2420,6 +2420,23 @@
    "levelName": "여행금지",
    "partial": true
   },
+  "CU": {
+   "iso2": "CU",
+   "name": "쿠바",
+   "nameEn": "Cuba",
+   "level": 3,
+   "regions": [
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "전체",
+     "remark": "전 지역"
+    }
+   ],
+   "written": "",
+   "levelName": "출국권고",
+   "partial": false
+  },
   "KW": {
    "iso2": "KW",
    "name": "쿠웨이트",
@@ -2685,12 +2702,6 @@
    "level": 4,
    "regions": [
     {
-     "level": 2,
-     "levelName": "여행자제",
-     "region": "일부",
-     "remark": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
-    },
-    {
      "level": 4,
      "levelName": "여행금지",
      "region": "일부",
@@ -2701,6 +2712,12 @@
      "levelName": "출국권고",
      "region": "일부",
      "remark": "2단계(여행자제), 4단계(여행금지) 지역을 제외한 전 지역"
+    },
+    {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
     }
    ],
    "written": "",
@@ -2737,16 +2754,16 @@
    "level": 4,
    "regions": [
     {
-     "level": 4,
-     "levelName": "여행금지",
-     "region": "일부",
-     "remark": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
      "remark": "4단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 4,
+     "levelName": "여행금지",
+     "region": "일부",
+     "remark": "이스라엘 북부 레바논 접경지역(국경으로부터 4km), 가자지구"
     }
    ],
    "written": "",
@@ -2903,5 +2920,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-12-28T08:53:37.252542+00:00"
+ "generatedAt": "2026-12-29T08:52:27.115601+00:00"
 }
