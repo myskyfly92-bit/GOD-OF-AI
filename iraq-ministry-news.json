@@ -1,5 +1,199 @@
 {
-  "generatedAt": "2026-12-29T11:23:01.655Z",
-  "health": [],
-  "environment": []
+  "generatedAt": "2026-12-29T21:52:23.444Z",
+  "health": [
+    {
+      "title": "“الأمن الوطني” يفكك شبكة للقرصنة والاحتيال الإلكتروني استولت على أكثر من 3 مليارات دينار#",
+      "source": "이라크 옵서버",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxON1ZLOG1aWG5UUW9LZS0ybWs1OFhfNVhBYnozd3RyNFVfT3FHTzN3NzJ1TjNLaHdLaVZFc0VTbzhjaDJCR2xVbVhYbHo0RjhaZ2swcm1DSGlNU3UxT3JoR1hmenB3SkwwU1VjdndsZGtIZnB0TDVqa2lZVWhwZXdxSGgwZ09pYURrRmpLQmc1blRTa2h3NjFHOG9YRnI1SUFNbUpKR0dJR0pReUJaVUtOTWJKek5lVzIycUlvWnlYbEZ5cXdWNW5OMU82am1fc3ZRejNlY1lYcFhfUG41Z3hpY0d6eldSWk9zeXpIMnBtLThuaWk0amkxNTJwVGZpMThFdGNNYkhpci1MbVhJc0xtQTM2UGVhOFF4bEhfODhwZVRwczMzX1N3WkJHUGp2Z1ZfZzgxQzVaY1dXRFByc0E?oc=5",
+      "date": "2026-12-29T20:02:04.000Z",
+      "lang": "ar",
+      "titleKo": "\"국가 안보국\"이 30억 디나르 이상을 가로챈 해킹 및 사이버 사기 조직을 해체했습니다.#"
+    },
+    {
+      "title": "وزير الصحة يوجّه المستشفيات المتعاقدة بتوفير الخدمات الصحية على مدار الساعة » وكالة الانباء العراقية (واع) | اخبار العراق",
+      "source": "이라크 국영통신(INA)",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00MnlTNGJuUnJlc1JSWWdtY3YzZk5uR0s2eV9UQkp6THN6Y2FsNVFNTGhsdW8yZE1OUURIR2YyTXlSS1ZrVGtUS3o4SjM?oc=5",
+      "date": "2026-12-29T19:12:59.000Z",
+      "lang": "ar",
+      "titleKo": "보건부 장관, 계약 병원에 24시간 보건 서비스 제공 지시 » 이라크 통신사(INA) | 이라크 뉴스"
+    },
+    {
+      "title": "52 وفاة و927 إصابة جديدة بفيروس كورونا في مصر",
+      "source": "알맘라카 TV",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPT2gyeXQ4cG9BOEJMZk44MVV4VDcxRHd4b1BDSENMVUhhb2pUWWVvLUV4VFhBLVk2MEo4cHF5blZSZVNJSi1pcHhJMnRKVVliTGl6LUFXVXRpS3pwdDhCalRGWVdKWk9RR2FMd3pXelpKY01xajJLaXp5LVNhd00waXV3WUQwV002LWZ0ckdPU1hZdjAyZjRIZlAwTFFpOFp5eWhQNUZCMkFldEF1ekdveEhtb3NKUHBDY1JxVTRYcWVCTzZGV1pnRUZkMllYRDNqZmJSV1Nhc09NYkRjd0p6WGgxYllXQ3lVUXZQdGhrUU1PWnBVZTVwTGFiZ0FxcWJZaHduQ25GQkpZNlZpZzdOX3Q5Mnk4ZmwxWUhsd3FxZGhuZlV3cjBWM210OVBKbndvb2U5Z1hZS2dvcEUtLV90TzRRM0xWQk5NNHlLR0xhdWZGWlJjdEw2bjdqcUc?oc=5",
+      "date": "2026-12-29T15:55:04.000Z",
+      "lang": "ar",
+      "titleKo": "이집트에서 코로나19로 인한 사망자 52명, 신규 확진자 927명 발생"
+    },
+    {
+      "title": "العراق يخطط لتغطية 60% من احتياجاته الدوائية عبر الإنتاج المحلي",
+      "source": "알마다 신문",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tT1ZHNFpidlBhRmU0czFkYzBmVUZIanY1Njc3cHVxQ2lpVktMMlppNW5GbEtScjJSQjN5b05IM0lMaGpuMXc?oc=5",
+      "date": "2026-12-29T14:49:08.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 의약품 수요의 60%를 국내 생산으로 충당할 계획"
+    },
+    {
+      "title": "مصادر | وزارة الصحة بغزة: ارتفاع حصيلة العدوان الإسرائيلي على القطاع إلى 75,002 شهداء و176,817 جريحا",
+      "source": "우리의 아랍 오로라",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LbnhfcV9NbHlIR2V6WFdRTEdKTWNEYWJiVDhIb1pyczZtQjI0M3U5LUNlX0drS29tZ1ZFUVVxSFZlTHIxX0pnQ3h3?oc=5",
+      "date": "2026-12-29T14:30:14.000Z",
+      "lang": "ar",
+      "titleKo": "출처 | 가자 보건부: 가자지구에 대한 이스라엘의 공격으로 인한 사망자 수가 75,002명, 부상자 수가 176,817명으로 증가했습니다."
+    },
+    {
+      "title": "بدء التقديم على وظائف وزارة الصحة التركية.. فرصة لآلاف المتعاقدين",
+      "source": "튀르키예 속보",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUVFHdEpUMjBuLUpRNkU4ZnAwaExBZzRrQmkxYmtWbXFtVWdXMFM1TldYR3dHbU1PRk1xdnlscVNYRjRXa2NnOG1jVUQtWHZEOTExaVdQR0FqQ05kbXdQa3IyMFdIblBoM3N6TmRrUGQ4ZVFFbmt6b2V2UlhBalhEbFRWTnFTV19iUDFIckY5X3hWVUp2MXBFdkNTNmpyYnhkbHpLY0Npc0pTTkV4VjRVUjZTU3hsaUp5R3VLbWg4d0kzUk82TjBHZUluUUg5VTlySjVmUWJxaDBuYTM3TXhsZ1hCUXFQNkpCcGRCbE5UVHRqX1IteDRkdTdzNExRVmtLam1COWlpUl9jWE1QTmlfZ3JpZnMwWEJfY2ZNY0ZuNmtGd25CRXc?oc=5",
+      "date": "2026-12-29T11:53:48.000Z",
+      "lang": "ar",
+      "titleKo": "터키 보건부 공무원 채용 지원 시작.. 수천 명의 계약직에게 기회"
+    },
+    {
+      "title": "تهنئة – سفارة جمهورية العراق في بودابست",
+      "source": "이라크 외교부",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14NDVaNF9ZVGZMdy1sOE5DZTZvTHp4MVkzY1YyemtRRmRpdHlPVkF0d1Q4RFhVbkRwX2cyZ2QtZldTbjhpSnl5MS11RG0?oc=5",
+      "date": "2026-12-29T11:28:52.000Z",
+      "lang": "ar",
+      "titleKo": "축하 인사 – 부다페스트 주재 이라크 공화국 대사관"
+    },
+    {
+      "title": "شركة الحفر العراقية تنجز استصلاح بئرين نفطيين في غرب القرنة/1",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxQN3RhTDJsTUxJVlgtQ3U3bmViOS1lQnFfRGJ1REVwNjlBenlLbzBjVFNrS2g2dWphNS1wU2JHMENTOWNmU2lJV2FLQUdUVHk1UUhfVUVOWlR3em4yWUZ2Y0k0X1c4WUpSMVlDYUY5dlBLRUVFZUhSQ3NNTzVvcXBmcmowa1FQQlZaMVdvM1ZESllxWnU0eXJvbTZ1d2VJQ2hLdFlkSV9oMVZsem1CcUtDejI4NERKQzUtNVNBN25TV1NIbEhDZGFJNTFIT2JsU3BydTB0dHRiUTRlbXlDMEItR00wcEhtYlFTWVlDOV94OWw5YXlDVTNaeTdaVUlYcWVYanAtVFkzMS1PQkZ1WGRDblVKdUIwaHZzVkpTWV95bVNzWkNWWDRLaUNTb0RCNHQ0eFpkNVQzQjZjR1A5eUYxbDZ4RVozVjJUaDBESTFqRUlfTlZ2YWVtZXhWQjVWbG5vX0dXdk5icUdMYU9KamdEUnNvN05rWmFhd2dTUDFBR1lQekdEc3BRSDJxQ3p5MlNhdTh3Vi1fd2tCeHZhS0ZEM0hrNXdFLW52UmZwbEN4QlUxSERmUHI0aUlyaVh0XzFIYWRFcHB3WmhBUzhnamZ5aUtJdTRrZ1NBQzFMQVF6Zk53eXFYdUVCakZB?oc=5",
+      "date": "2026-12-29T10:19:13.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 시추공 회사가 웨스트 쿠르나/1에서 유정 2곳의 복구를 완료했습니다."
+    },
+    {
+      "title": "استبعاد 170 موظفاً من هيئة الضمان الصحي وإعادتهم إلى ملاك وزارة الصحة",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNVzJqSUU5UkpDb2lybGRtdy1VZjJuMUw3d0FxSUtBSzBXM1l5YjFtN29WX2lzYWVPLUNqQU83MkFXdnBHX0pacGx3UGJnZFRXRnpzXzRLX2NZZTVyUElCQ1Nja2FWQTVxZVdQbi1yb2ZVMFRiTl9DOWI5ZE1FNE9paERCQVViZGdzdjN1ZEpkLXFRTDhuM2tEUmpWWkNVSWNKNjQ5a09fcVR2Q0MzVFlmMmFIVU83STQtdGd3QjJQT2I3Tk43Qkw2ZUllUzBpemY3SjUzdzI0eXZCbWZOTEtjMTJuM2F3bVNNSTNON2dxQ2RHQ0pCRmxoemhTUjdKa3A0VGdjbEJZM2c4X3dCRVZhVENRczJtOEt0VVU0amR6aHA5V1FsRU45N2VOaDQtZm9ZdWpqNVJaQ1ZOeDdCSXpxV1NMd3lvQWt3WTJSWmk4TExWWURQcGYwTnFxQnBVMWdCNFhjcUdzRUdUbmNoUElFZjJObWN6NXljLVJrczhJcFlSNXFMZ1NUeTd4cDlaWjdwMnBqVmxTUzBqbUJaQTJfLXFxVVA0WUxTQ09maUpqaVJoZmRQa1JSc3dtNURjVzg3ZF81WU1mckFOY2duR3MxdEZwcldhbmMtUFZKWUpjbnhkY0pMUWF5MWpUazA3MjlEZWxMaGZwNTNRd1U5elFNd0dVSkoxaWMwSXowZ0pn?oc=5",
+      "date": "2026-12-29T10:10:54.000Z",
+      "lang": "ar",
+      "titleKo": "건강보험공단 직원 170명을 제외하고 보건복지부로 복귀시킴"
+    },
+    {
+      "title": "برنامج ساعدني الإلكتروني يوظف الذكاء الاصطناعي لخدمة زائري الكاظمية",
+      "source": "샤파크나 이라크",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45TG5GSjRnQXlpM0FhQVhjMVN2OWdqemh3clNtcDZvNWQ1em44ekxLVVEzSENVX21Qa0RnVkEzLU0zWmhPUVhLVHZRc1E?oc=5",
+      "date": "2026-12-29T08:44:02.000Z",
+      "lang": "ar",
+      "titleKo": "'사우드니' 전자 프로그램은 인공지능을 활용하여 카짐미야 방문객에게 서비스를 제공합니다."
+    },
+    {
+      "title": "ارتفاع حصيلة القتلى في غزة إلى 75 ألفاً منذ بداية الحرب",
+      "source": "자그로스 아랍어",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZFlnS0xmSzczR3pUTjFfdURfb000RnJKdi1TWXJEcXF1VXFONWNzSE5UT0FkWmNkaFFYekN2ZjRWLVFMUWJOVWpLUHBaU19SYjFMejV4bw?oc=5",
+      "date": "2026-12-29T08:37:07.000Z",
+      "lang": "ar",
+      "titleKo": "전쟁 발발 이후 가자지구 사망자 수가 7만 5천 명으로 증가했습니다."
+    },
+    {
+      "title": "\"هل اعتاد العالم موت الفلسطينيين\".. حصيلة شهداء غزة تتجاوز 75 ألفا",
+      "source": "알자지라",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONUQyWEdsMHloNmlmZTg5cEZaeVM2Zmdwa1Q5SkFpaWJvVVJPdHVsZmlkVzNfVjNGTWNkU2JiYkFYNVFYX0dDUENyX1d6UWlCQVc2YUxyM0NDVGpjRkZXWTBWN2NOSVFEOS16ZUtHWGo5VHU4V0cyM196SXRCT3V4eE0xckh3dEpGaEFNd2VDb3NGckZKN2hsSjllVUhyY1Nmd1ZuUWpzd21yRlFpX3VjZDF2SS1KaXNVaFh4bDhpTTBoRHNTMzZmbmlkV1dfdG13NjF3T0RCM0tFQWRoZ1E4QkNCclEtakhid29FWGZMX0piSVBnMHQxb0RFbHE3WHdoWkgtdXRxWXk2S1Zwa3dTQ0VWWHp5ZnppTTJiWm1EZjQ2Z0VzSkU3VHpDbEpoSkVzZXlJcjBoczVQbkUwMXVJUWxsODJMczJjOHc?oc=5",
+      "date": "2026-12-29T07:19:31.000Z",
+      "lang": "ar",
+      "titleKo": "\"세계는 팔레스타인인의 죽음에 익숙해졌는가?\" 가자지구 순교자 수 7만 5천 명을 넘어섬"
+    }
+  ],
+  "environment": [
+    {
+      "title": "قرارات جديدة للحكومة العراقية تشمل الكهرباء ومكافحة الفساد",
+      "source": "만키시 넷",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNXdpbDdLMGhRQ0ZCTXI2NVJkLU9sdnZoMF9UQk9vMi1acnVYd1ctT2x6bnJvUlFIMmNVSHRJZENlT2dMaWdDZFpJRW5MZGh0YjJEOXJPRWdtMF96OHhJaWk1NGY0SGFxbndiV2xUcG1seDQxSGY0RjBGeFZRNHRCQ20xNWZGbGFhWTJrLU5Vdk5fM2ZGSUNuTXlXVWxjS2w1LVJCSXZMem1yYVlLenBYTUF1TGlPRUZ0VTJUcURXbDZnaEdPcVlMWTVMODVvT2hMOUhobGNTUUptY3I3Uk9lVFhPbmdlOHoySFFOQlVzU0RvRjZfTzJESVZLX241NXZROWwtZWFRMzY0TXFmLWFPSnJKNS1aQnF0S1ZuUTl3cXBicWU1eUZfdjNTOWRCYTc2WDRZVUhfS0FvTDNHXy1z?oc=5",
+      "date": "2026-12-29T20:48:45.000Z",
+      "lang": "ar",
+      "titleKo": "전력 및 부패 방지를 포함한 이라크 정부의 새로운 결정"
+    },
+    {
+      "title": "بالفيديو / رئيس مجلس الوزراء السيد علي فالح الزيدي يترأس الجلسة الاعتيادية الخامسة والثلاثين لمجلس الوزراء.",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMioAVBVV95cUxOVTdoYk1tamFuZFFvNURHblI5QUtXY1lvWUNkcWRsUTFSbU55TElIQmFLRnB2OWRTYlpTTUpnaVJzUFhMOVhNNThOc2NoUHQtVXp3TENvTmN4SURhR0E3VGhUVXBXN05lUDJWY1Z6Qk50SHk0TjhrdDFCdkpKWERHNzVRYXZLdHRGMWlXZ3lRZVJaNl9UOFd0WlBBdTI0aGRLWWFpR1FDaHA1UUdWNjhzQUlNZlQ1djRwV2xGcUNBaEs3eU9qU2xyajNCeEpQNThWU3hvWHVnXzZuU3BIYnVIdmoxcmdJbjI4MzdOd0FlMUVXUlFXRkFTQTVpaWZreVdWczZfU0QxU0M5Ul9OS0dzMFE5ZzZGem1wajVfYlVhOENSMkJyUzlUTjBvZThjYUR2ZXh0V3BTV0tNZkVldzQzNzE5b1Y0aUlJM0pYZC1sakQyLU8xTWpUSnRodWFkWS1qbHNmQXlKUXp6THhETEp6WDJTZXRfVGpFejViWi1zTWRYRHNLVW5LYk5pOHVTZGZBVndtUU1YRDVXelJpcFNtelpGcFVrdGVhdEF0RXlDZjhFTEVLZVh2YnhucjdxbHhqdkRfLXFFeG9jWWV0YUZIQUlfSWl2blFKUWNCdFVyeTRudmtxQ1dTcmRPU09vU09pRl9takRBaUdmaUZVbzdHR1hBZTZ4ZE1oeHB6dHlwN0tpTUxoOU9iVE03dWpTMUwxeUI1RmZfQ0JuRnJnX25mUXIyS2hZa2ptVmh5c2toZDFHc21uYUxCc1VoM1dkVjl6S242RktVOG45RlBtSFZ6YUdYZXNDOVNubVhrbXJ0eTl2WVFRNUt3S0lpcW1oMzhKS3NKU3dBTGk5MkZTR0oxRG9TNWg2bW1KazBuOVRBbk8?oc=5",
+      "date": "2026-12-29T20:47:47.000Z",
+      "lang": "ar",
+      "titleKo": "동영상 / 알리 팔리흐 알자이디 총리가 내각의 제35차 정기 회의를 주재합니다."
+    },
+    {
+      "title": "فيديوغرافيك: مقررات جلسة مجلس الوزراء الاعتيادية الخامسة والثلاثين، والتي عقدت برئاسة رئيس مجلس الوزراء السيد علي فالح الزيدي.\n\n•••••\nالمكتب الإعلامي لرئيس مجلس الوزراء\n29-كانون الأول-2026 - Facebook",
+      "source": "",
+      "link": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOYXR2RUVFQ2FweGlOMU1URmppelAzNy1KQnZodTFQaFJTeGFPYW5HdlpEWDFBVnR3d2hOckhTRjVfZjNzZEpBUDNWSUpWWEZ1ZVE0SXdzbUJ5eUlQUDVoT3VTaWgzajRJMGhOQlZMWkdMUDJqQ2JQRF9Id3ZsVDZLQnYySThzZ0FLcFVycjU5U0FFcmFVUmM3U1R4RVZLeHZKWDdWRkRIQmFOeVloQU84eE9QbkQ4WnNvM2Q1MEhiQWZuTGNfNmYyMkNPeDlVTHAwNkxROW9Ic2NiQ01idzZjczBIVExXT0hWcm1HX25JN2pwanJqaUx1QWQyNDg2Qmd0SDhMcWQ4UWY5NDVSVVlZVEpoMzFGSnN3QXhRN2VQci10OWI0VTJ4MjVFTXpYd3QybHdJbXdQMDBSdElRRWZZbkUxYl9fREMzUWYwcnpfTUNWdl93d3RTTnMxTXo4OHB4X3VHV294ekpTbHJNb1c5dElTMk0tRXNxME1Ra3h1dHFtUHN2eDJkNHVlaVJWdEhaNDR2eFBkeTY0MXpVVmpadUdpMkJacUxYaFo5NndHamY2QTJYYWpMd0JaeFNTaUYzdE4xNmFzSFNPTFVEczN6UTdqUzZWTmVBSjQ0eDc1UlVtOTVvTi1ZV3ZacFFCTFV1M24tS2ZXUS1Vdnhaemd2d1JvbHhJTXgycmY3djJ1UDE0T0I5dTh2Z0J0OFdOSXBtUjRHTEJraS1UWG5GWnRwdXloancycklDMXotTTcwcVJtVzgzcUFUdDhhU2hVUjdoWWxRUnFvN1haeTY1aS1QLWF3dFE0V1QxT0tVSWkwSVZ0bTRyY3doNlB2THZkUXFOb0FielQwcFNRTWtUeW1lNlNzck1SVUxTY1hxRW9rRGo3WXlkVlc4?oc=5",
+      "date": "2026-12-29T20:45:16.000Z",
+      "lang": "ar",
+      "titleKo": "비디오그래픽: 알리 팔리흐 자이디 총리 주재로 열린 제35차 정기 각료회의 결정 사항.\n\n•••••\n총리실 홍보실\n2026년 12월 29일 - 페이스북"
+    },
+    {
+      "title": "مرصد بيئي يحذر من إطلاق سوق الكربون في العراق دون ضمانات رقابية وشفافية كافية",
+      "source": "ShiaWaves",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQYXd0M1RiVEV5NlRJVnVvcExGc2Q4M3NWYVV4MnRiTUFBOE1KNk5jWFd6cjBESGtQRVNQcnlxN3JhQV9VM01GMUtDejlEUkRpcTY2LTM4NER5cEJJWnBUNlhpMUNqeklUamZCbWM0N2dJaVAtSldRTVBTSFZNUE4zdENOTE9yZGFRdDlET09OZmZiWUdsM19lby1uZ0diRkU4eFZia0lYUkpQMXpSWVdMZWlfY0trcXZib2l2RHpHV2JoME5aZU1EeWw2UFIyVm9Ba2VfelhQMXNLMlNDakZDUHF1dEtqVGZfcmdjZHYyVmd2R21pdVAxLXlGZUw2YmZaenc0XzhHQ001Vmt0WE5fZGVoeEtjQjItclQ1d1dDaVlQUGVuU1UzeUxPUVVteE1La09RQjNnUDkzdnlEMzZGUjBCOU5HZlRLZEFUY3Rtd2NLR0duTW13eExFR1ozcVQ2N0w3SGo4eHJVWkk?oc=5",
+      "date": "2026-12-29T18:43:13.000Z",
+      "lang": "ar",
+      "titleKo": "환경 감시 단체가 충분한 규제 및 투명성 보장 없이 이라크에서 탄소 시장이 개설되는 것에 대해 경고합니다."
+    },
+    {
+      "title": "مجلس الوزراء يصدر حزمة قرارات بينها تخصيص 1.3 مليار دينار لكهرباء الكاظمية",
+      "source": "하다 알야움",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01WGV1ZGVsRmxMWXk5bXhBSTBlVld2aEJQM2RlRWNjWC12S1RFTGJnV01MM3A0aF9EOWtfSlN6NllrRWhyeVk2ZzVnUE0wUmJz0gFKQVVfeXFMTjVLOHkzYnJpb1YwT0FURzdxeVh5QXVqaVhwbkRGV2hGUU5lY0Y4RDF1VlE3WTAyOWFlTE04Z2ZkVmFXQW9odkQ0NGc?oc=5",
+      "date": "2026-12-29T14:58:00.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 내각이 카짐미야 지역 전력 공급을 위해 13억 이라크 디나르를 할당하는 것을 포함한 일련의 결정을 내렸습니다."
+    },
+    {
+      "title": "العراق يؤكد دعمه لسيادة السودان ووحدة أراضيه",
+      "source": "알사아 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcFV6c2kySC1NcWNjUG9LbzYwOWxrWG4xZ1dOSWpfS055ZTg5X2RFWTdRMlViYlJuUmJGbzNaTXBQUlF1RzBQdzFoTUZMWTJIam9FNmcxVzJ5Z1hhaUp0N21OaXZQSDZWZm9FeG5lX09NdWp5bkItNC1Ocm9mX0RrNl8yZkJGbmlkNTVwSUROai1QWmluSDBlekdNX3JvRVA4cEtxSERTR0dnZl9uYmdJd3BjbGlBWGVwVDBCM1A5emlwdzFLb2JLTjhxbUNvbVl6R1RZY0hDVEFyWGNoTFFjS3g2aUw1d1YxcGVoUDBLS2pZaGwtcGZGUXRqQ0o4NW4yeVVMMk1LM2RNckRubWZMUjBLM09vUzRmWmEzcll1MTlPM002dE5CSWVrc1BhS3FBZHAwbFBXcWRzbldiTDVMV0tYdzdOZ0hoUGxCYi1lM244a1dWX1NLdHp5UnA1SkY5b2lRM18ySjJpUDM5MFNURmxTVklmNzFJNjdUR211NUZfZzQ?oc=5",
+      "date": "2026-12-29T14:36:48.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 수단의 주권과 영토 보전을 지지한다고 확인"
+    },
+    {
+      "title": "برئاسة الرئيس الزيدي.. انعقاد الجلسة الخامسة والثلاثين لمجلس الوزراء: مناقشة الأوضاع العامة واتخاذ القرارات المدرجة على جدول الاعمال",
+      "source": "이라크 옵서버",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOTXVVd3FBdE5WM3ZZeUVQby1ZNUhjOTFSWnFXTDFfR2FpeElSZWJrSG80akUtc2dncWhlMGVsRVNTZEE5OW56U2NPdFg3MVhuODVyeC1NRmFlWGRyTnhQaTlNOXpXMEtIODhmSUFNNVp6WVNVOEp0S1VuV2YxSXdXMHh0Umo2a0RoMWkxZ1VycmRVYXRZZkY3eXhEamVWdkJDbXBYVWZSR1h2S2JvOTFVX1RnUTBNRVR5NlllYmxyVFlQVldIMm5NVFgwUFNFNHJwMmwweFdYSlVNYzZJWmlWcDZ3QXoyLS1jMkhFN2Z6aG5ZM2hVdHlxTkhDcERFa2Naal91UGVkUmRCdGZfTkdhY1pBLXZxcS1xeHhtbVpuWjhrNHZmeHRkbHAxY2dWdzFURGdZZjJMUWt0TzZMdEFlSko5N1hmZw?oc=5",
+      "date": "2026-12-29T14:26:24.000Z",
+      "lang": "ar",
+      "titleKo": "자이디 대통령 주재로 제35차 각료회의 개최: 일반 현안 논의 및 안건에 포함된 의사결정 사항 처리"
+    },
+    {
+      "title": "القرارات الكاملة لجلسة مجلس الوزراء اليوم » وكالة الانباء العراقية (واع) | اخبار العراق",
+      "source": "이라크 국영통신(INA)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93bF9hWmN2aV9PaXdWRG5tZDFnaVB1UkpnblJ2SWVOLVVXRnVFSWJlR0liQjd5OXNKa1FpTTlicURSTVUwSXlqSDJsaTJTUlV4UlE?oc=5",
+      "date": "2026-12-29T14:13:53.000Z",
+      "lang": "ar",
+      "titleKo": "오늘 내각 회의의 전체 결정 사항 » 이라크 통신사(INA) | 이라크 뉴스"
+    },
+    {
+      "title": "مجلس الوزراء العراقي يقرر تعطيل الدوام الرسمي ليومي الأحد والاثنين المقبلين",
+      "source": "직접",
+      "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQdmhrRWtNb0NvaXB4anp2Ym1SZWtScDNZMnRQVEhRUjRWMG5kNEFzanE3eDJFdEYwZHctMTUxMnRRLWlMZjFPV3hval85SEduWkpLemJMMVNKTFJJWUhfdzkxOG1WRzZQbXpJdmxUdzYtb2I5RDhXNEdHUGZYNDNxWVg2emtJcW5JUWEyYThRT1JwaU9SdzByRTd2ZXlLbXJlYnZvNzhOcjNYS1piTTBwSnhab3U2bktLV05uYmJDMlQzcktCdmNteUN6OUhoczJCU1BxSVdqX2Y0MG9FdWtqbEZBanJBVEFOZGc3R1UzQ2NnbWM3YkF2RWN6X1RNbWxqam1YNEktTkJDeDJTUWI0OWJ6Z001MDRYS3RMb01Ea25nQWFXXzJwVE45UXFxOUhTNlN2ek8zZ1NEWGJGVjM5MVMyamFlTmNPMU4xYXJuU0hlZ01DMW1TbzJPOUp6eU8yc2FOZFhiNjh1THBFdUh2c05BX094SkFreGZ2UHF3RjctNFZJUjdfc0tJcWg5TnM4MG1xLXRHYlBaaUtFZlhrWkE1aEl4UlR2ZXlEVjJzd2NPM1lmdnF1VzVwd2pTTnJFU00tZmN6VEZGR2RBaGRXMEVfZ2RhZGZmVzBvdGJTQkhoUnFteXRSUWk2eGZkX1REWlRlTW1YaTB0dXZZaVQyLUN6RmlOcU1uSUV4d3B0UFhidEdLN19WbWo4bmd0bHlrV1B6cUtPcW91SU9uUkF1Z0huODBqNE5ZWUhZMEw2TW5DTXVqS0tjRU1HUnZnZmM2clJFQkZGMzhFUUIxU2RTaFUyS3E1aG8?oc=5",
+      "date": "2026-12-29T11:37:12.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 내각이 다음 주 일요일과 월요일에 공휴일을 지정하기로 결정했습니다."
+    },
+    {
+      "title": "العراق يوجه بفك ارتباط عمليات حزام بغداد واللواء 12 من حركة النجباء",
+      "source": "알맘라카 TV",
+      "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQR2swRER1S1dfU3hXSmlHVFFoNlVzWERrOFhCc0FYU091bGlxZFhpRzNsc2ZsaHRuaVd1eThJMW1fYzVsd2F1UlBxZ1M2WTllc09JUl9pT0VIekJfWVFTZWlPTVp3QS05QkZqdHhaV004TTVGekxUSnE5cC1sV0xKYzBtcnYxWVAzc1hoa0NhWG90Sk1uS25oN1dNeW92QUczczR4bTlPWFBzWjZRS3pXY1JvcHk5bkl6TkRBVGk3WTdfajVCNlJfQUxTLU51RV9aRi1MZ2lhNTdpWm5YVDRVUEhOV0JVUW9VMjIyVmdzRmpuRkREQl9EMHpGekk1SGp2SW1ZZWRyOFhMYkFFVEJmSmR4RHppTWxnUVlpcVdFRmxYQVNBWGFkbUxlb1gxU2lrTkIxMHBldTF1RExoTk5pTURvbDUySy1acmZsRWRnSmp1eG1qX0oyTlhwM0loWUFGYy1sU3MzUmJGeFJRQjFTQVRlRW5UN0Iyb2gzeFNSWjZOY1lMMk04MVFJdFFiSnJPUU80SDRIYTRoZ0U2dmFmcU1oOFNubkt5V0JlSHJRR0hXYTI0NnozRmNtU3h1dGM4N2ZmZFlVYlpUM1h3V1kzeGxLYk1aS1ZweXQ4UnFwNUFKYWl4Q204UkFOeC1taTNJdGNrQ3BfdlpYUUNwT0kzbmxqN2JhSmFo?oc=5",
+      "date": "2026-12-29T10:19:58.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 바그다드 벨트 작전과 하라카트 알-누자바 12여단 간 연계 해제 지시"
+    },
+    {
+      "title": "العراق يحذر من تجارة الأرصدة الكربونية الوهمية",
+      "source": "루야 뉴스 네트워크",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPb1dzb1I1OWR2a01pSTdlS0tMVDcxZGZmZXE3RWItY2RmaFdCR0hDQWdQYVRLWHJVYngzSlRRWGg0NzVUeVNWbGxTemc1YTRhSUNJQVFKemwyZjc2QXdtZjlfODJORWZwV2lvQzVrWWoweEQwZGJPVkxOczBWelZoV0RxTjk5M2xudW5xTll1Uml4a1p4M1pGalFwdlVzODZua01lbzZEZjZjNnJES2p6QXlMSEl4VDE3QWtNM0pRTHFzSjB4anlxR2cyYVpsdmVGQUdodzRqdURSd29WV3BsTU5KQm4teUN3YU12Nko3Z1d1bHJodmIyNGk3b1pZUXdWNFVwc29ON2NmSllVRnREMUVLUFRzdXh3bkJ2RW9vdEFSSkNEeUdMSm9TVFNWYnJ4cGNKX1QtSmF3akhDV3BWbmZIQQ?oc=5",
+      "date": "2026-12-28T10:16:27.000Z",
+      "lang": "ar",
+      "titleKo": "이라크, 가짜 탄소 크레딧 거래 경고"
+    },
+    {
+      "title": "مرصد بيئي يحذر من إطلاق سوق الكربون في العراق",
+      "source": "알아라비야",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQbDZNOG54MXVDS0pnNGhMRmQ5amdvekM1OUpBY2FGc3pwQlUxN2NjMXU5Wjd3aVNqMlQ4VUJBbVB6bVR4Z0hwNkVMdmpWR0lzTEk3QXd4UDV4SmtVU0hGdUFsZTdHeFRpcXNnb1hCQzF1b3lnRVdfRVhOYm9NWTQ0anBnajRoQnp1YVdCb0hENkdlVU1UX0NKQk55Y1hWbEhBa0hfTUFqanlhSTl4MnNpRFBNSUM3RTNDakhyVVQ3bFBFTDhpZVpuQXRjRDRaSUczOVgwWndSVFh2Ymk5Vm1ObVBGYTdlYldiNThjVndfdS1GWV9TV0tNV0VaUkZ5cER0TVB4Ui11d1RyY19fSFk1azdrSGJSSlZwQTNDYzdkS05KcTdlNWE3ZjAxYklEQXo2MFhSdGEyZ0JOakRxOEVuMUJSUXMzQWM2bW5fVmVHaXBaY1dRQmJxcXNLYWZLS053OVdBamRKaTV6dVhnV1doS29LOXU0dTU2QkJuQWNMa0R3LVBFNWpwVkdTRWI1MGZERG43RWdqeE42Z9IBnwNBVV95cUxQX0d3VmJXbktuRDV1cmVBbU1pdVFmZHJxNG5USzBmOEFyRVVMcEVvMC1lek9mTGwwLTFMaE5IR2U0OC16TXFldFNyczY1dWNFeDlSRlgtZ0dkTU55MkdzZkhCcmU5NHpIb0c3ZTdlb0lFaUNYSDFBYkEwLXBIMm5fMnl1TlJQNmNTWFR6dmZfb04zLS1xS2R3M2dNN1htTFJlT2lHS2lhWUJ3WGROOTVLdkdTNXRZc1JFMy1YSGVOS3VtUlVMck94QXNxVWVQVnQtN00xcUhGazdvUERURVlybjN2UERxTEwyanlncTZETE12c1JJZk5MWUpmV0s2TkxSZ05JOU9pU0I2S1ZJSlRZRFF2c1dDd0tJeUVFd2xRMXlpbUtNcU83ekJXNFh1VUxVUUtibmpWS21wMjMtNWNHN09MTXpNS21pWENQdVphMDZ0UE1oMV9fRERBYlE3aTVvOG9fTmlXcG9PVWlXc1Zxa29kRUdlVmx6NHE3VGRYbDdvWmVpUl9HZktESjIyTHhLTmNlTlZxUW1Gc3RYcC1r?oc=5",
+      "date": "2026-12-28T08:20:00.000Z",
+      "lang": "ar",
+      "titleKo": "환경 감시단이 이라크 탄소 시장 개설에 대해 경고"
+    }
+  ]
 }
