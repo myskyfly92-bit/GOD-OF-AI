@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:24:38Z",
+ "generatedAt": "2026-12-30T02:57:37Z",
  "note": "상장 건설사 정기보고서 '수주산업 관련 공시'의 진행률 (미청구공사·공사미수금은 담지 않음)",
  "companies": {
   "hdec": {
@@ -2604,6 +2604,15 @@
    "asOf": "2026-09",
    "rcept_no": "20261130001517"
   },
+  "이라크 바스라 정유공장 고도화설비 공사": {
+   "company": "hdec",
+   "rate": 89.0,
+   "contract": "이라크 바스라 정유공장 고도화설비 공사",
+   "due": "2026-12-31",
+   "contractDate": "2021-02-15",
+   "asOf": "2026-09",
+   "rcept_no": "20261116001025"
+  },
   "말레이시아 Shell OGP Project": {
    "company": "samsungea",
    "rate": 95.87,
@@ -2702,15 +2711,6 @@
    "contractDate": "2021-11-05",
    "asOf": "2026-09",
    "rcept_no": "20261116001232"
-  },
-  "이라크 바스라 정유공장 고도화설비 공사": {
-   "company": "hdec",
-   "rate": 89.0,
-   "contract": "이라크 바스라 정유공장 고도화설비 공사",
-   "due": "2026-12-31",
-   "contractDate": "2021-02-15",
-   "asOf": "2026-09",
-   "rcept_no": "20261116001025"
   },
   "투르크메니스탄 Mineral Fertilizers Production Complex": {
    "company": "daewoo",
