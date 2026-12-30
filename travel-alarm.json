@@ -1148,12 +1148,6 @@
    "level": 3,
    "regions": [
     {
-     "level": 1,
-     "levelName": "여행유의",
-     "region": "일부",
-     "remark": "남부 지역"
-    },
-    {
      "level": 3,
      "levelName": "출국권고",
      "region": "일부",
@@ -1164,6 +1158,12 @@
      "levelName": "여행자제",
      "region": "일부",
      "remark": "1, 3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 1,
+     "levelName": "여행유의",
+     "region": "일부",
+     "remark": "남부 지역"
     }
    ],
    "written": "",
@@ -1673,16 +1673,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "암하라 주, 티그라이 주, 소말리 주, 베니샹굴-구무즈 주, 감벨라 주, 오로미아 주 일부(East Welega, West Welega, Kelam Welega, Guji, Borena 지역), 수단 및 에리트리아 국경 10km 접경지역, 아파르주에서 티그라이주 10km 접경지역, △케냐 및 남수단 국경 10km 접경 지역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "아디스아바바 시, 디레다와 시, 하라르 주, SNNPR 주, SWEPR 주, 시다마 주, 오로미아 주 일부(3단계 지역 제외), 아파르 주(3단계 지역 제외)"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "암하라 주, 티그라이 주, 소말리 주, 베니샹굴-구무즈 주, 감벨라 주, 오로미아 주 일부(East Welega, West Welega, Kelam Welega, Guji, Borena 지역), 수단 및 에리트리아 국경 10km 접경지역, 아파르주에서 티그라이주 10km 접경지역, △케냐 및 남수단 국경 10km 접경 지역"
     }
    ],
    "written": "",
@@ -1998,16 +1998,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "킹스턴, 세인트앤드류, 세인트캐서린"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "킹스턴, 세인트앤드류, 세인트캐서린"
     }
    ],
    "written": "",
@@ -2192,16 +2192,16 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "전체",
      "remark": "3단계 지정 지역을 제외한 지역"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주"
     }
    ],
    "written": "",
@@ -2587,12 +2587,6 @@
    "level": 3,
    "regions": [
     {
-     "level": 3,
-     "levelName": "출국권고",
-     "region": "일부",
-     "remark": "알제리 접경지역(까세린주 샴비산 일대 포함), 리비아 접경지역 및 크사르 길랜 이남 사막지역 전역"
-    },
-    {
      "level": 2,
      "levelName": "여행자제",
      "region": "일부",
@@ -2603,6 +2597,12 @@
      "levelName": "여행유의",
      "region": "일부",
      "remark": "튀니스와 수도권 지역/비제르트 주/나불 주/수스 주/모나스티르 주 마흐디아 주/스팍스 주/제르바 주"
+    },
+    {
+     "level": 3,
+     "levelName": "출국권고",
+     "region": "일부",
+     "remark": "알제리 접경지역(까세린주 샴비산 일대 포함), 리비아 접경지역 및 크사르 길랜 이남 사막지역 전역"
     }
    ],
    "written": "",
@@ -2702,6 +2702,12 @@
    "level": 4,
    "regions": [
     {
+     "level": 2,
+     "levelName": "여행자제",
+     "region": "일부",
+     "remark": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
+    },
+    {
      "level": 4,
      "levelName": "여행금지",
      "region": "일부",
@@ -2712,12 +2718,6 @@
      "levelName": "출국권고",
      "region": "일부",
      "remark": "2단계(여행자제), 4단계(여행금지) 지역을 제외한 전 지역"
-    },
-    {
-     "level": 2,
-     "levelName": "여행자제",
-     "region": "일부",
-     "remark": "이슬라마바드, 페이살라바드, 라왈핀디, 라호르, 훈자, 길깃, 스카르두"
     }
    ],
    "written": "",
@@ -2920,5 +2920,5 @@
    "partial": false
   }
  },
- "generatedAt": "2026-12-29T08:52:27.115601+00:00"
+ "generatedAt": "2026-12-30T08:43:48.458388+00:00"
 }
