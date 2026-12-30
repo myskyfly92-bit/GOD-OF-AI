@@ -1,64 +1,165 @@
 {
-  "generatedAt": "2026-12-29T23:58:23.486Z",
+  "generatedAt": "2026-12-30T07:25:28.971Z",
   "items": [
     {
-      "title": "하이퐁 포장 공장 화재",
-      "source": "Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yMlM3TE9IQTZlSVQydGVUVGRLazhtUW1nY3ZRSVNwN3d2M3RtZjNtdXgwTmhIZkdFSnV6bkRoRkFadVQtWFBCSEw1SFJWQlA4a1J5TnpIVTFmb1Y4Uk9HakFUNHM4NGtvTFQ2OHFFLWUxd2JsQVRvNGlZempITEU?oc=5",
-      "date": "2026-12-29T18:10:00.000Z",
+      "title": "파주 서패동 공사 현장 화재",
+      "source": "국제뉴스",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786244",
+      "date": "2026-12-30T06:05:24.000Z",
       "lang": "ko",
-      "titleKo": "하이퐁 포장 공장 화재",
-      "count": 5,
+      "titleKo": "파주 서패동 공사 현장 화재",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786244",
+      "body": "(파주=국제뉴스) 허일현 기자 = 18일 오전 11시 25분께 경기 파주시 서패동 공사 현장에서 화재가 발생해 30여 분 만에 진화됐다.이날 소방에 따르면 공사 현장에서 검은 연기가 보인다는 신고로 출동한 소방은 공사장 2층 건물 내부 압축 스티로폼에서 화재가 발생한 것을 확인하고 이날 오전 11시51분께 완전 진화했다.",
+      "bodyKo": "(파주=국제뉴스) 허일현 기자 = 18일 오전 11시 25분께 경기 파주시 서패동 공사 현장에서 화재가 발생해 30여 분 만에 진화됐다.이날 소방에 따르면 공사 현장에서 검은 연기가 보인다는 신고로 출동한 소방은 공사장 2층 건물 내부 압축 스티로폼에서 화재가 발생한 것을 확인하고 이날 오전 11시51분께 완전 진화했다.",
+      "tried": true,
+      "count": 46,
       "sources": [
-        "사다 알-발라드",
-        "Laodong.vn",
-        "쿨 알아랍",
-        "연합뉴스",
-        "경기헤드라인"
+        "충북일보",
+        "BBS불교방송",
+        "동양일보",
+        "중앙일보",
+        "뉴시스",
+        "국제뉴스"
       ],
       "related": [
         {
-          "titleKo": "파윰의 알사위피야 알자디다 지역 벽돌 공장 내 경유 탱크 화재 진압",
-          "source": "사다 알-발라드",
-          "link": "https://www.elbalad.news/7236634"
+          "titleKo": "청주 용암동 아파트 신축 공사장 화재…고립자 16명 전원 구조·3시간 15분 만에 완진",
+          "source": "충북일보",
+          "link": "https://www.inews365.com/news/article.html?no=950078"
         },
         {
-          "titleKo": "Qalansuwa: 튼튼한 방을 생산하는 공장에서 발생한 화재",
-          "source": "쿨 알아랍",
-          "link": "https://kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%82%D9%84%D9%86%D8%B3%D9%88%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%B5%D9%86%D8%B9-%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%BA%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%B5%D9%86%D8%A9/1135002"
+          "titleKo": "청주 아파트 신축공사 현장 화재... 옥상 고립 16명, 전원 구조",
+          "source": "BBS불교방송",
+          "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127944"
         },
         {
-          "titleKo": "성탄 연휴 마지막날, 강원 횡성·영월서 공장 화재 잇따라",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hajRfSU1QdmFiV0hkQ0t6YmJEd3N1T1pDNjZQdTJ3Y01UY3RxVkM4aFVBeDhrc0FLNHlxNExXcGZXSHJxaXJhNExpLWp0OFJlWUhEb2UzZ1pKQTDSAWBBVV95cUxPdmdHUlRIeFc3cm92ZVpxeFlIRE5XWi1UN0NyeGFKeDVrNnJHY1pVNENmNDc4X0VsSTl0OFV1STZvQWlsWmdoMFZSaGF0ZVpUZlAtY3gyelNMMHpMY19iZ1Q?oc=5"
+          "titleKo": "청주 용암동 아파트 신축 공사장서 화재… 3명 경상",
+          "source": "동양일보",
+          "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880508"
         },
         {
-          "titleKo": "시흥 공장 화재, 4시간 20분 만에 진화…소방 인력 84명 투입",
-          "source": "경기헤드라인",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Yb1JVOVlSckhrQXZiVFkzWkRKaU1nTDZsZnFaWUZaVHA1WGtxdmowZ3AwblV1N0RnUWRseGVITk1YMzlBcTBIVXQ0SURLc3lsMFNQR3BNX0YtNzJDSC1WWmFKckx0Mjcy?oc=5"
+          "titleKo": "충북 청주 아파트 신축 현장서 화재…16명 구조·탈출",
+          "source": "중앙일보",
+          "link": "https://www.joongang.co.kr/article/25492061"
+        },
+        {
+          "titleKo": "청주 아파트 공사장 화재 브리핑하는 김세진 현장대응단장",
+          "source": "뉴시스",
+          "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISI20261230_0002336771"
         }
       ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "Laodong.vn"
+      "tag": "고층·건물",
+      "sourceOrig": "국제뉴스"
     },
     {
-      "title": "토론토 리튬이온 배터리 화재 역대 최다",
-      "source": "캐나다 한국일보",
-      "link": "https://www.koreatimes.net/society/181464",
-      "date": "2026-12-29T18:09:14.000Z",
+      "title": "[포토] 청주 아파트 신축현장 화재...소방차량 대거 출동",
+      "source": "국제뉴스",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796673",
+      "date": "2026-12-30T05:36:59.000Z",
       "lang": "ko",
-      "titleKo": "토론토 리튬이온 배터리 화재 역대 최다",
-      "url": "https://www.koreatimes.net/society/181464",
-      "body": "토론토소방청은 리튬이온 배터리 화재를 토론토에서 가장 빠르게 확산하는 공공 안전 위험 요인으로 지목했다. 실제 통계에서도 관련 화재가 급증한 것으로 나타났다.\n토론토에서는 올해 리튬이온 배터리 화재가 140건 넘게 발생해 역대 최고치를 기록했다. 이로 인해 1명이 사망하고 수십 명이 중상을 입었다.\n토론토에서 올해 리튬이온 배터리 화재가 역대 최다인 140건 이상 발생하면서 인명 피해와 안전 대책 마련에 대한 우려가 커지고 있다. 시티뉴스 사진\n소방청은 배터리 화재가 시민뿐 아니라 현장에 출동하는 소방관 등 긴급 구조 인력에게도 심각한 위험을 초래한다고 밝혔다.\n특히 일부 화재는 90초도 채 되지 않아 실내 전체로 급격히 확산되는 플래시오버 현상으로 이어질 수 있다고 설명했다.\n이에 대응해 온주는 소방 규정을 개정하고 있다. 개정 내용에는 공공 복도 등 대피 통로에서 배터리 기기를 충전하지 못하도록 하는 규정과 기기 개조 금지, 사용이 끝난 배터리의 적절한 폐기 의무 등이 포함된다. 배터리를 일반 쓰레기와 함께 버리는 행위도 금지된다.\n그러나 소방청은 새로운 규정만으로는 시민 안전을 충분히 확보하기 어렵다며 연방정부 차원의 추가 조치가 필요하다고 강조했다.\n소방청은 캐나다로 수입되는 배터리에 대해 연방정부가 의무적인 안전성 시험 기준을 마련해야 한다고 주장했다.\n2026년 발생한 화재 중 상당수는 개조된 배터리와 관련된 것으로 파악됐다. 이러한 배터리 개조는 내년부터 온주에서 불법으로 간주될 예정이다.",
-      "bodyKo": "토론토소방청은 리튬이온 배터리 화재를 토론토에서 가장 빠르게 확산하는 공공 안전 위험 요인으로 지목했다. 실제 통계에서도 관련 화재가 급증한 것으로 나타났다.\n토론토에서는 올해 리튬이온 배터리 화재가 140건 넘게 발생해 역대 최고치를 기록했다. 이로 인해 1명이 사망하고 수십 명이 중상을 입었다.\n토론토에서 올해 리튬이온 배터리 화재가 역대 최다인 140건 이상 발생하면서 인명 피해와 안전 대책 마련에 대한 우려가 커지고 있다. 시티뉴스 사진\n소방청은 배터리 화재가 시민뿐 아니라 현장에 출동하는 소방관 등 긴급 구조 인력에게도 심각한 위험을 초래한다고 밝혔다.\n특히 일부 화재는 90초도 채 되지 않아 실내 전체로 급격히 확산되는 플래시오버 현상으로 이어질 수 있다고 설명했다.\n이에 대응해 온주는 소방 규정을 개정하고 있다. 개정 내용에는 공공 복도 등 대피 통로에서 배터리 기기를 충전하지 못하도록 하는 규정과 기기 개조 금지, 사용이 끝난 배터리의 적절한 폐기 의무 등이 포함된다. 배터리를 일반 쓰레기와 함께 버리는 행위도 금지된다.\n그러나 소방청은 새로운 규정만으로는 시민 안전을 충분히 확보하기 어렵다며 연방정부 차원의 추가 조치가 필요하다고 강조했다.\n소방청은 캐나다로 수입되는 배터리에 대해 연방정부가 의무적인 안전성 시험 기준을 마련해야 한다고 주장했다.\n2026년 발생한 화재 중 상당수는 개조된 배터리와 관련된 것으로 파악됐다. 이러한 배터리 개조는 내년부터 온주에서 불법으로 간주될 예정이다.",
+      "titleKo": "[포토] 청주 아파트 신축현장 화재...소방차량 대거 출동",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796673",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 4,
+      "sources": [
+        "국제뉴스"
+      ],
+      "related": [
+        {
+          "titleKo": "[포토] 청주 아파트 신축현장 화재...상황판 정리하는 소방대원",
+          "source": "국제뉴스",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796685"
+        },
+        {
+          "titleKo": "[포토] 청주 아파트 신축현장 화재...소방대원 잔불 정리",
+          "source": "국제뉴스",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796667"
+        },
+        {
+          "titleKo": "[포토] 청주 아파트 신축현장 불...2시간 30여분만에 진화",
+          "source": "국제뉴스",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796648"
+        }
+      ],
+      "tag": "고층·건물",
+      "sourceOrig": "국제뉴스"
+    },
+    {
+      "title": "청주시 건설현장 화재…충북지사 “가용 장비·인력 총동원”",
+      "source": "아이뉴스24",
+      "link": "http://www.inews24.com/view/9993499",
+      "date": "2026-12-30T04:50:32.000Z",
+      "lang": "ko",
+      "titleKo": "청주시 건설현장 화재…충북지사 “가용 장비·인력 총동원”",
+      "url": "http://www.inews24.com/view/9993499",
+      "body": "충북도가 청주시 상당구 용암동 소재 아파트 건설현장에서 발생한 화재와 관련해, 현장의 신속한 화재 진압과 피해 최소화를 위한 긴급 지시를 내렸다.화재는 30일 오전 9시57분쯤 공사현장 지하 1층 주차장에서 시작됐다. 소방 [아이뉴스24 이용민 기자] 충북도가 청주시 상당구 용암동 소재 아파트 건설현장에서 발생한 화재와 관련해, 현장의 신속한 화재 진압과 피해 최소화를 위한 긴급 지시를 내렸다.\n신용한 충북도지사는 화재 발생 보고를 받은 즉시 “소방본부와 청주시 등 관계기관은 가용한 모든 장비와 인력을 총동원해 최우선으로 내부 고립자 확인 등 인명 수색·구조 활동을 벌이고 연소 확대 저지와 화재 진압에 총력을 다해 달라”고 주문했다.\n또 청주시에 통합지원본부 즉각 설치를 지시했다. 아울러 “화재 진압 과정에서 현장 활동 소방대원의 안전사고가 절대 발생하지 않도록 철저히 대비해 달라”고 당부했다.",
+      "bodyKo": "충북도가 청주시 상당구 용암동 소재 아파트 건설현장에서 발생한 화재와 관련해, 현장의 신속한 화재 진압과 피해 최소화를 위한 긴급 지시를 내렸다.화재는 30일 오전 9시57분쯤 공사현장 지하 1층 주차장에서 시작됐다. 소방 [아이뉴스24 이용민 기자] 충북도가 청주시 상당구 용암동 소재 아파트 건설현장에서 발생한 화재와 관련해, 현장의 신속한 화재 진압과 피해 최소화를 위한 긴급 지시를 내렸다.\n신용한 충북도지사는 화재 발생 보고를 받은 즉시 “소방본부와 청주시 등 관계기관은 가용한 모든 장비와 인력을 총동원해 최우선으로 내부 고립자 확인 등 인명 수색·구조 활동을 벌이고 연소 확대 저지와 화재 진압에 총력을 다해 달라”고 주문했다.\n또 청주시에 통합지원본부 즉각 설치를 지시했다. 아울러 “화재 진압 과정에서 현장 활동 소방대원의 안전사고가 절대 발생하지 않도록 철저히 대비해 달라”고 당부했다.",
       "tried": true,
       "count": 1,
       "sources": [
-        "캐나다 한국일보"
+        "아이뉴스24"
+      ],
+      "related": [],
+      "tag": "기타",
+      "sourceOrig": "아이뉴스24"
+    },
+    {
+      "title": "충남 예산 화학공장서 폭발 화재…1명 사망·2명 중상",
+      "source": "민주신문",
+      "link": "http://www.iminju.net/news/articleView.html?idxno=174797",
+      "date": "2026-12-30T01:09:39.000Z",
+      "lang": "ko",
+      "titleKo": "충남 예산 화학공장서 폭발 화재…1명 사망·2명 중상",
+      "url": "http://www.iminju.net/news/articleView.html?idxno=174797",
+      "body": "민주신문=정영훈 기자｜충남 예산군의 한 화학공장에서 폭발 화재가 발생해 3명의 사상자가 나왔다.29일 충남소방본부에 따르면 이날 오전 10시 46분께 예산군 고덕면 오추리의 한 화학공장에서 화재 및 인명피해 신고가 접수됐다.소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비\n소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비 26대와 인력 70여 명을 투입해 약 25분 만에 불을 껐다.\n이 사고로 공장 외주업체 소속 50대 근로자 1명이 숨졌다. 공장 직원인 40대와 50대 근로자도 중화상을 입었으나 생명에는 지장이 없는 것으로 파악됐다.",
+      "bodyKo": "민주신문=정영훈 기자｜충남 예산군의 한 화학공장에서 폭발 화재가 발생해 3명의 사상자가 나왔다.29일 충남소방본부에 따르면 이날 오전 10시 46분께 예산군 고덕면 오추리의 한 화학공장에서 화재 및 인명피해 신고가 접수됐다.소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비\n소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비 26대와 인력 70여 명을 투입해 약 25분 만에 불을 껐다.\n이 사고로 공장 외주업체 소속 50대 근로자 1명이 숨졌다. 공장 직원인 40대와 50대 근로자도 중화상을 입었으나 생명에는 지장이 없는 것으로 파악됐다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "세이프타임즈",
+        "민주신문"
+      ],
+      "related": [
+        {
+          "titleKo": "씨에스아이엠 예산공장서 '폭발 사고' 노동자 1명 사망",
+          "source": "세이프타임즈",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yRS1kUUo2emZaOXd0dHJ5SllXazJuLVhBRTFpSm14dEU2d1JVeEQyUkU4eDF1cWhqM25Qd0xDc3lmbHRRRVFhdGtXcUlTdTMtQ0RlUkwyVlVpSXZuWUo4SExnQ2M3eVluYzVGZy03MNIBc0FVX3lxTE9ndnFocXQ3NFNCaDhjakNJVDhCekEzbzFiclcxMUNTdlBwdnphSWc2VVgwNTdJZ0g5R1FvNG0zdzBpLTRGbVFNZ3FIOEJ6UW1jbnZRTUVPdUszTzI2MzU5NXE4bG42dFJOY1MtcmE3U3dwQjA?oc=5"
+        }
+      ],
+      "tag": "공장·플랜트",
+      "sourceOrig": "민주신문"
+    },
+    {
+      "title": "\"가볍고 화재 위험 낮춘 차세대 배터리\"… 고려아연, 복합동박 개발해 산업용 드론 탑재",
+      "source": "드론매거진 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jYnB6OUZPaUVRQ3J4aXloQVJuc1VTZ3FCaG40N2pTSENWLTFkMWlCWG9qQ2VrNkR3Z3JRNDQ2VEp0aTQ2VklSSUhLWVU3dm1uVlB0N25scGE4V1M2cFVCNmo5RXo?oc=5",
+      "date": "2026-12-30T00:35:52.000Z",
+      "lang": "ko",
+      "titleKo": "\"가볍고 화재 위험 낮춘 차세대 배터리\"… 고려아연, 복합동박 개발해 산업용 드론 탑재",
+      "count": 1,
+      "sources": [
+        "드론매거진 뉴스"
       ],
       "related": [],
       "tag": "전기·배터리",
-      "sourceOrig": "캐나다 한국일보"
+      "sourceOrig": "드론매거진 뉴스"
+    },
+    {
+      "title": "서울시, 전국 최초 리튬이온배터리 화재 대응 위한 맞춤형 소화수조 개발",
+      "source": "소방신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oNlB3MU45OXZyYmdvalZKU0xJeDBWS3VJaG9xb1NadUNZYlFSOGR1VVRlSGxaTllOemdiVHVrT0xtZ2RnVklpSmk5bWZ0MVBSRjh5bW9nTDBTRFdlVGdUdDM4TDBFLURPcS1n?oc=5",
+      "date": "2026-12-29T23:04:09.000Z",
+      "lang": "ko",
+      "titleKo": "서울시, 전국 최초 리튬이온배터리 화재 대응 위한 맞춤형 소화수조 개발",
+      "count": 1,
+      "sources": [
+        "소방신문"
+      ],
+      "related": [],
+      "tag": "전기·배터리",
+      "sourceOrig": "소방신문"
     },
     {
       "title": "الوقاية المدنية تسابق الزمن للسيطرة على حريق مصنع للنسيج بطنجة",
@@ -80,80 +181,42 @@
       "sourceOrig": "Akhbarona"
     },
     {
-      "title": "강릉 공장서 화재…인명피해 없어",
-      "source": "뉴시스",
-      "link": "https://www.newsis.com/view/NISX20261228_0003926459",
-      "date": "2026-12-29T12:37:59.000Z",
+      "title": "토론토 리튬이온 배터리 화재 역대 최다",
+      "source": "캐나다 한국일보",
+      "link": "https://www.koreatimes.net/society/181464",
+      "date": "2026-12-29T16:54:16.000Z",
       "lang": "ko",
-      "titleKo": "강릉 공장서 화재…인명피해 없어",
-      "url": "https://www.newsis.com/view/NISX20261228_0003926459",
-      "body": "[강릉=뉴시스] 이순철 기자 = 28일 오전 8시 35분께 강원 강릉시 연곡면 동덕리 한 공장에서 불이 났다.이 불로 공장 창고 1동을 모두 태우고 소방서 추산 1900여 만원의 재산피해를 입었다.경찰과 소방은 전기적 요인으로 불이 난 것으로 추정하고 정확한 피해 규모와 화재 원인을 조사중이다. ◎공감언론 뉴시스 grsoon815@newsis.com",
-      "bodyKo": "[강릉=뉴시스] 이순철 기자 = 28일 오전 8시 35분께 강원 강릉시 연곡면 동덕리 한 공장에서 불이 났다.이 불로 공장 창고 1동을 모두 태우고 소방서 추산 1900여 만원의 재산피해를 입었다.경찰과 소방은 전기적 요인으로 불이 난 것으로 추정하고 정확한 피해 규모와 화재 원인을 조사중이다. ◎공감언론 뉴시스 grsoon815@newsis.com",
+      "titleKo": "토론토 리튬이온 배터리 화재 역대 최다",
+      "url": "https://www.koreatimes.net/society/181464",
+      "body": "토론토소방청은 리튬이온 배터리 화재를 토론토에서 가장 빠르게 확산하는 공공 안전 위험 요인으로 지목했다. 실제 통계에서도 관련 화재가 급증한 것으로 나타났다.\n토론토에서는 올해 리튬이온 배터리 화재가 140건 넘게 발생해 역대 최고치를 기록했다. 이로 인해 1명이 사망하고 수십 명이 중상을 입었다.\n토론토에서 올해 리튬이온 배터리 화재가 역대 최다인 140건 이상 발생하면서 인명 피해와 안전 대책 마련에 대한 우려가 커지고 있다. 시티뉴스 사진\n소방청은 배터리 화재가 시민뿐 아니라 현장에 출동하는 소방관 등 긴급 구조 인력에게도 심각한 위험을 초래한다고 밝혔다.\n특히 일부 화재는 90초도 채 되지 않아 실내 전체로 급격히 확산되는 플래시오버 현상으로 이어질 수 있다고 설명했다.\n이에 대응해 온주는 소방 규정을 개정하고 있다. 개정 내용에는 공공 복도 등 대피 통로에서 배터리 기기를 충전하지 못하도록 하는 규정과 기기 개조 금지, 사용이 끝난 배터리의 적절한 폐기 의무 등이 포함된다. 배터리를 일반 쓰레기와 함께 버리는 행위도 금지된다.\n그러나 소방청은 새로운 규정만으로는 시민 안전을 충분히 확보하기 어렵다며 연방정부 차원의 추가 조치가 필요하다고 강조했다.\n소방청은 캐나다로 수입되는 배터리에 대해 연방정부가 의무적인 안전성 시험 기준을 마련해야 한다고 주장했다.\n2026년 발생한 화재 중 상당수는 개조된 배터리와 관련된 것으로 파악됐다. 이러한 배터리 개조는 내년부터 온주에서 불법으로 간주될 예정이다.",
+      "bodyKo": "토론토소방청은 리튬이온 배터리 화재를 토론토에서 가장 빠르게 확산하는 공공 안전 위험 요인으로 지목했다. 실제 통계에서도 관련 화재가 급증한 것으로 나타났다.\n토론토에서는 올해 리튬이온 배터리 화재가 140건 넘게 발생해 역대 최고치를 기록했다. 이로 인해 1명이 사망하고 수십 명이 중상을 입었다.\n토론토에서 올해 리튬이온 배터리 화재가 역대 최다인 140건 이상 발생하면서 인명 피해와 안전 대책 마련에 대한 우려가 커지고 있다. 시티뉴스 사진\n소방청은 배터리 화재가 시민뿐 아니라 현장에 출동하는 소방관 등 긴급 구조 인력에게도 심각한 위험을 초래한다고 밝혔다.\n특히 일부 화재는 90초도 채 되지 않아 실내 전체로 급격히 확산되는 플래시오버 현상으로 이어질 수 있다고 설명했다.\n이에 대응해 온주는 소방 규정을 개정하고 있다. 개정 내용에는 공공 복도 등 대피 통로에서 배터리 기기를 충전하지 못하도록 하는 규정과 기기 개조 금지, 사용이 끝난 배터리의 적절한 폐기 의무 등이 포함된다. 배터리를 일반 쓰레기와 함께 버리는 행위도 금지된다.\n그러나 소방청은 새로운 규정만으로는 시민 안전을 충분히 확보하기 어렵다며 연방정부 차원의 추가 조치가 필요하다고 강조했다.\n소방청은 캐나다로 수입되는 배터리에 대해 연방정부가 의무적인 안전성 시험 기준을 마련해야 한다고 주장했다.\n2026년 발생한 화재 중 상당수는 개조된 배터리와 관련된 것으로 파악됐다. 이러한 배터리 개조는 내년부터 온주에서 불법으로 간주될 예정이다.",
       "tried": true,
-      "count": 15,
+      "count": 1,
       "sources": [
-        "한국재난안전뉴스",
-        "OBC 뉴스",
-        "톱스타뉴스",
-        "소방방재신문",
-        "뉴스프리존",
-        "국민일보"
+        "캐나다 한국일보"
       ],
-      "related": [
-        {
-          "titleKo": "오늘(29일)의 사건·사고] 예산 화학공장 폭발로 3명 사상.. 부산·김해 주택화재로 2명 숨져",
-          "source": "한국재난안전뉴스",
-          "link": "https://www.kdsn.co.kr/news/article.html?no=49997"
-        },
-        {
-          "titleKo": "예산 화학공장 폭발·화재…1명 사망·2명 중상",
-          "source": "OBC 뉴스",
-          "link": "https://www.theonetv.kr/news/articleView.html?idxno=258630"
-        },
-        {
-          "titleKo": "예산 화학공장 폭발 화재…외주 노동자 1명 사망·직원 2명 중상",
-          "source": "톱스타뉴스",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312752"
-        },
-        {
-          "titleKo": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상",
-          "source": "소방방재신문",
-          "link": "http://www.fpn119.co.kr/261529"
-        },
-        {
-          "titleKo": "충남 예산 예당산단 화학공장서 폭발 화재…1명 사망·2명 중태",
-          "source": "뉴스프리존",
-          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726405"
-        }
-      ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "뉴시스"
+      "related": [],
+      "tag": "전기·배터리",
+      "sourceOrig": "캐나다 한국일보"
     },
     {
-      "title": "الاردن يعزي بضحايا حريق مستشفى في الباكستان",
-      "source": "요르단 통신사",
-      "link": "https://petra.gov.jo/account/index.php/ar/news/%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%A8%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+      "title": "هذا الفيديو يعود لحريق في محطة كهرباء في الأردن عام 2025 وليس لهجمات الحوثيين على الرياض",
+      "source": "AFP의 저울에서",
+      "link": "https://factcheckarabic.afp.com/doc.afp.com.E3KL8CT",
       "date": "2026-12-29T11:23:51.000Z",
       "lang": "ar",
-      "titleKo": "요르단, 파키스탄 병원 화재 희생자 애도",
-      "url": "https://petra.gov.jo/account/index.php/ar/news/%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%A8%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+      "titleKo": "이 영상의 날짜는 후티 반군의 리야드 공격이 아닌 2025년 요르단 발전소 화재 사건으로 거슬러 올라갑니다.",
+      "url": "https://factcheckarabic.afp.com/doc.afp.com.E3KL8CT",
       "body": "",
       "bodyKo": "",
       "tried": true,
-      "count": 2,
+      "count": 1,
       "sources": [
-        "AFP의 저울에서",
-        "요르단 통신사"
+        "AFP의 저울에서"
       ],
-      "related": [
-        {
-          "titleKo": "이 영상의 날짜는 후티 반군의 리야드 공격이 아닌 2025년 요르단 발전소 화재 사건으로 거슬러 올라갑니다.",
-          "source": "AFP의 저울에서",
-          "link": "https://factcheckarabic.afp.com/doc.afp.com.E3KL8CT"
-        }
-      ],
+      "related": [],
       "tag": "공장·플랜트",
-      "sourceOrig": "وكالة الانباء الاردنية"
+      "sourceOrig": "في ميزان فرانس برس"
     },
     {
       "title": "ليلة مأساوية ببني ملال: قتيل في حريق “جوطية سوق برا”",
@@ -166,65 +229,13 @@
       "body": "ليلة مأساوية ببني ملال.. قتيل في حريق «جوطية سوق برا»\nاندلع، ليلة الاثنين 28 دجنبر الجاري، حريق مهول بـ«جوطية سوق برا» في مدينة بني ملال، وأسفر عن مصرع شخص عُثر على جثته متفحمة، في حادث مأساوي استنفر السلطات المحلية والمصالح الأمنية وعناصر الوقاية المدنية. وفور وقوع الحادث، تعبأت فرق الإطفاء للتصدي لألسنة اللهب، حيث تواصل جهودها من أجل السيطرة على النيران وإخمادها، بتنسيق مع مختلف المتدخلين.\nوتظل أسباب اندلاع الحريق وظروف وفاة الضحية وملابسات الحادث قيد التحقيق، في انتظار ما ستسفر عنه الأبحاث من معطيات كفيلة بتوضيح حقيقة ما جرى.",
       "bodyKo": "베니멜랄에서 비극적인 밤... '주티야 수크 바라' 화재로 사망자 발생\n지난 12월 28일 월요일 밤, 베니멜랄시의 '주티야 수크 바라'에서 대형 화재가 발생하여 한 명이 사망하고 시신이 불에 탄 채 발견되는 비극적인 사고가 발생했으며, 이로 인해 지방 당국, 치안 당국 및 소방 당국이 긴급 출동했다. 사고가 발생하자마자 소방대가 불길에 대응하기 위해 출동했으며, 다양한 관계 기관과 협력하여 화재를 진압하고 소화하기 위한 노력을 계속하고 있다.\n화재 발생 원인, 피해자의 사망 경위, 사건 정황은 여전히 조사 중이며, 사건의 진상을 명확히 밝힐 수 있는 조사 결과가 나오기를 기다리고 있습니다.",
       "tried": true,
-      "count": 2,
-      "sources": [
-        "일지 24",
-        "아틀라스 스코프"
-      ],
-      "related": [
-        {
-          "titleKo": "베니멜랄의 비극적인 밤.. 알 주티아 시장에서 화재가 발생해 1명이 사망하고 조사 중이다.",
-          "source": "일지 24",
-          "link": "https://journal24.ma/2026/12/29/%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D8%A3%D8%B3%D8%A7%D9%88%D9%8A%D8%A9-%D8%A8%D8%A8%D9%86%D9%8A-%D9%85%D9%84%D8%A7%D9%84-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D9%88%D8%B7/"
-        }
-      ],
-      "tag": "시장·상가",
-      "sourceOrig": "أطلس سكوب"
-    },
-    {
-      "title": "의정부 상가 건물 3층서 화재…14명 대피 소동",
-      "source": "뉴시스",
-      "link": "https://www.newsis.com/view/NISX20261229_0003928107",
-      "date": "2026-12-29T07:46:47.000Z",
-      "lang": "ko",
-      "titleKo": "의정부 상가 건물 3층서 화재…14명 대피 소동",
-      "url": "https://www.newsis.com/view/NISX20261229_0003928107",
-      "body": "[의정부=뉴시스] 김도희 기자 = 경기 의정부시의 한 상가 건물에서 불이 나 약 20분 만에 꺼졌다.29일 소방에 따르면 이날 오후 3시47분께 의정부시 의정부동의 한 상가 건물 3층에서 화재가 발생했다.이 불로 인명 피해는 발생하지 않았으나, 14명이 대피하는 소동이 빚어졌다.신고를 받고 출동한 소방당국은 화재 진압과 함께 6층에 고립된 4명을 구조하기도..",
-      "bodyKo": "[의정부=뉴시스] 김도희 기자 = 경기 의정부시의 한 상가 건물에서 불이 나 약 20분 만에 꺼졌다.29일 소방에 따르면 이날 오후 3시47분께 의정부시 의정부동의 한 상가 건물 3층에서 화재가 발생했다.이 불로 인명 피해는 발생하지 않았으나, 14명이 대피하는 소동이 빚어졌다.신고를 받고 출동한 소방당국은 화재 진압과 함께 6층에 고립된 4명을 구조하기도..",
-      "tried": true,
       "count": 1,
       "sources": [
-        "뉴시스"
+        "아틀라스 스코프"
       ],
       "related": [],
       "tag": "시장·상가",
-      "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "충남 예산 화학공장서 폭발 화재…1명 사망·2명 중상",
-      "source": "민주신문",
-      "link": "http://www.iminju.net/news/articleView.html?idxno=174797",
-      "date": "2026-12-29T05:29:22.000Z",
-      "lang": "ko",
-      "titleKo": "충남 예산 화학공장서 폭발 화재…1명 사망·2명 중상",
-      "url": "http://www.iminju.net/news/articleView.html?idxno=174797",
-      "body": "민주신문=정영훈 기자｜충남 예산군의 한 화학공장에서 폭발 화재가 발생해 3명의 사상자가 나왔다.29일 충남소방본부에 따르면 이날 오전 10시 46분께 예산군 고덕면 오추리의 한 화학공장에서 화재 및 인명피해 신고가 접수됐다.소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비\n소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비 26대와 인력 70여 명을 투입해 약 25분 만에 불을 껐다.\n이 사고로 공장 외주업체 소속 50대 근로자 1명이 숨졌다. 공장 직원인 40대와 50대 근로자도 중화상을 입었으나 생명에는 지장이 없는 것으로 파악됐다.",
-      "bodyKo": "민주신문=정영훈 기자｜충남 예산군의 한 화학공장에서 폭발 화재가 발생해 3명의 사상자가 나왔다.29일 충남소방본부에 따르면 이날 오전 10시 46분께 예산군 고덕면 오추리의 한 화학공장에서 화재 및 인명피해 신고가 접수됐다.소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비\n소방당국은 신고 접수 4분 만에 대응 1단계를 발령했다. 장비 26대와 인력 70여 명을 투입해 약 25분 만에 불을 껐다.\n이 사고로 공장 외주업체 소속 50대 근로자 1명이 숨졌다. 공장 직원인 40대와 50대 근로자도 중화상을 입었으나 생명에는 지장이 없는 것으로 파악됐다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "민주신문",
-        "뉴시스"
-      ],
-      "related": [
-        {
-          "titleKo": "예산 화학공장서 폭발·화재…1명 사망·2명 부상(영상)",
-          "source": "뉴시스",
-          "link": "https://www.newsis.com/view/NISX20261229_0003927648"
-        }
-      ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "민주신문"
+      "sourceOrig": "أطلس سكوب"
     },
     {
       "title": "캘리포니아 소방당국, 폐건전지·배터리 일반 쓰레기 배출 금지 당부…화재 위험 경고",
@@ -246,7 +257,7 @@
         {
           "titleKo": "다 쓴 배터리 쓰레기통에 버렸다간 화재…CA주 당국 경고",
           "source": "라디오코리아",
-          "link": "https://www.radiokorea.com/news/article.php?uid=514006"
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81dmhaTldsc011bm53QlZVTnQ1QUNyNXMtRWR4a190dXMwalU4ZFlPSVo0c055bjVmYXBpTGsxYWZjWU4xcFhUT1VCLTR1b1FIV21iZVJmMGVzNVlrNk1Xam1LS0o?oc=5"
         }
       ],
       "tag": "전기·배터리",
@@ -310,47 +321,25 @@
       "sourceOrig": "أمد للإعلام"
     },
     {
-      "title": "파주 서패동 공사 현장 화재",
-      "source": "국제뉴스",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786244",
+      "title": "주거 지역의 수백 제곱미터에 달하는 임시 건물들에서 화재가 발생했습니다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTlHYTJkMU4yWjJmY2ljMnQ2cjQxbHlCb2FHTWMtM3dhQkxLZnh5TEtJWEk3NGpzOGdEUEdZRTNST2xObGFsNGcxY0VpNXBMNlAzRS1sUFV1cDZ2b050Y2x3VFQ2ZVJxbm96S1l0bldRQ1hycFI5djEtOGdHdXpjb3NrVDZRNVdJc0FaSE9vSE9VcDlfT2FBc2lZZw?oc=5",
       "date": "2026-12-28T16:41:44.000Z",
       "lang": "ko",
-      "titleKo": "파주 서패동 공사 현장 화재",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786244",
-      "body": "(파주=국제뉴스) 허일현 기자 = 18일 오전 11시 25분께 경기 파주시 서패동 공사 현장에서 화재가 발생해 30여 분 만에 진화됐다.이날 소방에 따르면 공사 현장에서 검은 연기가 보인다는 신고로 출동한 소방은 공사장 2층 건물 내부 압축 스티로폼에서 화재가 발생한 것을 확인하고 이날 오전 11시51분께 완전 진화했다.",
-      "bodyKo": "(파주=국제뉴스) 허일현 기자 = 18일 오전 11시 25분께 경기 파주시 서패동 공사 현장에서 화재가 발생해 30여 분 만에 진화됐다.이날 소방에 따르면 공사 현장에서 검은 연기가 보인다는 신고로 출동한 소방은 공사장 2층 건물 내부 압축 스티로폼에서 화재가 발생한 것을 확인하고 이날 오전 11시51분께 완전 진화했다.",
-      "tried": true,
-      "count": 5,
+      "titleKo": "주거 지역의 수백 제곱미터에 달하는 임시 건물들에서 화재가 발생했습니다.",
+      "count": 2,
       "sources": [
-        "Vietnam.vn",
-        "국제뉴스",
-        "스페셜타임스",
-        "연합뉴스"
+        "Vietnam.vn"
       ],
       "related": [
         {
           "titleKo": "빈흥면의 주거 지역에 있는 임시 주택 건설 현장에서 대형 화재가 발생했습니다.",
           "source": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDRBUUxId1E3dG5BRVFjM09PRWpOZ3dLUjJucm1kMnBBbnJfR1loTXRBRnFyYnh0allhWUZTQ0hPeE9qLVlXMk1DaFhwU3FneXlWTG51VzdjX2hVVW9mejQzYXFxMEVxYTIydk9SWkZ3WWFkOGFZYlNINzZGdDhiOHd1LWRfZUVaLTJBZmM4cldZV2M?oc=5"
-        },
-        {
-          "titleKo": "주거 지역의 수백 제곱미터에 달하는 임시 건물들에서 화재가 발생했습니다.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTlHYTJkMU4yWjJmY2ljMnQ2cjQxbHlCb2FHTWMtM3dhQkxLZnh5TEtJWEk3NGpzOGdEUEdZRTNST2xObGFsNGcxY0VpNXBMNlAzRS1sUFV1cDZ2b050Y2x3VFQ2ZVJxbm96S1l0bldRQ1hycFI5djEtOGdHdXpjb3NrVDZRNVdJc0FaSE9vSE9VcDlfT2FBc2lZZw?oc=5"
-        },
-        {
-          "titleKo": "화재 현장 983차례 누빈 김영국 소방관, 혈관육종 투병 끝 별세",
-          "source": "스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JOXZtZThIOU81THl6My1INFRPT2dnaDhZbEhWekl2ZFlkQjJDNTF2YWRSUUFoSXFTTllFdjVMYnpHdXZqRHJSejQ4aFoxZ05RdjBvN25HUDhzTEg0UzVINUVFYlMyTEhQajF2bHI4M0Zwb1U?oc=5"
-        },
-        {
-          "titleKo": "세 남매 숨진 장흥 주택 화재 현장",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FdXZTa05TYldidWs2UXYtZVRlc3hPSWVZOGxPWkRyT015ZFJvT29jRy1NNnNWNTFmem4tcWwwb2FvdzZmU3lOczdDMk9TUklmNm5kY3NKaGFMMUXSAWBBVV95cUxPb214MzhlNGp0eEFHVVdCNWNSc2FFZjc3SUFtUlJuRk9oZkZVdzBYSWpldXJ3aW02ZkdBX1NUcHd6eGpTdHpnbWFERmlBMDBJRnNPOTZpaEE5OEVPYUs0MDI?oc=5"
         }
       ],
       "tag": "기타",
-      "sourceOrig": "국제뉴스"
+      "sourceOrig": "Vietnam.vn"
     },
     {
       "title": "اشتعلت النيران في مستودع للخردة المعدنية في منطقة سكنية بمدينة هو تشي منه.",
@@ -372,29 +361,35 @@
       "sourceOrig": "Vietnam.vn"
     },
     {
-      "title": "سلسلة انفجارات وحريق مبنى يضم ورشة صناعية في الضاحية الجنوبية لبيروت",
-      "source": "알야움 온라인 뉴스 포털",
-      "link": "https://akhbarelyom.com/news/newdetails/4929739/1/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%A8%D9%86%D9%89-%D9%8A%D8%B6%D9%85-%D9%88%D8%B1%D8%B4%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A",
+      "title": "الجيش: حريق في مبنى بحي ماضي تسبّب بانفجارات.. والتحقيقات جارية",
+      "source": "Lebanonfiles",
+      "link": "https://www.lebanonfiles.com/2026/articles/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D9%91%D8%A9/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%A8%D8%AD%D9%8A-%D9%85%D8%A7%D8%B6%D9%8A-%D8%AA%D8%B3%D8%A8%D9%91%D8%A8-%D8%A8%D8%A7%D9%86%D9%81%D8%AC/",
       "date": "2026-12-28T15:16:10.000Z",
       "lang": "ar",
-      "titleKo": "베이루트 남부 교외의 공장 건물에서 연쇄 폭발 및 화재 발생",
-      "url": "https://akhbarelyom.com/news/newdetails/4929739/1/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%A8%D9%86%D9%89-%D9%8A%D8%B6%D9%85-%D9%88%D8%B1%D8%B4%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A",
-      "body": "أفادت قناة القاهرة الإخبارية في خبر عاجل، بسماع دوي انفجارات متتالية في الضاحية الجنوبية للعاصمة اللبنانية بيروت، مشيرًا إلى اندلاع حريق في مبنى سكني يضم ورشة صناعية، ما أدى إلى سلسلة من الانفجارات.\nأفادت قناة القاهرة الإخبارية، بسماع دوي انفجارات متتالية في الضاحية الجنوبية للعاصمة اللبنانية بيروت ، مشيرًا إلى اندلاع حريق في مبنى سكني يضم ورشة صناعية، ما أدى إلى سلسلة من الانفجارات.\nوأضافت أن المعاينات الأولية لم تُظهر آثار اختراق ناجمة عن قنابل أو شظايا في موقع الانفجارات، مؤكدة أن أسباب الحادث لا تزال قيد التحقق.\nوشنّ الاحتلال الإسرائيلي سلسلة غارات على شرق لبنان، وفق ما أفادت الوكالة الوطنية للإعلام الرسمية، طالت مناطق خارج نطاق الإنذار بالإخلاء الذي أصدره جيش الاحتلال قبيل استهداف مبنى في بلدة النبي شيت.\nوقال الاحتلال الإسرائيلي في منشور على منصة \"إكس\" مرفق بخريطة حُدد عليها مبنى باللون الأحمر \"أنتم تتواجدون بالقرب من منشآت تابعة لحزب الله سيعمل جيش الدفاع ضدّها في المدى الزمني القريب\".",
-      "bodyKo": "카이로 뉴스 채널은 속보를 통해 레바논 수도 베이루트 남부 교외에서 연이은 폭발음이 들렸다고 보도하며, 공장 작업장이 있는 주거용 건물에서 화재가 발생해 연쇄 폭발이 일어났다고 전했습니다.\n카이로 뉴스 채널은 레바논 수도 베이루트 남부 교외에서 연이은 폭발음이 들렸다고 보도하며, 공장 작업장이 있는 주거용 건물에서 화재가 발생해 연쇄 폭발이 일어났다고 전했습니다.\n또한 폭발 현장에서 폭탄이나 파편으로 인한 파손 흔적이 발견되지 않았으며, 사고 원인은 아직 조사 중이라고 덧붙였습니다.\n이스라엘 점령군은 레바논 동부에 일련의 공습을 가했다고 국영 뉴스 통신사가 보도했습니다. 이 공습은 나비 시트 마을의 한 건물을 공격하기 직전에 이스라엘 점령군이 발령한 대피 경보 지역 밖의 지역을 대상으로 했습니다.\n이스라엘 점령군은 \"X\" 플랫폼에 올린 게시물에 빨간색으로 표시된 건물이 있는 지도를 첨부하고 \"여러분은 곧 이스라엘 국방군이 공격할 헤즈볼라 시설 근처에 있습니다\"라고 밝혔습니다.",
+      "titleKo": "군: 마디 지구 건물 화재로 폭발 발생... 조사 진행 중",
+      "url": "https://www.lebanonfiles.com/2026/articles/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D9%91%D8%A9/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%A8%D8%AD%D9%8A-%D9%85%D8%A7%D8%B6%D9%8A-%D8%AA%D8%B3%D8%A8%D9%91%D8%A8-%D8%A8%D8%A7%D9%86%D9%81%D8%AC/",
+      "body": "صدر عن قيادة الجيش- مديرية التوجيه البيان الآتي: \"توضح قيادة الجيش أنّه بتاريخ ٢٠٢٦/١٢/٢٨، ووفقًا للمعطيات الأولية، نشب حريق في أحد المباني في حي ماضي - الضاحية الجنوبية، ما أدى إلى وقوع عدة انفجارات داخل المبنى، وتجري المتابعة للوقوف على أسباب الحادثة وملابساتها.",
+      "bodyKo": "육군 사령부-지휘국에서 다음과 같은 성명을 발표했습니다. \"육군 사령부는 2026년 12월 28일 예비 정보에 따르면 남부 교외의 마디 지구에 있는 한 건물에서 화재가 발생하여 건물 내에서 여러 차례 폭발이 일어났으며, 사고의 원인과 경위를 파악하기 위한 조사가 진행 중이라고 밝혔습니다.\"",
       "tried": true,
-      "count": 5,
+      "count": 6,
       "sources": [
-        "알자지라",
+        "알야움 온라인 뉴스 포털",
+        "로즈 알 유세프 포털",
+        "Lebanonfiles",
         "몬테카를로 인터내셔널",
         "https://www.alwathaq.com/",
-        "알야움 온라인 뉴스 포털",
         "아크바르 알가드"
       ],
       "related": [
         {
-          "titleKo": "신발공장부터 연쇄 폭발까지..베이루트 남부 교외를 뒤흔든 화재",
-          "source": "알자지라",
-          "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxONk9HemZCdXZfbDZibERIT0lNaVhBRE1KT1RzUy05TURKbHNUbGhvSk5GbFg0d2xBY2p3dkpPQTR4M3VXUlc0RWdLZngyR3VyelJfc3VuanFrMlp2OXd2TmhZVWlvYUFZWDNBTDR6dHVtUmsyOVRfOU9aZ1piRGI3Mm8xZE5zTzNEU1VNQ3cyQ0R6WWx6R0o3WVhpY1UzSG9GZlgwbU9EeWs3dnJ4bnV2NFVZcWU2U1JVRXp1RDQ1cjVFNjJJbERZcTJoV3BfbDFITW1PTDVwbGZPS0R4M1dxTnNoTGtYREtoTjJPSk1FSjRoQWQ1VFZwbGp0VXJlSXRkRW1qMlJtMkV0anRBY1B6d2pWbGQzNkZJVHQ3SUlMc29UVFFvS3NiVjA1Z3RkLVFwUFU5X2ZqYl9EZ1Q5TzdINU5uYW1nM0tYd0NydDIzMExMdHkxT0lSZmFR?oc=5"
+          "titleKo": "베이루트 남부 교외의 공장 건물에서 연쇄 폭발 및 화재 발생",
+          "source": "알야움 온라인 뉴스 포털",
+          "link": "https://akhbarelyom.com/news/newdetails/4929739/1/%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%A8%D9%86%D9%89-%D9%8A%D8%B6%D9%85-%D9%88%D8%B1%D8%B4%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A"
+        },
+        {
+          "titleKo": "레바논군: 남부 교외의 한 건물에서 화재가 발생한 후 여러 차례 폭발이 있었으며 현재 조사가 진행 중입니다.",
+          "source": "로즈 알 유세프 포털",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ucXBQdGVfLXFBNHM3dURadE0zU1FhdEprODlIMUw1TldKWTZFeDN1QWRDaE1VS0VJczFpRTdhRlNOd0JxS0xPMjFFNW84dw?oc=5"
         },
         {
           "titleKo": "베이루트 남부 교외 폭발... 이스라엘은 책임 부인, 헤즈볼라는 신발 공장 화재 탓으로 돌려",
@@ -413,7 +408,7 @@
         }
       ],
       "tag": "고층·건물",
-      "sourceOrig": "بوابة أخبار اليوم الإلكترونية"
+      "sourceOrig": "Lebanonfiles"
     },
     {
       "title": "시흥 부품 생산공장 화재…4시간20분만에 완진(종합)",
@@ -433,32 +428,6 @@
       "related": [],
       "tag": "공장·플랜트",
       "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "الجيش: حريق في مبنى بحي ماضي تسبّب بانفجارات.. والتحقيقات جارية",
-      "source": "Lebanonfiles",
-      "link": "https://www.lebanonfiles.com/2026/articles/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D9%91%D8%A9/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%A8%D8%AD%D9%8A-%D9%85%D8%A7%D8%B6%D9%8A-%D8%AA%D8%B3%D8%A8%D9%91%D8%A8-%D8%A8%D8%A7%D9%86%D9%81%D8%AC/",
-      "date": "2026-12-28T13:41:57.000Z",
-      "lang": "ar",
-      "titleKo": "군: 마디 지구 건물 화재로 폭발 발생... 조사 진행 중",
-      "url": "https://www.lebanonfiles.com/2026/articles/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D9%91%D8%A9/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%A8%D8%AD%D9%8A-%D9%85%D8%A7%D8%B6%D9%8A-%D8%AA%D8%B3%D8%A8%D9%91%D8%A8-%D8%A8%D8%A7%D9%86%D9%81%D8%AC/",
-      "body": "صدر عن قيادة الجيش- مديرية التوجيه البيان الآتي: \"توضح قيادة الجيش أنّه بتاريخ ٢٠٢٦/١٢/٢٨، ووفقًا للمعطيات الأولية، نشب حريق في أحد المباني في حي ماضي - الضاحية الجنوبية، ما أدى إلى وقوع عدة انفجارات داخل المبنى، وتجري المتابعة للوقوف على أسباب الحادثة وملابساتها.",
-      "bodyKo": "육군 사령부-지휘국에서 다음과 같은 성명을 발표했습니다. \"육군 사령부는 2026년 12월 28일 예비 정보에 따르면 남부 교외의 마디 지구에 있는 한 건물에서 화재가 발생하여 건물 내에서 여러 차례 폭발이 일어났으며, 사고의 원인과 경위를 파악하기 위한 조사가 진행 중이라고 밝혔습니다.\"",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "로즈 알 유세프 포털",
-        "Lebanonfiles"
-      ],
-      "related": [
-        {
-          "titleKo": "레바논군: 남부 교외의 한 건물에서 화재가 발생한 후 여러 차례 폭발이 있었으며 현재 조사가 진행 중입니다.",
-          "source": "로즈 알 유세프 포털",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ucXBQdGVfLXFBNHM3dURadE0zU1FhdEprODlIMUw1TldKWTZFeDN1QWRDaE1VS0VJczFpRTdhRlNOd0JxS0xPMjFFNW84dw?oc=5"
-        }
-      ],
-      "tag": "고층·건물",
-      "sourceOrig": "Lebanonfiles"
     },
     {
       "title": "الجيش: حريق في مبنى في حي ماضي فجرًا أدى لوقوع عدة انفجارات وفق معطيات أولية",
@@ -495,25 +464,6 @@
       "sourceOrig": "얼리어답터뉴스"
     },
     {
-      "title": "전남대 공대 건물서 불…소방 진화 중",
-      "source": "뉴시스",
-      "link": "https://www.newsis.com/view/NISX20261228_0003926450",
-      "date": "2026-12-28T08:18:28.000Z",
-      "lang": "ko",
-      "titleKo": "전남대 공대 건물서 불…소방 진화 중",
-      "url": "https://www.newsis.com/view/NISX20261228_0003926450",
-      "body": "[전남광주=뉴시스]이영주 기자 = 28일 오후 4시52분께 전남광주 북구 용봉동 전남대 공대 한 건물에서 불이 났다.소방당국은 장비 15대와 대원 50명을 투입해 불을 끄고 있다.현재까지 파악된 인명피해는 없다.당국은 불을 모두 끄는대로 정확한 화재경위와 피해규모를 조사할 방침이다. ◎공감언론 뉴시스 leeyj2578@newsis.com",
-      "bodyKo": "[전남광주=뉴시스]이영주 기자 = 28일 오후 4시52분께 전남광주 북구 용봉동 전남대 공대 한 건물에서 불이 났다.소방당국은 장비 15대와 대원 50명을 투입해 불을 끄고 있다.현재까지 파악된 인명피해는 없다.당국은 불을 모두 끄는대로 정확한 화재경위와 피해규모를 조사할 방침이다. ◎공감언론 뉴시스 leeyj2578@newsis.com",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴시스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "sourceOrig": "뉴시스"
-    },
-    {
       "title": "겨울철 야영장 화재예방 현장 안전지도",
       "source": "IPC종합뉴스",
       "link": "https://www.topipc.com/news/articleView.html?idxno=782050",
@@ -524,25 +474,12 @@
       "body": "[IPC종합뉴스(국제전문기자클럽)] 울산 동부소방서는 12월 28일 오후 2시 동구 대왕암공원 야영장에서 겨울철 화재예방 현장 안전지도를 실시한다고 밝혔다.이번 현장지도는 겨울철 난방기기와 화기 사용 증가에 따른 화재 및 일산화탄소 중독사고를 예방하고 관계자 중심의 자율안전관리 체계를 강화하기 위해 마련됐다.이날 동부소방서장을 비롯한 소방공무원 3명은 야영장을 방문해 △소화기 및 단독경보형감지기 설치 상태 확인 △일산화탄소경보기 사용 권고 △소방차 진입로 확보 여부 확인 △화재 발생 시 관계자 초기 대응 및 이용객 대피 요령 지도",
       "bodyKo": "[IPC종합뉴스(국제전문기자클럽)] 울산 동부소방서는 12월 28일 오후 2시 동구 대왕암공원 야영장에서 겨울철 화재예방 현장 안전지도를 실시한다고 밝혔다.이번 현장지도는 겨울철 난방기기와 화기 사용 증가에 따른 화재 및 일산화탄소 중독사고를 예방하고 관계자 중심의 자율안전관리 체계를 강화하기 위해 마련됐다.이날 동부소방서장을 비롯한 소방공무원 3명은 야영장을 방문해 △소화기 및 단독경보형감지기 설치 상태 확인 △일산화탄소경보기 사용 권고 △소방차 진입로 확보 여부 확인 △화재 발생 시 관계자 초기 대응 및 이용객 대피 요령 지도",
       "tried": true,
-      "count": 3,
+      "count": 1,
       "sources": [
-        "대동N뉴스",
-        "IPC종합뉴스",
-        "이투데이"
+        "IPC종합뉴스"
       ],
-      "related": [
-        {
-          "titleKo": "민형배 통합특별시장, 27개 시군구에 화재예방·한파대응 긴급서한 “안전엔 작은 빈틈도 있어선 안돼…단체장이 직접 현장 살펴달라”",
-          "source": "대동N뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zb2RGYVhWYzdqeFBXZG1QMy1LQ3FTd01JMjNsVTVNaGVYZHktSmNRY0pGS3lLRlpuLVhuTlZTNXZBUmtkTVU2STdtSnNhZnNZSjJHamhFMzlDQ19GZHVLNVNqR0YtNGc?oc=5"
-        },
-        {
-          "titleKo": "장흥 화재참사에 민형배 시장, 27개 시군구에 긴급서한",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yN25UUnlXSUdqOFJCLThVWDVVSXVLRzJicFMtQlp0UThXYkZUQXp5cHBleFI0eDJBMS12MzhIUmNVUjNOX2Fibmo0b0pfemk1YU9XRA?oc=5"
-        }
-      ],
-      "tag": "시장·상가",
+      "related": [],
+      "tag": "기타",
       "sourceOrig": "IPC종합뉴스"
     },
     {
@@ -582,365 +519,6 @@
       "related": [],
       "tag": "시장·상가",
       "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "천안 공사장서 2명 추락사…화재·교통사고 잇따라",
-      "source": "연합뉴스TV",
-      "link": "https://www.yonhapnewstv.co.kr/news/MYH202612271936185Ku",
-      "date": "2026-12-27T22:32:48.000Z",
-      "lang": "ko",
-      "titleKo": "천안 공사장서 2명 추락사…화재·교통사고 잇따라",
-      "url": "https://www.yonhapnewstv.co.kr/news/MYH202612271936185Ku",
-      "body": "[앵커] 성탄절 연휴 마지막 날인 오늘, 충남 천안의 한 공사 현장에서 작업자 2명이 추락해 숨졌습니다. 강원 삼척에선 사고로 멈춰 있던 SUV를 탱크로리가 들이받아 20대 운전자가 숨지는 등 교통사고도 잇따랐습니다. 주말 사건사고 소식, 하준 기자가 정리했습니다. [\n브라우저가 video 태그를 지원하지 않습니다. 죄송하지만 다른 브라우저를 사용하여 주십시오.",
-      "bodyKo": "[앵커] 성탄절 연휴 마지막 날인 오늘, 충남 천안의 한 공사 현장에서 작업자 2명이 추락해 숨졌습니다. 강원 삼척에선 사고로 멈춰 있던 SUV를 탱크로리가 들이받아 20대 운전자가 숨지는 등 교통사고도 잇따랐습니다. 주말 사건사고 소식, 하준 기자가 정리했습니다. [\n브라우저가 video 태그를 지원하지 않습니다. 죄송하지만 다른 브라우저를 사용하여 주십시오.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "메가충청뉴스",
-        "YTN",
-        "연합뉴스TV"
-      ],
-      "related": [
-        {
-          "titleKo": "천안 반도체 공장 공사장서 노동자 2명 추락사…시흥 아파트 화재로 여고생 숨져",
-          "source": "메가충청뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fSERwU0FSSHNnMjBIWlVwSTByckVFXzZFbXJUTjlXN2VWZE03VjBIcERiYlI3Sk9NSEhqRU50TW9wa3dQcThuejlnQTVCU09RQzQ0cnRBcnJBUDI1VjFZVF9tOVRxbjVVZTg3NA?oc=5"
-        },
-        {
-          "titleKo": "충남 천안 공사장서 노동자 2명 숨져...한파에 화재 잇따라",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96X09PUWRrcS14ZWlWWFZVSjFQd1hIbHVHNE43b0NtbkRHX09tbVV3WlJobHU2MnQ1bWRMZXFKNVNnMEdrM0UyWTJhVUVNZUxEX3FQZDkzYVo3cnRvWWc?oc=5"
-        }
-      ],
-      "tag": "고층·건물",
-      "sourceOrig": "연합뉴스TV"
-    },
-    {
-      "title": "إخماد حريق في مبنى تجاري بكفار سابا دون إصابات",
-      "source": "쿨 알아랍",
-      "link": "https://www.kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A5%D8%AE%D9%85%D8%A7%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%83%D9%81%D8%A7%D8%B1-%D8%B3%D8%A7%D8%A8%D8%A7-%D8%AF%D9%88%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA/1135046",
-      "date": "2026-12-27T21:42:11.000Z",
-      "lang": "ar",
-      "titleKo": "크파르사바의 상업용 건물 화재 진압, 부상자 없음",
-      "url": "https://www.kul-alarab.com/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A5%D8%AE%D9%85%D8%A7%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A8%D9%83%D9%81%D8%A7%D8%B1-%D8%B3%D8%A7%D8%A8%D8%A7-%D8%AF%D9%88%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA/1135046",
-      "body": "كفار سابا: اندلع حريق في مبنى تجاري، وامتدت النيران إلى الطوابق الثاني والثالث والرابع، إضافة إلى منطقة السطح والعريشة. بيان صادر عن مكتب كايد ظاهر، الناطق الرسمي للإعلام العربي في سلطة الإطفاء\nوعملت طواقم الإطفاء والإنقاذ على إخماد الحريق، وأجرت عمليات تمشيط للتأكد من عدم وجود عالقين، كما عملت على تهوية المبنى.\nوانتهى الحادث من دون إصابات، فيما يجري التحقيق في أسباب اندلاع الحريق.",
-      "bodyKo": "크파르사바: 상업용 건물에서 화재가 발생했으며, 불길이 2층, 3층, 4층은 물론 옥상과 퍼골라 구역까지 번졌습니다. 소방청 아랍어 언론 대변인 카이드 자헤르 사무실 성명\n소방 및 구조대는 화재를 진압하고, 고립된 사람이 없는지 확인하기 위해 수색 작업을 실시했으며, 건물 환기 작업도 진행했습니다.\n사고는 부상자 없이 마무리되었으며 화재 원인은 조사 중입니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "쿨 알아랍"
-      ],
-      "related": [],
-      "tag": "고층·건물",
-      "sourceOrig": "كل العرب"
-    },
-    {
-      "title": "حريق في مبنى سكني وسط تورونتو ينقل 3 أطفال إلى المستشفى",
-      "source": "현미경 아래에서",
-      "link": "https://www.almjhar.com/news/1000854/%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%B3%D9%83%D9%86%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%B1%D9%88%D9%86%D8%AA%D9%88-%D9%8A%D9%86%D9%82%D9%84-3-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89",
-      "date": "2026-12-27T18:34:40.000Z",
-      "lang": "ar",
-      "titleKo": "토론토 중심가 아파트에서 불이 나 어린이 3명 병원으로 후송",
-      "url": "https://www.almjhar.com/news/1000854/%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%A8%D9%86%D9%89-%D8%B3%D9%83%D9%86%D9%8A-%D9%88%D8%B3%D8%B7-%D8%AA%D9%88%D8%B1%D9%88%D9%86%D8%AA%D9%88-%D9%8A%D9%86%D9%82%D9%84-3-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89",
-      "body": "حريق في مبنى سكني بتورونتو على شارع روزديل فالي أتى على شقة بالطابق الثالث ونقل ثلاثة أشخاص يعتقد أنهم أطفال إلى المستشفى، والسبب قيد التحقيق.\nفريق التحرير 27 كانون الأول 2026 - 21:34 4 ✓ نقل ثلاثة أشخاص يعتقد أنهم أطفال إلى المستشفى بإصابات غير مهددة للحياة إثر حريق في شقة بالطابق الثالث بمبنى سكني على شارع روزديل فالي وسط تورونتو مساء السبت. وقالت شرطة تورونتو إن الحريق لا يعتبر مشبوها والسبب قيد التحقيق.\nنُقل ثلاثة أشخاص يُعتقد أنهم من الأطفال إلى المستشفى بإصابات غير مهددة للحياة، إثر اندلاع حريق في مبنى سكني وسط مدينة تورونتو مساء السبت 26 ديسمبر، بحسب ما أعلنته خدمات الطوارئ في المدينة.\nوتلقت فرق الطوارئ بلاغاً بالحادث بعد الساعة 9:30 مساءً بقليل، قبل أن تتوجه إلى المبنى الواقع على شارع روزديل فالي (Rosedale Valley Road)، شرق شارع يونغ (Yonge Street)، وفق ما نقلته قناة CTV News.\nوقالت خدمات الإطفاء في تورونتو إنها عثرت لدى وصولها على شقة في الطابق الثالث مشتعلة بالكامل، فيما أظهرت صور أرسلها أحد المشاهدين إلى CP24 ألسنة اللهب تخرج من شرفة في المبنى في تلك الأثناء.",
-      "bodyKo": "로즈데일 밸리 로드에 위치한 토론토 아파트에서 화재가 발생해 3층 아파트가 전소됐고, 어린이로 추정되는 3명이 병원으로 후송됐으며 원인은 조사 중이다.\n편집팀 2026년 12월 27일 - 21:34 4 ✓ 토요일 저녁 토론토 중심부 로즈데일 밸리 스트리트에 있는 한 아파트 건물 3층에서 화재가 발생해 어린이로 추정되는 3명이 생명에는 지장이 없는 부상을 입고 병원으로 이송되었습니다. 토론토 경찰은 화재가 의심스러운 것으로 간주되지 않으며 원인을 조사 중이라고 밝혔습니다.\n토론토 시 응급 서비스에 따르면 12월 26일 토요일 저녁 토론토 시내의 한 아파트 건물에서 화재가 발생해 어린이로 추정되는 3명이 생명에는 지장이 없는 부상을 입고 병원으로 이송됐다.\nCTV 뉴스에 따르면 긴급 구조팀은 오후 9시 30분 직후 영 스트리트(Yonge Street) 동쪽 로즈데일 밸리 로드(Rosedale Valley Road)에 위치한 건물로 향하기 전 사고 보고를 받았습니다.\n토론토 소방서는 도착하자마자 3층에 있는 한 아파트에 완전히 불이 붙은 것을 발견했다고 밝혔습니다. 한 시청자가 CP24에 보낸 사진에는 당시 건물 발코니에서 불꽃이 솟아오르는 모습이 담겨 있었습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "현미경 아래에서"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "تحت المجهر"
-    },
-    {
-      "title": "강원 영월 공장 부속시설 화재…2층 컨테이너 건물 전소",
-      "source": "국제뉴스",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793875",
-      "date": "2026-12-27T17:18:53.000Z",
-      "lang": "ko",
-      "titleKo": "강원 영월 공장 부속시설 화재…2층 컨테이너 건물 전소",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793875",
-      "body": "(영월=국제뉴스) 최옥현 기자 = 강원 영월군 북면 마차리의 한 공장 부속시설이 27일 화재로 전소됐다. 인명피해는 없었다.소방당국에 따르면 오후 2시 34분께 시작된 불은 약 1시간 27분 만인 오후 4시 1분께 꺼졌다.해당 시설은 2층짜리 컨테이너 건물로 1층에는 장비창고가, 2층에는 탈의실이 있었다.소방당국은 재산피해 규모와 정확한 발화 원인을 조사 중이다.",
-      "bodyKo": "(영월=국제뉴스) 최옥현 기자 = 강원 영월군 북면 마차리의 한 공장 부속시설이 27일 화재로 전소됐다. 인명피해는 없었다.소방당국에 따르면 오후 2시 34분께 시작된 불은 약 1시간 27분 만인 오후 4시 1분께 꺼졌다.해당 시설은 2층짜리 컨테이너 건물로 1층에는 장비창고가, 2층에는 탈의실이 있었다.소방당국은 재산피해 규모와 정확한 발화 원인을 조사 중이다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "국제뉴스"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "국제뉴스"
-    },
-    {
-      "title": "الدفاع المدني يخمد حريقا في مستودعات متجاورة بحي الفيصلية بالرياض",
-      "source": "알웨암 신문",
-      "link": "https://www.alweeam.com.sa/1307108/2026/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%AE%D9%85%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82%D8%A7-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9%D8%A7%D8%AA-%D9%85/",
-      "date": "2026-12-27T12:18:30.000Z",
-      "lang": "ar",
-      "titleKo": "민방위대가 리야드 알 파이살리아 인근 창고에서 발생한 화재를 진압하고 있습니다.",
-      "url": "https://www.alweeam.com.sa/1307108/2026/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%AE%D9%85%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82%D8%A7-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%88%D8%AF%D8%B9%D8%A7%D8%AA-%D9%85/",
-      "body": "سيطرت فرق الدفاع المدني في منطقة الرياض على حريق اندلع داخل عدد من المستودعات المتجاورة في حي الفيصلية، دون أن يسفر عن وقوع أي إصابات.",
-      "bodyKo": "리야드 지역의 민방위팀은 알 파이살리아 인근의 여러 창고 내부에서 발생한 화재를 진압했으며, 인명 피해는 발생하지 않았습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "알웨암 신문"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "صحيفة الوئام"
-    },
-    {
-      "title": "인천시, 공공건축 공사비 기준 마련·화재안전 관리 논의",
-      "source": "오늘경제",
-      "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823108",
-      "date": "2026-12-27T12:10:19.000Z",
-      "lang": "ko",
-      "titleKo": "인천시, 공공건축 공사비 기준 마련·화재안전 관리 논의",
-      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=823108",
-      "body": "인천시가 공공건축사업 공사비 가이드라인 마련과 공장·창고 화재안전 관리 등 주요 건축행정 현안을 논의했다.27일 인천시에 따르면 지난 24일 옹진군청에서 열린 올",
-      "bodyKo": "인천시가 공공건축사업 공사비 가이드라인 마련과 공장·창고 화재안전 관리 등 주요 건축행정 현안을 논의했다.27일 인천시에 따르면 지난 24일 옹진군청에서 열린 올",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "오늘경제"
-      ],
-      "related": [],
-      "tag": "기타",
-      "sourceOrig": "오늘경제"
-    },
-    {
-      "title": "삼성화재, 왕빈 없이 우리카드 제압…SOOP은 현대건설에 역전승(종합)",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uaEplLUJYYW5fQzVxdEVyaUsteklPbkw0X3lrbEJGYno3WGEzTWtKV1BlVDlONlh2YXBRaE5SbmtoODhDRnU0Xzl6c2Z4d2M4MzkxS0FpVWY2M3gyTTJRVdIBeEFVX3lxTE02Z1JjdkZFQmdzbF9LY3Q0SGZ1TU50MW9KZ3Bob2JNcms5T2JSTUVySkV5QTVTcTFVck83RnFWcGVXU2FNdFRJc2FWMTFPM282aE5ZZnlkYXplMUR2TzZ5dFljUmhfcGlCM0pwWi0zZGt5dDU2VEN3SQ?oc=5",
-      "date": "2026-12-27T09:47:32.000Z",
-      "lang": "ko",
-      "titleKo": "삼성화재, 왕빈 없이 우리카드 제압…SOOP은 현대건설에 역전승(종합)",
-      "count": 1,
-      "sources": [
-        "뉴시스"
-      ],
-      "related": [],
-      "tag": "기타",
-      "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간 폐기물 만 29건",
-      "source": "위클리오늘",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5naHJ5X2RrNUZlNFhWb093YWVpMGplZnJzcERkekhlSjJoREw1eTNlVmhqYS0ycUFGN3dtWVdacmMwd1JjY2d4aWdDMklTdFlkRm9KWWJEWjF5czdUN1o3OWVBM2dwRnl2NlhzUDBB?oc=5",
-      "date": "2026-12-27T08:00:53.000Z",
-      "lang": "ko",
-      "titleKo": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간 폐기물 만 29건",
-      "count": 1,
-      "sources": [
-        "위클리오늘"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "위클리오늘"
-    },
-    {
-      "title": "النفط العراقية تنفي وقوع حريق بمصفى بيجي وتخمد حريقاً عرضياً بأنبوب ناقل",
-      "source": "스포츠 스타디움",
-      "link": "https://www.alestad.com/192252/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D9%8A-%D9%88%D9%82%D9%88%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%85%D8%B5%D9%81%D9%89-%D8%A8%D9%8A/",
-      "date": "2026-12-27T06:33:48.000Z",
-      "lang": "ar",
-      "titleKo": "이라크 국영 석유공사, 바이지 정유소 화재 발생 부인 및 송유관 우발적 화재 진압",
-      "url": "https://www.alestad.com/192252/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D9%86%D9%81%D9%8A-%D9%88%D9%82%D9%88%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%85%D8%B5%D9%81%D9%89-%D8%A8%D9%8A/",
-      "body": "نفت وزارة النفط العراقية اليوم، السبت، حدوث حريق داخل مصفى بيجي، مؤكدةً أن الحريق كان عرضيًا نتيجة أعمال الصيانة في أحد الأنابيب الناقلة للنفط من حقل عجيل إلى…\nوأوضحت الوزارة في بيان لوكالة الأنباء العراقية (واع) أن الحريق وقع خارج مجال المصفى ولم يؤثر على العمليات داخله.\nوأكدت عدم تسجيل أي إصابات بشرية أو أضرار في المعدّات، مشيرةً إلى أن الفرق الفنية تمكنت من السيطرة على الحريق بشكل كامل.",
-      "bodyKo": "이라크 석유부는 오늘 토요일 바이지 정유소 내에서 화재가 발생했다는 사실을 부인하며, 아질 유전에서...까지 석유를 운송하는 파이프라인 중 하나에서 정비 작업으로 인해 우발적으로 화재가 발생했다고 확인했습니다.\n이라크 통신(INA)에 발표한 성명에서 석유부는 화재가 정유소 외부에서 발생했으며 내부 운영에는 영향을 미치지 않았다고 밝혔습니다.\n인명 피해나 장비 피해는 없었으며, 기술팀이 화재를 완전히 진압했다고 확인했습니다.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "아랍에미리트의 목소리",
-        "스포츠 스타디움",
-        "알야움 알사비"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 국영 석유공사가 바이지 정유공장 화재 논란을 종식시키고 송유관 중 한 곳의 화재를 진압했다고 발표했습니다.",
-          "source": "아랍에미리트의 목소리",
-          "link": "https://www.voiceofemirates.com/business/2026/12/27/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B5/"
-        },
-        {
-          "titleKo": "'이라크 국영 석유공사'는 바이지 정유공장 내 화재 발생을 부인하고 송유관 중 하나에서 우발적인 화재가 발생했다고 밝혔습니다.",
-          "source": "알야움 알사비",
-          "link": "https://www.youm7.com/story/2026/12/27/%C2%AB%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9%C2%BB-%D8%AA%D9%86%D9%81%D9%89-%D9%88%D9%82%D9%88%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D8%B5%D9%81%D9%89-%D8%A8%D9%8A%D8%AC%D9%89-%D9%88%D8%AA%D8%AE%D9%85%D8%AF-%D8%AD%D8%B1%D9%8A%D9%82%D8%A7/7669877"
-        }
-      ],
-      "tag": "공장·플랜트",
-      "sourceOrig": "الاستاد الرياضي"
-    },
-    {
-      "title": "وزارة النفط تنفي وقوع حادث حريق داخل مصفى بيجي",
-      "source": "하다 알야움",
-      "link": "https://hathalyoum.net/articles/4290246",
-      "date": "2026-12-27T06:33:48.000Z",
-      "lang": "ar",
-      "titleKo": "석유부는 바이지 정유공장 내부에서 화재가 발생했다는 사실을 부인했다.",
-      "url": "https://hathalyoum.net/articles/4290246",
-      "body": "وزارة النفط تنفي وقوع حادث حريق داخل مصفى بيجي...",
-      "bodyKo": "석유부, 바이지 정유공장 화재사고 부인…",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "하다 알야움"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "هذا اليوم"
-    },
-    {
-      "title": "오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
-      "source": "경기종합뉴스",
-      "link": "https://www.ggoverallnews.co.kr/news/articleView.html?idxno=144787",
-      "date": "2026-12-27T02:48:32.000Z",
-      "lang": "ko",
-      "titleKo": "오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
-      "url": "https://www.ggoverallnews.co.kr/news/articleView.html?idxno=144787",
-      "body": "오세훈 서울시장은 25일 오후 4시 28분께 송파구 삼전동 다세대주택에서 발생한 화재와 관련해 가용 인력과 장비를 총동원해 인명구조와 화재 진압에 총력을 다할 것을 긴급 지시했다. 현재까지 파악된 거주자는 총 23명으로, 이 중 21명이 구조됐으며 2명은 외출 중인 것으로 확인됐다. 구조된 21명 중 2명은 병원으로 이송됐으며, 나머지 주민 중 일부는 삼전동 주민센터로 대피했다. 서울시는 추가 병원 이송 현황 등을 실시간으로 파악하고 있다. 오 시장은 “고립된 주민이 없도록 수색을 철저히 하고, 현장에 투입된 소방대원의 안전에도 각\n아울러 “송파구와 협력해 화재로 거처를 잃은 주민들이 추운 겨울밤을 걱정 없이 보낼 수 있도록 임시거처와 구호물품을 신속히 지원하고, 피해 주민들의 상황에 맞춰 주거와 생활 안정을 위한 후속 지원방안도 세심하게 살펴달라”고 강조했다.\n서울시는 송파구와 협력해 잠실동 179번지 소재 에이플러스모텔을 임시숙소로 확보했으며, 피해 주민들의 불편을 최소화하기 위한 긴급구호에 나서고 있다.",
-      "bodyKo": "오세훈 서울시장은 25일 오후 4시 28분께 송파구 삼전동 다세대주택에서 발생한 화재와 관련해 가용 인력과 장비를 총동원해 인명구조와 화재 진압에 총력을 다할 것을 긴급 지시했다. 현재까지 파악된 거주자는 총 23명으로, 이 중 21명이 구조됐으며 2명은 외출 중인 것으로 확인됐다. 구조된 21명 중 2명은 병원으로 이송됐으며, 나머지 주민 중 일부는 삼전동 주민센터로 대피했다. 서울시는 추가 병원 이송 현황 등을 실시간으로 파악하고 있다. 오 시장은 “고립된 주민이 없도록 수색을 철저히 하고, 현장에 투입된 소방대원의 안전에도 각\n아울러 “송파구와 협력해 화재로 거처를 잃은 주민들이 추운 겨울밤을 걱정 없이 보낼 수 있도록 임시거처와 구호물품을 신속히 지원하고, 피해 주민들의 상황에 맞춰 주거와 생활 안정을 위한 후속 지원방안도 세심하게 살펴달라”고 강조했다.\n서울시는 송파구와 협력해 잠실동 179번지 소재 에이플러스모텔을 임시숙소로 확보했으며, 피해 주민들의 불편을 최소화하기 위한 긴급구호에 나서고 있다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "경기종합뉴스"
-      ],
-      "related": [],
-      "tag": "시장·상가",
-      "sourceOrig": "경기종합뉴스"
-    },
-    {
-      "title": "구미소방서, LG이노텍 구미2공장 겨울철 화재 예방 현장지도",
-      "source": "경북도민일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kVm5XZnFQSXI1QUZDMEJ3ZUlVQ29TNnVwcU1xU3NwaHgzRFhHdjV3a3pnRXFXR1RDTFdmOFJfQlJrY1J2S1hCTWxKelFRVV9TQksyaXpRTG1fTmVMQlo4aTZkMVRrc0QtMUE?oc=5",
-      "date": "2026-12-26T23:50:24.000Z",
-      "lang": "ko",
-      "titleKo": "구미소방서, LG이노텍 구미2공장 겨울철 화재 예방 현장지도",
-      "count": 1,
-      "sources": [
-        "경북도민일보"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "경북도민일보"
-    },
-    {
-      "title": "حريق مبنى سكني في هيميت بكاليفورنيا صباح عيد الميلاد ينزح عائلات",
-      "source": "현미경 아래에서",
-      "link": "https://www.almjhar.com/news/1000725/%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%A8%D9%86%D9%89-%D8%B3%D9%83%D9%86%D9%8A-%D9%81%D9%8A-%D9%87%D9%8A%D9%85%D9%8A%D8%AA-%D8%A8%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%8A%D9%86%D8%B2%D8%AD-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA",
-      "date": "2026-12-26T14:34:34.000Z",
-      "lang": "ar",
-      "titleKo": "크리스마스 아침 캘리포니아주 헤밋의 주거용 건물 화재로 가족들이 대피했습니다.",
-      "url": "https://www.almjhar.com/news/1000725/%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%A8%D9%86%D9%89-%D8%B3%D9%83%D9%86%D9%8A-%D9%81%D9%8A-%D9%87%D9%8A%D9%85%D9%8A%D8%AA-%D8%A8%D9%83%D8%A7%D9%84%D9%8A%D9%81%D9%88%D8%B1%D9%86%D9%8A%D8%A7-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%8A%D9%86%D8%B2%D8%AD-%D8%B9%D8%A7%D8%A6%D9%84%D8%A7%D8%AA",
-      "body": "استجابت فرق إطفاء مقاطعة ريفرسايد الساعة 7:54 صباح عيد الميلاد لبلاغ حريق مبنى سكني في هيميت بشارع فالي فيو درايف، ولم تُعلن الأسباب أو حجم الأضرار.\nفريق التحرير 26 كانون الأول 2026 - 17:34 3 ✓ اندلع حريق في مبنى سكني بشارع فالي فيو درايف في مدينة هيميت بمقاطعة ريفرسايد صباح يوم عيد الميلاد، ما أدى إلى إخلاء عدد من العائلات ونزوحها، فيما لم تتضح الأسباب ولا حجم الأضرار بعد.\nشهدت مدينة هيميت (Hemet) في مقاطعة ريفرسايد بولاية كاليفورنيا حريقاً اندلع في مبنى سكني صباح الجمعة 25 ديسمبر 2026، ما أدى إلى إخلاء عدد من العائلات ونزوحها في صبيحة يوم عيد الميلاد.\nوذكرت إدارة الإطفاء في مقاطعة ريفرسايد (Riverside County Fire Department) أن البلاغ عن الحريق ورد إلى الفرق عند الساعة 7:54 صباح الجمعة، وحدد موقعه في المربع السكني 200 بشارع «فالي فيو درايف» (Valley View Drive).\nوساندت الطواقم فرق إطفاء المدينة بالمعدات والدعم المشترك بهدف السيطرة على النيران، بينما حُذّر السكان من احتمال مشاهدتهم سحب دخان في المناطق المحيطة.",
-      "bodyKo": "리버사이드 카운티 소방대는 성탄절 오전 7시 54분에 헤밋의 밸리뷰 드라이브에 있는 주거용 건물 화재 신고에 출동했으며, 화재 원인이나 피해 규모는 아직 밝혀지지 않았습니다.\n편집팀 2026년 12월 26일 - 17:34 3 ✓ 크리스마스 아침, 리버사이드 카운티 헤밋시 밸리뷰 드라이브의 한 주거용 건물에서 화재가 발생하여 여러 가구가 대피하고 이재민이 되었습니다. 화재 원인과 피해 규모는 아직 밝혀지지 않았습니다.\n2020년 12월 25일 금요일 아침, 캘리포니아주 리버사이드 카운티의 헤밋시에서 주거용 건물에 화재가 발생하여 여러 가구가 대피하고 크리스마스 아침에 이재민이 되었습니다.\n리버사이드 카운티 소방서(Riverside County Fire Department)는 금요일 오전 7시 54분에 소방대에 화재 신고가 접수되었으며, 화재 발생 장소가 밸리 뷰 드라이브(Valley View Drive) 200블록으로 확인되었다고 밝혔습니다.\n소방대원들은 화재를 진압하기 위해 장비와 공동 지원으로 시 소방서를 지원했으며, 주민들은 주변 지역에서 연기 구름을 볼 수 있다는 경고를 받았습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "현미경 아래에서"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "تحت المجهر"
-    },
-    {
-      "title": "시흥도시공사, 공영주차장에 AI 화재감지 시스템 도입",
-      "source": "광교신문",
-      "link": "http://www.yitoday.com/news/articleView.html?idxno=588062",
-      "date": "2026-12-26T11:37:06.000Z",
-      "lang": "ko",
-      "titleKo": "시흥도시공사, 공영주차장에 AI 화재감지 시스템 도입",
-      "url": "http://www.yitoday.com/news/articleView.html?idxno=588062",
-      "body": "[경기시사투데이] 시흥도시공사는 소래초·배곧광장 공영주차장 내 전기차 충전구역에 인공지능 화재감지 시스템을 도입하고 지난 22일 시연을 통해 연기와 불꽃 감지 기능의 정상 작동을 확인했다고 밝혔다.이번 시스템은 기존 폐쇄회로텔레비전 11대의 영상을 AI가 실시간으로 분석해 화재 징후를 감지하는 방식이다.연기나 불꽃이 포착되면 감지 카메라와 위치, 발생 시간, 현장 이미지가 포함된 알림이 경보음과 함께 통합관제센터에 전달된다.별도의 카메라 설치 없이 기존 CCTV를 활용해 구축 비용과 운영 효율성을 높인 것이 특징이다.공사는 최근 전",
-      "bodyKo": "[경기시사투데이] 시흥도시공사는 소래초·배곧광장 공영주차장 내 전기차 충전구역에 인공지능 화재감지 시스템을 도입하고 지난 22일 시연을 통해 연기와 불꽃 감지 기능의 정상 작동을 확인했다고 밝혔다.이번 시스템은 기존 폐쇄회로텔레비전 11대의 영상을 AI가 실시간으로 분석해 화재 징후를 감지하는 방식이다.연기나 불꽃이 포착되면 감지 카메라와 위치, 발생 시간, 현장 이미지가 포함된 알림이 경보음과 함께 통합관제센터에 전달된다.별도의 카메라 설치 없이 기존 CCTV를 활용해 구축 비용과 운영 효율성을 높인 것이 특징이다.공사는 최근 전",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "광교신문"
-      ],
-      "related": [],
-      "tag": "기타",
-      "sourceOrig": "광교신문"
-    },
-    {
-      "title": "حريق دراجة كهربائية في مبنى سكني بمنطقة Moss Park في Toronto دون تسجيل إصابات",
-      "source": "arabcanadanews.ca",
-      "link": "https://arabcanadanews.ca/article/hryk-drag-khrbayy-fy-mbn-skny-bmntk-moss-park-fy-toronto-don-tsgyl-asabat",
-      "date": "2026-12-25T17:54:22.000Z",
-      "lang": "ar",
-      "titleKo": "토론토 모스파크 지역 한 아파트에서 전기자전거 화재가 발생했으나 인명피해는 없는 것으로 알려졌다.",
-      "url": "https://arabcanadanews.ca/article/hryk-drag-khrbayy-fy-mbn-skny-bmntk-moss-park-fy-toronto-don-tsgyl-asabat",
-      "body": "اندلع حريق دراجة كهربائية في مبنى سكني بمنطقة Moss Park في Toronto دون تسجيل إصابات، بسبب بطارية الليثيوم، مع إجراءات أمان جديدة في Ontario.\nلم تُسجّل أي إصابات إثر اندلاع حريق في مبنى سكني شاهق بمنطقة Moss Park في مدينة Toronto، مساء الخميس 24 ديسمبر 2026، بعدما اشتبهت الشرطة في أن بطارية دراجة كهربائية تسببت في اشتعال النيران داخل العقار الواقع عند 285 Shuter Street؛ واستدعى الحادث استجابة فرق الطوارئ لحريق صُنّف من درجتين، وفق المعلومات المعلنة.\nتفاصيل حريق دراجة كهربائية في Moss Park تلقت Toronto Paramedics بلاغًا عن حريق سكني في المبنى الكائن عند 285 Shuter Street، قرابة الساعة 11:49 مساءً يوم الخميس، وأفادت خدمات الإسعاف بأنه لم ترد تقارير عن وقوع إصابات نتيجة الحادث، بينما جرى التعامل معه باعتباره حريقًا من درجتين في مبنى سكني مرتفع.\nوقالت الشرطة إن التحقيقات الأولية تشير إلى احتمال أن تكون بطارية دراجة كهربائية وراء اندلاع الحريق، مضيفة أن الواقعة &laquo;لا تحمل طابعًا جنائيًا&raquo;، وهو ما يعني أن المعلومات المعلنة حتى الآن لا تشير إلى الاشتباه في فعل إجرامي متعمد.",
-      "bodyKo": "토론토 모스파크(Moss Park) 지역의 한 아파트 건물에서 전기자전거 화재가 발생했는데, 리튬 배터리로 인해 부상자는 보고되지 않았으며 온타리오주에서는 새로운 안전 조치가 시행됐다.\n2026년 12월 24일 목요일 저녁 토론토 모스 파크 지역의 고층 주거용 건물에서 화재가 발생한 후 부상자는 보고되지 않았습니다. 경찰은 285 Shuter Street에 위치한 건물 내부에서 전기 자전거 배터리로 인해 화재가 발생한 것으로 의심했습니다. 발표된 정보에 따르면 사고로 인해 긴급 팀이 2도 화재에 대응해야 했습니다.\nMoss Park의 전기 자전거 화재 세부 사항 토론토 구급대원은 오후 11시 49분경 285 Shuter Street에 있는 건물에서 주거용 화재에 대한 보고를 받았습니다. 목요일. 구급차 서비스는 이번 사고로 인한 부상자는 보고되지 않았으며, 고층 주거용 건물에서 2층 화재가 발생해 치료를 받고 있다고 밝혔습니다.\n경찰은 예비 조사 결과 화재 발생의 배후에 전기자전거 배터리가 있었던 것으로 보인다며 이번 사건은 “범죄 성격은 없다”고 밝혔다. 지금까지 발표된 정보로는 고의적인 범죄 행위가 의심되는 부분은 없다는 뜻이다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "arabcanadanews.ca"
-      ],
-      "related": [],
-      "tag": "전기·배터리",
-      "sourceOrig": "arabcanadanews.ca"
-    },
-    {
-      "title": "송파구 빌라 화재 2시간 만에 완진…“이재민 숙소 마련”",
-      "source": "헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qQmhFWFNyVzVJbUdsVEFFalg5cmRxck1sTHVWbjFkYnplYkRQNU9tSkR3bFhhOU83YTVqOTZsOUtCaEVJZFlfbjRhdzFvM2I3czdXVHpn?oc=5",
-      "date": "2026-12-25T09:46:45.000Z",
-      "lang": "ko",
-      "titleKo": "송파구 빌라 화재 2시간 만에 완진…“이재민 숙소 마련”",
-      "count": 1,
-      "sources": [
-        "헤럴드경제"
-      ],
-      "related": [],
-      "tag": "숙소·창고",
-      "sourceOrig": "헤럴드경제"
-    },
-    {
-      "title": "무심코 종량제 봉투에 버린 보조배터리·무선 이어폰…쓰레기차 화재 속출",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02N3BmTnFzRENaVFprTjJoTmZQUHFycjRMdTBTbS1PdWsyOGFVdnUwNFJOUk5HZ1JwdDhhal9pcXBBMzltMEFBd016ZU02dGx0ZFJTSmpkMGd6ZWotQjB5Tl9xd3dScmg1eUZWYw?oc=5",
-      "date": "2026-12-25T09:42:00.000Z",
-      "lang": "ko",
-      "titleKo": "무심코 종량제 봉투에 버린 보조배터리·무선 이어폰…쓰레기차 화재 속출",
-      "count": 1,
-      "sources": [
-        "한겨레"
-      ],
-      "related": [],
-      "tag": "전기·배터리",
-      "sourceOrig": "한겨레"
-    },
-    {
-      "title": "اندلاع حريق بمصنع بلاستيك بالمحلة والدفع بـ4سيارات حريق",
-      "source": "사다 알-발라드",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fY0QzM19iU1NuRkNLQnprNTdyYktFRWpxSVFuQnZBeGhJXzZDQURXSXBqLUhWSkpxU3A2RHRLdVZZbVQyNU5j?oc=5",
-      "date": "2026-12-25T07:05:00.000Z",
-      "lang": "ar",
-      "titleKo": "마할라의 플라스틱 공장에서 화재가 발생하여 소방차 4대가 출동했습니다.",
-      "count": 1,
-      "sources": [
-        "사다 알-발라드"
-      ],
-      "related": [],
-      "tag": "공장·플랜트",
-      "sourceOrig": "صدى البلد"
-    },
-    {
-      "title": "미 법원 니콜라 관재인 손들어…LG 배터리 화재 증거개시 승인",
-      "source": "센머니",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KTkxSc3ZpTDZWd0YtcktuSFR1aVZNb1E3N2RtTkdUQVNpNWVkNnJxM0wtdFBXQnYtcV9FZUNvYm1pZVZldFJKVUlIMXZtWGJmTjhncmRxTXdtNkRXSTg4WnN6MnpGckJLV0JSNg?oc=5",
-      "date": "2026-12-25T00:20:00.000Z",
-      "lang": "ko",
-      "titleKo": "미 법원 니콜라 관재인 손들어…LG 배터리 화재 증거개시 승인",
-      "count": 1,
-      "sources": [
-        "센머니"
-      ],
-      "related": [],
-      "tag": "전기·배터리",
-      "sourceOrig": "센머니"
     }
   ]
 }
