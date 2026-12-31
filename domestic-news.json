@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-30T01:49:49.265Z",
+  "generatedAt": "2026-12-31T01:36:13.425Z",
   "query": "(질병 OR 전염병 OR 감염병 OR 사고 OR 의료 OR 의학) when:2d",
   "items": [
     {
-      "title": "[동정]질병관리청장 표창 수상",
-      "source": "병원신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rTm9FR29BQlNYanh0R0JydmxqY2xMVFZkcmdUOV9sYjV1TFRzYVcycnRlUW9uMkFSNElPd2NiT19aYmxHUmR6VkwzT1NVNFNWenB3MnY0d1lteGJ3NWxDX090b3dfQTF2UWc?oc=5",
-      "date": "2026-12-30T00:37:14.000Z",
-      "summary": "병원신문"
-    },
-    {
-      "title": "음주운전 사고 절반은 금∼일요일…밤 8∼12시 집중",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2YnY2Vnphank0ZDNJQk54WlRhcnBTclY1aVp2RHRWT25xVDJ3cWZhUjlIZzBVMW8wUk5QWkVldHdscVlxV250akVUWFI4NzNwT0kyVlBXb0o0dWPSAWBBVV95cUxOdHRTMUg5Z3ZOdkdDbXd2LXgzTTl6dDVISVhPMkFNZkFsSWs5QVhZb0NXMXJFci1iVkstLUltMS1COVh1SWhoVEpQaHVaWFlfZnloWlNBVW85VWpnQnJKeG8?oc=5",
-      "date": "2026-12-30T00:58:37.000Z",
-      "summary": "연합뉴스"
-    },
-    {
-      "title": "통합돌봄, 방문진료·재택의료 통합…'방문 복약지도' 체계 구축",
-      "source": "데일리팜",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aUzlwNWtnMGdxa2d1bnRwU2FCMUN5eTloTzdRcjB0UnhCRXhUMmQ5Y1BNLVZpbldrYUg0aGVyQW1DeUxUenhwMXlwd1JGSTctTjFFelln?oc=5",
-      "date": "2026-12-29T23:25:42.000Z",
-      "summary": "데일리팜"
-    },
-    {
-      "title": "“한 곳 뚫리면 안전망 흔들”… 김미희 간호사 질병청장 표창",
-      "source": "간호사신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Ta280eTQzdGNURGF1MzRDbDYtVHRzZ0p5V2djTXlObWF6SGE1VmdWR1FaSkhwT2M4WnY2NTJ2dUdteFpaSkxqbVh5NlNkMkJOTVE0aWFYRThNYVpyU21fX19jNkxtM1Awa29KSTlB?oc=5",
-      "date": "2026-12-30T00:49:01.000Z",
-      "summary": "간호사신문"
-    },
-    {
-      "title": "전남의사회, '공동이용탕전실 개선안' 반발",
-      "source": "의학신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03dllBODBTWjNtNnh5U2cwMC1SWWlaSXppVUlvaUlmMUFzQ0NiWUFJUjZ4d0RtLU1HX052cXd0RlJnSWtMdEdaTWVTc2JBeWQzdlBrd3BJX250VmRCZVFyQ2d2cEd0MHVHY1E?oc=5",
-      "date": "2026-12-30T00:07:39.000Z",
-      "summary": "의학신문"
-    },
-    {
-      "title": "내년부터 건강검진 통합…노인 의료급여 수급자도 동일 검진",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MjM0U3UwZVkxQ3dGbmlPX1kza3FyRjVDU2I5alE1MkVhUldoelhGcUo1NE5wQWJKcDliT281LXd3ZU5SdEEwY1hieVVUb1B6Q2J5WUctSURya1E?oc=5",
-      "date": "2026-12-29T21:02:32.000Z",
-      "summary": "KBS 뉴스"
-    },
-    {
-      "title": "인천시, 화학사고 대비체계 유공 기관표창··· 올해 장관상 3관왕",
-      "source": "인천투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Icm4tN0dxX042NWRpZHdfV3UxWTE3c3I4WkRqMmEtZEVYdUg4dkFKZXlSR3JOTVRhOS1Qa2hmSUV0ZkRlZWpkemlJSUNFZl9qVDMyeUlnOXhfdDR4MEdhajdRRWxOX2pEanloTVk1eFc?oc=5",
-      "date": "2026-12-30T00:52:06.000Z",
-      "summary": "인천투데이"
-    },
-    {
-      "title": "인천시약, 기업 사회공헌과 약료서비스 연계…보건의료 ESG 모델 구축",
-      "source": "약사공론",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwSlRtLUNUMFdjSzc1ZzRnWWhYN08zNW12d0xxcWlNX1pURmtTSUtWS0t6YUZtSVZYSDEyZk9mREN5WHFkMGM1UkZGNksxazZLQW1CbDNLTmotZTk2Mko5N29rQXVfSEZaSHc2Rg?oc=5",
-      "date": "2026-12-29T23:04:39.000Z",
-      "summary": "약사공론"
-    },
-    {
-      "title": "화학물질 통 열다 '펑'‥폭발사고로 3명 사상",
+      "title": "MS AI 수장 \"내년에 통제불능 사고 벌어질 것\"",
       "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Sal9tcVhyZTR4d19EVE5BTHl2SnBVMURjQkpwNHkya0VRVGNDQmR2b2gtOGYyMlZLZW1xU2xDcjcxZ3BqTkJCVU84VVV3bFRGMG8tdjM4LWE3Rl96ZlNZeFZFaTFlLUUzOUVlck8xTnF4Vi1LdFdZZktLUdIBe0FVX3lxTFBURjlPWjI3aEJmQ2ZleU5fc21MTGMzWTBzaGhXUEV0cmxMSGRTd2dwUjBwZXRJRm9sVC1nLXltYzdUaGJ6aTJVV0VtcmcySnpwME1YSEZMVWtFSmJiM1Q5ejhZUXRTd3ZKNjZxcDl4LXpzaDBOcks0OGk3WQ?oc=5",
-      "date": "2026-12-29T21:49:21.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQWhhdGxTMTlubnh1UjZlaDlIVnd2RnpobTF4OWxUcURpbzlaSjNvWVhnQVNuNC1NRWQ0eEU0Ukt2aGJhMXNZWGxfMjRGMkFUQ2MxTXdLVHliVldiQ0ljYmNGTVVzYkdaLUdQUXJFYjZ5UmltV0HSAXZBVV95cUxOYmNEN1ZtQ1pwMHc0dXF5ZXMxcGNMbXlua2ZBaTlZU1RWWUp2SjNKV015RUJGeGxsWXpwcnhuUk1WNDBOQXIybmd6ZkVHWTUwTzJSMlNRR0ZWbzdFNnZZZWdUT0xQN2tCc2J1QUppeGN3VncyY1BR?oc=5",
+      "date": "2026-12-31T00:11:15.000Z",
       "summary": "MBC 뉴스"
     },
     {
-      "title": "남동구, 퇴원부터 지역 정착까지…재가 의료급여 지원 강화",
-      "source": "미디어생활",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGVU1XSGd4WFQwSEtyZ2w5SnNRRWNpaU0yTHFOaTJoMU92ckV2LWFLb1N0aHhtM2V3YlRDd1dxRWMwX080SWhOdTVaMWFEYWNBQzFROFI4bm5uNlFoRFRYOXByUElsQ3l2cFlWWGZPQQ?oc=5",
-      "date": "2026-12-30T01:30:43.000Z",
-      "summary": "미디어생활"
+      "title": "질병청, 차세대 결핵 진단기술 개발 위해 남아공과 공동연구",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zemh4V3dDT0VnOUR0dDNMaGpIQ1JfREhaUjNSMjVlTXdxN1Rha1pjV2tzVk5MSlhwNTMyWUtzNWVzT1VZZ3l3dHhQdF9GcmNSR180dDBwNmlvSDTSAWBBVV95cUxPaFF0cnIwdDhySk5qV1pCVFd5Q3RJZVlCckgwZUxEa21DbV92SHZxZ0NZUkplMlY1aTREeUlCS1pIWU5CWGFnRU8zX2F2WnJZbElYU3BrRFREaDhwRGY3M3Y?oc=5",
+      "date": "2026-12-31T00:27:48.000Z",
+      "summary": "연합뉴스"
     },
     {
-      "title": "[사건사고] 미국 대입서도 AI 커닝…서소문 고가 붕괴는 ’인재’",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xMkM5eDJaLXJQOWsyRjZBbFlVeXlGWVlaeDBKZ282c1JjUEM0eVZZWFJaZXNDQWpzYVRmNHBJVmpUR01nZlpQVEtKSUVtWF9Obk9tcHRWZEpwYWxYcWNLcEEzZ1I2OFk?oc=5",
-      "date": "2026-12-30T00:10:00.000Z",
-      "summary": "연합뉴스TV"
+      "title": "질병관리청 신임 차장에 장호연 기획조정관",
+      "source": "히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mVy1KZHZlaEdYS3RsZ0VNeGplWHdBZ3loYkhiZzZGd21hbGlYZ3JIODd3ZFB3MXBhczJwX1k1TUNQR2RDT0JmQjBKdzgtZU1rRlAtdS1KN3NwS0lpMW52VnpuWkllN0tGY0ZR?oc=5",
+      "date": "2026-12-31T00:57:05.000Z",
+      "summary": "히트뉴스"
     },
     {
-      "title": "진도 선박사고 유출된 기름, 제주도 해안가 대규모 유입...긴급 방제",
-      "source": "헤드라인제주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZGlZOEpGQkJCOHJNM0Y2d1VMeWl2NXVsWnplaTlaMXBGeUtZSmtxbGZxNmtBczNCRW4wN2I3V2lIdHM0QmFobHMwZnh0RHZrdFVDZTZzcTR2Z1IxdWxYbldBYTEtX0MybjIzMlp2SmQ5V0E?oc=5",
-      "date": "2026-12-30T01:04:27.000Z",
-      "summary": "헤드라인제주"
+      "title": "조배숙 의원 “지역의료 살린다면서 수도권 분원 확대는 모순”",
+      "source": "청년의사",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84b04xS3Z6TkVBSmlBdnlaSTlNaGRkU0FrbkVnd2NYbFhZSjZTUTZnVGs2ckt6UTZ3cnA2QjdHOXpEdENweUFKQXdiUEwzaWlGdFNUbGlYemdsRmxBeWNEbFJIckhVN3NWSThxeHdsTU_SAXRBVV95cUxPVXpSdWRhZGVqdWFOYUpURHZ3NThtemVrT0t5Z0VLdF9uNzZoeHdTdWFHQ3FoV0t3S2R5elgzcmJFNE51dDl3X3JCNVQ1eEhabTVELS1BdVA2R3BmcVpfRGl2V1JlQ1Z0TTBpbHJlWEN1YW1HYw?oc=5",
+      "date": "2026-12-30T21:00:52.000Z",
+      "summary": "청년의사"
+    },
+    {
+      "title": "화순전남대병원 김미희 간호사, 질병관리청장 표창 수상",
+      "source": "사이언스엠디뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10M01GQks2Uk9WbmxHbm53aXJNUzZ0WnBhSEVOdTZBV2xEaDhpSnQyaEdQYUdTdDZEY3RLN2FYckNqMmpPM05aMU52WnRDMTdHNk1aUDVJSTJfNjQ?oc=5",
+      "date": "2026-12-31T00:54:40.000Z",
+      "summary": "사이언스엠디뉴스"
+    },
+    {
+      "title": "2027년 달라지는 보건의료 정책은?...지역의사 양성·필수의료 형사부담 완화",
+      "source": "의학신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaRDZUa0p6XzFQdTQwSjVTUWQyY0pmZnA1dFNuaW1VaG85TjkxQWh3dUpPVXdIWU5OY09JeUluTWpNaEdNSk9mU3Q1Skdyd3VkT1o4bUM3TkRjYnMtSC1XaW1LdEpXYXFValE?oc=5",
+      "date": "2026-12-31T01:33:22.000Z",
+      "summary": "의학신문"
+    },
+    {
+      "title": "상급종병 “중증·필수의료” 종병 “중등동 환자 수용”",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pNS1tSnNNWlBtaWJ2Y1dZMXpZZnNheDZyM1V5cmhXX1RHdlhrTGxGdkotM3puSXdtdl9qc1hXMEhxdm10TExPZ2dZdXVPVGhTR3lwWUZzTVJTd3JqLVZKTFFFd2swa0g2b3lqX3Vfc3ZKM2pD?oc=5",
+      "date": "2026-12-30T21:12:00.000Z",
+      "summary": "데일리메디"
+    },
+    {
+      "title": "[2026년 결산] 의료대란 상흔 추스르며 쉼 없이 달려온 1년(4)",
+      "source": "병원신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KOUxRSmpEdU5hSkNCUWtueDlwdFRXSnFiREEwSmdZZVZ2SzliaU1Ub2hsSmxtU2JDbXZ5VWdVd2RLTGhwMVVoeWhWcEd5M2c5V3VMamMtQmJaTlEwd25ybDBlUE9UTlFoZkE?oc=5",
+      "date": "2026-12-30T21:00:00.000Z",
+      "summary": "병원신문"
+    },
+    {
+      "title": "[서울경제TV 강원본부 연말 특별기획③] 의료기기는 세계로…환자는 타지로 떠나는 강원도",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0eTUtelZNamlNNEJZcWVaWUU1Q3hUUUFURUk5TXpmS1RGYnRkYmZybEZsRXhEdG1Td0FfaWFnb1VPR01xSWh3NG40allSVTRtRmxLbFJTMWhYbHFzTUl1UmJIanI?oc=5",
+      "date": "2026-12-30T23:59:19.000Z",
+      "summary": "서울경제TV"
+    },
+    {
+      "title": "유조선 사고 기름띠 확산…제주 해안선 사수 총력",
+      "source": "KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LeHZpakZPYVVjdGpEYnNvT2dwLUpiVXQzTmRxT3BSTy1HMEZMQndFVnNJbFJkRm5WVUZwSkhiTkY4Y2NpX0xrYjR0ekhyMjh5Wi11NjR3OHZQUTg?oc=5",
+      "date": "2026-12-30T08:20:00.000Z",
+      "summary": "KBS 뉴스"
+    },
+    {
+      "title": "10대 오토바이 사고 잇따라…고교생 2명 숨지고 중학생 2명 부상",
+      "source": "KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FeUFXRWlkcnVaYWJyTk0yWWkxTm44ajE4YWl6X2xrakFScXFCeXo1RzJCTVB5N01WTlB6cVZJVXBRdGRsMFhEQ0lvdU1pZGZrWHkyeVpfcWdPa0F5Y2dQNw?oc=5",
+      "date": "2026-12-31T01:10:12.000Z",
+      "summary": "KBC광주방송"
+    },
+    {
+      "title": "대구 AI기반 응급의료사업, 규제자유특구 예비특구 선정",
+      "source": "Tbc.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdmdSZURtV0JCdldnYXZ4djNVMmloWnMyVHhBVkxRVDlmdk9VMk9HSnFYODhlQmtMdXdPZXN6VjJseUd6aXhqU3ZCaWZSTnNPZXk0T25zU2VHRFVqOVdjRU5vdnJjSWdfV2YwZ1U1ZW9mWERSU0c4UzAwOFRDN1Y0M3VRelhzZw?oc=5",
+      "date": "2026-12-31T00:00:43.000Z",
+      "summary": "Tbc.co.kr"
     }
   ]
 }
