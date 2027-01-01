@@ -1,20 +1,41 @@
 {
-  "generatedAt": "2026-12-31T01:43:19.745Z",
+  "generatedAt": "2027-01-01T01:54:38.738Z",
   "query": "(site:kdca.go.kr OR site:mohw.go.kr) when:7d",
   "items": [
     {
-      "title": "비대면진료, 이렇게 이용하세요",
+      "title": "- 보건복지부 대표홈페이지",
+      "source": "",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUhTU3B3bnUyaXVEQzQzejQ2Y1kzOTZIUmhJOFdPaW54eGU4enI2SExuazVQZFFiVC1kb1VpeVBlVnRuVC1BLUtIeXA1T0ZNbnBvOWlJUG5xMGJWdnZpUzVJSjdrRmpTUmo5SzVtcS0tR1F2QnJ6NFg3Znp0TEtIQ2JwU3Blc0c2WUlv?oc=5",
+      "date": "2026-12-31T13:27:39.000Z"
+    },
+    {
+      "title": "1 - 보건복지부",
       "source": "보건복지부 대표홈페이지",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3dJOFlSRWJTcHRNUGJKdlRTU193WGVCYm95MF9oanhCazFHcHZoM2tOUlJyNU1kLXVuWk5iMFlGbll5b2FReDhaWExXUDZCQm9VYnhWS1NJQ2xia0h6RTZieDJ4V3BqcXJpQkNWQ3BxV2Y4c3FJcnJMa2NiMlZlcTN6ZkF1bFhoZk5Zc0pzTklnb0N1T2VGd0lIMA?oc=5",
-      "date": "2026-12-27T00:38:00.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVRRNU5jTWNYYWpUVmdJVlZoOFk0YWR6UDRBSWN0SHgxN2JwckdaYnBVQ0VlYk0wbDV0b1k0bHN3NUMzYzZTNXlyUFFNaUxwNjliQ1lndUl0QnotUGFZMFhibW5GTW9aeEpRM3BHRUxQbnV4ZlNTcm1nMGkxOXhFcFFVTzFaV3UzY3pN?oc=5",
+      "date": "2026-12-31T22:16:25.000Z"
+    },
+    {
+      "title": "어디 살든 충분한 의료·요양·돌봄 보장",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXlUVHhnYU9ocjJYOUZHUjg4Y2tsOUc1dkNhbW1kS0tkc1NDWDVqVGdYU09zek9wQVFQQmx2X0V4Ymx5Sm1iSHlHZ3Y4UnJPWmFLc3Zlam9Kcmt6TG9GdTJ5d1pBd1N3LV9wQWhFQWxRV0xnV255VVpSamE0UGRtVzM3LVBRMElqRFpLMUtSWnpuSGxWTEdpUldGdw?oc=5",
+      "date": "2026-12-29T05:05:00.000Z"
+    },
+    {
+      "title": "지역·필수·공공의료 보상 강화, 지역 가산분 본인부담 면제",
+      "source": "보건복지부 대표홈페이지",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU3ZFMC1NMU1VWU1UUVI5bHFUdEJBaFhwcXNJY1hnZHZIOC1tNExBVWNQSlFacTUzV0VxNjBQRXQydVA4N3ZHZVgyeEVlNGx4TFg4V0p6SlFvcWhZbVBWd3doYjh4UTIxV2tIcW9kRXItVmpjQnIzdWlDWDJWZVZ6N3hYcEJtVVNLWkI4ZUtBeUoxckdJUDBRdGxuQQ?oc=5",
+      "date": "2026-12-29T04:02:00.000Z"
     },
     {
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1ZWU0JhNDVBbmx4N3VKQkQxQnpWYW9uLWJ1OXcza050N1lOUjVSbnlyMlpkYU9xeUQwMTFMNllidlR0NWRwdnZ4el84NWFaYUNxZENFN2thYXZzZThiYUFuU1RrcUZZOXpPZ1JGMk5LaGpXV25xaTJNZWNxNU1vQW5VSy1nSlk3NjRfVVN6VWhZSzdwTzNpemJpQQ?oc=5",
-      "date": "2026-12-30T22:04:06.000Z"
+      "date": "2026-12-31T09:56:14.000Z"
     },
     {
       "title": "- 보건복지부 대표홈페이지",
@@ -27,50 +48,8 @@
       "title": "- 보건복지부 대표홈페이지",
       "source": "",
       "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0NIekdNajQzN0dNdGk5RG1CUnNvam5CWkZaM1F2cm1oNk9ELUJSOWZNaU05U1ZMX2xVNUdwc1h5WWI1eVhobUlmcVcyZlQ2cHhjWW83RkMxTmU5X0p4dWdwYU5XR2p0UWxsTEhxcmJ4T3piT29LREdxN1FQN1JHQVRiWjNreFJ1OVp3d1R3cF9CZ01lRFRxcXFPVQ?oc=5",
-      "date": "2026-12-29T11:14:52.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmYzNk93TUV5MnB6VlNqNVliM0dPVC03bXdhOVpFVlFONF80bm1ENHAybFRfTTVtb3JuYk1zdFNERWU3dWh1NTNGUTVZZXpCSkltUzAzVnVGSnE2Si1INkZCdkVTTV80VWJhUFpRTHVub2ZXdGxuel9ERU5YLXhKQ2VVMXZWWlI3SUcw?oc=5",
       "date": "2026-12-28T13:27:01.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLWs1QmZiNzZnWUx2cy1wSlhEUDhrVTdWWkZXVGU5Vl9LWWRrWlJPZENyTWxBNUZ2VE5PdjBqR2RVY2tGMUoyWDBteTdoWkIzV284ZnVJYWFlLUpURW1PUDdoRF9yeDJ1SnpIVTQwNldrTDNrbUxRQjBXSDJxYXRpMWwyT19GZkxCbllJ?oc=5",
-      "date": "2026-12-28T15:24:42.000Z"
-    },
-    {
-      "title": "- 보건복지부 대표홈페이지",
-      "source": "",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ3FYUlBlMUVPWFRwRGVPMVBWNk1iWGkxVzA0U3lqcXRtVWl0TUloQ2MtQU1veHJRbS1CSU1OdG1wR1JGT0hWbXI5bDRTWE9YVnRXbjhaR1lPb05QTGtyMGhFNzNuVVBMc25tdlNGNHlfRHVuOTlNWWlXeFV2NHBCYWx5ZGI0X3BtSjdz?oc=5",
-      "date": "2026-12-28T13:20:13.000Z"
-    },
-    {
-      "title": "지역·필수·공공의료 보상 강화, 지역 가산분 본인부담 면제",
-      "source": "보건복지부 대표홈페이지",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU3ZFMC1NMU1VWU1UUVI5bHFUdEJBaFhwcXNJY1hnZHZIOC1tNExBVWNQSlFacTUzV0VxNjBQRXQydVA4N3ZHZVgyeEVlNGx4TFg4V0p6SlFvcWhZbVBWd3doYjh4UTIxV2tIcW9kRXItVmpjQnIzdWlDWDJWZVZ6N3hYcEJtVVNLWkI4ZUtBeUoxckdJUDBRdGxuQQ?oc=5",
-      "date": "2026-12-29T04:02:00.000Z"
-    },
-    {
-      "title": "건강보험 검체검사 위·수탁 제도 27년 만에 개편",
-      "source": "보건복지부 대표홈페이지",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazN4ZkUyRG5XRC0yR0dYeHRtRDJnX3pRMktmTWxhOXdLWGJ3OXdJdlZVZTJnbl9rMGZSNDE1X3dvY2MtWnFwMTdGODJBSGEyQl9BbVJ3bjItRllNOFFBWkxOWEZvajBzZnNJQWFQcFVTSmtIMHk0eEctTE5jQl9MaFJ3ZFdoZFUtU0JmUjN5SXRGVldfWmFha2tOUQ?oc=5",
-      "date": "2026-12-24T04:25:00.000Z"
-    },
-    {
-      "title": "제9차 국민연금기금운용위원회 개최",
-      "source": "보건복지부 대표홈페이지",
-      "agency": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEFZN3ZQQXRZRkYzQ0c5X0pyM0hXOUhIMlRXZzZjY3RiRDZvTzJKOGpJRzBNcVRWb09idm9KVHNfVzY1a3NSS2RyczZ0VmllX2RuUEVJeDNZb2t0M0tmWUNTYWxLdWJVRzdlUHp3SWtibGJEU0xnN0hlOUc2TEJlQkZsUThCVmJUUVpONFN6VTl0bHVvMXd4NWdLYw?oc=5",
-      "date": "2026-12-24T10:40:00.000Z"
     },
     {
       "title": "주요통계(기간별) : HOME > 감염병통계 > 전수감시감염병 > 주요통계(기간별)",
@@ -84,7 +63,28 @@
       "source": "",
       "agency": "",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xbGR1bkJiNFlzTkNkX21OdEo1Mmoya2pjdUprWllsenNiSUdXMlY1NThxSnZMSUdkQjAw?oc=5",
-      "date": "2026-12-30T06:19:36.000Z"
+      "date": "2026-12-31T09:40:57.000Z"
+    },
+    {
+      "title": "감염병별 : HOME > 감염병통계 > 전수감시감염병 > 감염병별",
+      "source": "질병관리청 감염병포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNUZlS2tac19jbDlnTlhBX2dhZXFnalhnN0xtWW1pUGFXWW9SSGtiekRnY0xNOW56NEswakd6Q3FtcEpfUW1rc2w4T0I1cUU1TFltbXJ6SW8xVWJ0?oc=5",
+      "date": "2024-06-10T02:47:27.000Z"
+    },
+    {
+      "title": "임신 중 예방접종",
+      "source": "건강정보포털",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2pLOXpKVWFmdFdjUjZyZmdpX2g1Vm5QcFJBRFRaelF6YmJzaUdFRWFodFE1T1oyQ0NBRGxJM084T2VDdnlOSGZxRHZkbTZsVDltTnkzZjJkeUxJcVY5djUzcjE4T1VHN0daVm4zS2hnclZqQTQteFZQQzVUYVhib2pkRVZyUS1ocUJsUXZ0dERpWDJKV20yeVA3U0Q4eElHeXV4TmdLNlZ5TzJ3OEF3TWVaXzl0MWsy?oc=5",
+      "date": "2026-12-26T08:00:00.000Z"
+    },
+    {
+      "title": "해외여행전",
+      "source": "질병관리청",
+      "agency": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BQnl4YWx0UXVxdU9BVWF4cjJUcUVPWEhXWk9fR3cwQWJnVk9ST0ljdm1XRE94eDdCaFVNM2Z6Y0E4eGw0cFc3T0dVck8zdG5yNERKN2ZlZG1NUkdnLXFVay00RlNYWmdIX0kydFY5N2drRmQ0RFBoSEh3?oc=5",
+      "date": "2026-08-23T13:02:59.000Z"
     }
   ]
 }
