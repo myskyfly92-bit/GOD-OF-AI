@@ -2,35 +2,34 @@
  "_readme": "질병관리청 전수신고 감염병 발생현황 API로 GitHub Actions가 자동 생성합니다. 직접 수정하지 마세요. 출처: 질병관리청 (공공누리 제4유형)",
  "source": "질병관리청 전수신고 감염병 발생현황 (공공데이터포털)",
  "currentWeek": {
-  "year": 2026,
-  "week": 52,
-  "label": "2026년 52주",
-  "start": "2026-12-20",
-  "end": "2026-12-26"
+  "year": 2027,
+  "week": 1,
+  "label": "2027년 1주",
+  "start": "2026-12-27",
+  "end": "2027-01-02"
  },
  "baseWeek": {
-  "year": 2026,
-  "week": 50,
-  "label": "2026년 50주",
-  "start": "2026-12-06",
-  "end": "2026-12-12"
- },
- "prevWeek": {
-  "year": 2026,
-  "week": 49,
-  "label": "2026년 49주",
-  "start": "2026-11-29",
-  "end": "2026-12-05"
- },
- "provisionalWeek": {
   "year": 2026,
   "week": 51,
   "label": "2026년 51주",
   "start": "2026-12-13",
   "end": "2026-12-19"
  },
+ "prevWeek": {
+  "year": 2026,
+  "week": 50,
+  "label": "2026년 50주",
+  "start": "2026-12-06",
+  "end": "2026-12-12"
+ },
+ "provisionalWeek": {
+  "year": 2026,
+  "week": 52,
+  "label": "2026년 52주",
+  "start": "2026-12-20",
+  "end": "2026-12-26"
+ },
  "trendWeeks": [
-  "2026년 39주",
   "2026년 40주",
   "2026년 41주",
   "2026년 42주",
@@ -41,7 +40,8 @@
   "2026년 47주",
   "2026년 48주",
   "2026년 49주",
-  "2026년 50주"
+  "2026년 50주",
+  "2026년 51주"
  ],
  "grades": {
   "제1급": {
@@ -67,44 +67,44 @@
   },
   "제2급": {
    "diseases": 21,
-   "base": 2087,
-   "prev": 2056,
-   "provisional": 2218,
+   "base": 2218,
+   "prev": 2087,
+   "provisional": 1848,
    "outnatn": 2,
    "trend": [
-    1459,
     2077,
     1534,
     2052,
     1856,
     1831,
-    1901,
+    1900,
     1924,
     2271,
     2070,
-    2056,
-    2087
+    2055,
+    2087,
+    2218
    ]
   },
   "제3급": {
    "diseases": 28,
-   "base": 290,
-   "prev": 377,
-   "provisional": 204,
-   "outnatn": 14,
+   "base": 204,
+   "prev": 290,
+   "provisional": 167,
+   "outnatn": 12,
    "trend": [
-    138,
     218,
     162,
-    355,
+    354,
     548,
     860,
     925,
     749,
-    582,
-    479,
+    585,
+    478,
     377,
-    290
+    290,
+    204
    ]
   }
  },
@@ -112,136 +112,136 @@
   {
    "name": "카바페넴내성장내세균목(CRE) 감염증",
    "grade": "제2급",
-   "base": 966,
-   "prev": 993,
-   "provisional": 1015,
-   "dmstc": 966,
+   "base": 1014,
+   "prev": 966,
+   "provisional": 814,
+   "dmstc": 1014,
    "outnatn": 0
   },
   {
    "name": "수두",
    "grade": "제2급",
-   "base": 794,
-   "prev": 754,
-   "provisional": 880,
-   "dmstc": 793,
+   "base": 880,
+   "prev": 794,
+   "provisional": 794,
+   "dmstc": 879,
    "outnatn": 1
   },
   {
    "name": "성홍열",
    "grade": "제2급",
-   "base": 193,
-   "prev": 183,
-   "provisional": 170,
-   "dmstc": 192,
-   "outnatn": 1
-  },
-  {
-   "name": "쯔쯔가무시증",
-   "grade": "제3급",
-   "base": 121,
-   "prev": 207,
-   "provisional": 39,
-   "dmstc": 121,
+   "base": 170,
+   "prev": 193,
+   "provisional": 140,
+   "dmstc": 170,
    "outnatn": 0
   },
   {
    "name": "C형간염",
    "grade": "제3급",
-   "base": 93,
-   "prev": 78,
-   "provisional": 94,
-   "dmstc": 91,
-   "outnatn": 2
+   "base": 94,
+   "prev": 93,
+   "provisional": 79,
+   "dmstc": 93,
+   "outnatn": 1
   },
   {
    "name": "유행성이하선염",
    "grade": "제2급",
-   "base": 79,
-   "prev": 80,
-   "provisional": 92,
-   "dmstc": 79,
+   "base": 92,
+   "prev": 79,
+   "provisional": 61,
+   "dmstc": 92,
+   "outnatn": 0
+  },
+  {
+   "name": "쯔쯔가무시증",
+   "grade": "제3급",
+   "base": 39,
+   "prev": 121,
+   "provisional": 18,
+   "dmstc": 39,
    "outnatn": 0
   },
   {
    "name": "매독",
    "grade": "제3급",
-   "base": 42,
-   "prev": 38,
-   "provisional": 36,
-   "dmstc": 39,
+   "base": 36,
+   "prev": 42,
+   "provisional": 34,
+   "dmstc": 33,
    "outnatn": 3
   },
   {
    "name": "A형간염",
    "grade": "제2급",
-   "base": 29,
-   "prev": 28,
-   "provisional": 33,
-   "dmstc": 29,
+   "base": 33,
+   "prev": 29,
+   "provisional": 26,
+   "dmstc": 33,
    "outnatn": 0
   },
   {
    "name": "레지오넬라증",
    "grade": "제3급",
-   "base": 9,
-   "prev": 24,
-   "provisional": 17,
-   "dmstc": 9,
-   "outnatn": 0
-  },
-  {
-   "name": "장출혈성대장균감염증",
-   "grade": "제2급",
-   "base": 8,
-   "prev": 3,
-   "provisional": 4,
-   "dmstc": 8,
+   "base": 17,
+   "prev": 9,
+   "provisional": 15,
+   "dmstc": 17,
    "outnatn": 0
   },
   {
    "name": "폐렴구균 감염증",
    "grade": "제2급",
-   "base": 8,
-   "prev": 11,
-   "provisional": 12,
-   "dmstc": 8,
+   "base": 12,
+   "prev": 8,
+   "provisional": 9,
+   "dmstc": 12,
    "outnatn": 0
   },
   {
-   "name": "신증후군출혈열",
-   "grade": "제3급",
-   "base": 8,
-   "prev": 11,
-   "provisional": 2,
-   "dmstc": 8,
+   "name": "백일해",
+   "grade": "제2급",
+   "base": 11,
+   "prev": 7,
+   "provisional": 3,
+   "dmstc": 11,
    "outnatn": 0
   },
   {
    "name": "뎅기열",
    "grade": "제3급",
-   "base": 8,
-   "prev": 9,
-   "provisional": 6,
+   "base": 6,
+   "prev": 8,
+   "provisional": 9,
    "dmstc": 0,
-   "outnatn": 8
+   "outnatn": 6
   },
   {
-   "name": "백일해",
+   "name": "장출혈성대장균감염증",
    "grade": "제2급",
-   "base": 7,
-   "prev": 4,
-   "provisional": 11,
-   "dmstc": 7,
+   "base": 5,
+   "prev": 8,
+   "provisional": 1,
+   "dmstc": 5,
    "outnatn": 0
   },
   {
    "name": "B형간염",
    "grade": "제3급",
    "base": 4,
-   "prev": 3,
-   "provisional": 4,
+   "prev": 4,
+   "provisional": 2,
    "dmstc": 4,
+   "outnatn": 0
+  },
+  {
+   "name": "신증후군출혈열",
+   "grade": "제3급",
+   "base": 2,
+   "prev": 8,
+   "provisional": 6,
+   "dmstc": 2,
    "outnatn": 0
   }
  ],
@@ -250,17 +250,17 @@
   {
    "name": "뎅기열",
    "grade": "제3급",
-   "count": 31
+   "count": 24
   },
   {
    "name": "매독",
    "grade": "제3급",
-   "count": 11
+   "count": 10
   },
   {
    "name": "수두",
    "grade": "제2급",
-   "count": 4
+   "count": 3
   },
   {
    "name": "C형간염",
@@ -293,7 +293,7 @@
    "count": 1
   }
  ],
- "totalBase": 2377,
- "totalPrev": 2433,
- "generatedAt": "2026-12-31T03:06:06.653255+00:00"
+ "totalBase": 2422,
+ "totalPrev": 2377,
+ "generatedAt": "2027-01-01T03:15:45.125777+00:00"
 }
