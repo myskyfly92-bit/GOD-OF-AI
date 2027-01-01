@@ -1,6 +1,239 @@
 {
-  "generatedAt": "2026-12-31T21:57:41.461Z",
+  "generatedAt": "2027-01-01T02:51:52.965Z",
   "items": [
+    {
+      "title": "Iraqi Prime Minister Leaves Jeddah",
+      "source": "사우디아라비아 통신사",
+      "link": "https://www.spa.gov.sa/en/N2769600",
+      "date": "2027-01-01T00:36:43.000Z",
+      "lang": "en",
+      "titleKo": "이라크 총리, 제다를 떠나다",
+      "url": "https://www.spa.gov.sa/en/N2769600",
+      "body": "Jeddah, January 1, 2027, SPA -- Prime Minister of the Republic of Iraq Ali Faleh Al-Zaidi left Jeddah today. He was seen off at King Abdulaziz International Airport by Deputy Governor of Makkah Region Prince Saud bin Mishaal bin Abdulaziz and several officials. -- SPA 03:34 Local Time 00:34 GMT 0011",
+      "bodyKo": "제다, 2027년 1월 1일, SPA -- 이라크 공화국의 알리 팔레흐 알자이디 총리가 오늘 제다를 떠났다. 그는 킹 압둘아지즈 국제공항에서 메카 지역 부지사인 사우드 빈 미샬 빈 압둘아지즈 왕자와 여러 관계자들의 배웅을 받았다. -- SPA 현지 시간 03:34, GMT 00:34 0011",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "사우디아라비아 통신사",
+        "Arab News"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 총리, 움라 의식을 행하기 위해 제다에 도착",
+          "source": "Arab News",
+          "link": "https://www.arabnews.com/saudi-arabia/iraqi-prime-minister-arrives-in-jeddah-to-perform-umrah-3018443"
+        }
+      ],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وكالة الأنباء السعودية"
+    },
+    {
+      "title": "Parliamentary Integrity Committee calls for reconsideration of Basra-Aqaba oil pipeline project",
+      "source": "뉴스 영상 통신사",
+      "link": "https://video-agencyia.iq/EN/Detail/131972/integrity-committee-calls-reconsideration-basra-aqaba-oil-pipeline",
+      "date": "2027-01-01T00:10:59.000Z",
+      "lang": "en",
+      "titleKo": "의회 청렴위원회, 바스라-아카바 송유관 프로젝트 재검토 촉구",
+      "url": "https://video-agencyia.iq/EN/Detail/131972/integrity-committee-calls-reconsideration-basra-aqaba-oil-pipeline",
+      "body": "The Parliamentary Integrity Committee urged the government to reconsider the Basra-Aqaba oil pipeline, citing its link to normalisation with Israel.\nThe Parliamentary Integrity Committee today, Tuesday, called on the government to reconsider the Basra-Aqaba oil pipeline project, pointing to its opposition to the project because of its link to promoting normalisation with Israel. Committee member Ali Turki al-Jamali explained, in remarks fo…\nAl-Jamali noted that \"the pipeline is not merely a line for exporting oil, but part of a scheme to promote normalisation with Israel, as it starts in Iraq but ends in Israel\".\nAl-Jamali added that \"any attempt to fund this pipeline from the general budget or include it in the plans constitutes a threat to Iraqi national unity, which rejects any kind of relations or cooperation with Israel\".",
+      "bodyKo": "의회 청렴 위원회는 바스라-아카바 송유관이 이스라엘과의 관계 정상화와 연관되어 있다며 정부에 송유관 건설을 재고할 것을 촉구했다.\n의회 청렴위원회는 오늘(화요일) 정부에 바스라-아카바 송유관 프로젝트를 재검토할 것을 촉구하며, 이 프로젝트가 이스라엘과의 관계 정상화를 촉진하는 것과 연관되어 있기 때문에 반대한다고 밝혔다. 위원회 위원인 알리 투르키 알자말리는 다음과 같은 발언을 통해 설명했다.\n알자말리는 \"이 송유관은 단순히 석유를 수출하기 위한 관이 아니라 이라크에서 시작하여 이스라엘에서 끝나기 때문에 이스라엘과의 관계 정상화를 촉진하기 위한 계획의 일부\"라고 지적했다.\n알자말리는 \"이 파이프라인에 일반 예산에서 자금을 지원하거나 이를 계획에 포함하려는 시도는 이스라엘과의 어떠한 관계나 협력도 거부하는 이라크의 국가적 단결에 대한 위협이 된다\"고 덧붙였다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "뉴스 영상 통신사"
+      ],
+      "related": [],
+      "tag": "정치·선거",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바스라",
+        "km": 422
+      },
+      "sourceOrig": "وكالة فيديو الإخبارية"
+    },
+    {
+      "title": "Baghdad Operations: 10 unlicensed halls and nightclubs closed on Abu Nuwas Street",
+      "source": "뉴스 영상 통신사",
+      "link": "https://video-agencyia.iq/EN/Detail/131978/baghdad-operations-close-10-unlicensed-nightclubs-abu-nuwas-street",
+      "date": "2027-01-01T00:10:23.000Z",
+      "lang": "en",
+      "titleKo": "바그다드 작전: 아부 누와스(Abu Nuwas) 거리에서 무허가 홀 및 나이트클럽 10곳 폐쇄",
+      "url": "https://video-agencyia.iq/EN/Detail/131978/baghdad-operations-close-10-unlicensed-nightclubs-abu-nuwas-street",
+      "body": "Baghdad Operations Command closed 10 unlicensed halls and nightclubs on Abu Nuwas Street for violating Tourism Board regulations.\nBaghdad Operations Command announced today, Tuesday, the closure of 10 halls and nightclubs on Abu Nuwas Street in central Baghdad. The command explained in a statement, a copy of which was received by Video Agency News, that a force from the 3rd Brigade of the 1st Federal Police Division…\nThe statement added that the campaign resulted in the closure of 10 unlicensed halls and nightclubs for failing to comply with the conditions and regulations of the Tourism Board. The command confirmed that formal closure reports were drawn up and the necessary legal measures were taken against the violators.",
+      "bodyKo": "바그다드 작전 사령부는 관광청 규정을 위반한 아부 누와스(Abu Nuwas) 거리의 무허가 홀과 나이트클럽 10곳을 폐쇄했다.\n바그다드 작전 사령부는 오늘(화요일) 바그다드 중심부 아부 누와스(Abu Nuwas) 거리에 있는 홀과 나이트클럽 10곳을 폐쇄했다고 발표했습니다. 사령부는 비디오 에이전시 뉴스(Video Agency News)가 사본을 입수한 성명에서 제1연방경찰사단 제3여단의 병력이...\n성명은 또한 이번 단속으로 인해 관광청의 조건과 규정을 준수하지 않은 무허가 홀과 나이트클럽 10곳이 폐쇄되었다고 덧붙였다. 사우디 관광청은 공식적인 폐쇄 보고서가 작성되었으며 위반자들에 대해 필요한 법적 조치가 취해졌다고 확인했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "뉴스 영상 통신사"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "وكالة فيديو الإخبارية"
+    },
+    {
+      "title": "العراق... صدمة نفطية وديون تثقل 2027",
+      "source": "알아라비 알자디드",
+      "link": "https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B5%D8%AF%D9%85%D8%A9-%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D9%88%D8%AF%D9%8A%D9%88%D9%86-%D8%AA%D8%AB%D9%82%D9%84-2027",
+      "date": "2027-01-01T00:00:02.000Z",
+      "lang": "ar",
+      "titleKo": "이라크... 2027년 석유 충격과 부채 부담",
+      "url": "https://www.alaraby.co.uk/economy/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B5%D8%AF%D9%85%D8%A9-%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D9%88%D8%AF%D9%8A%D9%88%D9%86-%D8%AA%D8%AB%D9%82%D9%84-2027",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "알아라비 알자디드",
+        "알사아 네트워크"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 2027년 말 무사나주 아부 카이마 유전에서 석유 발견 기대",
+          "source": "알사아 네트워크",
+          "link": "https://alssaa.com/post/show/76157-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81%D8%A7-%D9%86%D9%81%D8%B7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%AD%D9%82%D9%84-%D8%A3%D8%A8%D9%88-%D8%AE%D9%8A%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AB%D9%86%D9%89-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2027"
+        }
+      ],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "العربي الجديد"
+    },
+    {
+      "title": "إعلان عطلة رسمية بمناسبة حلول العام الميلادي الجديد 2027",
+      "source": "이라크 외교부",
+      "link": "https://mofa.gov.iq/bucharest/?p=10254",
+      "date": "2026-12-31T22:51:25.000Z",
+      "lang": "ar",
+      "titleKo": "2027년 새해를 맞아 공휴일 선포",
+      "url": "https://mofa.gov.iq/bucharest/?p=10254",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "이라크 외교부"
+      ],
+      "related": [],
+      "tag": "휴일·행사",
+      "impact": {
+        "lv": "y",
+        "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
+        "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "وزارة الخارجية العراقية"
+    },
+    {
+      "title": "Baghdad’s apparent U-turn on Iraqi Kurdistan’s gateways leaves control uncertain",
+      "source": "Amwaj.media",
+      "link": "https://amwaj.media/en/media-monitor/baghdads-apparent-u-turn-on-iraqi-kurdistans-gateways-leaves-control-uncertain",
+      "date": "2026-12-31T22:13:30.000Z",
+      "lang": "en",
+      "titleKo": "이라크 쿠르드 자치구 관문에서 바그다드의 명백한 방향 전환으로 통제권이 불확실해짐",
+      "url": "https://amwaj.media/en/media-monitor/baghdads-apparent-u-turn-on-iraqi-kurdistans-gateways-leaves-control-uncertain",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Amwaj.media"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Amwaj.media"
+    },
+    {
+      "title": "Asharq Al-Awsat Reveals Two Divergent Versions of Iraq’s ‘Weapons Restriction Document’ - ASHARQ AL-AWSAT English",
+      "source": "ASHARQ AL-AWSAT English",
+      "link": "https://english.aawsat.com/arab-world/5358962-asharq-al-awsat-reveals-two-divergent-versions-iraq%E2%80%99s-%E2%80%98weapons-restriction",
+      "date": "2026-12-31T21:53:00.000Z",
+      "lang": "en",
+      "titleKo": "아샤르크 알아우사트, 이라크의 '무기 제한 문서'에 대한 두 가지 상반된 버전 공개",
+      "url": "https://english.aawsat.com/arab-world/5358962-asharq-al-awsat-reveals-two-divergent-versions-iraq%E2%80%99s-%E2%80%98weapons-restriction",
+      "body": "Two divergent versions of Iraq’s \"Sovereignty Document\" governing the weapons of armed factions exist, one omitting any pledge to surrender arms to the government and another mandating an inventory of heavy and medium weaponry starting in January 2027, according to copies reviewed by Asharq Al-Awsat. A government official, meanwhile, said that \"recent understandings adopted the 'Weapons Restriction Document' under the umbrella of applicable Iraqi laws.\"\nHours after Prime Minister Ali al-Zaidi met with Kataib Hezbollah official Abu Hussein al-Hamidawi on Tuesday evening, four factions - Kataib Hezbollah, Harakat al-Nujaba, Kataib Sayyid Al-Shuhada, and Ansar Allah al-Awfiya - announced their commitment to the \"Sovereignty Document\" signed on September 30.\nThe meeting followed a crisis triggered by the December 26 arrest of most of Kataib Hezbollah's leadership in a security operation - first detailed by Asharq Al-Awsat - after the group unsuccessfully attempted to paralyze Baghdad by de",
+      "bodyKo": "아샤르크 알아우사트(Asharq Al-Awsat)가 검토한 사본에 따르면, 무장 세력의 무기를 규제하는 이라크의 '주권 문서'에는 두 가지 상이한 버전이 존재한다. 하나는 무기를 정부에 넘기겠다는 약속을 전혀 담고 있지 않은 반면, 다른 하나는 2027년 1월부터 중장기와 중형 무기의 목록을 작성하도록 의무화하고 있다. 한편, 한 정부 관계자는 \"최근 합의에서 '무기 제한 문서'가 적용 가능한 이라크 법의 틀 내에서 채택되었다\"고 밝혔다.\n알리 알자이디 총리가 화요일 저녁 카타이브 헤즈볼라의 고위 관계자인 아부 후세인 알하미다위와 회담한 지 몇 시간 후, 카타이브 헤즈볼라, 하라카트 알누자바, 카타이브 사예드 알슈하다, 안사르 알라 알아우피야 등 4개 파벌이 9월 30일에 서명한 '주권 문서'에 대한 지지를 선언했습니다.\n이번 회의는 카타이브 헤즈볼라가 바그다드를 마비시키려는 시도에 실패한 후 안보 작전에서 카타이브 헤즈볼라 지도부 대부분이 체포된 12월 26일 사태에 이어 열렸다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "ASHARQ AL-AWSAT English"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "ASHARQ AL-AWSAT English"
+    },
+    {
+      "title": "이라크 U20 vs 이란 U20 경기 생중계: 후반전 시작, 0-0 무승부",
+      "source": "Vietnam.vn",
+      "link": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-iraq-u20-vs-iran-u20-hiep-2-bat-dau-hoa-0-0",
+      "date": "2026-12-31T20:55:44.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 U20 vs 이란 U20 경기 생중계: 후반전 시작, 0-0 무승부",
+      "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-iraq-u20-vs-iran-u20-hiep-2-bat-dau-hoa-0-0",
+      "body": "최근 5경기에서 3승 1무 1패라는 인상적인 성적을 거둔 이란 U20 대표팀이 2026년 12월 31일 오후 7시 개최국 이라크 U20 대표팀을 상대로 실력을 가늠해 볼 예정이다.\n0 이라크 U20 0 - 0 이란 U20 후반전 - 50분 50' 경기가 진행 중입니다. 두 팀이 경기를 하고 있지만 아직 골은 나오지 않았습니다.\n전반 41분, 이라크 U20은 61%의 점유율로 이란 U20(39%)보다 우위를 점했습니다. 그러나 양 팀 모두 유효 슈팅이나 코너킥 기회를 얻지 못했고, 경기는 0-0 무승부로 끝났습니다.\n전반 28분, 이라크 U20은 61%의 점유율로 이란 U20의 39%를 크게 앞섰습니다. 하지만 양 팀 모두 유효 슈팅을 기록하지 못했고, 스코어는 0-0으로 유지되었습니다.\n전반 15분까지 이라크 U20은 63%의 볼 점유율을 기록하며 이란 U20의 37%보다 앞섰지만, 양 팀 모두 유효 슈팅은 없었다. 경기는 0-0 무승부로 끝났다.\n전반 10분, 이란 U20 대표팀 선수 한 명이 옐로우 카드를 받았습니다. 경기는 0-0으로 진행되었습니다.\n이란 U20 대표팀은 2026년 12월 31일 오후 7시 이라크 U20 대표팀과의 경기에서 인상적인 경기력을 선보일 예정입니다. 최근 5경기에서 3승 1무 1패를 기록한 이란은 뛰어난 기량과 침착함을 요구하는 이번 경기에 충분한 자신감을 가지고 임할 것입니다.\n이란 U20 대표팀은 최근 5경기에서 모두 승리했습니다. 그 이전에는 1패, 1승, 1무를 기록했습니다. 전체적으로 원정팀이 최근 5경기에서 3승을 거뒀습니다.\n주목할 만한 점은 역경을 극복하는 능력입니다. 이번 시리즈에서 유일한 패배를 당한 후, 이란 U20 팀은 곧바로 승리를 거두며 반등했습니다. 원정 경기를 치르는 팀에게 이러한 정신적 안정성은 매우 귀중합니다.",
+      "bodyKo": "최근 5경기에서 3승 1무 1패라는 인상적인 성적을 거둔 이란 U20 대표팀이 2026년 12월 31일 오후 7시 개최국 이라크 U20 대표팀을 상대로 실력을 가늠해 볼 예정이다.\n0 이라크 U20 0 - 0 이란 U20 후반전 - 50분 50' 경기가 진행 중입니다. 두 팀이 경기를 하고 있지만 아직 골은 나오지 않았습니다.\n전반 41분, 이라크 U20은 61%의 점유율로 이란 U20(39%)보다 우위를 점했습니다. 그러나 양 팀 모두 유효 슈팅이나 코너킥 기회를 얻지 못했고, 경기는 0-0 무승부로 끝났습니다.\n전반 28분, 이라크 U20은 61%의 점유율로 이란 U20의 39%를 크게 앞섰습니다. 하지만 양 팀 모두 유효 슈팅을 기록하지 못했고, 스코어는 0-0으로 유지되었습니다.\n전반 15분까지 이라크 U20은 63%의 볼 점유율을 기록하며 이란 U20의 37%보다 앞섰지만, 양 팀 모두 유효 슈팅은 없었다. 경기는 0-0 무승부로 끝났다.\n전반 10분, 이란 U20 대표팀 선수 한 명이 옐로우 카드를 받았습니다. 경기는 0-0으로 진행되었습니다.\n이란 U20 대표팀은 2026년 12월 31일 오후 7시 이라크 U20 대표팀과의 경기에서 인상적인 경기력을 선보일 예정입니다. 최근 5경기에서 3승 1무 1패를 기록한 이란은 뛰어난 기량과 침착함을 요구하는 이번 경기에 충분한 자신감을 가지고 임할 것입니다.\n이란 U20 대표팀은 최근 5경기에서 모두 승리했습니다. 그 이전에는 1패, 1승, 1무를 기록했습니다. 전체적으로 원정팀이 최근 5경기에서 3승을 거뒀습니다.\n주목할 만한 점은 역경을 극복하는 능력입니다. 이번 시리즈에서 유일한 패배를 당한 후, 이란 U20 팀은 곧바로 승리를 거두며 반등했습니다. 원정 경기를 치르는 팀에게 이러한 정신적 안정성은 매우 귀중합니다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "Vietnam.vn"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크 U20 vs 이란 U20 경기 생중계: 전반전 종료, 0-0 무승부",
+          "source": "Vietnam.vn",
+          "link": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-iraq-u20-vs-iran-u20-het-hiep-1-hoa-0-0"
+        },
+        {
+          "titleKo": "이라크 U20 vs 이란 U20 경기 예측: 원정 경기력 시험대에 오를 전망",
+          "source": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0FLOGdBVkVHQmJFYU9FbUVZZF84SFI1bWs5bE5lWGhQaVRacldYMEtsUDVzN1hYN2E0YWVnQVJxbUNjY2pGR0taTVFWOWtXc2FfakxVZ284RVRKdmduR21GWU9iVXc0eW9mU0E3eFZwWkFsdWg0YjlMMHBzS0RWbmxoQnB6T2E0WnhwOUZtSVdWZw?oc=5"
+        }
+      ],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Vietnam.vn"
+    },
     {
       "title": "رغم تراجع مؤشر السوق.. العراق يحقق قفزة في التداول المالي لعام 2026",
       "source": "하다 알야움",
@@ -64,22 +297,16 @@
       "body": "JEDDAH — Iraqi Prime Minister Ali al-Zaidi arrived in Saudi Arabia on Thursday to perform Umrah, marking his second visit to the Kingdom since taking office in May as Baghdad and Riyadh continue efforts to strengthen bilateral relations.\nAli al-Zaidi arrived at King Abdulaziz International Airport in Jeddah, where he was received by Prince Saud bin Mishaal bin Abdulaziz, deputy governor of the Makkah region, alongside senior Saudi officials, according to the Saudi Press Agency.\nThose welcoming the Iraqi premier included Jeddah Mayor Ihsan bin Abbas Bafaqeeh and Makkah Region Police Director Major General Saleh al-Jabri.\nThe Iraqi Prime Minister’s Media Office had earlier announced that al-Zaidi had departed Baghdad for the holy sites in Saudi Arabia to perform the pilgrimage. No further details were provided about the duration of his stay or whether he would hold meetings with Saudi officials during the visit.",
       "bodyKo": "제다 — 이라크의 알리 알자이디 총리가 움라를 수행하기 위해 목요일 사우디아라비아에 도착했다. 이는 바그다드와 리야드가 양국 관계를 강화하기 위한 노력을 계속하는 가운데, 그가 지난 5월 취임한 이후 두 번째로 사우디아라비아를 방문한 것이다.\n사우디 언론사인 사우디프레스(SPA)에 따르면, 알리 알자이디는 제다의 킹 압둘아지즈 국제공항에 도착했으며, 이곳에서 메카 지역 부지사인 사우드 빈 미샬 빈 압둘아지즈 왕자와 사우디 고위 관계자들이 그를 맞이했다고 한다.\n이라크 총리를 맞이한 인사들에는 제다 시장인 이흐산 빈 압바스 바파키(Ihsan bin Abbas Bafaqeeh)와 메카 지역 경찰청장인 살레 알자브리(Saleh al-Jabri) 소장이 포함되었다.\n앞서 이라크 총리실 홍보실은 자이디 씨가 성지순례를 위해 바그다드를 떠나 사우디아라비아의 성지로 향했다고 발표한 바 있다. 그의 체류 기간이나 방문 기간 동안 사우디아라비아 당국자들과 회담을 가질지 여부에 대한 추가적인 세부 사항은 제공되지 않았다.",
       "tried": true,
-      "count": 3,
+      "count": 2,
       "sources": [
         "Middle East Online",
-        "Arab News",
-        "알야움 통신"
+        "Arab News"
       ],
       "related": [
         {
-          "titleKo": "이라크 총리, 움라 의식을 행하기 위해 제다에 도착",
+          "titleKo": "이라크 총리, 움라 수행",
           "source": "Arab News",
-          "link": "https://www.arabnews.com/saudi-arabia/iraqi-prime-minister-arrives-in-jeddah-to-perform-umrah-3018443"
-        },
-        {
-          "titleKo": "총리가 움라 의식을 행하기 위해 바그다드를 떠나 사우디아라비아로 향합니다.",
-          "source": "알야움 통신",
-          "link": "https://today-agency.net/Details/68044"
+          "link": "https://www.arabnews.com/saudi-arabia/iraqi-prime-minister-performs-umrah-3018443"
         }
       ],
       "tag": "정치·선거",
@@ -198,7 +425,7 @@
       "title": "Iraq discusses return of displaced families to Shingal amid Yazidi concerns",
       "source": "Rudaw",
       "link": "https://www.rudaw.net/english/categories/iraq/1080860",
-      "date": "2026-12-31T18:06:01.000Z",
+      "date": "2026-12-31T18:05:45.000Z",
       "lang": "en",
       "titleKo": "이라크, 야지디족의 우려 속에서 실향민 가족들의 신갈 귀환 논의",
       "url": "https://www.rudaw.net/english/categories/iraq/1080860",
@@ -219,44 +446,6 @@
         "km": null
       },
       "sourceOrig": "Rudaw"
-    },
-    {
-      "title": "이라크 U20 vs 이란 U20 경기 생중계: 전반전 종료, 0-0 무승부",
-      "source": "Vietnam.vn",
-      "link": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-iraq-u20-vs-iran-u20-het-hiep-1-hoa-0-0",
-      "date": "2026-12-31T17:47:58.000Z",
-      "lang": "ko",
-      "titleKo": "이라크 U20 vs 이란 U20 경기 생중계: 전반전 종료, 0-0 무승부",
-      "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-iraq-u20-vs-iran-u20-het-hiep-1-hoa-0-0",
-      "body": "최근 5경기에서 3승 1무 1패라는 인상적인 성적을 거둔 이란 U20 대표팀이 2026년 12월 31일 오후 7시 개최국 이라크 U20 대표팀을 상대로 실력을 가늠해 볼 예정이다.\n0 이라크 U20 0 - 0 이란 U20 하프타임 휴식 전반전 종료 45분 전반전은 0-0으로 종료되었습니다.\n전반 41분, 이라크 U20은 61%의 점유율로 이란 U20(39%)보다 우위를 점했습니다. 그러나 양 팀 모두 유효 슈팅이나 코너킥 기회를 얻지 못했고, 경기는 0-0 무승부로 끝났습니다.\n전반 28분, 이라크 U20은 61%의 점유율로 이란 U20의 39%를 크게 앞섰습니다. 하지만 양 팀 모두 유효 슈팅을 기록하지 못했고, 스코어는 0-0으로 유지되었습니다.\n전반 15분까지 이라크 U20은 63%의 볼 점유율을 기록하며 이란 U20의 37%보다 앞섰지만, 양 팀 모두 유효 슈팅은 없었다. 경기는 0-0 무승부로 끝났다.\n전반 10분, 이란 U20 대표팀 선수 한 명이 옐로우 카드를 받았습니다. 경기는 0-0으로 진행되었습니다.\n이란 U20 대표팀은 2026년 12월 31일 오후 7시 이라크 U20 대표팀과의 경기에서 인상적인 경기력을 선보일 예정입니다. 최근 5경기에서 3승 1무 1패를 기록한 이란은 뛰어난 기량과 침착함을 요구하는 이번 경기에 충분한 자신감을 가지고 임할 것입니다.\n이란 U20 대표팀은 최근 5경기에서 모두 승리했습니다. 그 이전에는 1패, 1승, 1무를 기록했습니다. 전체적으로 원정팀이 최근 5경기에서 3승을 거뒀습니다.\n주목할 만한 점은 역경을 극복하는 능력입니다. 이번 시리즈에서 유일한 패배를 당한 후, 이란 U20 팀은 곧바로 승리를 거두며 반등했습니다. 원정 경기를 치르는 팀에게 이러한 정신적 안정성은 매우 귀중합니다.",
-      "bodyKo": "최근 5경기에서 3승 1무 1패라는 인상적인 성적을 거둔 이란 U20 대표팀이 2026년 12월 31일 오후 7시 개최국 이라크 U20 대표팀을 상대로 실력을 가늠해 볼 예정이다.\n0 이라크 U20 0 - 0 이란 U20 하프타임 휴식 전반전 종료 45분 전반전은 0-0으로 종료되었습니다.\n전반 41분, 이라크 U20은 61%의 점유율로 이란 U20(39%)보다 우위를 점했습니다. 그러나 양 팀 모두 유효 슈팅이나 코너킥 기회를 얻지 못했고, 경기는 0-0 무승부로 끝났습니다.\n전반 28분, 이라크 U20은 61%의 점유율로 이란 U20의 39%를 크게 앞섰습니다. 하지만 양 팀 모두 유효 슈팅을 기록하지 못했고, 스코어는 0-0으로 유지되었습니다.\n전반 15분까지 이라크 U20은 63%의 볼 점유율을 기록하며 이란 U20의 37%보다 앞섰지만, 양 팀 모두 유효 슈팅은 없었다. 경기는 0-0 무승부로 끝났다.\n전반 10분, 이란 U20 대표팀 선수 한 명이 옐로우 카드를 받았습니다. 경기는 0-0으로 진행되었습니다.\n이란 U20 대표팀은 2026년 12월 31일 오후 7시 이라크 U20 대표팀과의 경기에서 인상적인 경기력을 선보일 예정입니다. 최근 5경기에서 3승 1무 1패를 기록한 이란은 뛰어난 기량과 침착함을 요구하는 이번 경기에 충분한 자신감을 가지고 임할 것입니다.\n이란 U20 대표팀은 최근 5경기에서 모두 승리했습니다. 그 이전에는 1패, 1승, 1무를 기록했습니다. 전체적으로 원정팀이 최근 5경기에서 3승을 거뒀습니다.\n주목할 만한 점은 역경을 극복하는 능력입니다. 이번 시리즈에서 유일한 패배를 당한 후, 이란 U20 팀은 곧바로 승리를 거두며 반등했습니다. 원정 경기를 치르는 팀에게 이러한 정신적 안정성은 매우 귀중합니다.",
-      "tried": true,
-      "count": 3,
-      "sources": [
-        "Vietnam.vn",
-        "알사아 네트워크"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 청소년팀, 바스라에서 열린 이란과의 친선 경기에서 0-0 무승부",
-          "source": "알사아 네트워크",
-          "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOSTYzT0g0LWo0Y0t3NWk4dTJqa2pKb2pqWXVZSzd4czhSRXkyNG1pc3czTmlDcGpaVWNrQVFwR1hHUjJfRkdGTUgtR04xajhLRUtVTU9YV2ZRY3lrd2pudW9mT3JILVBBazAzdk15b3RIc3JGSkJfbEhxVUZzUVVNVU9PZ1NxOEpXQzNIN0dOUEhaMVprWXNxempEQmJkTEF2bG95SjQzaEJrMXloaENwR2RsV3gwSDFHbnZSWWhiNkZFYWNoLW9uRVZqaVBhNTV6NS1nTTlvLURsZ1FYSWFnVWpDNlhTUlFJUUltVV9CbXVsMzRGWUtvNllUR3N4U3FDYlFVSmRXczVoeUI4Y1Y2VUsxYXcwaG1sazlTZ3pkMnF2SFBTN250cFpSU3JWSWxKSnYxd2xKNVhIZWpxMjNMUGZURTZ5NjdKSldjeGhDcE9GVzdvYzhHYXhYeldDQ2t3dThvTW5mRjRaOWo5Ti1CWDA4OUJQSDRFVU4xb0Vwb1VmWFlHTmVKOFY3WGlkVnpINTJfV1gxTlJ1ckcxTEpOOXlkUGdDb2tLNnZWYUFiUGd5ckNQdnplY0lSUkRzeGd2ZkhHLW1kc2ptNTEyNWNSLUVxbEw3U09mV0VMVjlwcDJpcmE4QkFn?oc=5"
-        },
-        {
-          "titleKo": "이라크 U20 vs 이란 U20 경기 예측: 원정 경기력 시험대에 오를 전망",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0FLOGdBVkVHQmJFYU9FbUVZZF84SFI1bWs5bE5lWGhQaVRacldYMEtsUDVzN1hYN2E0YWVnQVJxbUNjY2pGR0taTVFWOWtXc2FfakxVZ284RVRKdmduR21GWU9iVXc0eW9mU0E3eFZwWkFsdWg0YjlMMHBzS0RWbmxoQnB6T2E0WnhwOUZtSVdWZw?oc=5"
-        }
-      ],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바스라",
-        "km": 422
-      },
-      "sourceOrig": "Vietnam.vn"
     },
     {
       "title": "Kuwait envoy meets Iraq’s security advisor",
@@ -315,6 +504,32 @@
         "km": null
       },
       "sourceOrig": "وكالة الانباء العراقية (واع)"
+    },
+    {
+      "title": "سعر الدولار في العراق 2026 قفز 14 ألف دينار.. هل يكسر 170 ألفًا في 2027؟ - مقالات نيوز -",
+      "source": "뉴스 기사 -",
+      "link": "https://ar.mqalat.nl/152953/",
+      "date": "2026-12-31T16:19:08.000Z",
+      "lang": "ar",
+      "titleKo": "2026년 이라크 달러 환율이 14,000디나르로 급등했습니다. 2027년에는 170,000디나르를 돌파할까요? - 뉴스 기사 -",
+      "url": "https://ar.mqalat.nl/152953/",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "뉴스 기사 -"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "مقالات نيوز -"
     },
     {
       "title": "بغداد وأربيل.. خلافات قائمة رغم الحوار",
@@ -395,6 +610,32 @@
       "sourceOrig": "شفقنا العراق"
     },
     {
+      "title": "مصير النفط العراقي إلى الأردن.. لماذا التوقف حتى الآن؟ (خاص)",
+      "source": "하다 알야움",
+      "link": "https://hathalyoum.net/articles/4293215",
+      "date": "2026-12-31T15:27:57.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 석유의 요르단행 운명.. 왜 지금까지 중단되었을까요? (특별 기사)",
+      "url": "https://hathalyoum.net/articles/4293215",
+      "body": "يواجه ملف تصدير النفط العراقي إلى الأردن غموضًا كبيرًا منذ توقُّف التوريد في نهاية ديسمبر/كانون الأول من عام 2025 حتى الآن رغم الإعلان قبل شهر تقريبًا عن انفر..\nإقرأ: مصير النفط العراقي إلى الأردن.. لماذا التوقف حتى الآن؟ (خاص) على منصة الطاقة",
+      "bodyKo": "이라크의 요르단 석유 수출 문제는 2025년 12월 말 공급이 중단된 이후 지금까지 큰 불확실성에 직면해 있습니다. 약 한 달 전 INFER가 발표했음에도 불구하고 말이죠.\n읽어보기: 요르단으로 가는 이라크 석유의 운명... 왜 지금까지 중단되었을까요? (특별 기사) 에너지 플랫폼에서",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "하다 알야움"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "هذا اليوم"
+    },
+    {
       "title": "Al-Halbousi: We Look Forward to a More Secure, Stable, and Prosperous Iraq in the New Year, 2027",
       "source": "이라크 국영통신(INA)",
       "link": "https://ina.iq/en/politics/55167-al-halbousi-we-look-forward-to-a-more-secure-stable-and-prosperous-iraq-in-the-new-year-2027.html",
@@ -421,34 +662,42 @@
       "sourceOrig": "وكالة الانباء العراقية (واع)"
     },
     {
-      "title": "العراق يترقب اكتشافاً نفطياً في حقل أبو خيمة بالمثنى نهاية 2027",
-      "source": "알사아 네트워크",
-      "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNQVRNbVhGYWp1MFdTV055WUJDNDZsa3hjOHFwZW1EV21sOUxaaURjNHZEM3hWTWVnQmYyOE16MVFha0Vxdjh0WUlyRzh3SlJIMXNpWTd0ODJVaXpJUV9NanhLbWludDRyQ0ZXLTcyb0dZZzJfRHVOaEszVV9GVkFfZ1BSaHhDbllkNmtHUWRZUTZ1VW5vRTVWUTdLNV9IdVZES1RhREVqRDRhb2k2cElMZDhzbW5VODZ0dGhLVngtOWJvLUFiTjFnOUFFOEptR3lOZGdSZnJieXdNYlo0dE5zVUxBamx2dHczZmFsUUVVNVhPOXJLZW1NOHdQWndKVWFxTHNMaVN2cjc3VGw5RHUzVnNsVVJXVVZjRk9pcE9FZU1rdUhfTHpaYnRId2YwQW1kZDVtR2NWbWtfM0xFX3VCSTFSejI4Z0c4S2dyUnhFSGJyQW5RdWFaTmdhT0pRa0tLT1lFREdGcmt3c1lYeDlUN2ZnQnk5b1VNNlo4dmJTSU9jUVJvMkVFWnNvTEk1X3NMWEFnVlNmTTZ5eW9CRE9WRVdURjY3ZzZtSWpiQWZyLVBEdk9jVExPUFFpTGhfY1FTeHd4REFrd1FCQlp5b0RYRXhNMk5TQQ?oc=5",
-      "date": "2026-12-31T14:28:03.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 2027년 말 무사나주 아부 카이마 유전에서 석유 발견 기대",
+      "title": "[김바울 번역가의 영자지와 한국 언론 논조 비교] 2003년 이라크 2019년 이란? 북한? > 칼럼",
+      "source": "밴쿠버 중앙일보",
+      "link": "https://joinsmediacanada.com/bbs/board.php?bo_table=column&wr_id=2030&page=5&device=pc",
+      "date": "2026-12-31T14:41:00.000Z",
+      "lang": "ko",
+      "titleKo": "[김바울 번역가의 영자지와 한국 언론 논조 비교] 2003년 이라크 2019년 이란? 북한? > 칼럼",
+      "url": "https://joinsmediacanada.com/bbs/board.php?bo_table=column&wr_id=2030&page=5&device=pc",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
       "count": 1,
       "sources": [
-        "알사아 네트워크"
+        "밴쿠버 중앙일보"
       ],
       "related": [],
-      "tag": "경제·유가",
+      "tag": "한국·외교",
       "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
+        "lv": "y",
+        "line": "한국·한국 기업 관련 소식 — 한국인 직원 참고",
         "act": "",
-        "place": "사마와(무산나)",
-        "km": 218
+        "place": "",
+        "km": null
       },
-      "sourceOrig": "شبكة الساعة"
+      "sourceOrig": "밴쿠버 중앙일보"
     },
     {
       "title": "العراق يترقب اكتشافًا نفطيًا قرب الحدود مع السعودية والكويت",
       "source": "하다 알야움",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12dWozYXRERVlkRTA5UHdSeUlMUDVNaDFuQW00aEdGbF9iRGxTSzBFSTJkMjJ5aHRXY2lfYk55aWpDTXNWdGhIWG1NQU5XNXFf0gFKQVVfeXFMTnhQNnlTWjdOdTE2Smp4YkxmeDZHZGJ6MzVWOTZNVTc0d3BmWDJBc0wwWVRZWl9ESWVyRnhCQUZkNHFnSlNOcG05YUE?oc=5",
+      "link": "https://hathalyoum.net/articles/4293184",
       "date": "2026-12-31T14:25:00.000Z",
       "lang": "ar",
       "titleKo": "이라크, 사우디아라비아 및 쿠웨이트 국경 인근에서 석유 매장지 발견 기대",
+      "url": "https://hathalyoum.net/articles/4293184",
+      "body": "يقترب العراق من استكمال مرحلة مهمة في أعمال استكشاف نفطي بحقل أبو خيمة الحدودي في محافظة المثنى بعد إنجاز المسح الزلزالي ثنائي الأبعاد وحفر بئرين تقييميّتين. و.",
+      "bodyKo": "이라크는 2D 지진 탐사를 완료하고 두 개의 평가정을 시추한 후 무사나 주에 위치한 국경 지역 아부 카이마 유전에서 석유 탐사 작업의 중요한 단계를 마무리할 준비를 하고 있습니다.",
+      "tried": true,
       "count": 1,
       "sources": [
         "하다 알야움"
@@ -459,18 +708,22 @@
         "lv": "g",
         "line": "현장 직접 영향 낮음",
         "act": "",
-        "place": "",
-        "km": null
+        "place": "사마와(무산나)",
+        "km": 218
       },
       "sourceOrig": "هذا اليوم"
     },
     {
       "title": "اعلان هام …",
       "source": "이라크 외교부",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGY1RwMHpxcWxnbEk3QVpTeW5uVnhZdFZ2el9qZXRKY0lCOG4tOUZFcHplNWtZa2k5dEdzeDBQbkFZSEtaM2V4RFNn?oc=5",
+      "link": "https://mofa.gov.iq/muscat/?p=7317",
       "date": "2026-12-31T14:24:13.000Z",
       "lang": "ar",
       "titleKo": "중요 공지 …",
+      "url": "https://mofa.gov.iq/muscat/?p=7317",
+      "body": "تود سفارة جمهورية العراق في مسقط إعلام أبناء الجالية العراقية الكريمة بأنه تقرر استئناف الدوام الرسمي يوم الثلاثاء الموافق 5/1/2027، بدلاً من يوم الأحد الموافق 3/1/2027. كما تود السفارة إعلامكم بتعطيل الدوام الرسمي يوم الأربعاء الموافق 6/1/2027، بمناسبة الذكرى السادسة بعد المائة لتأسيس الجيش العراقي الباسل. على أن يُستأنف الدوام الرسمي يوم الخميس الموافق 7/1/2027. وبهذه المناسبة، تتقدم السفارة بأسمى آيات التهنئة والتبريكات إلى أبناء شعبنا العراقي وجيشنا الباسل، سائلين الله أن يحفظ العراق وشعبه وجيشه. مع التقدير والاحترام سفارة جمهورية العراق في مسقط",
+      "bodyKo": "무스카트에 있는 이라크 공화국 대사관은 친애하는 이라크 커뮤니티 구성원 여러분께 2027년 1월 3일 일요일 대신 2027년 1월 5일 화요일부터 정상 근무가 재개됨을 알려드립니다. 또한 대사관은 용감한 이라크 군 창설 106주년을 맞아 2027년 1월 6일 수요일에 업무가 중단됨을 알려드립니다. 정규 근무는 2027년 1월 7일 목요일에 재개됩니다. 이 기쁜 날을 맞아 대사관은 이라크 국민과 용감한 이라크 군에게 가장 진심 어린 축하와 축복을 전하며, 하나님께 다음과 같이 기도드립니다.",
+      "tried": true,
       "count": 1,
       "sources": [
         "이라크 외교부"
@@ -653,6 +906,28 @@
       "sourceOrig": "The New Region"
     },
     {
+      "title": "حل الألوية وفك الارتباط القيادي.. هكذا تعيد بغداد هندسة ملف الفصائل المسلحة",
+      "source": "알자지라",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNbEJGLUNMMmhPTUJRbERHaFVkNUhkYjFVV08wTHFMXzZmbkNYLUFaNUg4eklDTlk2N0d4ejBtNmw2c1FKUEdiLURVd3RDNURBWElqMDJLOVEtZnp1cm1UenBJektDVmNOd0o5R29HMktXUWVoa25scTZPY0JITV8yVWFBckM2b2Q3NTUwUTRHSUN6a2lUcTZQRk1FRGlyUk5RV0RNTWZNcm8xVjdvZjNRUjczOU92NWpxRk1NbW1qLWtFRXNxVG5jM1h3SWVva2NyNWlLNWx0ZWIyQkhybnlYb2lxZU5xMVhsTll4ZU82ZW5BYnF0SmYycHhBcmRmRUxFWFljdTgxY1ZGSjV0SldBSDEyY0M4RWs5bFNVQzZYdHhYUkVSS1hhaS10VU83MV9hN3FzbFR1aGZCV3Y2V1dOeGpKc3g1SWxxTFBNV2RKNS1tNW8?oc=5",
+      "date": "2026-12-31T12:38:37.000Z",
+      "lang": "ar",
+      "titleKo": "여단 해체 및 지휘부 분리.. 바그다드가 무장 단체 문제를 재구성하는 방식",
+      "count": 1,
+      "sources": [
+        "알자지라"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "الجزيرة نت"
+    },
+    {
       "title": "Al-Zaidi: Four Iraqi armed groups pledge to put weapons under state control",
       "source": "Middle East Monitor",
       "link": "https://www.middleeastmonitor.com/20261231-al-zaidi-four-iraqi-armed-groups-pledge-to-put-weapons-under-state-control/",
@@ -663,18 +938,11 @@
       "body": "",
       "bodyKo": "",
       "tried": true,
-      "count": 2,
+      "count": 1,
       "sources": [
-        "Middle East Monitor",
-        "NewsCord"
+        "Middle East Monitor"
       ],
-      "related": [
-        {
-          "titleKo": "이라크 무장 세력 4개, 무기를 국가 통제하에 두기로 약속: 14개 매체 비교",
-          "source": "NewsCord",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzRCYTNMUVhEZk5ocmoyNWVtR0ZxMXEtOElCNHJBRUwwU2dMN19OWFlWY21UZExkU0FtYlJSakl3MnB5a095bnVSMk1OcnllWFA0YjlFT2hyY2NiOWQ4LWN0UkE4cHpWNnF6Q3VJejlSaExzamtwV0dMaklCc01YQ05RcXdGeHFBSG53ZTZiUXJhV1ZTYTU1YTBmWVUtNzUwbWIyTGhIb2JHbmhGM3hYWmVXNGdTWlFFdC1ycmM3WnRTRmkz?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -914,22 +1182,16 @@
       "body": "(서울=연합뉴스) 김병규 기자 = 일본과 이라크가 다음 달 9년 만에 정상회담을 연다고 요미우리신문 등이 31일 보도했다.\n신문은 다카이치 사나에 일본 총리와 알리 알자이디 이라크 총리가 내달 7일 도쿄에서 회담한다며 양국의 정상회담은 이라크 총리가 일본을 방문했던 2018년 이후 처음이라고 전했다.\n요미우리는 복수의 일본 정부 관계자를 인용해 양국이 회담에서 에너지 분야 협력 강화에 합의하는 방향으로 조율하고 있다며 이라크는 세계 5위 수준의 원유 매장량을 보유한 것으로 알려져 일본 정부가 장래 원유 조달처로 주목하고 있다고 전했다.\n신문은 회담에서는 중동 정세도 주요 의제로 다뤄질 것이라며 일본 정부가 이를 통해 에너지 안정공급을 위해 호르무즈 해협과 바브엘만데브 해협에서의 '자유롭고 안전한 항행'을 확보하는 방안도 논의할 것이라고 설명했다.\n일본 정부는 이라크의 치안이 계속 개선되고 있다고 보고 자국 기업의 이라크 진출을 촉진하고 있다.\n신문은 양국이 일본 기업의 이라크 석유·천연가스 개발, 석유화학산업, 전력 프로젝트 참여를 장려하고 양국 간 장기적인 투자·기술 협력 촉진하는 내용의 공동성명을 발표할 계획이라고 전했다.",
       "bodyKo": "(서울=연합뉴스) 김병규 기자 = 일본과 이라크가 다음 달 9년 만에 정상회담을 연다고 요미우리신문 등이 31일 보도했다.\n신문은 다카이치 사나에 일본 총리와 알리 알자이디 이라크 총리가 내달 7일 도쿄에서 회담한다며 양국의 정상회담은 이라크 총리가 일본을 방문했던 2018년 이후 처음이라고 전했다.\n요미우리는 복수의 일본 정부 관계자를 인용해 양국이 회담에서 에너지 분야 협력 강화에 합의하는 방향으로 조율하고 있다며 이라크는 세계 5위 수준의 원유 매장량을 보유한 것으로 알려져 일본 정부가 장래 원유 조달처로 주목하고 있다고 전했다.\n신문은 회담에서는 중동 정세도 주요 의제로 다뤄질 것이라며 일본 정부가 이를 통해 에너지 안정공급을 위해 호르무즈 해협과 바브엘만데브 해협에서의 '자유롭고 안전한 항행'을 확보하는 방안도 논의할 것이라고 설명했다.\n일본 정부는 이라크의 치안이 계속 개선되고 있다고 보고 자국 기업의 이라크 진출을 촉진하고 있다.\n신문은 양국이 일본 기업의 이라크 석유·천연가스 개발, 석유화학산업, 전력 프로젝트 참여를 장려하고 양국 간 장기적인 투자·기술 협력 촉진하는 내용의 공동성명을 발표할 계획이라고 전했다.",
       "tried": true,
-      "count": 3,
+      "count": 2,
       "sources": [
         "YTN",
-        "연합뉴스",
-        "뉴스핌"
+        "연합뉴스"
       ],
       "related": [
         {
           "titleKo": "일, 이라크와 내달 9년 만에 정상회담...\"원유 조달처로 주목\"",
           "source": "YTN",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WQ0dHckk3WXJ2Y05xbURMUV85aERMVXBqSlFacEt1TlN4ajA3cFpxVnpOc1phR2piS19xaUJ6NjZ3OHZoWklySXJrdUNjNjVKcXlsa19QODQ2d2ZBZ2c?oc=5"
-        },
-        {
-          "titleKo": "日, 이라크와 9년 만에 정상회담...중동 원유 공급망 다변화",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUDJyZ2ZvSDRYOWJYd2VqU0hoZkpQZmNlaWsyOVVoaGdvTXhLSUNhVF9IYmhGN0k4RV9QTnZBR0VvQmV0X052TkFnaWVZY0JfSTd3TXZoOEZrdUhw?oc=5"
         }
       ],
       "tag": "경제·유가",
@@ -1139,201 +1401,6 @@
         "km": null
       },
       "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "أربع مواجهات تختتم منافسات دوري نجوم العراق لعام 2026",
-      "source": "알사아 네트워크",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOVHQ0VGt3RTdtUFJfWVZqSDNmamd0UjhrZEhaaTdtUXlSdU91cjRMbDRQaWdtcUpfV3dMNTVHcGJmRE1jeHBmZy1PMGx0UWx6anF6VHhpa1REV3lrck03YTc2dVV2Vm9fSWNFU3hjYkcydHZsSXJzcTBjb2tDWFVhS3cwZGYtS1lmWDNKZGJQcFpxN1FFTFVEWGNEd040enNvUHJKUmx4S3Nfd2pOLUFnYnpwdlZBTkM0bTRuTHUyeTNJMTFFREFaNk53RlJXcTl0M3BKdWhHRXlKYUd3WmNXeHcxS19zaVI2RUtQLUhfdm9iYXBIcmlESGFTbG4wUC1NQWE1RFd4TV9jM2F5ZVphenBXQUhjdDRwRk1ubjVic2ZYOWgtOTZrdHFtVG1aUU1MUkpzUDZvNWVEbzQxLWljd1luMEgzalFYaHRlNEJZMVNNVXhSajcydEpOVktmLURhbk1lcW9vT0ZnNnJlV1QwVjJQelpQOS03VUpuVm0tYXVQLVNmMzFHenFGZ0ZSN0gyTGdXMXBDdHh0d1dqQUFzQVAwdw?oc=5",
-      "date": "2026-12-31T07:21:05.000Z",
-      "lang": "ar",
-      "titleKo": "2026년 이라크 스타리그 경기가 4경기로 마무리됩니다.",
-      "count": 2,
-      "sources": [
-        "알사아 네트워크",
-        "독립 언론사"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 스타리그 2026년 시즌을 마무리하는 4경기. 선두팀이 알-그라프를 상대로 시험대에 오릅니다.",
-          "source": "독립 언론사",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQ00xSFBYQWU3OS1iY1ZOeVY1ZnpnRDJhZVZZRjZxVS1aNUhrcFV5QUoybWNhanlzUHdLS1k4b3A4V24xaEpyZEZUXzY1M05tX192ODRmSEU0OTNrYkptdjBpWGJpcHdiaVltUFMtTHMyaEo1aThfbDNQUS0xRDBPRHppT19URjVwd0pOVjdPb1l0eG1uMkZKMWo4bjFrS2lKOXRvb3JXNDljLXBtNXpoWmdsM1dxYmFDOS1RUGdwc2hVMHY1akh1aTNqdnRsekNMbXBENGhfUzl2ZVlnN2hhQjJBQ1BHSGlhSVZhOXFZQzZkRGJXUy1GZFRydGxOZFQtejlsT1NrSjRHOGNTakc2UDRfS0RfZlZBU1I4NmFORjdZOHBvMUZqbnktR2FmY0NONlphOHYyY3llYWRwM0V5S1pnNA?oc=5"
-        }
-      ],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شبكة الساعة"
-    },
-    {
-      "title": "محافظة نينوى: تعطيل الدوام الرسمي في المدارس يوم غد الخميس بسبب الأمطار » وكالة الانباء العراقية (واع)",
-      "source": "이라크 국영통신(INA)",
-      "link": "https://ina.iq/ar/local/284288-.html",
-      "date": "2026-12-31T06:44:33.000Z",
-      "lang": "ar",
-      "titleKo": "니네웨 주: \"내일 목요일, 폭우로 인해 학교 휴업\" 이라크 통신사(INA)",
-      "url": "https://ina.iq/ar/local/284288-.html",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이라크 국영통신(INA)"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "모술 지역 휴무 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "모술",
-        "km": 375
-      },
-      "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "كركوك تعطل الدوام في المدارس غداً الخميس وتمنح الموظفين المسيحيين عطلة بمناسبة رأس السنة",
-      "source": "이라크 국영통신(INA)",
-      "link": "https://ina.iq/ar/local/284289-.html",
-      "date": "2026-12-31T06:43:49.000Z",
-      "lang": "ar",
-      "titleKo": "키르쿠크는 내일 목요일에 학교 수업을 중단하고 기독교 공무원들에게 새해 연휴를 줍니다.",
-      "url": "https://ina.iq/ar/local/284289-.html",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이라크 국영통신(INA)"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "키르쿠크 지역 휴무 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "키르쿠크",
-        "km": 254
-      },
-      "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "Iraq youth team to play Iran in Basra friendly ahead of 2027 Asian Cup",
-      "source": "뉴스 영상 통신사",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUlsaEsyYTdJWnl3TU1mQWxscVkydzR4VVktXzVvanc2QndBNEJCdkRxV2FnaDN3NlF0a0tFYVZPbDBjdDlWZWp0RzloSUZXd3Z2V0RNNFRlQ0tHNjd5eC1HOXIzQ29LZHc3d0tZc2U1NVlvU3JydERtNVhaR29WSWwyVVgwcWZKXzJJ?oc=5",
-      "date": "2026-12-31T06:36:33.000Z",
-      "lang": "en",
-      "titleKo": "이라크 청소년 대표팀, 2027년 아시안컵을 앞두고 바스라에서 이란과 친선경기",
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바스라",
-        "km": 422
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "일본·이라크 정상 9년 만에 만난다…에너지 협력 논의",
-      "source": "재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kYmlIdFJJd1JwamhNRmI4ZDVDNWNwdE9UODB2U1BYaTF3Q2t5OHJZVXYtLVJUdVlrOE9aMnFyWnkxX0x6NUlTYVNocw?oc=5",
-      "date": "2026-12-31T06:31:08.000Z",
-      "lang": "ko",
-      "titleKo": "일본·이라크 정상 9년 만에 만난다…에너지 협력 논의",
-      "count": 1,
-      "sources": [
-        "재경일보"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "재경일보"
-    },
-    {
-      "title": "Iraq seizes 26 tons of industrial tallow at Zurbatiyah crossing before smuggling attempt",
-      "source": "뉴스 영상 통신사",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnppR29Ya2h5Z1haeHB5Y25lcy1Fb2huMmtGZ0pBS3drZ3oxb3B0aGlIdkVvTVdqTm1PclVwNk45SEFNa0ZqSmlHWVc1SjZFVi05dFExeUNEMGhBNklXQXBjT0xMMTdtcUFfblJrNnhKcEFDT3dTVU9WSWpXb21LbDl1QmlEQjAtbzVHUkZ4Snc4YU1vbjVtT3M1eG9qX09ic1E?oc=5",
-      "date": "2026-12-31T06:18:10.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 밀수 시도 전 주르바티야 국경 검문소에서 산업용 동물의 기름 26톤 압수",
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "Iraq’s Zaidi commends pro-Iran factions for ’commitment’ to arms regulation",
-      "source": "The New Region",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13WUpzNEE5UnlYMkZfUXlpM3NhbzNRNGx2b0xqalFiYnJhVGJVV2VPMUFvakViMjg4aHlnT3pneFlCcTFCVVgwWHZvTQ?oc=5",
-      "date": "2026-12-31T05:51:37.000Z",
-      "lang": "en",
-      "titleKo": "이라크의 자이디, 무기 규제에 대한 '헌신'을 보여준 친이란 세력에 찬사",
-      "count": 1,
-      "sources": [
-        "The New Region"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The New Region"
-    },
-    {
-      "title": "펄어비스 ‘붉은사막’, 알제리·이라크 게임 시상식서 7관왕",
-      "source": "Chosunbiz",
-      "link": "https://biz.chosun.com/it-science/ict/2026/12/31/CTKEENJDSJCLBPLRWPQQSJNMYI/",
-      "date": "2026-12-31T05:33:00.000Z",
-      "lang": "ko",
-      "titleKo": "펄어비스 ‘붉은사막’, 알제리·이라크 게임 시상식서 7관왕",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/31/CTKEENJDSJCLBPLRWPQQSJNMYI/",
-      "body": "펄어비스는 자사 게임 ‘붉은사막’이 지난 17일(현지 시각) 알제리에서 열린 ‘그랜드 게임 어워드 2026’에서 ‘게이머가 뽑은 올해의 게임’을 비롯해 기술력, 어드벤처 게임, 소장판 등 4개 부문에서 수상했다고 31일 밝혔다.\n조선비즈 구글 검색 먼저 보기 펄어비스는 자사 게임 '붉은사막'이 지난 17일(현지 시각) 알제리에서 열린 '그랜드 게임 어워드 2026'에서 '게이머가 뽑은 올해의 게임'을 비롯해 기술력, 어드벤처 게임, 소장판 등 4개 부문에서 수상했다고 31일 밝혔다.\n이라크에서 열린 '게이머스 커넥트 어워드 2026'에서는 기술력, 액션 어드벤처 게임, 역할 수행 게임(RPG) 등 3개 부문에서 수상했다.\n붉은사막은 펄어비스가 자체 개발한 '블랙스페이스 엔진'을 기반으로 제작한 오픈월드 액션 어드벤처 게임이다. 올해 3월 20일 출시 이후 약 9개월 만에 전 세계 누적 판매량 700만장을 돌파했다.\n앞서 붉은사막은 '2026 대한민국 게임대상'에서 대상을 포함해 8관왕에 올랐으며, 영국의 '골든 조이스틱 어워드 2026'에서도 '올해의 PC 게임'으로 선정됐다.",
-      "bodyKo": "펄어비스는 자사 게임 ‘붉은사막’이 지난 17일(현지 시각) 알제리에서 열린 ‘그랜드 게임 어워드 2026’에서 ‘게이머가 뽑은 올해의 게임’을 비롯해 기술력, 어드벤처 게임, 소장판 등 4개 부문에서 수상했다고 31일 밝혔다.\n조선비즈 구글 검색 먼저 보기 펄어비스는 자사 게임 '붉은사막'이 지난 17일(현지 시각) 알제리에서 열린 '그랜드 게임 어워드 2026'에서 '게이머가 뽑은 올해의 게임'을 비롯해 기술력, 어드벤처 게임, 소장판 등 4개 부문에서 수상했다고 31일 밝혔다.\n이라크에서 열린 '게이머스 커넥트 어워드 2026'에서는 기술력, 액션 어드벤처 게임, 역할 수행 게임(RPG) 등 3개 부문에서 수상했다.\n붉은사막은 펄어비스가 자체 개발한 '블랙스페이스 엔진'을 기반으로 제작한 오픈월드 액션 어드벤처 게임이다. 올해 3월 20일 출시 이후 약 9개월 만에 전 세계 누적 판매량 700만장을 돌파했다.\n앞서 붉은사막은 '2026 대한민국 게임대상'에서 대상을 포함해 8관왕에 올랐으며, 영국의 '골든 조이스틱 어워드 2026'에서도 '올해의 PC 게임'으로 선정됐다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Chosunbiz"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Chosunbiz"
     }
   ],
   "alerts": [],
@@ -1359,6 +1426,26 @@
       "km": null,
       "link": "https://video-agencyia.iq/Detail/137149",
       "date": "2026-12-31T18:32:52.000Z",
+      "more": 0
+    },
+    {
+      "lv": "y",
+      "titleKo": "2027년 새해를 맞아 공휴일 선포",
+      "line": "공휴일·관공서 휴무 — 현지 인력 출근·관공서 업무(통관·인허가) 차질 가능",
+      "act": "현지 인력 출근 여부와 통관·인허가 일정 확인",
+      "km": null,
+      "link": "https://mofa.gov.iq/bucharest/?p=10254",
+      "date": "2026-12-31T22:51:25.000Z",
+      "more": 0
+    },
+    {
+      "lv": "y",
+      "titleKo": "[김바울 번역가의 영자지와 한국 언론 논조 비교] 2003년 이라크 2019년 이란? 북한? > 칼럼",
+      "line": "한국·한국 기업 관련 소식 — 한국인 직원 참고",
+      "act": "",
+      "km": null,
+      "link": "https://joinsmediacanada.com/bbs/board.php?bo_table=column&wr_id=2030&page=5&device=pc",
+      "date": "2026-12-31T14:41:00.000Z",
       "more": 0
     }
   ]
