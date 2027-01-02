@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2027-01-01T19:46:50.733Z",
+  "generatedAt": "2027-01-02T05:57:26.889Z",
   "items": [
+    {
+      "title": "WHO Reports Rising Cholera Deaths, Updates Meningitis and Plague Trends",
+      "source": "Infectious Disease Special Edition",
+      "link": "https://www.idse.net/Bacterial-Infections/Article/01-27/WHO-Reports-Rising-Cholera-Deaths-Updates-Meningitis-and-Plague-Trends/82548",
+      "date": "2027-01-02T05:00:17.000Z",
+      "lang": "en",
+      "titleKo": "WHO, 콜레라 사망자 증가 보고, 뇌수막염 및 페스트 동향 업데이트",
+      "url": "https://www.idse.net/Bacterial-Infections/Article/01-27/WHO-Reports-Rising-Cholera-Deaths-Updates-Meningitis-and-Plague-Trends/82548",
+      "body": "Global cholera deaths increased by 30% in 2025 despite a decline in reported cases, according to newly released WHO surveillance data.&nbsp;",
+      "bodyKo": "새로 발표된 WHO 감시 데이터에 따르면, 보고된 사례의 감소에도 불구하고 전 세계 콜레라 사망자는 2025년에 30% 증가했습니다.",
+      "tried": true,
+      "sourceOrig": "Infectious Disease Special Edition"
+    },
+    {
+      "title": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+      "source": "allAfrica.com",
+      "link": "https://allafrica.com/stories/202701020001.html",
+      "date": "2027-01-02T00:56:15.000Z",
+      "lang": "en",
+      "titleKo": "중앙 아프리카: 콩고민주공화국의 '인도주의적 일시 중지'로 인해 구호 활동을 지원할 것으로 예상되지만 일부 에볼라 지역은 놓칠 수 있습니다",
+      "url": "https://allafrica.com/stories/202701020001.html",
+      "body": "A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the DR Congo government in Kinshasa and a coalition of rebel groups known as the Front for the Refoundation of the Nation (FRN), headed by former Congolese President Joseph Kabila.\nBoth sides and their allies agreed to halt hostilities on active fronts and to facilitate humanitarian access and the free movement of people and goods. The pause is also expected to help efforts to contain the deadly Ebola outbreak. But the agreement does not cover Ituri province, where the Ebola outbreak has been most severe.\nFighting across eastern DR Congo has severely restricted health workers trying to contain the outbreak, which has claimed more than 7,000 lives out of more than 14,000 confirmed cases since May 2026. Intensified fighting in the mineral-rich east has displaced hundreds of thousands of people, leading to a",
+      "bodyKo": "콩고민주공화국 북부 및 남부 키부 지역에서는 목요일 늦게 한 달간 인도주의적 휴전이 발효되었습니다. 휴전은 콩고민주공화국 킨샤사 정부와 조셉 카빌라 전 콩고 대통령이 이끄는 국가재건전선(FRN)으로 알려진 반군 연합 간의 합의에 따른 것입니다.\n양측과 동맹국은 현역 전선에서의 적대 행위를 중단하고 인도주의적 접근과 사람과 물품의 자유로운 이동을 촉진하기로 합의했습니다. 이번 일시 중지는 치명적인 에볼라 발병을 억제하려는 노력에도 도움이 될 것으로 예상됩니다. 그러나 이 합의에는 에볼라 발병이 가장 심각한 이투리 지역에는 적용되지 않습니다.\nDR 콩고 동부 지역에서의 전투로 인해 발병을 억제하려는 의료 종사자들이 심각하게 제한되었으며, 이는 2026년 5월 이후 확인된 14,000건 이상의 사례 중 7,000명 이상의 생명을 앗아갔습니다. 광물이 풍부한 동부에서 격렬한 전투로 인해 수십만 명의 이재민이 발생했습니다.",
+      "tried": true,
+      "sourceOrig": "allAfrica.com"
+    },
+    {
+      "title": "주요 해외여행지 갈 때 이런 감염병 주의하세요!",
+      "source": "YTN",
+      "link": "https://www.ytn.co.kr/_cs/_ln_0103_202701020842245777_005.html",
+      "date": "2027-01-01T23:42:00.000Z",
+      "lang": "ko",
+      "titleKo": "주요 해외여행지 갈 때 이런 감염병 주의하세요!",
+      "url": "https://www.ytn.co.kr/_cs/_ln_0103_202701020842245777_005.html",
+      "body": "해외여행지에서 병에 걸리면 대처하기 어려워 / 질병청, 상위 10개 해외여행지 감염병 지도 공개 / 예방접종 미리 하고 해외로 떠나는 것도 좋은 방법",
+      "bodyKo": "해외여행지에서 병에 걸리면 대처하기 어려워 / 질병청, 상위 10개 해외여행지 감염병 지도 공개 / 예방접종 미리 하고 해외로 떠나는 것도 좋은 방법",
+      "tried": true,
+      "sourceOrig": "YTN"
+    },
     {
       "title": "콩고 정부·반군, 한 달간 휴전 합의…에볼라 확산에 인도적 지원",
       "source": "뉴시스",
@@ -100,7 +139,7 @@
       "lang": "en",
       "titleKo": "콩고민주공화국 인도주의적 휴전: 에볼라 대응을 위한 생명줄이 되어줄 한 달간의 휴전 합의",
       "url": "https://thevoiceofafrica.com/2027/01/01/drc-humanitarian-pause-ebola-response-2027/",
-      "body": "DR Congo and the FRN agreed to a one-month humanitarian pause to facilitate aid as Ebola response teams face insecurity in eastern Congo.\nThe Democratic Republic of the Congo and the Front for the Refoundation of the Nation (FRN), a coalition of armed groups that includes M23, have agreed to a one-month humanitarian pause intended to allow aid to reach communities affected by fighting in the east of the country.\nThe agreement was announced on December 31, 2026, following discussions under the Ceasefire Oversight and Verification Mechanism in Doha. The decision comes at a critical moment for health workers responding to the outbreak of Ebola caused by Bundibugyo virus. It is not a comprehensive peace settlement, and the agreement alone does not establish that fighting has ceased everywhere.\nAccording to the joint statement reported by Qatar News Agency , the parties accepted a proposal to suspend hostilities temporarily and put into effect arrangements for humanitarian deliveries. They ",
+      "body": "DR Congo and the FRN agreed to a one-month humanitarian pause to facilitate aid as Ebola response teams face insecurity in eastern Congo.\nThe Democratic Republic of the Congo and the Front for the Refoundation of the Nation (FRN), a coalition of armed groups that includes M23, have agreed to a one-month humanitarian pause intended to allow aid to reach communities affected by fighting in the east of the country.\nThe agreement was announced on December 31, 2026, following discussions under the Ceasefire Oversight and Verification Mechanism in Doha. The decision comes at a critical moment for health workers responding to the outbreak of Ebola caused by Bundibugyo virus. It is not a comprehensive peace settlement, and the agreement alone does not establish that fighting has ceased everywhere.\nAccording to the joint statement reported by Qatar News Agency , the parties accepted a proposal to suspend hostilities temporarily and put into effect arrangements for humanitarian deliveries. They",
       "bodyKo": "콩고민주공화국과 FRN은 에볼라 대응팀이 콩고 동부 지역의 불안정한 상황에 직면함에 따라 구호 활동을 지원하기 위해 한 달간의 인도주의적 휴전을 합의했습니다.\n콩고민주공화국과 M23을 포함한 무장 단체 연합인 국민재건전선(FRN)은 콩고 동부 지역의 전투로 피해를 입은 지역사회에 구호품이 전달될 수 있도록 하기 위한 1개월간의 인도주의적 휴전을 합의했습니다.\n이 합의는 도하에서 열린 휴전 감시 및 검증 메커니즘(Ceasefire Oversight and Verification Mechanism) 논의에 이어 2026년 12월 31일에 발표되었습니다. 이번 결정은 분디부교 바이러스로 인한 에볼라 유행에 대응하는 보건 인력에게 매우 중요한 시기에 내려졌습니다. 이는 포괄적인 평화 협정이 아니며, 이 합의만으로는 모든 지역에서 전투가 중단되었다고 단정할 수 없습니다.\n카타르 통신(Qatar News Agency)이 보도한 공동 성명에 따르면, 양측은 적대 행위를 일시적으로 중단하고 인도주의적 구호품 전달을 위한 조치를 시행하자는 제안을 수락했다. 양측은",
       "tried": true,
       "sourceOrig": "The Voice of Africa"
@@ -113,23 +152,23 @@
       "lang": "ko",
       "titleKo": "에볼라 7,000명 숨진 민주콩고…정부·반군, 새해맞이 ‘1개월 인도주의 휴전’",
       "url": "https://www.jemin.com/news/articleView.html?idxno=856783",
-      "body": "에볼라가 빠르게 번지는 민주콩고 동부에서 정부와 반군연합이 새해를 맞아 총을 잠시 내려놓기로 했다. AP통신과 AFP가 전한 미 국무부 공동성명에 따르면 민주콩고 정부와 반군연합 ‘국가재건전선(FRN)’은 현지 시간으로 12월 31일 22시부터 한 달간 인도주의 휴전을 시작했다. 양측이 다시 뜻을 모으면 이 기간은 추가로 연장할 수 있다.이번 합의는 카타르 도하에서 이어진 국제 중재 협상 끝에 도출됐다. 미국 국무부가 공개한 공동성명에는 카타르와 미국, 아프리카연합 측 중재국인 토고, 스위스, MONUSCO(유엔 콩고 안정화 임무단\n구호 인력이 우선 들어갈 지역으로는 남키부 주 미넴브웨와 고지대(오트플라토), 카부남보와 루지지 평원이 지정됐다. 마시시-왈리칼레, 홈보 수드-이테베로, 샤분다 노선도 지원 경로에 포함됐다. 이행 상황은 2025년 도하에서 체결된 협정으로 출범한 휴전감시검증기구(COVM)가 확대공동검증기구 플러스(EJVM+)를 통해 감시하며, 양측은 OCHA(유엔인도주의업무조정국)와 조율할 연락 창구를 두기로 했다.\n휴전이 절실했던 배경에는 역대 가장 빠른 속도로 확산하는 에볼라가 있다. 알자지라에 따르면 민주콩고 보건부가 12월 27일 내놓은 집계에서 5월에 발병이 선언된 뒤 누적 확진자는 1만4,001명, 사망자는 7,066명에 달했다. 또한 ICRC(국제적십자위원회)에 따르면 북키부와 남키부에 있는 병원 82%가 의료 물품 부족을 겪는다. 평소에는 몇 시간 거리인 구호 물자가 지난 12월 27일 도착할 때는 닷새가 소요됐다는 현장 보고도 나왔다.\n다만 이번 합의가 방역 공백을 완전히 메울 수 있을지는 여전히 불투명하다. 확진과 사망이 가장 많이 몰린 북키부와 맞닿은 이투리 주가 휴전 적용 대상에서 빠졌기 때문이다. 패트릭 무야야 민주콩고 정부 대변인은 소셜미디어 X에 국가 주권을 존중하는 틀 안에서 휴전이 시행된다며 &ldquo;마침내 우리 국민에게 작은 숨통이 트였다&rdquo;고 적었지만, 현장에서는 실제 이행 여부를 조심스럽게 지켜보고 ",
-      "bodyKo": "에볼라가 빠르게 번지는 민주콩고 동부에서 정부와 반군연합이 새해를 맞아 총을 잠시 내려놓기로 했다. AP통신과 AFP가 전한 미 국무부 공동성명에 따르면 민주콩고 정부와 반군연합 ‘국가재건전선(FRN)’은 현지 시간으로 12월 31일 22시부터 한 달간 인도주의 휴전을 시작했다. 양측이 다시 뜻을 모으면 이 기간은 추가로 연장할 수 있다.이번 합의는 카타르 도하에서 이어진 국제 중재 협상 끝에 도출됐다. 미국 국무부가 공개한 공동성명에는 카타르와 미국, 아프리카연합 측 중재국인 토고, 스위스, MONUSCO(유엔 콩고 안정화 임무단\n구호 인력이 우선 들어갈 지역으로는 남키부 주 미넴브웨와 고지대(오트플라토), 카부남보와 루지지 평원이 지정됐다. 마시시-왈리칼레, 홈보 수드-이테베로, 샤분다 노선도 지원 경로에 포함됐다. 이행 상황은 2025년 도하에서 체결된 협정으로 출범한 휴전감시검증기구(COVM)가 확대공동검증기구 플러스(EJVM+)를 통해 감시하며, 양측은 OCHA(유엔인도주의업무조정국)와 조율할 연락 창구를 두기로 했다.\n휴전이 절실했던 배경에는 역대 가장 빠른 속도로 확산하는 에볼라가 있다. 알자지라에 따르면 민주콩고 보건부가 12월 27일 내놓은 집계에서 5월에 발병이 선언된 뒤 누적 확진자는 1만4,001명, 사망자는 7,066명에 달했다. 또한 ICRC(국제적십자위원회)에 따르면 북키부와 남키부에 있는 병원 82%가 의료 물품 부족을 겪는다. 평소에는 몇 시간 거리인 구호 물자가 지난 12월 27일 도착할 때는 닷새가 소요됐다는 현장 보고도 나왔다.\n다만 이번 합의가 방역 공백을 완전히 메울 수 있을지는 여전히 불투명하다. 확진과 사망이 가장 많이 몰린 북키부와 맞닿은 이투리 주가 휴전 적용 대상에서 빠졌기 때문이다. 패트릭 무야야 민주콩고 정부 대변인은 소셜미디어 X에 국가 주권을 존중하는 틀 안에서 휴전이 시행된다며 &ldquo;마침내 우리 국민에게 작은 숨통이 트였다&rdquo;고 적었지만, 현장에서는 실제 이행 여부를 조심스럽게 지켜보고 ",
+      "body": "에볼라가 빠르게 번지는 민주콩고 동부에서 정부와 반군연합이 새해를 맞아 총을 잠시 내려놓기로 했다. AP통신과 AFP가 전한 미 국무부 공동성명에 따르면 민주콩고 정부와 반군연합 ‘국가재건전선(FRN)’은 현지 시간으로 12월 31일 22시부터 한 달간 인도주의 휴전을 시작했다. 양측이 다시 뜻을 모으면 이 기간은 추가로 연장할 수 있다.이번 합의는 카타르 도하에서 이어진 국제 중재 협상 끝에 도출됐다. 미국 국무부가 공개한 공동성명에는 카타르와 미국, 아프리카연합 측 중재국인 토고, 스위스, MONUSCO(유엔 콩고 안정화 임무단\n구호 인력이 우선 들어갈 지역으로는 남키부 주 미넴브웨와 고지대(오트플라토), 카부남보와 루지지 평원이 지정됐다. 마시시-왈리칼레, 홈보 수드-이테베로, 샤분다 노선도 지원 경로에 포함됐다. 이행 상황은 2025년 도하에서 체결된 협정으로 출범한 휴전감시검증기구(COVM)가 확대공동검증기구 플러스(EJVM+)를 통해 감시하며, 양측은 OCHA(유엔인도주의업무조정국)와 조율할 연락 창구를 두기로 했다.\n휴전이 절실했던 배경에는 역대 가장 빠른 속도로 확산하는 에볼라가 있다. 알자지라에 따르면 민주콩고 보건부가 12월 27일 내놓은 집계에서 5월에 발병이 선언된 뒤 누적 확진자는 1만4,001명, 사망자는 7,066명에 달했다. 또한 ICRC(국제적십자위원회)에 따르면 북키부와 남키부에 있는 병원 82%가 의료 물품 부족을 겪는다. 평소에는 몇 시간 거리인 구호 물자가 지난 12월 27일 도착할 때는 닷새가 소요됐다는 현장 보고도 나왔다.\n다만 이번 합의가 방역 공백을 완전히 메울 수 있을지는 여전히 불투명하다. 확진과 사망이 가장 많이 몰린 북키부와 맞닿은 이투리 주가 휴전 적용 대상에서 빠졌기 때문이다. 패트릭 무야야 민주콩고 정부 대변인은 소셜미디어 X에 국가 주권을 존중하는 틀 안에서 휴전이 시행된다며 &ldquo;마침내 우리 국민에게 작은 숨통이 트였다&rdquo;고 적었지만, 현장에서는 실제 이행 여부를 조심스럽게 지켜보고",
+      "bodyKo": "에볼라가 빠르게 번지는 민주콩고 동부에서 정부와 반군연합이 새해를 맞아 총을 잠시 내려놓기로 했다. AP통신과 AFP가 전한 미 국무부 공동성명에 따르면 민주콩고 정부와 반군연합 ‘국가재건전선(FRN)’은 현지 시간으로 12월 31일 22시부터 한 달간 인도주의 휴전을 시작했다. 양측이 다시 뜻을 모으면 이 기간은 추가로 연장할 수 있다.이번 합의는 카타르 도하에서 이어진 국제 중재 협상 끝에 도출됐다. 미국 국무부가 공개한 공동성명에는 카타르와 미국, 아프리카연합 측 중재국인 토고, 스위스, MONUSCO(유엔 콩고 안정화 임무단\n구호 인력이 우선 들어갈 지역으로는 남키부 주 미넴브웨와 고지대(오트플라토), 카부남보와 루지지 평원이 지정됐다. 마시시-왈리칼레, 홈보 수드-이테베로, 샤분다 노선도 지원 경로에 포함됐다. 이행 상황은 2025년 도하에서 체결된 협정으로 출범한 휴전감시검증기구(COVM)가 확대공동검증기구 플러스(EJVM+)를 통해 감시하며, 양측은 OCHA(유엔인도주의업무조정국)와 조율할 연락 창구를 두기로 했다.\n휴전이 절실했던 배경에는 역대 가장 빠른 속도로 확산하는 에볼라가 있다. 알자지라에 따르면 민주콩고 보건부가 12월 27일 내놓은 집계에서 5월에 발병이 선언된 뒤 누적 확진자는 1만4,001명, 사망자는 7,066명에 달했다. 또한 ICRC(국제적십자위원회)에 따르면 북키부와 남키부에 있는 병원 82%가 의료 물품 부족을 겪는다. 평소에는 몇 시간 거리인 구호 물자가 지난 12월 27일 도착할 때는 닷새가 소요됐다는 현장 보고도 나왔다.\n다만 이번 합의가 방역 공백을 완전히 메울 수 있을지는 여전히 불투명하다. 확진과 사망이 가장 많이 몰린 북키부와 맞닿은 이투리 주가 휴전 적용 대상에서 빠졌기 때문이다. 패트릭 무야야 민주콩고 정부 대변인은 소셜미디어 X에 국가 주권을 존중하는 틀 안에서 휴전이 시행된다며 &ldquo;마침내 우리 국민에게 작은 숨통이 트였다&rdquo;고 적었지만, 현장에서는 실제 이행 여부를 조심스럽게 지켜보고",
       "tried": true,
       "sourceOrig": "제민일보"
     },
     {
-      "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
-      "source": "KATV",
-      "link": "https://katv.com/news/local/bird-flu-hpai-confirmed-in-two-arkansas-counties-impacting-more-than-50000-birds-reporter-autumn-foltz",
-      "date": "2027-01-01T08:02:35.000Z",
+      "title": "Health Review: HIV financing, Ebola containment, cholera outbreak, other developments that shaped December",
+      "source": "Premium Times Nigeria",
+      "link": "https://www.premiumtimesng.com/health/health-news/936200-health-review-hiv-financing-ebola-containment-cholera-outbreak-other-developments-that-shaped-december.html",
+      "date": "2027-01-01T08:13:22.000Z",
       "lang": "en",
-      "titleKo": "아칸소주 2개 카운티에서 고병원성 조류인플루엔자(HPAI) 확진, 5만 마리 이상의 가금류에 영향 미침",
-      "url": "https://katv.com/news/local/bird-flu-hpai-confirmed-in-two-arkansas-counties-impacting-more-than-50000-birds-reporter-autumn-foltz",
-      "body": "Arkansas confirmed 2 new bird flu cases at a commercial farm and backyard flock. About 50,000 birds affected; quarantines and depopulation ordered, with a 12-mile surveillance zone amid wild bird spread.\n3 VIEW ALL PHOTOS Arkansas confirmed 2 new bird flu cases at a commercial farm and backyard flock. About 50,000 birds affected; quarantines and depopulation ordered, with a 12-mile surveillance zone amid wild bird spread. (Drew Powell/KVII)\n0 Comment Share story Share topics: HPAI Bird flu Arkansas Independence County Quarantine Depopulation Surveillance Wild migratory birds LITTLE ROCK (KATV) — The Arkansas Department of Agriculture announced Thursday that two new cases of highly pathogenic avian influenza (HPAI), commonly known as bird flu, have been confirmed at a commercial poultry farm in Independence County and a backyard operation in Arkansas County.",
-      "bodyKo": "아칸소주에서 상업용 농장과 가정용 가금류 사육장에서 조류독감 신규 감염 사례 2건이 확인되었습니다. 약 5만 마리의 가금류가 감염되었으며, 야생 조류의 확산에 따라 12마일의 감시 구역을 설정하고 격리 및 도태 조치를 명령했습니다.\n3 모든 사진 보기 아칸소주에서 상업 농장과 가정용 가금류 사육장에서 조류독감 신규 감염 사례 2건이 확인되었습니다. 약 5만 마리의 조류가 영향을 받았으며, 야생 조류의 확산에 따라 12마일의 감시 구역을 설정하고 격리와 살처분을 명령했습니다. (드루 파월/KVII)\n0개의 댓글 기사 공유 주제 공유: HPAI 조류 인플루엔자 아칸소주 인디펜던스 카운티 격리 살처분 감시 야생 철새 리틀록(KATV) — 아칸소주 농무부는 지난 목요일 아칸소주 인디펜던스 카운티의 상업용 가금류 농장과 아칸소 카운티의 가정용 가금류 사육장에서 고병원성 조류 인플루엔자(HPAI), 일반적으로 조류 인플루엔자라고 알려진 질병의 신규 감염 사례 2건이 확인되었다고 발표했습니다.",
+      "titleKo": "건강 검토: HIV 자금 조달, 에볼라 억제, 콜레라 발병, 12월을 형성한 기타 발전",
+      "url": "https://www.premiumtimesng.com/health/health-news/936200-health-review-hiv-financing-ebola-containment-cholera-outbreak-other-developments-that-shaped-december.html",
+      "body": "",
+      "bodyKo": "",
       "tried": true,
-      "sourceOrig": "KATV"
+      "sourceOrig": "Premium Times Nigeria"
     },
     {
       "title": "Ebola Cases in the Democratic Republic of Congo Pass 14,000, Health Ministry Says - immigration-analytics.com",
@@ -145,6 +184,45 @@
       "sourceOrig": "immigration-analytics.com"
     },
     {
+      "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola",
+      "source": "The Killeen Daily Herald",
+      "link": "https://apnews.com/article/congo-ebola-world-health-organization-kivu-tedros-2ed0ec11e372900e0ab5ca48bbb9296f",
+      "date": "2027-01-01T06:43:48.000Z",
+      "lang": "en",
+      "titleKo": "세계보건기구(WHO) 수장, 에볼라 확산 방지 노력에 차질을 빚는 전투가 벌어지는 콩고 동부의 에볼라 발생지를 방문하다",
+      "url": "https://apnews.com/article/congo-ebola-world-health-organization-kivu-tedros-2ed0ec11e372900e0ab5ca48bbb9296f",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "sourceOrig": "The Killeen Daily Herald"
+    },
+    {
+      "title": "DRC Ebola outbreak 'growing exponentially,' UN says",
+      "source": "DW.com",
+      "link": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248",
+      "date": "2027-01-01T06:34:50.000Z",
+      "lang": "en",
+      "titleKo": "UN, \"콩고민주공화국 에볼라 유행이 기하급수적으로 증가하고 있다\"고 밝혀",
+      "url": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248",
+      "body": "https://p.dw.com/p/5JCJU Prefer DW on Google Advertisement The Ebola outbreak in the Democratic Republic of Congo is \"growing exponentially\" and risks spilling over into neighboring countries unless containment efforts are stepped up, the UN's senior Ebola coordinator said Friday.\nThe outbreak is already the deadliest in the country's history , with more than 2,500 deaths from over 5,000 infections.\n\"The epidemic is spreading widely. It's now covering an area that is bigger than France,\" UN senior Ebola coordinator Julien Harneis told journalists, adding that half of the 2,500 deaths had been reported in the last 20 days alone.\n\"It is growing faster and wider than the Ebola response.\"\nHe stressed that aid funding and the delivery of resources to remote areas needed to be urgently ramped up to slow and eventually stop the virus's transmission.",
+      "bodyKo": "https://p.dw.com/p/5JCJU Google 광고에서 DW를 선호합니다. 유엔의 수석 에볼라 담당관은 지난 금요일, 콩고민주공화국에서 에볼라가 \"기하급수적으로 확산되고 있으며\" 확산 방지 노력을 강화하지 않으면 이웃 국가로 번질 위험이 있다고 밝혔습니다.\n이번 발병은 이미 5,000명 이상의 감염자 중 2,500명 이상이 사망한, 콩고 역사상 가장 치명적인 발병입니다.\n\"이 유행병은 광범위하게 확산되고 있습니다. 현재 에볼라가 확산된 지역은 프랑스보다 더 넓습니다.\"라고 유엔 에볼라 수석 코디네이터 줄리앙 하르네이스(Julien Harneis)가 기자들에게 말하며, 2,500명의 사망자 중 절반이 지난 20일 동안에만 발생했다고 덧붙였습니다.\n\"이 질병은 에볼라 대응보다 더 빠르고 광범위하게 확산되고 있습니다.\"\n그는 바이러스 전파를 늦추고 궁극적으로는 전파를 막기 위해서는 원격 지역에 대한 지원 자금과 자원 공급을 긴급히 늘려야 한다고 강조했습니다.",
+      "tried": true,
+      "sourceOrig": "DW.com"
+    },
+    {
+      "title": "▶️ [영상] 멸종위기 포유류, 왜 '조류'독감 걸렸나?",
+      "source": "뉴스펭귄",
+      "link": "https://www.newspenguin.com/news/articleView.html?idxno=22192",
+      "date": "2027-01-01T01:10:56.000Z",
+      "lang": "ko",
+      "titleKo": "▶️ [영상] 멸종위기 포유류, 왜 '조류'독감 걸렸나?",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22192",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "sourceOrig": "뉴스펭귄"
+    },
+    {
       "title": "철새 쉼터에 조류독감 유행...서식지 파괴돼 전염률 높아졌다",
       "source": "뉴스펭귄",
       "link": "https://www.newspenguin.com/news/articleView.html?idxno=22339",
@@ -156,6 +234,19 @@
       "bodyKo": "겨울철새가 찾아오는 순천만에서 고병원성 조류인플루엔자(AI) 바이러스가 검출됐다. 철새의 이동과 함께 바이러스 유입 우려가 커지는 가운데, 새들이 먹이를 구하고",
       "tried": true,
       "sourceOrig": "뉴스펭귄"
+    },
+    {
+      "title": "Bird flu, HPAI confirmed in two Arkansas counties, impacting more than 50,000 birds",
+      "source": "KATV",
+      "link": "https://katv.com/news/local/bird-flu-hpai-confirmed-in-two-arkansas-counties-impacting-more-than-50000-birds-reporter-autumn-foltz",
+      "date": "2027-01-01T01:05:02.000Z",
+      "lang": "en",
+      "titleKo": "아칸소주 2개 카운티에서 고병원성 조류인플루엔자(HPAI) 확진, 5만 마리 이상의 가금류에 영향 미침",
+      "url": "https://katv.com/news/local/bird-flu-hpai-confirmed-in-two-arkansas-counties-impacting-more-than-50000-birds-reporter-autumn-foltz",
+      "body": "Arkansas confirmed 2 new bird flu cases at a commercial farm and backyard flock. About 50,000 birds affected; quarantines and depopulation ordered, with a 12-mile surveillance zone amid wild bird spread.\n3 VIEW ALL PHOTOS Arkansas confirmed 2 new bird flu cases at a commercial farm and backyard flock. About 50,000 birds affected; quarantines and depopulation ordered, with a 12-mile surveillance zone amid wild bird spread. (Drew Powell/KVII)\n0 Comment Share story Share topics: HPAI Bird flu Arkansas Independence County Quarantine Depopulation Surveillance Wild migratory birds LITTLE ROCK (KATV) — The Arkansas Department of Agriculture announced Thursday that two new cases of highly pathogenic avian influenza (HPAI), commonly known as bird flu, have been confirmed at a commercial poultry farm in Independence County and a backyard operation in Arkansas County.",
+      "bodyKo": "아칸소주에서 상업용 농장과 가정용 가금류 사육장에서 조류독감 신규 감염 사례 2건이 확인되었습니다. 약 5만 마리의 가금류가 감염되었으며, 야생 조류의 확산에 따라 12마일의 감시 구역을 설정하고 격리 및 도태 조치를 명령했습니다.\n3 모든 사진 보기 아칸소주에서 상업 농장과 가정용 가금류 사육장에서 조류독감 신규 감염 사례 2건이 확인되었습니다. 약 5만 마리의 조류가 영향을 받았으며, 야생 조류의 확산에 따라 12마일의 감시 구역을 설정하고 격리와 살처분을 명령했습니다. (드루 파월/KVII)\n0개의 댓글 기사 공유 주제 공유: HPAI 조류 인플루엔자 아칸소주 인디펜던스 카운티 격리 살처분 감시 야생 철새 리틀록(KATV) — 아칸소주 농무부는 지난 목요일 아칸소주 인디펜던스 카운티의 상업용 가금류 농장과 아칸소 카운티의 가정용 가금류 사육장에서 고병원성 조류 인플루엔자(HPAI), 일반적으로 조류 인플루엔자라고 알려진 질병의 신규 감염 사례 2건이 확인되었다고 발표했습니다.",
+      "tried": true,
+      "sourceOrig": "KATV"
     },
     {
       "title": "Plague Review Maps Hospital Transmission Risks and Prevention Guidance",
@@ -210,17 +301,17 @@
       "sourceOrig": "Patch"
     },
     {
-      "title": "DRC Ebola outbreak 'growing exponentially,' UN says",
-      "source": "DW.com",
-      "link": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248",
-      "date": "2026-12-31T18:59:46.000Z",
+      "title": "The cruise ship MV Hondius, affected by a hantavirus outbreak, at the port of Granadilla de Abona, in Tenerife",
+      "source": "Reuters",
+      "link": "https://www.reuters.com/pictures/one-defining-photo-every-week-2026-2026-12-31/ZEZNXK7ACBL7RAYXDXMV3E3MKE/",
+      "date": "2026-12-31T16:02:00.000Z",
       "lang": "en",
-      "titleKo": "UN, \"콩고민주공화국 에볼라 유행이 기하급수적으로 증가하고 있다\"고 밝혀",
-      "url": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248",
-      "body": "https://p.dw.com/p/5JCJU Prefer DW on Google Advertisement The Ebola outbreak in the Democratic Republic of Congo is \"growing exponentially\" and risks spilling over into neighboring countries unless containment efforts are stepped up, the UN's senior Ebola coordinator said Friday.\nThe outbreak is already the deadliest in the country's history , with more than 2,500 deaths from over 5,000 infections.\n\"The epidemic is spreading widely. It's now covering an area that is bigger than France,\" UN senior Ebola coordinator Julien Harneis told journalists, adding that half of the 2,500 deaths had been reported in the last 20 days alone.\n\"It is growing faster and wider than the Ebola response.\"\nHe stressed that aid funding and the delivery of resources to remote areas needed to be urgently ramped up to slow and eventually stop the virus's transmission.",
-      "bodyKo": "https://p.dw.com/p/5JCJU Google 광고에서 DW를 선호합니다. 유엔의 수석 에볼라 담당관은 지난 금요일, 콩고민주공화국에서 에볼라가 \"기하급수적으로 확산되고 있으며\" 확산 방지 노력을 강화하지 않으면 이웃 국가로 번질 위험이 있다고 밝혔습니다.\n이번 발병은 이미 5,000명 이상의 감염자 중 2,500명 이상이 사망한, 콩고 역사상 가장 치명적인 발병입니다.\n\"이 유행병은 광범위하게 확산되고 있습니다. 현재 에볼라가 확산된 지역은 프랑스보다 더 넓습니다.\"라고 유엔 에볼라 수석 코디네이터 줄리앙 하르네이스(Julien Harneis)가 기자들에게 말하며, 2,500명의 사망자 중 절반이 지난 20일 동안에만 발생했다고 덧붙였습니다.\n\"이 질병은 에볼라 대응보다 더 빠르고 광범위하게 확산되고 있습니다.\"\n그는 바이러스 전파를 늦추고 궁극적으로는 전파를 막기 위해서는 원격 지역에 대한 지원 자금과 자원 공급을 긴급히 늘려야 한다고 강조했습니다.",
+      "titleKo": "테네리페의 그라나디야 데 아보나(Granadilla de Abona) 항구에서 한타바이러스 발병에 영향을 받은 크루즈선 MV 혼디우스(MV Hondius)",
+      "url": "https://www.reuters.com/pictures/one-defining-photo-every-week-2026-2026-12-31/ZEZNXK7ACBL7RAYXDXMV3E3MKE/",
+      "body": "",
+      "bodyKo": "",
       "tried": true,
-      "sourceOrig": "DW.com"
+      "sourceOrig": "Reuters"
     },
     {
       "title": "Could Nipah be spreading undetected among Telangana's bats? Experts seek year-round surveillance after 7",
@@ -247,6 +338,19 @@
       "bodyKo": "",
       "tried": true,
       "sourceOrig": "Bioengineer.org"
+    },
+    {
+      "title": "DA bans poultry imports from Germany, California over bird flu",
+      "source": "The Manila Times",
+      "link": "https://www.manilatimes.net/2026/12/31/business/top-business/da-bans-poultry-imports-from-germany-california-over-bird-flu/2499583",
+      "date": "2026-12-31T13:09:00.000Z",
+      "lang": "en",
+      "titleKo": "DA, 조류독감으로 인해 독일, 캘리포니아로부터 가금류 수입 금지",
+      "url": "https://www.manilatimes.net/2026/12/31/business/top-business/da-bans-poultry-imports-from-germany-california-over-bird-flu/2499583",
+      "body": "The Department of Agriculture (DA) has imposed a temporary ban on poultry imports from Germany and California, after outbreaks of highly pathogenic avian influenza, or bird flu, were confirmed in domestic birds in the aforementioned places.\nBy Chynna Grace Ong January 1, 2027 Resize Small Medium Large The Department of Agriculture (DA) has imposed a temporary ban on poultry imports from Germany and California, after outbreaks of highly pathogenic avian influenza, or bird flu, were confirmed in domestic birds in the aforementioned places.\nThe ban covers poultry meat, day-old chicks, eggs, and semen.\nAgriculture Secretary Francisco Tiu Laurel Jr. signed Department Circular Numbers 78 and 79 on Dec. 29, 2026.\nCircular No. 78 covers Germany, where an H5N1 outbreak was detected Nov. 4 in Krakow am See, in the state of Mecklenburg-Vorpommern. The World Organization for Animal Health (WOAH) documented the outbreak in a Dec. 1 report.",
+      "bodyKo": "농무부는 앞서 언급한 지역의 가금류에서 고병원성 조류 인플루엔자(조류 독감)가 발생한 후 독일과 캘리포니아로부터의 가금류 수입을 일시적으로 금지했습니다.\nChynna Grace Ong 2027년 1월 1일 크기 조정 소형 중형 대형 농무부(DA)는 앞서 언급한 지역의 가금류에서 고병원성 조류 인플루엔자(조류 독감)가 발생한 후 독일과 캘리포니아로부터의 가금류 수입을 일시적으로 금지했습니다.\n금지 대상에는 가금류 고기, 하루 된 병아리, 계란 및 정액이 포함됩니다.\n농무부 장관 Francisco Tiu Laurel Jr.는 2026년 12월 29일에 부서 회람 번호 78 및 79에 서명했습니다.\n회람 제 78호는 11월 4일 메클렌부르크-포어포메른 주의 크라쿠프암제에서 H5N1 발병이 감지된 독일을 대상으로 합니다. 세계동물보건기구(WOAH)는 12월 1일 보고서에서 이 발병을 기록했습니다.",
+      "tried": true,
+      "sourceOrig": "The Manila Times"
     },
     {
       "title": "New Ebola health facility inaugurated in eastern Congo",
@@ -373,7 +477,7 @@
       "lang": "en",
       "titleKo": "2026년 | 정치적 갈등부터 투자 청사진, 교육 개혁안 및 니파 바이러스 발병까지",
       "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/31/in-2026-from-political-battles-to-investment-blueprint-proposed-education-reforms-and-nipah-outbreak",
-      "body": "Telangana faced an unexpected public health challenge in December 2026, with Nipah infections testing the state’s disease surveillance and emergency response sy\nFor Telangana, 2026 marked a major policy shift towards advanced technology and manufacturing, with the government unveiling 12 new and revised sectoral policies at the Invest Telangana Global Summit. The policies for 2027-2031 target investments exceeding Rs 6.3 lakh crore and 11.4 lakh jobs, backed by an estimated fiscal outlay of Rs 46,290 crore. The package focuses on AI, green data centres, GCCs, electronics and semiconductors, aerospace and space technology. The revised Industrial Policy 2.0 received the highest allocation of Rs 15,850 crore, followed by the Electronics and Semiconductors Policy at Rs 7,180 crore.\nThe education sector in state witnessed a major reform push in 2026, with the government proposing to bring school and Intermediate education under a unified administrative framework. The plan envisages merging ",
+      "body": "Telangana faced an unexpected public health challenge in December 2026, with Nipah infections testing the state’s disease surveillance and emergency response sy\nFor Telangana, 2026 marked a major policy shift towards advanced technology and manufacturing, with the government unveiling 12 new and revised sectoral policies at the Invest Telangana Global Summit. The policies for 2027-2031 target investments exceeding Rs 6.3 lakh crore and 11.4 lakh jobs, backed by an estimated fiscal outlay of Rs 46,290 crore. The package focuses on AI, green data centres, GCCs, electronics and semiconductors, aerospace and space technology. The revised Industrial Policy 2.0 received the highest allocation of Rs 15,850 crore, followed by the Electronics and Semiconductors Policy at Rs 7,180 crore.\nThe education sector in state witnessed a major reform push in 2026, with the government proposing to bring school and Intermediate education under a unified administrative framework. The plan envisages merging",
       "bodyKo": "텔랑가나주는 2026년 12월, 니파 바이러스 감염으로 인해 예상치 못한 공중 보건 위기에 직면했으며, 이로 인해 주정부의 질병 감시 및 긴급 대응 체계가 시험대에 올랐습니다.\n텔랑가나주에게 2026년은 첨단 기술 및 제조업으로의 중대한 정책 전환이 이뤄진 해였습니다. 텔랑가나주 정부는 인베스트 텔랑가나 글로벌 서밋에서 12개의 신규 및 개정된 부문별 정책을 발표했습니다. 2027~2031년 정책은 6조 3,000억 루피를 초과하는 투자와 114만 개의 일자리를 목표로 하며, 이를 위해 약 4조 6,290억 루피의 재정 지출이 예상됩니다. 이 패키지는 AI, 친환경 데이터 센터, GCC, 전자 및 반도체, 항공우주 및 우주 기술에 중점을 두고 있습니다. 개정된\n2026년, 주 교육 부문은 대대적인 개혁을 추진했으며, 정부는 초중등 교육을 단일 행정 체계로 통합하는 방안을 제안했습니다. 이 계획은 다음과 같은 통합을 구상하고 있습니다.",
       "tried": true,
       "sourceOrig": "The New Indian Express"
@@ -403,6 +507,19 @@
       "bodyKo": "2027년으로 넘어갈 준비를 하면서, 우리 중 많은 이들이 지난 한 해를 되돌아보고 희망을 품고 미래를 내다보고 있습니다. 에볼라 퇴치를 위해 노력하는 과학자들에게는\n지난 5월, 저희는 콩고민주공화국에서 발생하고 있는 에볼라 유행에 대해 다룬 바 있습니다. 12월 19일 현재, 콩고에서만 13,600건 이상의 확진 사례와 6,800명의 사망자가 보고되었으며, 이는 사상 두 번째로 큰 에볼라 유행으로 기록되었습니다. 감염이 확인된 사람들 중 약 절반이 사망했습니다.\n여러 가지 관련 바이러스가 '에볼라'라고 부르는 질병을 유발할 수 있습니다. 현재 유행 중인 에볼라는 2007년 우간다의 분디부교(Bundibugyo) 지역에서 처음 발견된 분디부교 바이러스에 의해 발생합니다. 기존 백신인 에르베보는 이전 에볼라 유행의 대부분을 일으킨 다른 바이러스에 대응하기 위해 개발되었습니다. 백신이 이러한 유행을 통제하는 데 도움이 되었지만, 한 유형에 대한 보호가 다른 유형에 대한 보호를 보장하지는 않습니다.",
       "tried": true,
       "sourceOrig": "The Daily News | Texas' Oldest Newspaper"
+    },
+    {
+      "title": "Duale welcomes Kuwait’s lifting of Ebola travel restrictions",
+      "source": "Hiiraan Online",
+      "link": "https://www.hiiraan.com/news4/2026/Dec/207132/duale_welcomes_kuwaits_lifting_of_ebola_travel_restrictions.aspx",
+      "date": "2026-12-31T02:55:37.000Z",
+      "lang": "en",
+      "titleKo": "Duale는 쿠웨이트의 에볼라 여행 제한 해제를 환영합니다",
+      "url": "https://www.hiiraan.com/news4/2026/Dec/207132/duale_welcomes_kuwaits_lifting_of_ebola_travel_restrictions.aspx",
+      "body": "Duale credited health workers, the Ministry of Foreign and Diaspora Affairs and Kenya's diplomatic mission in Kuwait for their roles in containing the outbreak and securing the lifting of the restrictions.\nHealth Cabinet Secretary Aden Duale has welcomed Kuwait&rsquo;s decision to lift Ebola-related travel restrictions imposed on Kenyan travellers, allowing citizens to travel directly to the Gulf country.\nIn a statement issued on Wednesday, December 30, Duale said the Kuwaiti government had formally communicated the decision to Kenya through the Ministry of Foreign Affairs following the lifting of the restrictions initially announced on November 2, 2026.\nAdvertisements The decision comes a week after Kenya declared the end of the Bundibugyo Virus Disease outbreak following 42 consecutive days without recording a new confirmed infection.",
+      "bodyKo": "Duale은 의료 종사자들, 외교부 및 디아스포라부, 쿠웨이트 주재 케냐 외교 사절단이 발병을 억제하고 제한 조치를 해제하는 데 역할을 했다고 평가했습니다.\nAden Duale 보건부 장관은 케냐 여행자에게 부과된 에볼라 관련 여행 제한을 해제하여 시민들이 걸프만 국가로 직접 여행할 수 있게 하려는 쿠웨이트의 결정을 환영했습니다.\n12월 30일 수요일에 발표된 성명에서 Duale는 쿠웨이트 정부가 2026년 11월 2일에 처음 발표된 제한이 해제된 후 외무부를 통해 공식적으로 케냐에 결정을 전달했다고 말했습니다.\n이번 결정은 케냐가 42일 연속으로 새로운 확인된 감염을 기록하지 못한 채 분디부교 바이러스 질병 발병이 종식되었다고 선언한 지 일주일 만에 나온 것입니다.",
+      "tried": true,
+      "sourceOrig": "Hiiraan Online"
     },
     {
       "title": "Ebola Outbreak in DR Congo Passes 14,000 Cases and 7,000 Deaths",
@@ -860,19 +977,6 @@
       "sourceOrig": "ReliefWeb"
     },
     {
-      "title": "As Mpox Clade Ib Cases Rise in the USA, Treatment with NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial - Phase IIa Stage is Successfully Completed with Demonstration of Safety and Tolerability",
-      "source": "The Tennessean",
-      "link": "https://finance.yahoo.com/healthcare/articles/mpox-clade-ib-cases-rise-134500667.html",
-      "date": "2026-12-29T18:03:03.000Z",
-      "lang": "en",
-      "titleKo": "미국에서 두창 클레이드 Ib 감염 사례가 증가함에 따라, NV-387 젤리형 경구 제제 치료가 제2상 임상시험에서 유망한 결과를 보이고 있습니다 - 제2a상 단계가 안전성과 내약성을 입증하며 성공적으로 완료되었습니다.",
-      "url": "https://finance.yahoo.com/healthcare/articles/mpox-clade-ib-cases-rise-134500667.html",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "sourceOrig": "The Tennessean"
-    },
-    {
       "title": "France loses bird flu-free status with new farm outbreak",
       "source": "Reuters",
       "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/france-loses-bird-flu-free-status-with-new-farm-outbreak-2026-12-29/",
@@ -936,110 +1040,6 @@
       "bodyKo": "일본의 미야코노조 조류독감 이동 제한이 21일 만에 새로운 사례 없이 끝났으며, 이는 당국이 발병이 마침내 끝났다고 결정하는 방법을 보여줍니다.\n일본 미야코노조 시 주변의 가금류 농민들은 다시 정상적으로 새와 알을 옮길 수 있게 되었습니다. 미야자키현은 12월 28일 자정을 기해 이달 초 감염된 양계장 주변에 두었던 제한 조치를 해제했습니다.\n21일의 필수 대기 기간 동안 해당 지역에서는 새로운 사례가 발견되지 않았습니다. 조류독감의 발생은 일반적으로 시작되면 헤드라인을 장식한 다음 조용히 뉴스에서 사라집니다. 미야코노조 조류독감 제한조치 종료는 좀처럼 설명되지 않는 부분을 살펴볼 수 있는 기회를 제공한다. 공무원들은 끝났다고 어떻게 판단하고, 원 안에 갇힌 농장들은 어떻게 되는 걸까.\n해당 바이러스는 12월 5일 시내의 한 닭 농장에서 확인됐다. 올 시즌 일본 가금류 농장에서 7번째 발병이다. 규슈의 따뜻한 남쪽에 위치한 미야자키는 일본의 선두 지역 중 하나입니다.",
       "tried": true,
       "sourceOrig": "Nature World News"
-    },
-    {
-      "title": "(공동-참고)고병원성 조류인플루엔자 발생·검출 현황",
-      "source": "서울Pn",
-      "link": "https://go.seoul.co.kr/news/prnewsView.php?id=252280&section=&page=4551",
-      "date": "2026-12-29T13:26:12.000Z",
-      "lang": "ko",
-      "titleKo": "(공동-참고)고병원성 조류인플루엔자 발생·검출 현황",
-      "url": "https://go.seoul.co.kr/news/prnewsView.php?id=252280&section=&page=4551",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "sourceOrig": "서울Pn"
-    },
-    {
-      "title": "Ebola in DRC: How Kinshasa is striving to prevent the virus from spreading",
-      "source": "The Africa Report",
-      "link": "https://www.theafricareport.com/440768/ebola-in-drc-how-kinshasa-is-striving-to-prevent-the-virus-from-spreading/",
-      "date": "2026-12-29T13:12:00.000Z",
-      "lang": "en",
-      "titleKo": "콩고민주공화국의 에볼라: 킨샤사가 바이러스 확산을 막기 위해 어떻게 노력하고 있나요?",
-      "url": "https://www.theafricareport.com/440768/ebola-in-drc-how-kinshasa-is-striving-to-prevent-the-virus-from-spreading/",
-      "body": "Seven months after the outbreak was declared in Ituri, on the DRC border with Uganda, Ebola is threatening to spread to Kinshasa, a sprawling megacity of 17 million people, where surveillance measures have been stepped up. Our report from a capital city on high alert.\n“Dear travellers, protect yourselves and protect others.” The message is clear from the moment visitors arrive at the car park of N’Djili International Airport outside the DRC’s capital. Here, teams involved in the Ebola response are working to raise public awareness. A screen plays a continuous loop of footage explaining the warning signs of infection and precautionary measures to be observed.",
-      "bodyKo": "콩고민주공화국과 우간다 국경에 위치한 이투리에서 발병이 선언된 지 7개월 후, 에볼라는 감시 조치가 강화된 인구 1,700만 명의 대도시인 킨샤사로 확산될 위협을 겪고 있습니다. 한 수도에서 높은 경계 태세에 대한 보고를 받았습니다.\n“여행자 여러분, 자신을 보호하고 다른 사람도 보호하십시오.” 방문객들이 콩고민주공화국 수도 외곽의 은질리 국제공항 주차장에 도착하는 순간부터 메시지는 분명해집니다. 여기서 에볼라 대응에 참여하는 팀은 대중의 인식을 높이기 위해 노력하고 있습니다. 화면에는 감염의 경고 징후와 준수해야 할 예방 조치를 설명하는 영상이 연속적으로 재생됩니다.",
-      "tried": true,
-      "sourceOrig": "The Africa Report"
-    },
-    {
-      "title": "Ebola, Nipah, MERS & another Covid variant: Multiple viral outbreaks that hit nations in 2026",
-      "source": "Deccan Herald",
-      "link": "https://www.deccanherald.com/health/healthcare/ebola-nipah-mers-another-covid-variant-multiple-viral-outbreaks-that-hit-nations-in-2026-4271179",
-      "date": "2026-12-29T11:49:46.000Z",
-      "lang": "en",
-      "titleKo": "에볼라, 니파, MERS 및 또 다른 코로나19 변이: 2026년에 여러 국가를 강타한 다수의 바이러스 유행",
-      "url": "https://www.deccanherald.com/health/healthcare/ebola-nipah-mers-another-covid-variant-multiple-viral-outbreaks-that-hit-nations-in-2026-4271179",
-      "body": "Global health is facing challenging times, from conflict-related disease outbreaks to climate-linked illnesses. Risks to collective global health are growing and can become overwhelming. In 2026, several viral outbreaks remained in the spotlight.\nhealth healthcare PREMIUM Ebola, Nipah, MERS & another Covid variant: Multiple viral outbreaks that hit nations in 2026 A new Covid variant, PJ.2.1, was detected in multiple countries, including the United States, Europe, Australia, New Zealand, and parts of Asia, raising concerns about how widely it is spreading.​ Edited By Namrata Sindwani\nJoin Us Prefer Comments Global health is facing challenging times, from conflict-related disease outbreaks to climate-linked illnesses.\nThese outbreaks include bundibugyo-borne Ebola in the Democratic Republic of Congo (DRC), Middle East respiratory syndrome coronavirus (MERS-CoV) infection in China, the Nipah outbreak in Telangana, the latest PJ.2.1 Covid variant detected in 21 countries, and a measles ou",
-      "bodyKo": "분쟁 관련 질병의 유행부터 기후 관련 질병에 이르기까지, 글로벌 보건은 어려운 시기를 맞이하고 있습니다. 집단적 글로벌 보건에 대한 위험이 증가하고 있으며, 이는 감당하기 어려울 정도로 커질 수 있습니다. 2026년에도 여러 바이러스 유행이 주목을 받았습니다.\n건강 의료 프리미엄 에볼라, 니파, MERS 및 또 다른 코로나19 변이: 2026년에 여러 국가를 강타한 다수의 바이러스 유행 새로운 코로나19 변이인 PJ.2.1이 미국, 유럽, 호주, 뉴질랜드 및 아시아 일부 지역을 포함한 여러 국가에서 검출되어 이 변이가 얼마나 광범위하게 확산되고 있는지에 대한 우려가 커지고 있습니다.​ 편집: 남라타 신드와니\n함께하기 선호 댓글 분쟁 관련 질병의 발병부터 기후 관련 질병에 이르기까지, 세계 보건은 어려운 시기를 맞이하고 있습니다.\n이러한 유행병에는 콩고민주공화국(DRC)의 분디부교(Bundibugyo) 에볼라, 중국의 중동호흡기증후군 코로나바이러스(MERS-CoV) 감염, 텔랑가나의 니파 바이러스 유행, 21개국에서 검출된 최신 PJ.2.1 코로나19 변이, 그리고 홍콩의 홍역 유행이 포함됩니다.",
-      "tried": true,
-      "sourceOrig": "Deccan Herald"
-    },
-    {
-      "title": "Portugal confirms 2 new bird flu outbreaks, nearly 110,000 animals affected",
-      "source": "Yeni Safak English",
-      "link": "https://en.yenisafak.com/world/portugal-confirms-2-new-bird-flu-outbreaks-nearly-110000-animals-affected-3727297",
-      "date": "2026-12-29T11:46:39.000Z",
-      "lang": "en",
-      "titleKo": "포르투갈, 조류독감 신규 발생 2건 확인, 약 11만 마리의 가금류가 피해를 입음",
-      "url": "https://en.yenisafak.com/world/portugal-confirms-2-new-bird-flu-outbreaks-nearly-110000-animals-affected-3727297",
-      "body": "Portugal has confirmed two new avian influenza outbreaks affecting nearly 110,000 animals in Santarem, bringing this year",
-      "bodyKo": "포르투갈이 산타렘에서 약 11만 마리의 가금류에 영향을 미치는 조류 인플루enza 발병 사례 2건을 확인하면서, 올해",
-      "tried": true,
-      "sourceOrig": "Yeni Safak English"
-    },
-    {
-      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths",
-      "source": "Modern Ghana",
-      "link": "https://www.modernghana.com/videonews/nbc/1/779267",
-      "date": "2026-12-29T11:20:00.000Z",
-      "lang": "en",
-      "titleKo": "콩고에서 가장 빠르게 증가하는 에볼라 발병으로 사망자 7,000명 돌파",
-      "url": "https://www.modernghana.com/videonews/nbc/1/779267",
-      "body": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths\n1 hour ago Property rate payments to go fully cashless from January 2027 – Local Government...\n1 hour ago Asiedu Nketiah has attained legendary status in party administration – Kwakye Of...\n1 hour ago 'Withdraw insulting remarks against CSOs and apologise' – Franklin Cudjoe to Daf...\n1 hour ago Ghana’s condemnation of US strikes on Cuba reflects its foreign policy principle...",
-      "bodyKo": "콩고에서 가장 빠르게 증가하는 에볼라 발병으로 사망자 7,000명 돌파\n1시간 전 2027년 1월부터 재산세 납부 전면 현금화 – 지자체...\n1시간 전 Asiedu Nketiah는 당 행정부에서 전설적인 지위를 얻었습니다 – Kwakye Of...\n1시간 전 '시민단체에 대한 모욕적 발언 철회하고 사과하라' - 프랭클린 쿠조가 다프에게…\n1시간 전 가나가 미국의 쿠바 공격을 비난한 것은 그 나라의 외교정책 원칙을 반영한 것입니다.",
-      "tried": true,
-      "sourceOrig": "Modern Ghana"
-    },
-    {
-      "title": "From cholera response to stronger health care across Nigeria",
-      "source": "WHO | Regional Office for Africa",
-      "link": "https://www.afro.who.int/countries/nigeria/news/cholera-response-stronger-health-care-across-nigeria",
-      "date": "2026-12-29T10:54:08.000Z",
-      "lang": "en",
-      "titleKo": "콜레라 대응부터 나이지리아 전역의 의료 강화까지",
-      "url": "https://www.afro.who.int/countries/nigeria/news/cholera-response-stronger-health-care-across-nigeria",
-      "body": "Maiduguri, – Four weeks treating cholera patients in Borno State have equipped Dr Hirhyel Charles with skills she is now taking to another part of Nigeria.During the 2026 cholera outbreak, Charles was among 70 health workers deployed to support treatment and disease detection in affected communities.Today, she is completing her National Youth Service Corps programme at Usmanu Danfodiyo University Teaching Hospital in Sokoto State, northwestern Nigeria.",
-      "bodyKo": "마이두구리(Maiduguri) – 보르노 주에서 4주 동안 콜레라 환자를 치료하면서 Hirhyel Charles 박사는 현재 나이지리아의 다른 지역으로 이동하는 기술을 갖추게 되었습니다. 2026년 콜레라가 발생했을 때 Charles는 영향을 받은 지역 사회의 치료 및 질병 탐지를 지원하기 위해 배치된 70명의 의료 종사자 중 한 명이었습니다. 현재 그녀는 나이지리아 북서부 소코토 주에 있는 Usmanu Danfodiyo 대학 교육 병원에서 국립 청소년 봉사 봉사단 프로그램을 이수하고 있습니다.",
-      "tried": true,
-      "sourceOrig": "WHO | Regional Office for Africa"
-    },
-    {
-      "title": "Congo’s Ebola outbreak tops 7,000 deaths",
-      "source": "NBC News",
-      "link": "https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859",
-      "date": "2026-12-29T10:50:12.000Z",
-      "lang": "en",
-      "titleKo": "콩고의 에볼라 발병으로 사망자가 7,000명을 넘어섰습니다.",
-      "url": "https://www.nbcnews.com/video/shorts/congo-s-fastest-growing-ebola-outbreak-tops-7-000-deaths-276013637859",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "sourceOrig": "NBC News"
-    },
-    {
-      "title": "(관계부처합동) 고양이 고병원성 조류인플루엔자 확진에 따른 긴급방역 및 인체감염 예방조치 시행(7.25.화)",
-      "source": "서울Pn",
-      "link": "https://go.seoul.co.kr/news/prnewsView.php?id=315492&section=b_sec_1&page=3184",
-      "date": "2026-12-29T10:14:58.000Z",
-      "lang": "ko",
-      "titleKo": "(관계부처합동) 고양이 고병원성 조류인플루엔자 확진에 따른 긴급방역 및 인체감염 예방조치 시행(7.25.화)",
-      "url": "https://go.seoul.co.kr/news/prnewsView.php?id=315492&section=b_sec_1&page=3184",
-      "body": "농림축산식품부(장관 정황근, 이하 농식품부)는 서울특별시 용산구 소재 고양이 보호 장소의 고양이 2마리에서 고병원성 조류인플루엔자(H5N1형)가 확진되었다고 밝혔다.\n해당 고양이는 호흡기 질환 감염이 의심되어 민간 검사기관에 의뢰한 검사 시료를 농림축산검역본부에서 확인 검사한 결과 2023년 7월 25일 고병원성 조류인플루엔자로 최종 확진되었다.\n2016년 12월 국내 고양이에서 고병원성 조류인플루엔자(H5N6형)가 확진된 바 있으며, 현재까지 인체감염 사례는 없었다.\n농식품부는 의사환축 확인 즉시 질병관리청&middot;지자체 등 관련 기관에 발생 상황을 신속히 공유&middot;전파하였으며, 관할 지자체(서울특별시)를 통해 해당 장소의 세척&middot;소독, 출입 통제와 농림축산검역본부를 통해 해당 장소에 대한 역학조사 등 긴급 방역조치를 시행하였다.\n아울러 고병원성 조류인플루엔자 확진에 따라 예찰지역(10㎞ 내) 감수성 동물 사육시설에 대한 예찰&middot;검사, 역학적으로 관련된 사람&middot;시설에 대한 검사 등 방역조치와 전국 동물보호 장소&middot;시설에 대한 조류인플루엔자 예찰 검사를 실시할 계획이다.\n질병관리청(청장 지영미)은 관할 지자체와 함께 고양이 사체 접촉자 조사 등 조류인플루엔자 인체감염 예방조치를 신속히 시행 중이다. 현재까지 확인된 접촉자 중 유증상자는 없으며, 고위험군으로 분류된 접촉자는 최종 접촉일로부터 최대 잠복기인 10일간 증상 발생 여부를 집중 모니터링하게 된다.\n또한 고양이 발생 사례와 고양이를 통한 인체감염 사례는 드문 만큼 과도한 불안보다는 야생조류 등의 사체, 분변 접촉금지 및 손씻기 등 일상 생활에서 적극적인 인체 감염 예방수칙 준수를 당부했다.(붙임1 참조)",
-      "bodyKo": "농림축산식품부(장관 정황근, 이하 농식품부)는 서울특별시 용산구 소재 고양이 보호 장소의 고양이 2마리에서 고병원성 조류인플루엔자(H5N1형)가 확진되었다고 밝혔다.\n해당 고양이는 호흡기 질환 감염이 의심되어 민간 검사기관에 의뢰한 검사 시료를 농림축산검역본부에서 확인 검사한 결과 2023년 7월 25일 고병원성 조류인플루엔자로 최종 확진되었다.\n2016년 12월 국내 고양이에서 고병원성 조류인플루엔자(H5N6형)가 확진된 바 있으며, 현재까지 인체감염 사례는 없었다.\n농식품부는 의사환축 확인 즉시 질병관리청&middot;지자체 등 관련 기관에 발생 상황을 신속히 공유&middot;전파하였으며, 관할 지자체(서울특별시)를 통해 해당 장소의 세척&middot;소독, 출입 통제와 농림축산검역본부를 통해 해당 장소에 대한 역학조사 등 긴급 방역조치를 시행하였다.\n아울러 고병원성 조류인플루엔자 확진에 따라 예찰지역(10㎞ 내) 감수성 동물 사육시설에 대한 예찰&middot;검사, 역학적으로 관련된 사람&middot;시설에 대한 검사 등 방역조치와 전국 동물보호 장소&middot;시설에 대한 조류인플루엔자 예찰 검사를 실시할 계획이다.\n질병관리청(청장 지영미)은 관할 지자체와 함께 고양이 사체 접촉자 조사 등 조류인플루엔자 인체감염 예방조치를 신속히 시행 중이다. 현재까지 확인된 접촉자 중 유증상자는 없으며, 고위험군으로 분류된 접촉자는 최종 접촉일로부터 최대 잠복기인 10일간 증상 발생 여부를 집중 모니터링하게 된다.\n또한 고양이 발생 사례와 고양이를 통한 인체감염 사례는 드문 만큼 과도한 불안보다는 야생조류 등의 사체, 분변 접촉금지 및 손씻기 등 일상 생활에서 적극적인 인체 감염 예방수칙 준수를 당부했다.(붙임1 참조)",
-      "tried": true,
-      "sourceOrig": "서울Pn"
     }
   ]
 }
