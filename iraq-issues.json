@@ -1,6 +1,653 @@
 {
-  "generatedAt": "2027-01-02T00:50:08.339Z",
+  "generatedAt": "2027-01-02T07:52:16.159Z",
   "items": [
+    {
+      "title": "Death toll from strikes on Iraq’s PMF rises to 10",
+      "source": "IraqiNews",
+      "link": "https://www.iraqinews.com/iraq-war/death-toll-from-strikes-on-iraqs-pmf-rises-to-10/",
+      "date": "2027-01-02T07:21:02.000Z",
+      "lang": "en",
+      "titleKo": "이라크 PMF 공습 사망자 수가 10명으로 증가",
+      "url": "https://www.iraqinews.com/iraq-war/death-toll-from-strikes-on-iraqs-pmf-rises-to-10/",
+      "body": "Death toll from strikes on Iraq’s PMF rises to 10\nMembers of the Popular Mobilization Forces (PMF). Photo: INA\nBaghdad (IraqiNews.com) – At least 10 people were killed and ten more wounded on Saturday in strikes on Iraq’s Popular Mobilization Forces (PMF), amid fresh military escalation in the Middle East.\nAccording to Reuters, the PMF revealed the new fatality estimates in response to previous reports that five persons had been killed and nine wounded.\nIraq’s Security Media Cell reported that various places around the nation had been targeted, including PMF installations.\nThe Iraqi authorities have yet to identify the party responsible for the strikes.\nIraqi Prime Minister Ali Al-Zaidi criticized the attacks, calling them a breach of Iraq’s sovereignty and a danger to the country’s security and stability.",
+      "bodyKo": "이라크 PMF 공습 사망자 수가 10명으로 증가\n인민동원군(PMF) 대원들. 사진: INA\n바그다드(IraqiNews.com) – 중동에서 새로운 군사적 긴장이 고조되는 가운데, 토요일 이라크의 인민동원군(PMF)에 대한 공습으로 최소 10명이 사망하고 10명이 부상당했다.\n로이터 통신에 따르면, PMF는 이전에 5명이 사망하고 9명이 부상당했다는 보도에 대한 대응으로 새로운 사망자 추정치를 공개했다.\n이라크 보안 미디어 셀(Security Media Cell)은 PMF 시설을 포함하여 전국 곳곳이 공격 대상이 되었다고 보도했다.\n이라크 당국은 아직 이번 공습의 책임자를 특정하지 못했다.\n알리 알자이디 이라크 총리는 이번 공격을 비난하며 이라크의 주권을 침해하고 국가 안보와 안정에 위협이 된다고 말했다.",
+      "tried": true,
+      "count": 19,
+      "sources": [
+        "Iran International",
+        "IraqiNews",
+        "Kurdistan24",
+        "ClashReport",
+        "The Times of Israel",
+        "The New Region"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크에서 공습으로 10명 사망, 레바논은 이란 전쟁에 휘말릴까 우려",
+          "source": "Iran International",
+          "link": "https://www.iranintl.com/en/202701026091"
+        },
+        {
+          "titleKo": "PMF, 이라크 전역 공습으로 대원 10명 사망, 10명 부상했다고 밝혀",
+          "source": "Kurdistan24",
+          "link": "https://www.kurdistan24.net/en/story/964426/pmf-says-10-members-killed-10-wounded-in-strikes-across-iraq"
+        },
+        {
+          "titleKo": "바그다드가 영공을 폐쇄한 가운데 이라크 전역의 PMF 본부에 대한 공습이 가해짐",
+          "source": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTFlUWt3VEdEMFhMd2F2bHVyNDNGaTY0UWlKYTNEUmw2TGh4ZXhBMkZiMFVUNjI4VWZnWHBTNVktMTE0emtkZ1VuaW1zSVVTS3VNWVVSYzJELUlnM3FkRHBsbkp0cVNvVlpHYXd4LVJpeDlzb3RRSElJcWVxaTRXU0F2WGQ1eFlNQ3hCeWF2UEI1UXpCR2lZS2ZxNzZqdFNyWjN2RF84V3FpWVhZems3Qg?oc=5"
+        },
+        {
+          "titleKo": "이라크 PMF, 야간 공습으로 10명 사망 및 10명 부상 보고",
+          "source": "ClashReport",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWmFTVzVQNHRaNlRDdmhEd2R5WWU1SVZOMS1odDUxRUdmTXF2VFZTVnZHWGZJSHA0R19UNkpFLXZEb3B4WEJyOWFrMjk1S0ZRZmxWZWJrWW00VFVneDRuOC1pX29Ca0hmM1hRamtha1VvVVFhZTYxQ2gwZFRlS1BkZnZoUmhZYVRuUmpodG1CT3NTOFBRYThwaWdERUpMQU1Rd05yNzlXMmVHTDVac0c1a3hHNGxpMV9Zbks4?oc=5"
+        },
+        {
+          "titleKo": "이라크의 이란 지원 민병대에 대한 공습으로 최소 10명 사망",
+          "source": "The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFdpZTV1MDJ4eDdMTnRseTBEVklFZW1TcnZMOHhITFJhb2Rid1FZaU9GVHZNcnFoVTNRV2dXTUZtZ0s3NUc2M2g0WlI2YTJfcEwxV25pVGRKdldyaXhTVlBVbXFnbVlHUHVzUUkzQ0tiaURrSHMzT3ZORGFabWJWU3hyNXRYYmhjckJ1dkdMV0ZjUnRJU1A4UVFsOEprM0Fyd3JHYkRZYw?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Three Iraqi soldiers killed, 14 injured in airstrikes in Anbar",
+      "source": "IraqiNews",
+      "link": "https://www.iraqinews.com/iraq-war/three-iraqi-soldiers-killed-14-injured-in-airstrikes-in-anbar/",
+      "date": "2027-01-02T07:16:09.000Z",
+      "lang": "en",
+      "titleKo": "안바르 공습으로 이라크 군인 3명 사망, 14명 부상",
+      "url": "https://www.iraqinews.com/iraq-war/three-iraqi-soldiers-killed-14-injured-in-airstrikes-in-anbar/",
+      "body": "Three Iraqi soldiers killed, 14 injured in airstrikes in Anbar\nBaghdad (IraqiNews.com) – The Iraqi Ministry of Defense said on Saturday that three Iraqi Army soldiers were killed and 14 others were wounded in airstrikes on a military base in the western province of Anbar.\nAccording to the ministry, the assaults injured military members to varying degrees.\nThe Iraqi Ministry of Defense mourned the loss of its members after the strikes, which coincided with increasing military escalation in the Middle East.\nThe event occurred in the midst of a series of attacks against Iraqi military institutions and Popular Mobilization Forces (PMF) targets across many regions.\nIraqi Prime Minister Ali Al-Zaidi denounced the assaults on Iraqi territory and asked the competent authorities to investigate the incidents and determine who was responsible.",
+      "bodyKo": "안바르 공습으로 이라크 군인 3명 사망, 14명 부상\n바그다드(IraqiNews.com) – 이라크 국방부는 11일 서부 안바르주 군사 기지에 대한 공습으로 이라크 육군 병사 3명이 사망하고 14명이 부상당했다고 밝혔다.\n국방부에 따르면, 이번 공격으로 군인들이 다양한 수준의 부상을 입었다.\n이라크 국방부는 중동 지역의 군사적 긴장이 고조되는 시기에 발생한 이번 공습으로 소속 대원들을 잃은 데 대해 애도를 표했습니다.\n이 사건은 여러 지역에서 이라크 군사 기관과 인민동원군(PMF)을 대상으로 한 일련의 공격이 한창이던 시기에 발생했다.\n알리 알자이디 이라크 총리는 이라크 영토에 대한 공격을 규탄하고 관할 당국에 사건을 조사하고 책임자를 가려달라고 요청했다.",
+      "tried": true,
+      "count": 4,
+      "sources": [
+        "The New Region",
+        "아랍에미리트의 목소리",
+        "IraqiNews",
+        "Roya News English"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, 안바르 주 군사 기지 공격으로 군인 3명 사망했다고 밝혀",
+          "source": "The New Region",
+          "link": "https://thenewregion.com/posts/7605"
+        },
+        {
+          "titleKo": "알루트바 군사 기지를 겨냥한 공습으로 이라크 군인 3명이 사망하고 14명이 부상당했습니다.",
+          "source": "아랍에미리트의 목소리",
+          "link": "https://www.voiceofemirates.com/en/politics/2027/01/02/3-iraqi-soldiers-killed-and-14-others-wounded-in-airstrikes-targeting-a-military-base-in-al-rutba/"
+        },
+        {
+          "titleKo": "이라크, 안바르 공습으로 군인 3명 사망, 14명 부상했다고 밝혀",
+          "source": "Roya News English",
+          "link": "https://en.royanews.tv/news/77869"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "먼 지역 치안 사건 (안바르) — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "안바르",
+        "km": 198
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Attacks hit four locations in Iraq, including Karbala",
+      "source": "Yeni Safak English",
+      "link": "https://en.yenisafak.com/world/attacks-hit-four-locations-in-iraq-including-karbala-3727421",
+      "date": "2027-01-02T06:47:59.000Z",
+      "lang": "en",
+      "titleKo": "이라크 카르발라를 포함한 4개 지역이 공격을 받았습니다",
+      "url": "https://en.yenisafak.com/world/attacks-hit-four-locations-in-iraq-including-karbala-3727421",
+      "body": "A Shiite husseiniya in Karbala was targeted on January 2, 2027, as attacks struck four locations across Iraq after renewed US-Israeli strikes on Iran.",
+      "bodyKo": "2027년 1월 2일, 미국과 이스라엘이 이란을 다시 공격한 후 이라크 전역의 4개 지역이 공격을 받으면서 카르발라의 시아파 후세이니야가 공격 대상이 되었습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "Yeni Safak English"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "y",
+        "line": "현장 주변 지역 치안 사건 (카르발라)",
+        "act": "해당 지역 방문·경유 일정이 있으면 재검토",
+        "place": "카르발라",
+        "km": 86
+      },
+      "sourceOrig": "Yeni Safak English"
+    },
+    {
+      "title": "美·이스라엘 이란 공습에 중동 항공편 차질…이라크·UAE 영공 폐쇄",
+      "source": "뉴스1",
+      "link": "https://www.news1.kr/world/middleeast-africa/6405668",
+      "date": "2027-01-02T06:45:10.000Z",
+      "lang": "ko",
+      "titleKo": "美·이스라엘 이란 공습에 중동 항공편 차질…이라크·UAE 영공 폐쇄",
+      "url": "https://www.news1.kr/world/middleeast-africa/6405668",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 8,
+      "sources": [
+        "뉴스1",
+        "WANA News Agency",
+        "The Times of Israel",
+        "Yakima Herald-Republic",
+        "알 아얌 아덴 신문",
+        "샤팍뉴스"
+      ],
+      "related": [
+        {
+          "titleKo": "이란에 대한 공습 중 이라크 목표물에 대한 미국-이스라엘의 공격 보고서 -",
+          "source": "WANA News Agency",
+          "link": "https://wanaen.com/reports-of-us-israeli-attacks-on-targets-in-iraq-amid-strikes-on-iran/"
+        },
+        {
+          "titleKo": "이란에 대한 미-이스라엘의 공습 후 UAE, 이라크에서 폭발음 들려",
+          "source": "The Times of Israel",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5"
+        },
+        {
+          "titleKo": "이란과의 전쟁이 더 넓은 지역으로 확산될 위기에 처한 미국-이스라엘 전쟁으로 인해 아랍에미리트와 이라크에서 폭발음이 들림 - 야키마 헤럴드-리퍼블릭",
+          "source": "Yakima Herald-Republic",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPa0w0RnN5NFJZSDNvNUxwUC1mM1Bxc2p0bEN0empzZWk2RGVfM3FxMzloMVBFUXE3M1lRcGNlRnRYc3IxSEpwZllQbEg1eGRjZ0hZMTR6UUhVd3FxeGc5QTM3V1BfWkhqb09XUUNMa3ZMOXRZb3p0X1RyVGVNcXhCWEhWVnJ3aUhfckJpVm1Vc1dKempkLUItT2JoYV9vUER2Q2V2bEhrY3FBWEdfWlo5ZDcyWjZfR1NUdjFkNjgzVkhvR05FMC1ZVFRoN2JYUGc2ZXFRN3dQOG94Z1lGek1oTllsR2ZPVkUzVjd4b3hoTFBPajRzMHdaUVRkQ29aXzF6cTVRcENLSGtUWG4xdUlfYVczcWF1bnZXcjNWZmFSNNIBpAJBVV95cUxPV3dKeWc0V2VlZmN1aTFxb1QwalUtN0g0d1JINEdJQ05WREs5S1BIRWNYNE5yN0FDWFJtTG9SU0s4S3dFVTctLWprVnduTU5yV1A0OWxET2JoOXZpT01vWGxxM1I5X2Z2OEVhdU9lSW4yQlpJWjdTT1RlMkhsbXIxMlBPdng2VjNEcDMxYm9EWWwxNkJBWnRBTUN5VkJhb2NlRE53bEN0cGxzdTcxQUhqcF8xR29IZXB1ZUFjaWhIZlZKLWZua0NMU1huSkthTUV6anp6c3dhdFFlZHNFUGVpSEVsN2IzaTB1X3oxMzBndHBScHQtd0NLS0JMeHppNWpNRGNoR0JJQjVsazduYzhzcXotSmZaWGdyZTB6WWxDSUVMX2Qy?oc=5"
+        },
+        {
+          "titleKo": "바그다드와 암만에서 폭발음이 울리고 이란은 이스라엘에 미사일로 대응하고 하메네이가 표적이 되고 있다는 소식",
+          "source": "알 아얌 아덴 신문",
+          "link": "https://www.alayyam.info/news/AVH8NUDO-93CET3-C08B"
+        },
+        {
+          "titleKo": "이라크, 이란 공습 후 자국 영공에서 항공기 출입 금지",
+          "source": "샤팍뉴스",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUhJVkFXZjdKZ25zaE9VdkhrdF9RQ0hmSVJmLTJiSTVPcnMxX09TcFRMcm1DaEozZjlXU2t1VkEyc05JQ2ljcHRCRDhzQ1JEWGM4UjFKZHFjZFBCZTJ0Qjc1ZERIOE5mTzZqQ2JZQUxWLXRSaU5uYTU1QWlrZkRSdEFJRnV1VXJqSFBuSDV3QWxZTUxrZ3Fj?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "뉴스1"
+    },
+    {
+      "title": "Drone targeting US Embassy in Baghdad shot down",
+      "source": "샤팍뉴스",
+      "link": "https://shafaq.com/en/Security/Drone-targeting-US-Embassy-in-Baghdad-shot-down",
+      "date": "2027-01-02T06:24:51.000Z",
+      "lang": "en",
+      "titleKo": "샤파크 뉴스.. 바그다드 주재 미국 대사관을 겨냥한 드론 격추",
+      "url": "https://shafaq.com/en/Security/Drone-targeting-US-Embassy-in-Baghdad-shot-down",
+      "body": "Shafaq News- Baghdad A drone that tried to target the US Embassy in Baghdad was shot down on Saturday, a security source told Shafaq News. The embassy's air defense system intercepted the drone, t\nAt least four explosions were also heard in Erbil, the capital of the Kurdistan Region (KRI), with smoke seen rising near the city's international airport, according to witnesses.\nOvernight strikes had hit Popular Mobilization Forces (PMF) and army sites in several Iraqi provinces, killing 12 .",
+      "bodyKo": "샤파크 뉴스- 바그다드 보안 소식통이 샤파크 뉴스에 전한 바에 따르면, 바그다드 주재 미국 대사관을 공격하려던 드론이 토요일에 격추되었다. 대사관의 대공 방어 시스템이 드론을 요격했다.\n목격자들에 따르면 쿠르드 자치구(KRI)의 수도인 에르빌에서도 최소 4차례의 폭발음이 들렸으며, 도시의 국제공항 근처에서 연기가 피어오르는 것이 목격되었다고 합니다.\n야간 공습으로 이라크 여러 주에 있는 하시드 알-샤아비(PMF)와 군 기지가 공격을 받아 12명이 사망했다.",
+      "tried": true,
+      "count": 3,
+      "sources": [
+        "샤팍뉴스",
+        "U.S. Embassy & Consulate in Iraq (.gov)",
+        "이크라 뉴스"
+      ],
+      "related": [
+        {
+          "titleKo": "보안 경보: 주이라크 미국 대사관",
+          "source": "U.S. Embassy & Consulate in Iraq (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81eldUNVJnWm42RUxHSkRZZ3hfN2FrU3VRWk9pTnE4X3pmNEVHb3poZmQ3Qkt1VVZXS3JlWnJQYnB3dndmdUNiZnVBaG11SU1kMlpZY1ozT2RpN21OOGRGYjBmWV95R0dNb2NYcU50dnFzZUZzSW1BdTN2dnI?oc=5"
+        },
+        {
+          "titleKo": "정부 본부와 미국 대사관 근처 바그다드 그린 존에서 폭발음이 들렸습니다.",
+          "source": "이크라 뉴스",
+          "link": "https://www.iqraa.news/article/524197/"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "شفق نيوز"
+    },
+    {
+      "title": "이라크 영상보안, 아날로그 넘어 AI·열화상·통합관제로",
+      "source": "보안뉴스",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=148354",
+      "date": "2027-01-02T06:00:00.000Z",
+      "lang": "ko",
+      "titleKo": "이라크 영상보안, 아날로그 넘어 AI·열화상·통합관제로",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148354",
+      "body": "이라크의 영상보안(CCTV) 시장이 단순 감시 설비를 넘어 네트워크 기반의 지능형·통합 시스템으로 빠르게 재편되고 있다. 공공안전 강화와 지능형 교통체계(ITS)",
+      "bodyKo": "이라크의 영상보안(CCTV) 시장이 단순 감시 설비를 넘어 네트워크 기반의 지능형·통합 시스템으로 빠르게 재편되고 있다. 공공안전 강화와 지능형 교통체계(ITS)",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "보안뉴스"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "보안뉴스"
+    },
+    {
+      "title": "سعر صرف الدولار في العراق اليوم السبت 2/1/2027 مقابل الدينار العراقي.. أسعار البيع بين 1,685 و1,688 دينارًا",
+      "source": "오늘의 세계 뉴스",
+      "link": "https://www.almashhad.com/article/174515324408726-economy/699098669525958-%D8%B3%D8%B9%D8%B1-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-212027-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D9%8A%D9%86-1685-%D9%881688-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%D8%A7/",
+      "date": "2027-01-02T05:43:35.000Z",
+      "lang": "ar",
+      "titleKo": "오늘 토요일(2027년 1월 2일) 이라크 디나르 대비 달러 환율... 매도 가격은 1,685~1,688디나르",
+      "url": "https://www.almashhad.com/article/174515324408726-economy/699098669525958-%D8%B3%D8%B9%D8%B1-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-212027-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D9%8A%D9%86-1685-%D9%881688-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1%D8%A7/",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "오늘의 세계 뉴스"
+      ],
+      "related": [],
+      "tag": "경제·유가",
+      "impact": {
+        "lv": "g",
+        "line": "환율·유가 변동 — 현지 구매·환전 참고",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "أخبار العالم اليوم"
+    },
+    {
+      "title": "US issues travel warnings for Iraq, UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Oman, and Jordan amid Iran war",
+      "source": "IraqiNews",
+      "link": "https://www.iraqinews.com/iraq/us-issues-travel-warnings-for-iraq-uae-saudi-arabia-kuwait-qatar-bahrain-oman-and-jordan-amid-iran-war/",
+      "date": "2027-01-02T05:39:39.000Z",
+      "lang": "en",
+      "titleKo": "이란 전쟁을 맞아 미국이 이라크, 아랍에미리트, 사우디아라비아, 쿠웨이트, 카타르, 바레인, 오만, 요르단에 대해 여행 경보를 발령했습니다.",
+      "url": "https://www.iraqinews.com/iraq/us-issues-travel-warnings-for-iraq-uae-saudi-arabia-kuwait-qatar-bahrain-oman-and-jordan-amid-iran-war/",
+      "body": "US issues travel warnings for Iraq, UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Oman, and Jordan amid Iran war\nBaghdad (IraqiNews.com) – The United States issued a series of security warnings and heightened travel advice for Arab nations in the Middle East on Saturday, citing intensified military operations against Iran and rising regional tensions.\nFollowing strikes on various areas around Iraq, the US Embassy in Baghdad recommended American citizens consider hiding in place and limiting needless outside activity.\nThe embassy verified that the Iraqi Civil Aviation Authority had announced the shutdown of Iraqi airspace and advised Americans to contact their airlines directly for details on booked flights.\nMeanwhile, the US Department of State raised its travel advisory for the United Arab Emirates to Level 4, the highest warning level, recommending American residents not to visit the country due to terrorism and armed conflict.",
+      "bodyKo": "이란 전쟁을 맞아 미국이 이라크, 아랍에미리트, 사우디아라비아, 쿠웨이트, 카타르, 바레인, 오만, 요르단에 대해 여행 경보를 발령했습니다.\n바그다드(IraqiNews.com) – 미국은 이란에 대한 군사 작전이 강화되고 지역 긴장이 고조되고 있다며 토요일 중동의 아랍 국가들에 대해 일련의 보안 경고를 발령하고 여행 경보를 상향했다.\n이라크 주변 여러 지역에 대한 공격이 있은 후, 바그다드 주재 미국 대사관은 미국 시민들에게 은신하고 불필요한 외부 활동을 제한할 것을 권고했습니다.\n대사관은 이라크 민간항공청이 이라크 영공 폐쇄를 발표했으며, 미국인들에게 예약된 항공편에 대한 세부 정보를 항공사에 직접 문의하라고 안내했다고 확인했습니다.\n한편, 미국 국무부는 아랍에미리트에 대한 여행 경보를 최고 수준인 4단계로 상향 조정하고, 테러와 무력 충돌을 이유로 미국 거주자들에게 이 나라를 방문하지 말 것을 권고했습니다.",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Al-Zaidi rejects attacks on Iraqi territory",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUJPSm50OS1idWs5OElFclB6ejJFUEF6YURuRGJ0X0YyUzhiUlA0QVJfbE5jZEZia09iRXExc1B4V25sYjhIOUVWRnlXNjRHZTlGeEVhM1lYU0Y5bmFSQWZSSldjdnJkOEVBb0dDbFVfZXQ0SUlIRnJndTNsa2tKdA?oc=5",
+      "date": "2027-01-02T05:34:15.000Z",
+      "lang": "en",
+      "titleKo": "자이디, 이라크 영토에 대한 공격 거부",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUJPSm50OS1idWs5OElFclB6ejJFUEF6YURuRGJ0X0YyUzhiUlA0QVJfbE5jZEZia09iRXExc1B4V25sYjhIOUVWRnlXNjRHZTlGeEVhM1lYU0Y5bmFSQWZSSldjdnJkOEVBb0dDbFVfZXQ0SUlIRnJndTNsa2tKdA?oc=5",
+      "body": "",
+      "bodyKo": "",
+      "tried": true,
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Iraq and UAE report fatalities as Iran war spreads across Arab countries",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY21sMVc2MVQtaUNkcnVZUEV2UVg4SnVLUFVVLVdIWUFXWFduRFN3RXZEUENkYXBQREZXTXVpbWdmNW1lU1ZQaFFDMEVTSUJYd3I2ekdyVmJQYUwtVllwRzRMQXpJM3RaU3pmWk41YTZidkI4aHFGS2d2TVVEX2V2anQ1Y2R4ZUhxV0FPbXh6cDV0cWlJVldSSGFDejVsSGNJX0Y4Uk9OSQ?oc=5",
+      "date": "2027-01-02T05:24:15.000Z",
+      "lang": "en",
+      "titleKo": "이란 전쟁이 아랍 국가들로 확산되면서 이라크와 아랍에미리트에서 사망자가 발생했다고 보고되었습니다.",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Iraq confirms deadly attacks on Popular Mobilization Forces facilities",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnZxSlM5MWRXZF9LQzU4SExtMWVqcFNQSmZXS1F4b1ZDRlhGbG1nZ0NMMDRXbEs5NnNzOGF1Rk1aNW9FV0ZPQzVvRGxzSFJvcEQwU01hR2lnVTBmOXJWYm9QeUhBVXRIR0E3bDZIcldtd2NfUVRBWkZib21QOEV4dTZVRFhXLUtfMTh2WkdudHcyT3ljRUxFNHh3Z09FMzdTbW5Tag?oc=5",
+      "date": "2027-01-02T05:19:29.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 하시드 알-샤아비 시설에 대한 치명적인 공격 확인",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "Iraq closes its airspace amid regional military escalation",
+      "source": "IraqiNews",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFZNOVVwNUFzS0tjWnNBWDljd2dlVnBXUjVEazNjd0tMUjJsdlViMExaeV8xNks2SE10ckFCY1pWSjE0MURkUE9meHFhQTNWdkVmUEp2WWRSbFp5Z2RYblZxWjViVkxXbFJ4RmRqZkhBUmJSTm9ieFBDYkp4WGh1T0NhZ0l2ZFYwTGVyYkQ3QU1iX3RU?oc=5",
+      "date": "2027-01-02T05:14:25.000Z",
+      "lang": "en",
+      "titleKo": "지역 내 군사적 긴장 고조로 이라크가 영공을 폐쇄하다",
+      "count": 1,
+      "sources": [
+        "IraqiNews"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "IraqiNews"
+    },
+    {
+      "title": "600 مقاتل كردي في عرض الجيش العراقي لأول مرة.. مَن هم البيشمركة؟",
+      "source": "전신 이집트",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BWExIN3d2RmNUNklWb1ZxTUQ5Z2E3Y1o2dkNtVnlPTW1KclJRSHlraXlYRTcybmVFTVRKVElycHZkdTQzM3JFbjlyUEh4OVpwMHNNQg?oc=5",
+      "date": "2027-01-02T04:09:18.000Z",
+      "lang": "ar",
+      "titleKo": "이라크 군이 처음으로 600명의 쿠르드족 전투원을 선보였습니다. 페슈메르가는 누구입니까?",
+      "count": 1,
+      "sources": [
+        "전신 이집트"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "تليجراف مصر"
+    },
+    {
+      "title": "العراق وحق الاعتراض على إيران",
+      "source": "Elaph",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SN2lYdS1TbzlKaEltYUc0eUxVUUdZZ2tBcjZMWEp3RElaVm81TEE1Mjd5NlFPR2dUbi11c0ZWVHVYVlRDUWl4ZTh2bjZNTncwaXFreUF2QWNRTFRRaXJMSU14NA?oc=5",
+      "date": "2027-01-02T04:00:02.000Z",
+      "lang": "ar",
+      "titleKo": "이라크와 이란에 대한 이의 제기권",
+      "count": 1,
+      "sources": [
+        "Elaph"
+      ],
+      "related": [],
+      "tag": "기타",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Elaph"
+    },
+    {
+      "title": "Iraqi PM condemns deadly strikes, vows Iraq will not become battleground for settling scores",
+      "source": "Rudaw",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUS1QOGswOUZ0QjVIZzRvWEhUQW1tV3E1UV9NQ245R29xMW9adXlxazVualVMZFBRSkwzRzlMU2lfSm9CMWxObVhNWC13a3JRT09SYjFXTDc3bnhGa3Z2TEdxeFFsZVlDc3FnOHhUR1dTSzZsam9DSEEwNWVYeXNqMFFFV3dQckhaOHdaekEzTk5IMUloeElrYjlQcXB2Z1hhaEc4WHVyU1NaVXBSVld5WHM2aVlRaGJYSW5SLU1tMm5sNUtMbnBXUFV1Y1VZX1lEYVFEWA?oc=5",
+      "date": "2027-01-02T03:26:28.000Z",
+      "lang": "en",
+      "titleKo": "이라크 총리, 치명적인 공습을 비난하며 이라크가 보복의 전장이 되지 않을 것이라고 다짐",
+      "count": 1,
+      "sources": [
+        "Rudaw"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Rudaw"
+    },
+    {
+      "title": "Iraq Says Four of Its Own Security Sites Were Struck, Including the PMF Headquarters in Baghdad",
+      "source": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kbGthb1BkaV9FVldyM2NhYlFfQWFhUWlacVNJaTdHV1VnUjBQTGQxcUdZOGZnVkdibTR3?oc=5",
+      "date": "2027-01-02T02:24:47.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 바그다드 PMF 본부를 포함한 자국 내 보안 시설 4곳이 공격받았다고 밝혀",
+      "count": 1,
+      "sources": [
+        "Howl.link"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "r",
+        "line": "현장 가까운 치안 사건 (바그다드)",
+        "act": "현장 밖 이동 자제 · 보안팀 공지와 출퇴근 경로 확인",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Howl.link"
+    },
+    {
+      "title": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says",
+      "source": "Charlotte Observer",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYjNERW15dzkzTVVlcFUzM1lTQjRoeVlBRVU1Mlo5eklmMXVkWUtjZnlmVV9wdTl1YkZna2ZzRFRtYndGZTFUelJORzl3S1FidS1WY01UZi0xY1oyZGJ6eFNUZEdzbTNHTU9qZHVCakdnU04tT09YekVvVF9jZktTOFFtZmdTZw?oc=5",
+      "date": "2027-01-02T01:41:06.000Z",
+      "lang": "en",
+      "titleKo": "보고서에 따르면 이라크 인민동원군(PMF)에 대한 공격으로 사람들이 사망했다고 합니다.",
+      "count": 1,
+      "sources": [
+        "Charlotte Observer"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Charlotte Observer"
+    },
+    {
+      "title": "[美 이란 재공격]UAE·이라크·요르단 등서 폭음…\"불길엔 국경 없다\"",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ERjl5TjVfR3Q2aHg1ODByU0Z0d3pjN3EyZVh5WlMyZ1VKdTJfNFNLT0h6UmZYTUNUQ0FVMUV1MWUyY2E0VUpkcWxlMnpSSjQ1NnJ6ZDQ3TVQ4a0hieHhPVNIBeEFVX3lxTE02T3RLbnktZkk5NUZVc3lKQmlkUEV2SlNuTnRmR0lOdlZDSFlBZ25GMTVvSEtRTldxQl94V2MwXzZKWDFKdURjVU9kOElSZkJWZThmOFRUdHQ3R1BObUFkWi1UaDM1bjBtWDd0cXFYQ1JQRE1TYUZuWg?oc=5",
+      "date": "2027-01-02T01:38:11.000Z",
+      "lang": "ko",
+      "titleKo": "[美 이란 재공격]UAE·이라크·요르단 등서 폭음…\"불길엔 국경 없다\"",
+      "count": 1,
+      "sources": [
+        "뉴시스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "뉴시스"
+    },
+    {
+      "title": "Iraq says three sites belonging to Iran-backed militia hit in attacks",
+      "source": "The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbDlYTXpzazRBNGtVWl9qX1pJWm9jVmRSMlY4bnFQZVVSUmtZUURvVVF2LURac29Bd01SWE5YLWpHTTZlUjl6eFJSVmZkRVRrMWNHSFhxWGhQbWtpb2FMRWloRE1zajJfWHY1RGo5OGxxUGZpMmdTQmYzcE1jenZ0M2tqbWZQMW5sZlFkcTA5U25rSlZ3U1psMXBtSUZ2T0tsTnJRRDFCbVRDUUNvcW9MMEZvdzAxZw?oc=5",
+      "date": "2027-01-02T01:26:39.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 이란이 지원하는 민병대 소유의 3개 기지가 공격을 받았다고 밝혀",
+      "count": 1,
+      "sources": [
+        "The Times of Israel"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 사건 — 발생 지역 확인 필요",
+        "act": "바그다드 인근이면 보안팀 확인",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "The Times of Israel"
+    },
+    {
+      "title": "انفجارات في بغداد وتقارير عن هجوم في المنطقة الخضراء",
+      "source": "이집트 사람들",
+      "link": "https://ahlmasrnews.com/news/International-news/13514245/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B9%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A",
+      "date": "2027-01-02T01:18:00.000Z",
+      "lang": "ar",
+      "titleKo": "바그다드 폭발 및 그린존 공격 보고",
+      "url": "https://ahlmasrnews.com/news/International-news/13514245/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B9%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A",
+      "body": "دوي انفجارات في العاصمة العراقية بغداد ومدن عراقية أخرى فجر السبت وسط استنفار أمني، وتقارير عن هجوم على المنطقة الخضراء وسط العاصمة، نقلًا عن وكالة أنباء عراقية ومراسلة قناة إخبارية وتقارير عن وكالة أنباء عالمية.\nدوى انفجارات في العاصمة العراقية بغداد ومدن عراقية أخرى فجر السبت، وسط استنفار أمني، وتحدثت تقارير عن هجوم استهدف المنطقة الخضراء وسط العاصمة، بحسب ما أفادت به وكالة أنباء عراقية ومراسلة قناة إخبارية وتقارير نقلت عن وكالة أنباء عالمية.\nوأفادت وكالة أنباء عراقية بسماع دوي انفجارات في عدة مدن عراقية بينها بغداد، ونقلت تقارير عن وكالة أنباء عالمية سماع 3 انفجارات في العاصمة العراقية، وذكرت أن أصوات الانفجارات سُمعت في عدة مناطق من المدينة وسط حالة من الترقب الأمني.\nونقلت مراسلة قناة إخبارية عن دوي انفجارات في العاصمة العراقية، وتحدثت تقارير عن هجوم في المنطقة الخضراء التي تضم مقار حكومية وسفارات أجنبية، من دون أن تعلن أي جهة حصيلة للخسائر أو الأضرار.",
+      "bodyKo": "이라크 통신사와 뉴스채널 특파원, 국제통신사의 보도를 인용해 이날 새벽 이라크 수도 바그다드를 비롯한 이라크 여러 도시에서 보안경보가 내려진 가운데 수도 중심부 그린존에 대한 공격 보고가 이뤄지는 가운데 폭발음이 들렸다.\n이라크 수도 바그다드를 비롯한 이라크 여러 도시에서는 24일 새벽 보안경보가 내려진 가운데 폭발음이 들렸고, 수도 중심부 그린존을 겨냥한 공격이 있었다는 보도도 이라크 통신사와 뉴스채널 특파원, 국제통신사 등이 인용한 바 있다.\n이라크 통신사는 바그다드를 포함한 이라크 여러 도시에서 폭발음이 들렸다고 보도했습니다. 국제통신은 이라크 수도에서 3건의 폭발음이 들렸다고 보도했으며, 보안경보가 내려진 가운데 시내 곳곳에서 폭발음이 들렸다고 전했다.\n한 뉴스 채널 기자는 이라크 수도에서 폭발음이 들렸다고 보도했으며 정부 본부와 외국 대사관이 포함된 그린존에서 공격이 있었다고 보도했지만 어느 쪽도 손실이나 피해를 발표하지 않았습니다.",
+      "tried": true,
+      "count": 2,
+      "sources": [
+        "Middle East Eye",
+        "이집트 사람들"
+      ],
+      "related": [
+        {
+          "titleKo": "이라크, PMF 본부 및 기타 3곳에 대한 공격 보고",
+          "source": "Middle East Eye",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORFV1Y20wc2tYYUtpUHRYcWNlQ1NEQ1h2TVdOSE1XZG1tYXN0VXQ1NW14X0lnLW51akxWU0htQWtpMnN3YzZxajREeUJWVERGQ0g4WVFKMkZ4Q3JEY2dkYW1NLWVwb0UyejJwYVFkSEdBV1BBUklBc1hkWTJCNk43NGhlY3pVbFV1X21PT1hKRGNKM2tJRWlGMHJLdmc2Z09NcHFERVVNYUhfNmx4djVZNEp0b0YtOWs?oc=5"
+        }
+      ],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "그린존",
+        "km": 25
+      },
+      "sourceOrig": "أهل مصر"
+    },
+    {
+      "title": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks",
+      "source": "Middle East Online",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXV0eVB5OHhWRmpCaXVtY2NpazhySUpqX001bm9ETEhrUURHX21wYmJiZ0JSZFJiSUhMTVdxc3Nib2R0cmNfLUtYYnNsRVM1NGZXRmZHOEstVmYxUEJkekd6UXNBSEpPbWxXb2ZQekhzdF9fQ3UzR2JjZ3ctTDhrWGp3MnEzUkpjLWZsZUNBeDZ2RVgzNUV0R2xLT2pQSmloXzNNVF8xNDJHdw?oc=5",
+      "date": "2027-01-02T01:02:16.000Z",
+      "lang": "en",
+      "titleKo": "UAE, 요르단이 미사일 위협을, 이라크가 공격을 보고하면서 이란 분쟁이 확산되고 있습니다.",
+      "count": 1,
+      "sources": [
+        "Middle East Online"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Middle East Online"
+    },
+    {
+      "title": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces",
+      "source": "Middle East Eye",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSng2ZmhpVjhIYnJvQVk2ZUlOTjVYSG5FcGNxYklibGhFQTVHRGhOUXczU201WURBN2JPd0wtLUV3WHFRbkNiZkNBUEN4SW9QMzBsRkgyMUY5VU01YkR2d0ItUTJTTW83LThpY29qck9vS1NmRjRnREhON1ZFT2tWMDh2WkdTLUhmZFZLcXZaRkRFRTdBamhMb05Bbi1rMC1PdTY0OFM5SUlpSzlLM21NVDVmNVFweFFfUHFnV1BqMlRaREE?oc=5",
+      "date": "2027-01-02T00:51:00.000Z",
+      "lang": "en",
+      "titleKo": "보도: 바그다드에서 폭발음이 들렸으며, 카르발라주와 바빌주에서 공습이 발생했습니다.",
+      "count": 1,
+      "sources": [
+        "Middle East Eye"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "Middle East Eye"
+    },
+    {
+      "title": "[속보] 알자지라 \"이라크 바그다드에서도 폭발음\"",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUd3RxcUZ1SGR5NkZ1M0hENzNrNWJEMGNTVkJYUllrRENBX2FBMlc0MXAxVUNqa1IxSEpvRjNMUE5reEhjVWdqbFUzQzhnY0lOQWN3NkNzT1dXSkE0ZGNZWtIBeEFVX3lxTE16N2prTmtqak5oSGdXcnlLZ2VtS2l4dkpMZzlIbWM0YWQwUk1KMkVVeUJyYlJRNjVTblpDbENCU3lXbEJyTl8xVWVxREhCS2dPQVYtZWFZc0RndWN3TTgtU24yLXhBakJzdmtQVS1Yc0prNDR1SGc2WQ?oc=5",
+      "date": "2027-01-02T00:45:55.000Z",
+      "lang": "ko",
+      "titleKo": "[속보] 알자지라 \"이라크 바그다드에서도 폭발음\"",
+      "count": 1,
+      "sources": [
+        "뉴시스"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
+        "act": "",
+        "place": "바그다드",
+        "km": 27
+      },
+      "sourceOrig": "뉴시스"
+    },
     {
       "title": "ضربات تستهدف مقار الحشد الشعبي في بغداد وكربلاء والقائم",
       "source": "이집트 사람들",
@@ -106,57 +753,17 @@
       "sourceOrig": "Kurdistan24"
     },
     {
-      "title": "دوي انفجارات في بغداد وعمّان وإيران ترد بالصواريخ على إسرائيل وأنباء عن استهداف خامنئي",
-      "source": "알 아얌 아덴 신문",
-      "link": "https://www.alayyam.info/news/AVH8NUDO-93CET3-C08B",
-      "date": "2027-01-02T00:25:23.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드와 암만에서 폭발음이 울리고 이란은 이스라엘에 미사일로 대응하고 하메네이가 표적이 되고 있다는 소식",
-      "url": "https://www.alayyam.info/news/AVH8NUDO-93CET3-C08B",
-      "body": "اتسعت رقعة المواجهة العسكرية في الشرق الأوسط، فجر اليوم السبت، عقب الهجوم الأمريكي الإسرائيلي الواسع على إيران، مع سماع دوي انفجارات في عدد من المدن العراقية والعاصمة الأردنية عمّان، وإطلاق طهران موجا ...",
-      "bodyKo": "미국-이스라엘의 대규모 이란 공격이 이어진 19일 새벽부터 이라크 여러 도시와 요르단 수도 암만, 테헤란에서 폭발음이 들리는 등 중동 군사대치의 범위가 확대됐다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "알 아얌 아덴 신문",
-        "오늘날 우리나라"
-      ],
-      "related": [
-        {
-          "titleKo": "하메네이 암살 시도 소식, 바그다드를 뒤흔든 폭발음, 암만의 목소리",
-          "source": "오늘날 우리나라",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81aXA3Znd3T3FNZEhyNVRQaHV4UWJoVGxVRUN4am5TRzU2dHpIZTFXQkdKVGRUYThVZU9pZjhRdTNsT0FVbEF2QTkzUDVZUQ?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "صحيفة الأيام عدن"
-    },
-    {
       "title": "دوي انفجارات في عدة مدن عراقية بينها بغداد",
       "source": "샤팍뉴스",
       "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQejhxMUV4b0hoelFtdk1adFktWXhsbXoxUE42U0hrTXNHZ3B1Y21HR2lna1NaWnRyOXNDN1cxVERXemlMOUJwNmJFMUVpSmFNSjZaa01hRGh3WXhqdHliVktsQ1VpeDlfYUdOMkNPVmhlWlFpSkdaR2NRWEExdnkwQVdmT3c5MmM1aGg4ODlOdi02cHkxTm1vVjc1N3F4YjRJTVEwU0wxQS1sXzljUmdaNURCTldZN2RSdmxqR080OV9qb0FqQ0E1azMybHlfTGEtODNBaFltVndVdWpKT19zYXdKV3RKU0VsREJwMzl3NjFjQlhUaVlXVTZiS3F5YXFnR1l3M0pseXZ0aTNjSUgtSE5wdm1jQWJnUzZKZnBhcWtSSFJlSE9jOGd2Vzd4dkszTkNHWC1ncHpYSW5QZ0NSQXk0M1gzdDFTR05IRkpFTFI4RE9jakRjdVp2eU03dGZrV21La1NpSG54R0NxZ0dRUkE5RmVFSHpSWlNnOA?oc=5",
       "date": "2027-01-02T00:17:57.000Z",
       "lang": "ar",
       "titleKo": "바그다드 등 이라크 여러 도시에서 폭발음 발생",
-      "count": 2,
+      "count": 1,
       "sources": [
-        "Lebanon ON",
         "샤팍뉴스"
       ],
-      "related": [
-        {
-          "titleKo": "바그다드를 포함한 여러 주에서 폭발음이 들렸고 인민동원군 소속 장소를 표적으로 삼았다는 보고가 있었습니다.",
-          "source": "Lebanon ON",
-          "link": "https://www.lebanonon.com/news/460273"
-        }
-      ],
+      "related": [],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -168,87 +775,17 @@
       "sourceOrig": "شفق نيوز"
     },
     {
-      "title": "سماع دوي انفجارات بالمنطقة الخضراء في بغداد قرب مقرات حكومية والسفارة الأمريكية",
-      "source": "이크라 뉴스",
-      "link": "https://www.iqraa.news/article/524197/",
-      "date": "2027-01-02T00:17:15.000Z",
-      "lang": "ar",
-      "titleKo": "정부 본부와 미국 대사관 근처 바그다드 그린 존에서 폭발음이 들렸습니다.",
-      "url": "https://www.iqraa.news/article/524197/",
-      "body": "سُمع دوي انفجارات في المنطقة الخضراء ببغداد فجر السبت داخل نطاق يضم مقرات حكومية والسفارة الأمريكية وسط تطورات ميدانية متسارعة.\nونقلت وكالة الصحافة الفرنسية ومصادر إعلامية ما جرى في المنطقة المحصنة وسط العاصمة العراقية بينما أفاد مراسل الجزيرة بسماع أصوات انفجارات في بغداد.\nوجاءت هذه الأصوات بعد إعلان مقر «خاتم الأنبياء» المركزي في بيان فجر السبت بدء «رد ساحق على العدوان الأمريكي الإسرائيلي».\nكما أعلن رئيس لجنة الأمن القومي بالبرلمان الإيراني إبراهيم عزيزي أن الرد الإيراني سيكون «فوريا ومدمرا بلا قيود جغرافية» محذرا من أن جميع الأصول الأمريكية والإسرائيلية باتت أهدافا لطهران.\nوقال عزيزي في منشورات على منصة «إكس» «أنتم من أشعل هذه النار ولهيبها لا يعرف حدودا».\nوأضاف «سنرد على كل تهديد فورا وبشكل مدمر من دون أي قيود جغرافية».\nوأكد عزيزي أن جميع الأصول الأمريكية والإسرائيلية المادية وغير المادية باتت الآن أهدافا مشروعة لإيران.",
-      "bodyKo": "급속한 현장 개발이 진행되는 가운데 토요일 새벽 바그다드 그린존에서 정부 본부와 미국 대사관이 포함된 지역에서 폭발음이 들렸습니다.\nAFP 통신과 언론 매체는 이라크 수도 중심부의 요새 지역에서 무슨 일이 일어났는지 보도했고, 알자지라 특파원은 바그다드에서 폭발음이 들렸다고 보도했습니다.\n이번 투표는 카탐 알 안비야 중앙 본부가 토요일 새벽 성명을 통해 \"미국-이스라엘의 침략에 대한 압도적인 대응\"의 시작을 발표한 이후에 이루어졌습니다.\n이란 의회 국가안보위원회 위원장인 이브라힘 아지지(Ibrahim Azizi)도 이란의 대응이 “지리적 제한 없이 즉각적이고 파괴적”일 것이라고 발표하면서 모든 미국과 이스라엘 자산이 테헤란의 표적이 될 것이라고 경고했습니다.\n아지지는 'X' 플랫폼에 올린 게시물에서 \"이 불을 붙인 것은 당신들이고, 그 불꽃은 끝이 없다\"고 말했다.\n이어 “우리는 어떠한 지리적 제한도 없이 모든 위협에 즉각적이고 강력하게 대응할 것”이라고 덧붙였다.\nAzizi는 유무형을 막론하고 미국과 이스라엘의 모든 자산이 이제 이란의 합법적인 표적이 되었다고 강조했습니다.",
-      "tried": true,
-      "count": 9,
-      "sources": [
-        "이크라 뉴스",
-        "거부권",
-        "문",
-        "WANA News Agency",
-        "집",
-        "다르 알 힐랄 게이트"
-      ],
-      "related": [
-        {
-          "titleKo": "AFP: 정부 본부와 미국 대사관이 위치한 바그다드 그린존에서 폭발음이 들렸습니다.",
-          "source": "거부권",
-          "link": "https://www.vetogate.com/5803572"
-        },
-        {
-          "titleKo": "수도 바그다드 주재 미국 대사관을 겨냥한 공격",
-          "source": "문",
-          "link": "https://www.albawaba.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%87%D8%AC%D9%88%D9%85-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-1644464"
-        },
-        {
-          "titleKo": "이란에 대한 공습 중 이라크 목표물에 대한 미국-이스라엘의 공격 보고서 -",
-          "source": "WANA News Agency",
-          "link": "https://wanaen.com/reports-of-us-israeli-attacks-on-targets-in-iraq-amid-strikes-on-iran/"
-        },
-        {
-          "titleKo": "AFP: 정부 본부와 미국 대사관이 위치한 바그다드 그린존에서 폭발음이 들렸습니다.",
-          "source": "집",
-          "link": "https://addiyar.com/article/2428794-%D8%A3-%D9%81-%D8%A8-%D8%B3%D9%85%D8%A7%D8%B9-%D8%AF%D9%88%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D8%A8%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AD%D9%8A%D8%AB-%D9%85%D9%82%D8%B1%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9"
-        },
-        {
-          "titleKo": "바그다드 주재 미국 대사관을 표적으로 삼았다는 소식",
-          "source": "다르 알 힐랄 게이트",
-          "link": "https://darelhilal.com/News/3376183.aspx"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "그린존",
-        "km": 25
-      },
-      "sourceOrig": "إقرأ نيوز"
-    },
-    {
       "title": "انفجارات تهز العاصمة العراقية بغداد",
       "source": "시작",
       "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPSFo1TDNrNVo5YXp0RXJleUEydkZiYWd1RDZZRVF6UFBCTUJ6ZDVZNjBrXzlJRnJYMl9wMUM3T01ENHFldE5uNHU2dUxMYUppU2M2TExldGlqdkJZM3lpekpjS1NNQXY4Z2tqb3NkS09qd1hoS0N6ZkZ0eGR1U0dhWk42MWZQZ2xtY0QzYWptVGoyUEYwelRWQVh4bUZ5UU5iTGpURFlEdmlvOGxCbHpHdV96czFlRm04NzZ1b0JQMUo0a0FkQjV5LThLVlM1b0RUeGZGQTN1cW1GQ1lGcVFVMlNaanhYNGRkT0ZvcTJWS0V3N2NTY0o1NXBLMGhlREE0TUJjSmZ5MWFvaTNJWnNnbVp6SG50VU92S2g5dm9ENEp6UXRkRXFOTHhWZGQzV2ZEM2o0MFQxYUpEMGpjTjhaMlgyeEVUMEJ0NUhrSg?oc=5",
       "date": "2027-01-02T00:15:43.000Z",
       "lang": "ar",
       "titleKo": "이라크 수도 바그다드에서 폭발이 발생했습니다.",
-      "count": 3,
+      "count": 1,
       "sources": [
-        "알두스투르 신문",
-        "시작",
-        "바그다드 투데이 뉴스 에이전시"
+        "시작"
       ],
-      "related": [
-        {
-          "titleKo": "긴급: 이라크 수도 바그다드에서 폭발이 발생했습니다.",
-          "source": "알두스투르 신문",
-          "link": "https://www.dostor.org/5832224"
-        },
-        {
-          "titleKo": "바그다드 중심부 카라다 지역에서 격렬한 폭발이 발생했습니다.",
-          "source": "바그다드 투데이 뉴스 에이전시",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yWXFDdXo4ZGpUVHVMWTZsbUxIeG8zZnFTbjl5S1JMblpzTUh4T2hpbXBwUlB4UFlEZFVJWnN4eXNPbEFmUUItcks2Y0tKX3c?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -258,39 +795,6 @@
         "km": 27
       },
       "sourceOrig": "مبتدا"
-    },
-    {
-      "title": "انفجارات في بغداد وتقارير عن هجوم في المنطقة الخضراء",
-      "source": "이집트 사람들",
-      "link": "https://ahlmasrnews.com/news/International-news/13514245/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B9%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A",
-      "date": "2027-01-02T00:10:14.000Z",
-      "lang": "ar",
-      "titleKo": "바그다드 폭발 및 그린존 공격 보고",
-      "url": "https://ahlmasrnews.com/news/International-news/13514245/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B9%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D8%A8%D9%84%D8%A7-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A",
-      "body": "دوي انفجارات في العاصمة العراقية بغداد ومدن عراقية أخرى فجر السبت وسط استنفار أمني، وتقارير عن هجوم على المنطقة الخضراء وسط العاصمة، نقلًا عن وكالة أنباء عراقية ومراسلة قناة إخبارية وتقارير عن وكالة أنباء عالمية.\nدوى انفجارات في العاصمة العراقية بغداد ومدن عراقية أخرى فجر السبت، وسط استنفار أمني، وتحدثت تقارير عن هجوم استهدف المنطقة الخضراء وسط العاصمة، بحسب ما أفادت به وكالة أنباء عراقية ومراسلة قناة إخبارية وتقارير نقلت عن وكالة أنباء عالمية.\nوأفادت وكالة أنباء عراقية بسماع دوي انفجارات في عدة مدن عراقية بينها بغداد، ونقلت تقارير عن وكالة أنباء عالمية سماع 3 انفجارات في العاصمة العراقية، وذكرت أن أصوات الانفجارات سُمعت في عدة مناطق من المدينة وسط حالة من الترقب الأمني.\nونقلت مراسلة قناة إخبارية عن دوي انفجارات في العاصمة العراقية، وتحدثت تقارير عن هجوم في المنطقة الخضراء التي تضم مقار حكومية وسفارات أجنبية، من دون أن تعلن أي جهة حصيلة للخسائر أو الأضرار.",
-      "bodyKo": "이라크 통신사와 뉴스채널 특파원, 국제통신사의 보도를 인용해 이날 새벽 이라크 수도 바그다드를 비롯한 이라크 여러 도시에서 보안경보가 내려진 가운데 수도 중심부 그린존에 대한 공격 보고가 이뤄지는 가운데 폭발음이 들렸다.\n이라크 수도 바그다드를 비롯한 이라크 여러 도시에서는 24일 새벽 보안경보가 내려진 가운데 폭발음이 들렸고, 수도 중심부 그린존을 겨냥한 공격이 있었다는 보도도 이라크 통신사와 뉴스채널 특파원, 국제통신사 등이 인용한 바 있다.\n이라크 통신사는 바그다드를 포함한 이라크 여러 도시에서 폭발음이 들렸다고 보도했습니다. 국제통신은 이라크 수도에서 3건의 폭발음이 들렸다고 보도했으며, 보안경보가 내려진 가운데 시내 곳곳에서 폭발음이 들렸다고 전했다.\n한 뉴스 채널 기자는 이라크 수도에서 폭발음이 들렸다고 보도했으며 정부 본부와 외국 대사관이 포함된 그린존에서 공격이 있었다고 보도했지만 어느 쪽도 손실이나 피해를 발표하지 않았습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "이집트 사람들",
-        "ClashReport"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 그린존에서 사이렌 소리와 함께 바그다드 폭발이 들렸다",
-          "source": "ClashReport",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUtNNDg0VTRoVkw4MG1CRXRwbEJSVG9TTHFPUnU0UXhyYy1XZlFwOU5scHFLNlN5MDlaZzllZWR1Y2VWQzFuM2JNRXF3UFhxbWVPZmJDbEdoTmN6VExOVzgydVNHZEcwZ1ZRcVFmbWlMZVdLSHNjczJ3TWZ6UV8wd3JxbTBCR3pYd2FUcldhelI1eS11MFdhekxPRlU4RWhfcWZvb25tMU05TTZMRWQ1aXJBNm45Z3p0VWc?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "그린존",
-        "km": 25
-      },
-      "sourceOrig": "أهل مصر"
     },
     {
       "title": "Explosions heard across Iraq as PMF sites reportedly targeted",
@@ -303,11 +807,17 @@
       "body": "Shafaq News- Baghdad Explosions were heard early on Saturday in Baghdad and the provinces of Karbala, Wasit and Saladin, while an airstrike hit a Popular Mobilization Forces (PMF) checkpoint in wes\nIn Baghdad, blasts were heard around the central Karrada district and the Green Zone, which houses government buildings and foreign embassies, including the US Embassy, according to initial information. Their nature and source were not immediately clear.\nExplosions were also heard in Karbala and in al-Suwaira district of Wasit province, amid reports that PMF sites were targeted in both areas.\nIn al-Anbar , an airstrike hit a PMF security checkpoint in al-Qaim district, near the Syrian border, wounding two people, a security source told Shafaq News.\nThe blasts followed large-scale US and Israeli air and missile strikes on Tehran and other Iranian cities, after which Iran announced it had begun its military response with waves of missiles. Earlier on Saturday, a security source told Shafaq New",
       "bodyKo": "Shafaq News- 바그다드 폭발음은 토요일 이른 아침 바그다드와 카르발라, 와시트, 살라딘 지방에서 들렸고, 공습은 서부의 인민동원군(PMF) 검문소를 강타했습니다.\n초기 정보에 따르면 바그다드에서는 중앙 카라다 지구와 정부 건물과 미국 대사관을 포함한 외국 대사관이 있는 그린존 주변에서 폭발음이 들렸습니다. 그들의 성격과 출처는 즉시 명확하지 않았습니다.\nPMF 현장이 두 지역 모두 표적이 되었다는 보고가 있는 가운데 Karbala와 Wasit 지방의 al-Suwaira 지역에서도 폭발음이 들렸습니다.\n알안바르에서는 시리아 국경 근처 알카임 지역의 PMF 보안 검문소에 공습이 가해 2명이 부상했다고 보안 소식통이 샤팩뉴스에 말했다.\n이번 폭발은 미국과 이스라엘이 테헤란과 다른 이란 도시들에 대규모 공습과 미사일 공격을 가한 이후 이뤄졌으며, 이후 이란은 미사일 공격으로 군사적 대응을 시작했다고 발표했습니다. 토요일 초 보안 소식통은 Shafaq New에 말했습니다.",
       "tried": true,
-      "count": 1,
+      "count": 2,
       "sources": [
         "샤팍뉴스"
       ],
-      "related": [],
+      "related": [
+        {
+          "titleKo": "PMF 사이트가 표적이 된 것으로 알려지면서 이라크 전역에서 폭발음이 들렸습니다.",
+          "source": "샤팍뉴스",
+          "link": "https://shafaq.com/en/Security/Explosions-heard-across-Iraq-as-PMF-sites-reportedly-targeted-3"
+        }
+      ],
       "tag": "치안·테러",
       "impact": {
         "lv": "r",
@@ -325,18 +835,11 @@
       "date": "2027-01-01T23:55:15.000Z",
       "lang": "ar",
       "titleKo": "요르단·바그다드서 강력한 폭발…텔아비브서 사이렌 울려",
-      "count": 2,
+      "count": 1,
       "sources": [
-        "www.alestad.com",
         "사다 알-발라드"
       ],
-      "related": [
-        {
-          "titleKo": "요르단과 바그다드에서 강력한 폭발이 일어나고 텔아비브에서는 사이렌이 울립니다.",
-          "source": "www.alestad.com",
-          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSEtJdGNFUWdSVEV3STh4aC1nMGc2TGMyd055a3lPM1VnZHdEZ3dKN0lZemxyNU03c2NHZEowY0Vod2ppRVE1eGt2WE1VanRqemdZeVBRTEZrRlk2bml6UUxObW5zUzRHOE1EdEJRTUVnd3FsYzEydG9jSlhrR3JDT3ZKaXg0ZktJUDR5UDJmWklrLV85M1R2LWs2b2lGa0JNY2RWMnh1U0tpNF9sUkJBbzdyaVJ3c3NaLWlUV0VvWmFNcDFySk93NFh6bzVta2FFd283dzloV2VoR2dCNGpQOW5wWTlERFZfYWdBTXJXcFp1OVQ3N1prQ0dSRVNJdWpiYkNjRzRYU2hNZTZaMFpIM2pMMkMyRnEwN1ppcUl2TmJUWjlHWDRKcEgtbE9LV2lKQnpqVklENWMzT3htQjJxOHppNmtoaXVjVWRyVmln?oc=5"
-        }
-      ],
+      "related": [],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -368,28 +871,6 @@
         "km": 27
       },
       "sourceOrig": "Roj News"
-    },
-    {
-      "title": "Iraq bars aircraft from its airspace after strikes on Iran",
-      "source": "샤팍뉴스",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUhJVkFXZjdKZ25zaE9VdkhrdF9RQ0hmSVJmLTJiSTVPcnMxX09TcFRMcm1DaEozZjlXU2t1VkEyc05JQ2ljcHRCRDhzQ1JEWGM4UjFKZHFjZFBCZTJ0Qjc1ZERIOE5mTzZqQ2JZQUxWLXRSaU5uYTU1QWlrZkRSdEFJRnV1VXJqSFBuSDV3QWxZTUxrZ3Fj?oc=5",
-      "date": "2027-01-01T23:29:42.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 이란 공습 후 자국 영공에서 항공기 출입 금지",
-      "count": 1,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
     },
     {
       "title": "Kirkuk boy loses finger in stray dog attack",
@@ -436,6 +917,28 @@
       "sourceOrig": "شفق نيوز"
     },
     {
+      "title": "Iraq says arrested ISIS leader accused of overseeing execution of Peshmerga captives",
+      "source": "Rudaw",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3NKR0dTakI4T3NrWWdwQ1dYeDdTeDllN0EyLWNleXR5X04wN2RJV05kcjRNOTFDWDV0SDBoSDk3SVZXY3lMZndsczZpd3NWNWtHemRoN2ZRYThUQzJDdWZwTEEwX2ZCdG9SNGtUal9GeXgxQmdkbmtyNDI3bTdwRHdlUGx1OVJpbmNDb2xleXQzalRPYTUxVkpTMVhrWHNDbkpFVnZwUVpDa2M2WmRrajFsdnJXdTQwcnZhXy0wTTdDUHRFQm9ydUtHRDIxbF9wZVpkYQ?oc=5",
+      "date": "2027-01-01T21:21:37.000Z",
+      "lang": "en",
+      "titleKo": "이라크, 페슈메르가 포로 처형을 감독한 혐의로 ISIS 지도자 체포",
+      "count": 1,
+      "sources": [
+        "Rudaw"
+      ],
+      "related": [],
+      "tag": "치안·테러",
+      "impact": {
+        "lv": "g",
+        "line": "현장 직접 영향 낮음",
+        "act": "",
+        "place": "",
+        "km": null
+      },
+      "sourceOrig": "Rudaw"
+    },
+    {
       "title": "Iraq captures three senior ISIS figures abroad",
       "source": "샤팍뉴스",
       "link": "https://shafaq.com/en/Security/Iraq-captures-three-senior-ISIS-figures-abroad",
@@ -446,42 +949,11 @@
       "body": "Shafaq News- BaghdadIraq&rsquo;s National Intelligence Service (INIS) announced on Friday the repatriation of three senior ISIS figures following years of intelligence tracking across several regional\n- Ghazi Saleh Khalaf Al-Jubouri (Abu Tawfiq): A senior ISIS figure who held several leadership positions, including overseeing security in Hawija and the organization&rsquo;s prisons. He allegedly supervised the execution of several Peshmerga fighters.\n- Bahaa Al-Din Sami Abdulhadi Al-Obaidi (Abu Anfal): A close associate of former ISIS leader Abu Bakr Al-Baghdadi who coordinated logistical support for the organization's operations in Iraq and Syria.\n- Amer Yassin Hammadi Hussein Al-Mashhadani (Abu Abdullah Al-Fanni): A senior ISIS figure accused of orchestrating a series of deadly bombings targeting government ministries and commercial markets in Baghdad.",
       "bodyKo": "Shafaq 뉴스 - 바그다드이라크 국가정보원(INIS)은 수년간 여러 지역에 걸쳐 정보를 추적한 끝에 ISIS 고위 인사 3명을 송환했다고 금요일 발표했습니다.\n- Ghazi Saleh Khalaf Al-Jubouri(Abu Tawfiq): 하위자와 조직 교도소의 보안을 감독하는 등 여러 리더십 직책을 맡은 ISIS 고위 인사입니다. 그는 여러 Peshmerga 전투기의 처형을 감독 한 것으로 알려졌습니다.\n- Bahaa Al-Din Sami Abdulhadi Al-Obaidi (Abu Anfal): 전 ISIS 지도자 Abu Bakr Al-Baghdadi의 가까운 동료로 이라크와 시리아에서 조직의 작전을 위한 물류 지원을 조정했습니다.\n- Amer Yassin Hammadi Hussein Al-Mashhadani (Abu Abdullah Al-Fanni): 바그다드의 정부 부처와 상업 시장을 겨냥한 일련의 치명적인 폭탄 테러를 주도한 혐의로 기소된 ISIS 고위 인사.",
       "tried": true,
-      "count": 7,
+      "count": 1,
       "sources": [
-        "알칼리즈 신문",
-        "Rudaw",
-        "우리의 아랍 오로라",
-        "전신 이집트",
-        "샤팍뉴스",
-        "The New Region"
+        "샤팍뉴스"
       ],
-      "related": [
-        {
-          "titleKo": "이라크 정보국, ISIS의 주요 지도자 3명 체포",
-          "source": "알칼리즈 신문",
-          "link": "https://www.alkhaleej.ae/2027-01-01/%D8%B9%D8%B1%D8%A8-%D9%88%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B1%D8%AF-3-%D9%85%D9%86-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D8%A7%D8%B9%D8%B4-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A"
-        },
-        {
-          "titleKo": "이라크, 페슈메르가 포로 처형을 감독한 혐의로 ISIS 지도자 체포",
-          "source": "Rudaw",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3NKR0dTakI4T3NrWWdwQ1dYeDdTeDllN0EyLWNleXR5X04wN2RJV05kcjRNOTFDWDV0SDBoSDk3SVZXY3lMZndsczZpd3NWNWtHemRoN2ZRYThUQzJDdWZwTEEwX2ZCdG9SNGtUal9GeXgxQmdkbmtyNDI3bTdwRHdlUGx1OVJpbmNDb2xleXQzalRPYTUxVkpTMVhrWHNDbkpFVnZwUVpDa2M2WmRrajFsdnJXdTQwcnZhXy0wTTdDUHRFQm9ydUtHRDIxbF9wZVpkYQ?oc=5"
-        },
-        {
-          "titleKo": "이라크, 지역 국가 출신의 저명한 ISIS 지도자 3명의 석방 발표 Shafaqna Al Arabi",
-          "source": "우리의 아랍 오로라",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rOHMtTGM2Vjhya3NWdGYtc1VrYTVweGt4YkswMnRJWDg0UjhieUF5RVhXOWMyUlJjTkdXdG9FdGVqZG9vN1ZULU5n?oc=5"
-        },
-        {
-          "titleKo": "그 중에는 알바그다디 측근도 있다..이라크, 가장 위험한 ISIS 지도자 3명 탈환",
-          "source": "전신 이집트",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14S2FGQ1MtQTRMY0ZGTjIzd1FwWHpsXzZOc21aX3BiVHA3anh4dkdpcXlXV1IzbU9DdVl0eUdrOVFkUEYxZkZDdG9sa0pWNmlyMkRuVA?oc=5"
-        },
-        {
-          "titleKo": "이라크, 해외 ISIS 고위 인사 3명 체포",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Security/Iraq-captures-three-senior-ISIS-figures-abroad"
-        }
-      ],
+      "related": [],
       "tag": "치안·테러",
       "impact": {
         "lv": "g",
@@ -535,683 +1007,9 @@
         "km": null
       },
       "sourceOrig": "NewsCord"
-    },
-    {
-      "title": "Iraqi Commander: 2027 Must Be Year of Completing Iraq's National Sovereignty",
-      "source": "ABNA English",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEt4eUdxVVotZV9WbUd5bzlsVFU4WENXQ2Z6Q0R0V3FNczd3SFF1MGlMUUlPWC1FYnJJTjA3eHFlZXNhWU9pTjI5ZHNWc3RzcktpT3pTYXNyNkI2V21jZTluMlVVRlF2U0kyVGNzR3B0bU1obU9QdTctUnphWXRWUFVaRFhuNDJ0bllhOG1CTGVYY3hYczVHSVdyTE8yM28?oc=5",
-      "date": "2027-01-01T19:34:00.000Z",
-      "lang": "en",
-      "titleKo": "이라크 사령관 \"2027년은 이라크 국가 주권 완성의 해가 될 것\"",
-      "count": 1,
-      "sources": [
-        "ABNA English"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "ABNA English"
-    },
-    {
-      "title": "Iraq says repatriates three senior Daesh militants",
-      "source": "Arab News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUpIbmw4cms1LUFYMmU5SmxxRXdZaXpOSWprUDNtNHhVcHhZSFNfam82Qk1ZbTZxcTV5YlhNZFlzWGJhb05FQWFLVDFZZWVEbU5US2FZcVBjMTF5OFlhZUdub0VjM3hQVV9IM2VOOVlzYU1ZWUIzeHhYb3VhSmFTZWZncUVmNUpfMXcxR0ozbmE1YjNJenNtalo4SQ?oc=5",
-      "date": "2027-01-01T19:33:36.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 다에쉬 고위 무장세력 3명 송환",
-      "count": 1,
-      "sources": [
-        "Arab News"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Arab News"
-    },
-    {
-      "title": "Gen. Qassem Soleimani's martyrdom guarantees Iran-Iraq unity",
-      "source": "Mehr News Agency",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmhEaGMtVF9RbGtRQmotT0JTREx4b0dSWDM3WHU3eUtYTlQxb1lmX3hHdEF4STJTRElVSkxOUjJYT0pta0lPLUl2ZnVxOWdIWTRTSnBxSTh4MFYxTGtza19kOG9kdFFHNFpxdi1nZWVTR2gwcDc5YmlTcG9pTGhmTHN4a2JmQkNBY3lNdnV6SFF5Z05GdXNEUjVCRQ?oc=5",
-      "date": "2027-01-01T19:07:00.000Z",
-      "lang": "en",
-      "titleKo": "카셈 솔레이마니 장군의 순교로 이란-이라크 단결 보장",
-      "count": 1,
-      "sources": [
-        "Mehr News Agency"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Mehr News Agency"
-    },
-    {
-      "title": "Iraqi PM returns to Baghdad after performing Umrah",
-      "source": "IraqiNews",
-      "link": "https://www.iraqinews.com/iraq/iraqi-pm-returns-to-baghdad-after-performing-umrah/",
-      "date": "2027-01-01T18:23:51.000Z",
-      "lang": "en",
-      "titleKo": "이라크 총리, 움라 공연 마치고 바그다드로 귀국",
-      "url": "https://www.iraqinews.com/iraq/iraqi-pm-returns-to-baghdad-after-performing-umrah/",
-      "body": "Iraqi PM returns to Baghdad after performing Umrah\nBaghdad (IraqiNews.com) — Iraqi Prime Minister Ali Al-Zaidi returned to Baghdad early Friday after completing his Umrah pilgrimage in the Saudi city of Makkah.\nThe Iraqi Prime Minister’s Media Office issued an official statement confirming Al-Zaidi’s return to Iraq’s capital.\nDuring the pilgrimage, Al-Zaidi prayed for the protection of Iraq and its people, expressing hopes that 2027 would bring prosperity, security, and peace to Iraq and the wider region.\nIraq’s Prime Minister left Baghdad on Thursday and landed at Jeddah’s King Abdulaziz International Airport later that day.\nUpon his arrival in Saudi Arabia, Al-Zaidi was greeted by Makkah’s Deputy Governor, Prince Saud bin Mishaal bin Abdulaziz, as well as numerous prominent Saudi officials.",
-      "bodyKo": "이라크 총리, 움라 공연 마치고 바그다드로 귀국\n바그다드(IraqiNews.com) – 알리 알 자이디 이라크 총리는 사우디 메카에서 움라 순례를 마치고 금요일 이른 아침 바그다드로 돌아왔습니다.\n이라크 총리실 미디어실은 알 자이디의 이라크 수도 복귀를 확인하는 공식 성명을 발표했습니다.\n순례 기간 동안 알 자이디는 이라크와 국민의 보호를 위해 기도하며 2027년이 이라크와 더 넓은 지역에 번영, 안보, 평화를 가져올 것이라는 희망을 표현했습니다.\n이라크 총리는 목요일 바그다드를 떠나 그날 늦게 제다의 킹 압둘아지즈 국제공항에 착륙했습니다.\n알자이디는 사우디아라비아에 도착하자마자 메카 부총독인 사우드 빈 미샤알 빈 압둘아지즈(Saud bin Mishaal bin Abdulaziz) 왕자와 수많은 사우디 유명 인사들의 환영을 받았습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "IraqiNews",
-        "lovin.co"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 총리, 바그다드로 돌아가기 전 메카에서 움라 공연",
-          "source": "lovin.co",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSUF0QnNnb0ZjYTlEb0FtbjYxdFhsbXJodEhkZjhaa21fYUhteUd1MmVCSmJkemZOSjhUR0pGSlRxSURjNjBiaHJDLTZ1ZVowVjQwNEpRQmlMT2MxZ1JhMzI3Y0wyTEUzcXFNdnRaWjFRZWE4dDhTQU5uWDJfUmY5NXNWaXJzanlHTVpqRFJWejlGNVZNOHBOWk9zNW5kam5kd2lpanZzYTY2R1lnUDVkdXNubHZBV0xvRlE1TA?oc=5"
-        }
-      ],
-      "tag": "정치·선거",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "Iraq's Zaidi says four pro-Iran groups commit to disarmament",
-      "source": "The New Arab",
-      "link": "https://www.newarab.com/news/iraqs-zaidi-says-four-pro-iran-groups-commit-disarmament",
-      "date": "2027-01-01T18:10:47.000Z",
-      "lang": "en",
-      "titleKo": "이라크 자이디 \"4개 친이란 단체 군축 약속\"",
-      "url": "https://www.newarab.com/news/iraqs-zaidi-says-four-pro-iran-groups-commit-disarmament",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "The New Arab"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "The New Arab"
-    },
-    {
-      "title": "Peshmerga to join Iraqi Army Day parade for first time",
-      "source": "IraqiNews",
-      "link": "https://www.iraqinews.com/iraq-war/peshmerga-to-join-iraqi-army-day-parade-for-first-time/",
-      "date": "2027-01-01T18:08:56.000Z",
-      "lang": "en",
-      "titleKo": "페시메르가, 이라크 육군의 날 퍼레이드에 처음으로 합류",
-      "url": "https://www.iraqinews.com/iraq-war/peshmerga-to-join-iraqi-army-day-parade-for-first-time/",
-      "body": "Peshmerga to join Iraqi Army Day parade for first time\nBaghdad (IraqiNews.com) – The Ministry of Peshmerga Affairs of Iraq’s Kurdistan Regional Government (KRG) stated on Friday that Peshmerga troops would take part in the Iraqi Army Day military parade in Baghdad on January 6 for the first time.\nThe ceremony will mark the 106th anniversary of the Iraqi Army, which was created on January 6, 1921.\nLieutenant General Bakhtiyar Mohammed, Secretary-General of the Ministry of Peshmerga Affairs, indicated that the participation was in response to an invitation from the Iraqi Ministry of Defense.\nAccording to Mohammed, 600 Peshmerga members from the Qalachwalan and Zakho military academies are scheduled to attend the celebration.\nMeanwhile, Lieutenant General Saad Maan, director of the Public Relations and Government Communication Authority at the Office of the Commander-in-Chief of the Armed Forces, said that 540 Peshmerga cadets will take part in the parade.",
-      "bodyKo": "페시메르가, 이라크 육군의 날 퍼레이드에 처음으로 합류\n바그다드(IraqiNews.com) - 이라크 쿠르드 지방정부(KRG) 페슈메르가부처는 1월 6일 바그다드에서 열리는 이라크 건군절 군사 퍼레이드에 페슈메르가 부대가 처음으로 참가할 것이라고 금요일 밝혔다.\n이번 행사는 1921년 1월 6일 창설된 이라크군 창설 106주년을 기념하는 것이다.\n페슈메르가부 사무총장인 바흐티야르 모하메드(Bakhtiyar Mohammed) 중장은 이번 참가가 이라크 국방부의 초청에 따른 것이라고 밝혔습니다.\nMohammed에 따르면 Qalachwalan 및 Zakho 군사학교의 Peshmerga 회원 600명이 축하 행사에 참석할 예정입니다.\n한편, 국군 총사령관실 홍보 및 정부 통신국 국장인 사드 만(Saad Maan) 중장은 페슈메르가 생도 540명이 퍼레이드에 참가할 것이라고 밝혔다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "IraqiNews"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "IraqiNews"
-    },
-    {
-      "title": "سعر صرف الدولار مقابل الدينار العراقي (USD/IQD): سعر الدولار",
-      "source": "Daily Forex",
-      "link": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOLUZvWURlQjZEbXFRVE1qNTBCazBkNHNKYklMVDB6b1FqNHFvTzVyQkR5THh3bFVocWJORTlVOTVzNjI5cmhCQzF6ZFNaZXlpbUtIWUwyWkQ2OVhpQU5mbG5uMTRGQVk2M2NCZmNRU0xKZjJRdkxsSno1MXZ2UFRFNnlTdVB6aENPU3FzSkgwVVBhN29RWlFqejBhaTdmaVN4ay1iekhmbm5HcGFLRlFuMzNITXNvU1lfUVR2WjJQeEFrdDdVclFRMVdhd3VoYzBNWFZLSzdVcVNLQ1RldDhDYllxc3BJWVpOZUJOXzlsSDVNREtiNHFwZmV3SExxREpMMTRZc0JfdllKXzhFenBzMDRfZHI4SGlQbjJYck1hZlNxM29BclF4Z2ZlREhhZ2prUGdQXzZBZ0NOMWxWWmdvV0hBOEVzQzlwT0tXTDJoNTdqaXUxNFRoVmVma2p5WjYwQzkzSnpGVllJeWx1bTlZU0dncXduYVdBZi1Qb0I4YUZ1dm9wM0xJWkhQTmpnR19VMzhRTzNGaV91ZTFzSG9fWHU0bDd0bDBMUmF5al9rR1pXeHFyRXFzY3lhRHdxY3dkNllqa0VKR0xLUEt1V1pWOUFCUGZia21QWVFFTktzZ1FQZm42OWx2N3A0TFpfMEd6MUY5RjJUVnpvWTBoOWRGTTlKSWctbDlHTGRuZ2lsWVpyZU1NZDBMMW9fV0RQaGkydWZ1UFRaVExtOGd2Z2Zjb1ZmanRVLVdBbmlYTGlleEFlTzVtSkcybHBWMVJ6S2FPUHFWWFBhWFVpNS1BQXZXN1BzaVIxYUs2UWRlU1R4aUV2SkJLempqMHBiVzZXQ1ZXUW9SYkNTMTB5dDhhQmliS0tZLS1kd2lmX2F0bDRMYmRsNHFGdUtmU2JkdkdQaE50LS1FUHhMUWo2UUZiUkJISQ?oc=5",
-      "date": "2027-01-01T15:57:04.000Z",
-      "lang": "ar",
-      "titleKo": "이라크 디나르에 대한 달러 환율(USD/IQD): 달러 가격",
-      "count": 2,
-      "sources": [
-        "뉴스 기사 -",
-        "Daily Forex"
-      ],
-      "related": [
-        {
-          "titleKo": "2027년 1월 1일 금요일 오늘 이라크 달러 가격.. 환율은 약 17만 원",
-          "source": "뉴스 기사 -",
-          "link": "https://ar.mqalat.nl/155923/"
-        }
-      ],
-      "tag": "경제·유가",
-      "impact": {
-        "lv": "g",
-        "line": "환율·유가 변동 — 현지 구매·환전 참고",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Daily Forex"
-    },
-    {
-      "title": "The US wants the total liquidation of the Iraqi resistance · Near East News",
-      "source": "Yakın Doğu Haber",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVljODg4SUpOMWRnMWNOa2ZINXFjVWJlbnRxZDZGR08tQzgwejdxV3dfUlpUdnp1ajNJNmRMcjlJUUtCXy0wUm11LUFLX3dubXRJMW1LZGh5emJNeXlBaHFOZGxFYS1MTjBIeTZ1Nm9idm5Ed2RHYUZoWC1NN1VoNlZrNzJiaUtsM1JZbl92aUxLUQ?oc=5",
-      "date": "2027-01-01T14:52:31.000Z",
-      "lang": "en",
-      "titleKo": "미국은 이라크 저항세력의 완전한 청산을 원한다 · Near East News",
-      "count": 1,
-      "sources": [
-        "Yakın Doğu Haber"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Yakın Doğu Haber"
-    },
-    {
-      "title": "中, 美 쿠바 공습에 \"이라크전 '세탁세제' 사건 재연\"…태양광 지원 확대하며 \"햇빛은 봉쇄 못 해\" [美, 쿠바 공습]",
-      "source": "파이낸셜뉴스",
-      "link": "https://www.fnnews.com/news/202701012322133806",
-      "date": "2027-01-01T14:24:53.000Z",
-      "lang": "ko",
-      "titleKo": "中, 美 쿠바 공습에 \"이라크전 '세탁세제' 사건 재연\"…태양광 지원 확대하며 \"햇빛은 봉쇄 못 해\" [美, 쿠바 공습]",
-      "url": "https://www.fnnews.com/news/202701012322133806",
-      "body": "중국이 미국의 쿠바 공습을 2003년 이라크 전쟁의 가짜 명분 논란에 빗대며 강도 높게 비난했다. 중국은 미국의 공습과 봉쇄 압박에 맞서 쿠바의 고질적인 전력난 해소를 돕는 등 실질적 지원도 확대하겠다고 밝혔다.\n[파이낸셜뉴스] 중국이 미국의 쿠바 공습을 2003년 이라크 전쟁의 가짜 명분 논란에 빗대며 강도 높게 비난했다. 미국에 즉각적인 군사행동 중단과 제재 철회를 촉구하는 동시에, 태양광 에너지 설비 지원 확대 등 쿠바 '껴안기' 행보에도 속도를 내고 있다.\n■ \"이라크전 '세탁세제' 사건 재연\"…美 공습 명분 맹비난 1일(현지시간) 중국 관영 글로벌타임스와 주쿠바 중국대사관 등에 따르면 화신 쿠바 주재 중국대사는 지난 12월 31일 아바나 주쿠바 중국대사관에서 열린 기자회견에서 미국의 지난달 28일 쿠바 군사 공격이 국제법과 쿠바의 주권을 명백히 침해한 행위라고 규탄했다.\n화 대사는 특히 쿠바의 공격용 드론과 미사일 개발이 자국 안보를 위협한다는 미국의 공격 명분을 이른바 '이라크 세탁세제(세제 가루) 사건'에 비유했다. 이는 2003년 2월 5일 콜린 파월 당시 미국 국무장관이 유엔 안전보장이사회 회의장에서 탄저균 분말을 본뜬 흰색 가루가 담긴 작은 병을 들어 보이며 사담 후세인 정권의 생물무기 보유를 주장한 뒤 같은 해 3월 이라크를 침공했으나, 결국 대량살상무기(WMD)가 발견되지 않았던 일을 풍자적으로 일컫는 표현이다.\n화 대사는 \"20여 년 전 유엔 안보리 회의장에서 흰색 가루가 담긴 작은 병 하나가 들어 올려졌고 6주 뒤 전쟁이 시작됐다\"며 \"그러나 전쟁이 끝난 뒤 이른바 '위협'은 전혀 발견되지 않았고 황폐해진 땅과 수많은 희생자만 남았다\"고 지적했다. 이어 \"오늘날 쿠바에서 '세탁세제' 사건이 다른 모습으로 재연되고 있다\"며 \"근거 없는 혐의와 비난은 결코 평화를 가져오지 못하고 비극과 파괴, 재앙만을 초래할 뿐\"이라고 경고했다.",
-      "bodyKo": "중국이 미국의 쿠바 공습을 2003년 이라크 전쟁의 가짜 명분 논란에 빗대며 강도 높게 비난했다. 중국은 미국의 공습과 봉쇄 압박에 맞서 쿠바의 고질적인 전력난 해소를 돕는 등 실질적 지원도 확대하겠다고 밝혔다.\n[파이낸셜뉴스] 중국이 미국의 쿠바 공습을 2003년 이라크 전쟁의 가짜 명분 논란에 빗대며 강도 높게 비난했다. 미국에 즉각적인 군사행동 중단과 제재 철회를 촉구하는 동시에, 태양광 에너지 설비 지원 확대 등 쿠바 '껴안기' 행보에도 속도를 내고 있다.\n■ \"이라크전 '세탁세제' 사건 재연\"…美 공습 명분 맹비난 1일(현지시간) 중국 관영 글로벌타임스와 주쿠바 중국대사관 등에 따르면 화신 쿠바 주재 중국대사는 지난 12월 31일 아바나 주쿠바 중국대사관에서 열린 기자회견에서 미국의 지난달 28일 쿠바 군사 공격이 국제법과 쿠바의 주권을 명백히 침해한 행위라고 규탄했다.\n화 대사는 특히 쿠바의 공격용 드론과 미사일 개발이 자국 안보를 위협한다는 미국의 공격 명분을 이른바 '이라크 세탁세제(세제 가루) 사건'에 비유했다. 이는 2003년 2월 5일 콜린 파월 당시 미국 국무장관이 유엔 안전보장이사회 회의장에서 탄저균 분말을 본뜬 흰색 가루가 담긴 작은 병을 들어 보이며 사담 후세인 정권의 생물무기 보유를 주장한 뒤 같은 해 3월 이라크를 침공했으나, 결국 대량살상무기(WMD)가 발견되지 않았던 일을 풍자적으로 일컫는 표현이다.\n화 대사는 \"20여 년 전 유엔 안보리 회의장에서 흰색 가루가 담긴 작은 병 하나가 들어 올려졌고 6주 뒤 전쟁이 시작됐다\"며 \"그러나 전쟁이 끝난 뒤 이른바 '위협'은 전혀 발견되지 않았고 황폐해진 땅과 수많은 희생자만 남았다\"고 지적했다. 이어 \"오늘날 쿠바에서 '세탁세제' 사건이 다른 모습으로 재연되고 있다\"며 \"근거 없는 혐의와 비난은 결코 평화를 가져오지 못하고 비극과 파괴, 재앙만을 초래할 뿐\"이라고 경고했다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "파이낸셜뉴스",
-        "재경일보"
-      ],
-      "related": [
-        {
-          "titleKo": "주쿠바 中대사, 美 쿠바 공습에 “이라크전 ‘세제 가루’ 사건 재연”",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yVUk5WFY2V25sWGQzZjVQNFdIX2ZIcUdIUXJjRzRyenVhTDQtMkctZzVkUUZndnZVMmtGZzNDQjdfTjZ2QXJqbFVSZw?oc=5"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "파이낸셜뉴스"
-    },
-    {
-      "title": "الداخلية تكشف تفاصيل دهس ضابط ومنتسب مرور على جسر الجادرية ببغداد",
-      "source": "칼리마 뉴스",
-      "link": "https://kalimaiq.com/news/details/76808",
-      "date": "2027-01-01T14:23:56.000Z",
-      "lang": "ar",
-      "titleKo": "내무부는 바그다드 자드리야 다리에서 경찰관과 교통경찰이 치른 자세한 내용을 공개했다.",
-      "url": "https://kalimaiq.com/news/details/76808",
-      "body": "الداخلية تكشف تفاصيل دهس ضابط ومنتسب مرور على جسر الجادرية ببغداد\nكشفت وزارة الداخلية، اليوم الجمعة، تفاصيل حادثة جسر الجادرية في بغداد التي وقعت فجراً، موضحة أن سائقاً في حالة سُكر أقدم على دهس ضابط ومنتسب من رجال المرور عقب قيامه بحركات بهلوانية وعدم امتثاله للمفارز الأمنية.\nوذكرت الوزارة في بيان تلقاه كلمة الإخباري \"إلحاقاً بالبيان الصادر عن مديرية المرور العامة بشأن الحادثة التي وقعت فجر، اليوم الجمعة، والتي تم على إثرها تشكيل لجنة تحقيقية بحق الضباط المعنيين بالحادثة، نود أن نوضح للرأي العام تفاصيل الواقعة\".\nوأوضحت أنه \"في تمام الساعة الثانية والربع فجراً، أقدم أحد المواطنين، الذي كان يقود مركبة سوداء اللون من نوع BMW، على قطع الطريق أعلى جسر الجادرية باتجاه تقاطع الجامعة، والقيام بحركات بهلوانية (التفحيط)، معرضاً حياة المواطنين ومستخدمي الطريق للخطر\".\nوأضافت الوزارة أن السائق لم يمتثل لأوامر المفارز الأمنية رغم توجيه نداءات لإيقاف المركبة، واستمر بالقيادة بسرعة عالية باتجاه نادي الفروسية متجاوزاً السيطرات الأمنية، قبل أن يعود إلى تقاطع الجامعة ويصطدم بالحواجز المنصوبة لإيقافه، وي",
-      "bodyKo": "내무부는 바그다드 자드리야 다리에서 경찰관과 교통경찰이 치른 자세한 내용을 공개했다.\n오늘(2일) 내무부는 새벽에 발생한 바그다드 자드리야 다리 사건의 경위를 공개했습니다. 음주운전자가 경비원의 지시를 따르지 않고 곡예 동작을 하다가 경찰관과 교통경찰을 들이받았습니다.\n교통부는 Al-Ikhbari가 받은 성명에서 “금요일 새벽에 발생한 사건에 대해 교통총국이 발표한 성명과 더불어 사건에 연루된 경찰관을 대상으로 조사위원회가 구성되어 여론에 사건의 세부 사항을 명확히 하고 싶다”고 밝혔습니다.\n그녀는 “정확히 오전 2시 15분쯤 검은색 BMW 차량을 몰던 시민 1명이 자드리야 다리 위에서 대학 교차로 방향 도로를 막고 곡예 동작(표류)을 하여 시민과 도로 이용자들의 생명을 위협했다”고 설명했다.\n국토부는 운전자가 차량 정지 요청에도 불구하고 보안대 명령을 따르지 않았으며, 보안 통제를 우회하고 승마 클럽을 향해 계속 고속 주행한 후 대학 교차로로 돌아와 그를 막기 위해 세워진 장벽에 충돌했다고 덧붙였습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "칼리마 뉴스",
-        "알사아 네트워크"
-      ],
-      "related": [
-        {
-          "titleKo": "내무부는 바그다드 자드리야 다리 사건의 정황을 밝혔다.",
-          "source": "알사아 네트워크",
-          "link": "https://alssaa.com/post/show/76257-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D8%B6%D8%AD-%D9%85%D9%84%D8%A7%D8%A8%D8%B3%D8%A7%D8%AA-%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D8%AC%D8%B3%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D8%AF%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF"
-        }
-      ],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "موقع كلمة الإخباري"
-    },
-    {
-      "title": "Iraq's community police handle over 3,000 abuse cases in 2026",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Security/Iraq-s-community-police-handle-over-3-000-abuse-cases-in-2026",
-      "date": "2027-01-01T14:16:06.000Z",
-      "lang": "en",
-      "titleKo": "이라크 경찰, 2026년 3000건 이상의 학대 사건 처리",
-      "url": "https://shafaq.com/en/Security/Iraq-s-community-police-handle-over-3-000-abuse-cases-in-2026",
-      "body": "Shafaq News- Baghdad Iraq's Community Police Directorate handled 1,101 blackmail cases and 2,116 abuse cases in 2026, while returning 675 runaway girls and children to their families, the Interior Mi\nMajor General Miqdad Miri, head of the ministry's Relations and Media Department, said the directorate also achieved reconciliation in 6,815 cases and held 2,399 tribal mediation sessions during the year.\nThe directorate organized 17,202 awareness lectures and held 3,577 seminars and workshops. It also distributed more than 1.149 million awareness publications, organized 1,250 neighborhood forums, and carried out 4,949 social outreach activities.\nMiri said the Community Police Directorate also dealt with 2,753 humanitarian cases and carried out 1,161 volunteer activities and initiatives.\nIts activities further included participation in 768 celebrations and festivals, the distribution of 7,002 food baskets, and the organization of 77 blood donation campaigns.",
-      "bodyKo": "Shafaq News- 이라크 바그다드 지역 경찰국은 2026년에 협박 사건 1,101건과 학대 사건 2,116건을 처리했으며, 675명의 가출 소녀와 어린이를 가족인 내무부로 돌려보냈습니다.\n부처 관계 및 미디어 부서장인 미크다드 미리 소장은 부서가 올해 6,815건의 사건에서 화해를 달성했으며 2,399건의 부족 중재 회의를 개최했다고 말했습니다.\n이사회는 17,202회의 인식강좌를 조직하고 3,577회의 세미나와 워크숍을 개최했습니다. 또한 114만9000개 이상의 인식 제고 출판물을 배포하고, 1,250개의 지역 포럼을 조직하고, 4,949개의 사회 봉사 활동을 수행했습니다.\n미리는 지역 경찰국이 2,753건의 인도주의적 사건을 처리하고 1,161건의 자원 봉사 활동과 이니셔티브를 수행했다고 말했습니다.\n그 활동에는 768개의 축하 행사 및 축제 참여, 7,002개의 음식 바구니 배포, 77개의 헌혈 캠페인 조직 등이 포함되었습니다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 경찰, 2026년 3000건 이상의 학대 사건 처리",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Security/Iraq-s-community-police-handle-over-3-000-abuse-cases-in-2026"
-        }
-      ],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "الداخلية العراقية توضح ملابسات حادثة جسر الجادرية وتكشف عن أسباب تشكيل لجنة تحقيقية",
-      "source": "자그로스 아랍어",
-      "link": "https://zagrosnews.net/arabic/akhbar/1071487",
-      "date": "2027-01-01T14:15:51.000Z",
-      "lang": "ar",
-      "titleKo": "이라크 내무부, 자드리야 다리 사건 경위 밝히고 조사위원회 구성 이유 밝힐 것",
-      "url": "https://zagrosnews.net/arabic/akhbar/1071487",
-      "body": "زاكروس - أربيل أصدرت وزارة الداخلية العراقية، اليوم الجمعة، توضيحاً حول ملابسات الحادثة التي وقعت فجر اليوم أعلى جسر الجادرية وسط بغداد، وتشكيل لجنة تحقيقية…",
-      "bodyKo": "자그로스-아르빌 오늘(19일) 이라크 내무부는 바그다드 중심부 자드리야 다리 위에서 오늘 새벽 발생한 사건의 정황과 조사위원회 구성에 대해 해명을 내렸습니다…",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "자그로스 아랍어"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "زاكروس عربية"
-    },
-    {
-      "title": "中 “美, 쿠바서 이라크전 ‘세탁세제’ 사건 재현”…군사작전 중단 촉구",
-      "source": "뉴시스",
-      "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20270101_0003932447",
-      "date": "2027-01-01T14:07:13.000Z",
-      "lang": "ko",
-      "titleKo": "中 “美, 쿠바서 이라크전 ‘세탁세제’ 사건 재현”…군사작전 중단 촉구",
-      "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20270101_0003932447",
-      "body": "[서울=뉴시스]문은주 기자 = 중국이 미국의 쿠바 군사 공격에 대해 국제법과 쿠바 주권을 명백히 침해하는 행위라고 재차 비난했다",
-      "bodyKo": "[서울=뉴시스]문은주 기자 = 중국이 미국의 쿠바 군사 공격에 대해 국제법과 쿠바 주권을 명백히 침해하는 행위라고 재차 비난했다",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴시스"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "뉴시스"
-    },
-    {
-      "title": "Two dead, 29 injured in Kirkuk during New Year celebrations",
-      "source": "뉴스 영상 통신사",
-      "link": "https://video-agencyia.iq/EN/Detail/137188/two-dead-29-injured-kirkuk-new-year-celebrations",
-      "date": "2027-01-01T14:03:11.000Z",
-      "lang": "en",
-      "titleKo": "새해 축하 행사 중 키르쿠크에서 2명이 사망하고 29명이 부상당했습니다.",
-      "url": "https://video-agencyia.iq/EN/Detail/137188/two-dead-29-injured-kirkuk-new-year-celebrations",
-      "body": "Two people died and 29 were injured in various incidents in Kirkuk during New Year celebrations, the Kirkuk Health Department said on Friday. Hospitals in the province also record…\nIn a statement received by Video Agency News, the department said hospitals in the province treated four people for gunshot wounds, one for fireworks injuries and 11 for injuries in traffic accidents. Another 13 were hurt in brawls.\nOf the 10 births, five took place at al-Nasr Hospital, three at Azadi Hospital, one at Kirkuk Teaching Hospital and one at Hawija Hospital, the department said.\nThe department said it is continuing field monitoring to keep health facilities ready and provide medical services to residents around the clock.",
-      "bodyKo": "키르쿠크 보건부는 금요일 새해 축하 행사 중 키르쿠크에서 다양한 사건이 발생해 2명이 사망하고 29명이 부상했다고 밝혔다. 지방 병원도 기록…\n비디오 에이전시 뉴스(Video Agency News)가 받은 성명에 따르면 해당 지역 병원에서는 총상 4명, 불꽃놀이 부상 1명, 교통사고 부상 11명을 치료했다고 밝혔다. 또 다른 13명은 싸움으로 인해 부상을 입었습니다.\n10명의 출산 중 5명은 알나스르 병원, 3명은 아자디 병원, 1명은 키르쿠크 대학 병원, 1명은 하위자 병원에서 일어났다고 보건부는 밝혔다.\n보건부는 의료 시설을 준비하고 24시간 내내 주민들에게 의료 서비스를 제공하기 위해 현장 모니터링을 계속하고 있다고 밝혔습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "키르쿠크",
-        "km": 254
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "Iraqi F-16 jets strike Wadi Al-Shay in Kirkuk",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Security/Iraqi-F-16-jets-strike-Wadi-Al-Shay-in-Kirkuk",
-      "date": "2027-01-01T13:30:52.000Z",
-      "lang": "en",
-      "titleKo": "이라크 F-16 전투기가 키르쿠크의 와디 알 셰이를 공격했습니다.",
-      "url": "https://shafaq.com/en/Security/Iraqi-F-16-jets-strike-Wadi-Al-Shay-in-Kirkuk",
-      "body": "Shafaq News- Kirkuk Iraqi F-16 fighter jets carried out airstrikes on Friday in Wadi Al-Shay, located in Daquq district, southern Kirkuk province, a security source told Shafaq News. The source did\nThe source did not specify the targets or disclose any casualties or damage.\nWadi Al-Shay, a rugged valley spanning parts of Kirkuk and neighboring Saladin province, has long been used by ISIS cells as a hideout and movement corridor. In September 2026, Iraqi F-16 jets targeted ISIS positions in the area, reportedly killing a senior commander known as Abu Osama. A separate operation in May left four militants dead, according to Iraq&rsquo;s Joint Operations Command.",
-      "bodyKo": "Shafaq News - Kirkuk 이라크 F-16 전투기가 금요일 Kirkuk 지방 남부 Daquq 지역에 위치한 Wadi Al-Shay에서 공습을 실시했다고 보안 소식통이 Shafaq News에 말했습니다. 소스가 그랬어요\n소식통은 대상을 특정하지 않았으며 사상자나 피해 내용을 공개하지 않았습니다.\n키르쿠크 일부와 인근 살라딘 지방에 걸쳐 있는 험준한 계곡인 와디 알 셰이(Wadi Al-Shay)는 오랫동안 ISIS 조직의 은신처와 이동 통로로 사용되어 왔습니다. 2026년 9월, 이라크 F-16 제트기가 이 지역의 ISIS 진지를 표적으로 삼아 아부 오사마(Abu Osama)로 알려진 고위 사령관을 살해한 것으로 알려졌습니다. 이라크 합동작전사령부에 따르면 지난 5월 별도의 작전으로 무장세력 4명이 사망했다고 한다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "이라크 F-16 전투기가 키르쿠크의 와디 알 셰이를 공격했습니다.",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Security/Iraqi-F-16-jets-strike-Wadi-Al-Shay-in-Kirkuk"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "키르쿠크",
-        "km": 254
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Iranian Ambassador in Baghdad: Our Relationship with Iraq Is Based on Brotherhood, Friendship, and Mutual Trust",
-      "source": "이라크 국영통신(INA)",
-      "link": "https://ina.iq/en/politics/55181-iranian-ambassador-in-baghdad-our-relationship-with-iraq-is-based-on-brotherhood-friendship-and-mutual-trust.html",
-      "date": "2027-01-01T13:28:24.000Z",
-      "lang": "en",
-      "titleKo": "바그다드 주재 이란 대사: 이라크와의 관계는 형제애, 우정, 상호 신뢰에 기반을 두고 있습니다",
-      "url": "https://ina.iq/en/politics/55181-iranian-ambassador-in-baghdad-our-relationship-with-iraq-is-based-on-brotherhood-friendship-and-mutual-trust.html",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "이라크 국영통신(INA)"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "وكالة الانباء العراقية (واع)"
-    },
-    {
-      "title": "中대사, 美 쿠바 공격을 이라크 ‘세제 가루’ 사건에 비유",
-      "source": "전남일보|진일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNHA4QXUwaURJaTBRMGNCekQ3OHA1V25zWXFOZkF6TGg2Rm5vSFV3T1N6blFYNzRsZFhrc1RMeGhveUdBekE0MXdJbGRjdV9XWUd5UjdtOWlhSC1BYjJ6WnJsaWlnY1plcHJqYldFQQ?oc=5",
-      "date": "2027-01-01T13:00:51.000Z",
-      "lang": "ko",
-      "titleKo": "中대사, 美 쿠바 공격을 이라크 ‘세제 가루’ 사건에 비유",
-      "count": 1,
-      "sources": [
-        "전남일보|진일보"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "전남일보|진일보"
-    },
-    {
-      "title": "العراق يشتبه بمسيّرة «فجرت مخزون دبابات» وسط «معركة صامتة» مع الفصائل",
-      "source": "아샤르크 알아우사트",
-      "link": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "date": "2027-01-01T13:00:31.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 파벌과의 '침묵의 전투' 속에서 '탱크 비축량을 폭파한' 드론을 의심",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5305345-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B4%D8%AA%D8%A8%D9%87-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D9%81%D8%AC%D8%B1%D8%AA-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D8%AF%D8%A8%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%B5%D8%A7%D9%85%D8%AA%D8%A9-%D9%85%D8%B9",
-      "body": "قالت مصادر أمنية واستخبارية إن السلطات العراقية تشتبه في أن انفجاراً طال مخزناً استراتيجياً في شمال بغداد، مطلع أغسطس (آب) الجاري، كان نتيجة هجوم بطائرة مسيرة.\nوتعود الحادثة إلى حريق، قالت السلطات الرسمية في وقت سابق إنه «ناجم عن ارتفاع درجات الحرارة».\nويعتقد محققون، حسب المصادر، أن «طائرة مسيّرة، لم يحدد طرازها بعد، كانت تحلق فوق المعسكر قبل انفجار مخزن الذخائر التابع للفرقة المدرعة التاسعة، ما أدى إلى تدمير عدد كبير من قذائف مدرعات ودبابات أبرامز الأميركية».\nوقال ضابطان لـ«الشرق الأوسط» إن المحققين «أفرغوا محتويات كاميرات حرارية في المعسكر، وأظهرت لقطات جسماً طائراً في الموقع قادماً من الجهة الجنوبية للمعسكر، قبل انفجار مخزن الذخائر، وقذائف الدبابات».\nوقال أحد الضابطين: «خسرنا غالبية عتادنا الخاص بالدبابات (...)، الآن الفرقة المدرعة التاسعة لا تملك خزيناً من القذائف (ولا حتى قذيفة واحدة)، باستثناء الأسلحة الموجودة داخل الدبابات حالياً».",
-      "bodyKo": "8월 초 바그다드 북부의 전략적 창고에서 발생한 폭발이 드론 공격의 결과라고 이라크 당국이 의심하고 있다고 보안 및 정보 소식통이 전했습니다.\n이 사건은 앞서 당국이 '고온으로 인한 것'이라고 밝힌 화재로 거슬러 올라갑니다.\n소식통에 따르면 수사관들은 \"아직 모델이 확인되지 않은 드론이 제9기갑사단의 탄약고가 폭발하기 전에 기지 상공을 비행했으며, 이로 인해 다수의 기갑 포탄과 미제 에이브럼스 전차가 파괴되었다\"고 믿고 있습니다.\n두 명의 장교가 '중동'에 말하길, 수사관들이 \"탄약고와 전차 포탄이 폭발하기 전, 기지의 열화상 카메라 내용을 다운로드했으며, 그 영상에는 기지의 남쪽에서 날아오는 비행체가 있었다\"고 했습니다.\n두 장교 중 한 명이 말했습니다. \"우리는 전차 장비의 대부분을 잃었습니다. (...) 이제 제9기갑사단은 현재 전차 내부에 있는 무기를 제외하고는 포탄(심지어 한 발도)을 보유하고 있지 않습니다.\"",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "아샤르크 알아우사트"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "الشرق الأوسط"
-    },
-    {
-      "title": "العراق يستبدل عدادات الكهرباء بأخرى ذكية مجاناً دون تغيير الأسعار",
-      "source": "CNN 경제",
-      "link": "https://news.google.com/rss/articles/CBMingRBVV95cUxQUlg4UnZTTDNmVDlJRE9aTHB2cEFKdm1idExXMWpiMHE1YWRwOXpoeFJRNTNVN3pvZHBvVXhoeU5VSXZVNXZiaDhDTzZ5NkI0VnNRXzJ4NGprMmFISUxSbTlVYXVfdzBkamRxcU0yOUxGRkpTNnZjUkE0VjM1QXczaEZhbmx4aE90anc5YUpabDUwRnNhRHRRbGlNdzFhVGF6Uk1DbHBYSUlvRFN0SlFqa1RyX241ZEVyWW12MEVyMGg5TXhJR3h5SnIyMGlBNTUwbENibUZ5S0JLZzYxR1piYjJQbjA3MmU2d2hva1BnSFI1X0lydV81Rm8wVDFnNG9XQXU4bm16NjUtdGNZb1ljMkVWR3pPX2ViQ3c1VlZURlpEbjd2U0RlSGRuTnY3VzhhbURYWDBtY3Q4WmVUUkFRTFpmS01lUWZiVmowNVJxQm8taW9fRnJNRFJxY3pPcGJGNmQxcWxiT2pzbG9zWWdRYkU2QWZFUEhYY0VrdXNzQjlJdmlSekU3QlNiU0xrNUt1bUpkenZ5a3lBYk1lVWJVWEdLMmhjcks5dDAtdEQyQWVzeWUxckdJdzhQZllvdmdDUXZOV093VWFjdGlpTDNKbWdZTzJTcW9yTFBzM2NUd3FzY1FXUXlLYy0yRHV6TmwzbGZuc01WNVg3cklsdXFyYm9fZEg4RnVqTzBLZkRDUFdlLTlDQVFwNmlMRXlIQQ?oc=5",
-      "date": "2027-01-01T12:48:12.000Z",
-      "lang": "ar",
-      "titleKo": "이라크, 가격 변동 없이 전기 계량기를 스마트 계량기로 무료 교체",
-      "count": 1,
-      "sources": [
-        "CNN 경제"
-      ],
-      "related": [],
-      "tag": "전력·생활",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "CNN الاقتصادية"
-    },
-    {
-      "title": "سيول وادي الشاي تقطع طريق كركوك–بغداد الحولي مجدداً.. وتحويل الشاحنات إلى تكريت",
-      "source": "알마알루마",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPSl84Q0t2QmhJc0RKLTU1aUdNSWgxWkEzRFJYNFJ5aDlUbW1Pd0s0dzNfd216dHA3YXBCQ29LQW9GQjh6X0pqQUVVQTA3ZXA4aFUzV2Z6anN1MmR0RXJYTXFLT2MtQzRjTUVpNG55WlU0UzJwYjNMV1k0SU9SSnZQYS1nNUh5TlV4MG1ELWd4ZVJaRTVWX3JqX0lZaVB2Rm5CT09lb0NTSldXSGpVUWJIbXlNSjlMR2NPVHJLUE40a29fYzZVUkwzMVhVc0ROR1NIb3JNTW90ZmZNXzJuc082ZjZOU2xfVG01RTZNN0F4X3BvdlpKRkJlUjJjLU1FX3ZiUFBQWnZrREpZRHRiekN1R3RZSkRqYWJ2eHJXQmNrVS1NWlZDeVRRb3BVSVNLa0JmbldaVmJidFh4WFIxTWVsWXRweXl4MWxnTkp1NFozckU5UVBuMjNXYk5JU3lDeDE5ZkZGOGFuOXZUZ1VKd011QlVYM1lFVm53cG5RcURiNC03VlZPQmhuaXp4VHFFMmdFbGZSem56ajNfMTdnUjR6LXJKbUNrbmhsbFhmNnI4R2FfM2NwV0hOR1RKdmRCYzBpR2cyb0NfZ3dDb25mQjVLNjBjdmdXX3pUTERhUzhvcktRbzdBeGI0VEUyZTlxNHVQcmlNX25B?oc=5",
-      "date": "2027-01-01T10:48:11.000Z",
-      "lang": "ar",
-      "titleKo": "와디 알 셰이 홍수로 키르쿠크-바그다드-하울리 도로가 다시 차단되고 트럭은 티크리트로 방향이 바뀌었습니다.",
-      "count": 1,
-      "sources": [
-        "알마알루마"
-      ],
-      "related": [],
-      "tag": "시위·통제",
-      "impact": {
-        "lv": "r",
-        "line": "통행금지·도로 통제 (바그다드) — 출퇴근·공항 이동 지연 가능",
-        "act": "외부 이동 일정 조정 · 현지 인력 출근 경로 확인",
-        "place": "바그다드",
-        "km": 27
-      },
-      "sourceOrig": "المعلومة"
-    },
-    {
-      "title": "محمد سمان آغا: مشروع طريق التنمية في تركيا والعراق يصل لمراحله الأخيرة",
-      "source": "튀르키예 속보",
-      "link": "https://turkey-breaking.com/news/2027/01/01/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%85%D8%A7%D9%86/",
-      "date": "2027-01-01T10:17:41.000Z",
-      "lang": "ar",
-      "titleKo": "무함마드 사만 아가: 터키와 이라크의 개발 도로 프로젝트가 막바지에 이르다",
-      "url": "https://turkey-breaking.com/news/2027/01/01/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%A3%D9%86%D9%82%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%85%D8%A7%D9%86/",
-      "body": "",
-      "bodyKo": "",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "튀르키예 속보"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "تركيا عاجل"
-    },
-    {
-      "title": "US renews calls to dismantle \"terrorist militias\" in Iraq",
-      "source": "샤팍뉴스",
-      "link": "https://shafaq.com/en/Iraq/US-renews-calls-to-dismantle-terrorist-militias-in-Iraq",
-      "date": "2027-01-01T09:51:11.000Z",
-      "lang": "en",
-      "titleKo": "샤파크 뉴스..미국, 이라크 내 '테러 민병대' 해체 촉구 재차 강조",
-      "url": "https://shafaq.com/en/Iraq/US-renews-calls-to-dismantle-terrorist-militias-in-Iraq",
-      "body": "Shafaq News- Washington The US State Department on Thursday renewed its call on the Iraqi government to disarm and dismantle Iran-aligned armed factions operating within the Popular Mobilization Fo\nA State Department spokesperson told Shafaq News that the Iran-aligned groups that operate within the Popular Mobilization Forces (PMF) &ldquo;continue to engage in violent and destabilizing activities in Iraq,&rdquo; urging the Iraqi government to disempower and dismantle &ldquo;these terrorist militias that have no role in keeping Iraq secure and only serve to harm Iraqi sovereignty.&rdquo;\nThe spokesperson reiterated Washington's support for Al-Zaidi's vision of a secure and prosperous Iraq that &ldquo;reclaims its sovereignty, including by bringing all weapons under the control of the state.&rdquo;",
-      "bodyKo": "샤팍 뉴스 - 워싱턴 미국 국무부는 11일 이라크 정부에 대해 인민동원군(PMF) 내에서 활동하는 이란 연계 무장 세력을 해체하고 무장 해제할 것을 다시 촉구했다.\n미 국무부 대변인은 샤파크 뉴스에 \"이라크 국민동원군(PMF) 내에서 활동하는 친이란 단체들이 이라크에서 폭력적이고 불안정을 초래하는 활동을 계속하고 있다\"며 이라크 정부에 \"이라크의 안보 유지에 아무런 역할도 하지 않고 이라크의 주권에만 해를 끼치는 이 테러 민병대\"의 권한을 박탈하고 해체할 것을 촉구했다고 전했다.\n대변인은 \"모든 무기를 국가의 통제하에 두는 것을 포함하여 주권을 되찾는\" 안전하고 번영하는 이라크에 대한 자이디 총리의 비전을 워싱턴이 지지한다는 점을 재차 강조했다.",
-      "tried": true,
-      "count": 2,
-      "sources": [
-        "샤팍뉴스"
-      ],
-      "related": [
-        {
-          "titleKo": "샤파크 뉴스..미국, 이라크 내 '테러 민병대' 해체 촉구 재차 강조",
-          "source": "샤팍뉴스",
-          "link": "https://shafaq.com/en/Iraq/US-renews-calls-to-dismantle-terrorist-militias-in-Iraq"
-        }
-      ],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "치안 관련 발언·정책 — 현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "شفق نيوز"
-    },
-    {
-      "title": "Iraq's Finance Ministry releases January 2027 pension payments",
-      "source": "뉴스 영상 통신사",
-      "link": "https://video-agencyia.iq/EN/Detail/137178/iraq-finance-ministry-releases-january-2027-pension-payments",
-      "date": "2027-01-01T08:58:25.000Z",
-      "lang": "en",
-      "titleKo": "이라크 재무부, 2027년 1월 연금 지급 발표",
-      "url": "https://video-agencyia.iq/EN/Detail/137178/iraq-finance-ministry-releases-january-2027-pension-payments",
-      "body": "Iraq's Finance Ministry said on Friday it has released pension payments for January 2027.In a statement seen by Video Agency News, the ministry urged retirees to go to any of the …",
-      "bodyKo": "이라크 재무부는 지난 15일 2027년 1월 연금 지급액을 지급했다고 밝혔다. Video Agency News가 입수한 성명에서 재무부는 퇴직자들에게 …",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "기타",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "Crowds of pilgrims converge on Baghdad's Kadhimiya for Imam Kadhim anniversary under heavy security",
-      "source": "뉴스 영상 통신사",
-      "link": "https://video-agencyia.iq/EN/Detail/137176/pilgrims-converge-on-baghdad-kadhimiya-imam-kadhim-anniversary",
-      "date": "2027-01-01T08:54:21.000Z",
-      "lang": "en",
-      "titleKo": "엄중한 경비 속에 이맘 카짐 기념일을 맞아 수많은 순례자들이 바그다드의 카지미야로 모여들고 있습니다.",
-      "url": "https://video-agencyia.iq/EN/Detail/137176/pilgrims-converge-on-baghdad-kadhimiya-imam-kadhim-anniversary",
-      "body": "Growing numbers of pilgrims headed to the holy city of Kadhimiya in Baghdad on Friday to mark the anniversary of the martyrdom of Imam Musa ibn Jaafar al-Kadhim (peace be upon him…\nA Video Agency News correspondent said the number of pilgrims on the roads leading to Kadhimiya was rising. Security forces were deployed under organizational plans to protect the pilgrims and keep them moving, as well as to manage traffic and ease the arrival of Hussaini processions.\nOn the health side, authorities reinforced the medical deployment with health units, medical teams and ambulances along pilgrim routes. They provide health services and first aid and handle emergencies.\nHussaini processions set up along the roads to Kadhimiya continued to offer pilgrims food, drink and places to rest. Service agencies also took part in cleaning, garbage collection and municipal services, helping create suitable conditions for the occasion.",
-      "bodyKo": "금요일, 점점 더 많은 순례자들이 바그다드의 성스러운 도시 카딤미야로 향했습니다. 이는 이맘 무사 이븐 자파르 알카딤(그에게 평화가 있기를...)의 순교 기념일을 기념하기 위한 것이었습니다.\n비디오 에이전시 뉴스(Video Agency News)의 한 기자는 카지미야로 향하는 도로의 순례자 수가 증가하고 있다고 전했습니다. 순례자들을 보호하고 이동을 돕는 한편, 교통을 관리하고 후세이니 행렬의 도착을 원활하게 하기 위해 조직 계획에 따라 보안군이 배치되었습니다.\n보건 측면에서 당국은 순례 경로를 따라 보건소, 의료팀, 구급차를 배치하여 의료 인력을 강화했습니다. 이들은 보건 서비스와 응급 처치를 제공하고 응급 상황을 처리합니다.\n카지미야로 향하는 도로를 따라 마련된 후세이니 행렬은 계속해서 순례자들에게 음식과 음료, 휴식 공간을 제공했습니다. 서비스 기관도 청소, 쓰레기 수거 및 시정 서비스에 참여하여 행사를 위한 적합한 환경을 조성하는 데 도움을 주었습니다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "뉴스 영상 통신사"
-      ],
-      "related": [],
-      "tag": "휴일·행사",
-      "impact": {
-        "lv": "g",
-        "line": "지난 사건 관련 보도 — 현장 직접 영향 없음",
-        "act": "",
-        "place": "카디미야",
-        "km": 33
-      },
-      "sourceOrig": "وكالة فيديو الإخبارية"
-    },
-    {
-      "title": "Iraq eyes reset in 2027 as Zaidi challenges militias, seeks US investment - Al-Monitor",
-      "source": "Al-Monitor",
-      "link": "https://www.al-monitor.com/originals/2026/12/iraq-eyes-reset-2027-zaidi-challenges-militias-seeks-us-investment",
-      "date": "2027-01-01T08:45:18.000Z",
-      "lang": "en",
-      "titleKo": "이라크, 2027년 재편을 목표로 삼다. 자이디 총리, 민병대에 맞서고 미국 투자 유치 모색 - 알-모니터",
-      "url": "https://www.al-monitor.com/originals/2026/12/iraq-eyes-reset-2027-zaidi-challenges-militias-seeks-us-investment",
-      "body": "Iraq’s new prime minister is seeking to curb corruption, rein in Iran-backed militias and attract US investment as the country emerges from a turbulent year of war and economic strain.\nAMMAN — Iraq spent much of 2026 grappling with the fallout of the Iran-US-Israel war while attempting to reassert state authority over powerful armed factions, curb pervasive corruption and loosen Tehran's grip on parts of the country.\nOil, on which Iraq remains overwhelmingly dependent for revenue, figured prominently in the priorities of the country's youngest-ever prime minister, Ali al-Zaidi, who was sworn into office in May.\nOil smuggling was one of the key targets of Zaidi's crackdown on pervasive corruption, which began with a major operation in late June. He also stepped up efforts to rein in Iran-backed armed factions following the Sept. 30 withdrawal of the US-led international coalition.",
-      "bodyKo": "이라크의 새 총리는 전쟁과 경제적 어려움이 겹친 격동의 한 해를 지나면서 국가가 회복기에 접어들자 부패를 억제하고 이란의 지원을 받는 민병대를 통제하며 미국 투자를 유치하고자 노력하고 있습니다.\n암만 — 이라크는 2026년 대부분을 이란-미국-이스라엘 전쟁의 여파에 대처하는 데 할애했으며, 동시에 강력한 무장 세력에 대한 국가 권위를 재확립하고, 만연한 부패를 억제하고, 이라크 일부 지역에 대한 테헤란의 영향력을 약화시키기 위해 노력했다.\n이라크가 여전히 압도적으로 의존하고 있는 석유는 5월에 취임 선서를 한 이라크 사상 최연소 총리인 알리 알자이디의 우선순위에서 두드러진 비중을 차지했다.\n석유 밀수는 6월 말 대대적인 단속 작전을 시작으로 자이디 총리가 전방위적으로 펼친 부패 척결의 주요 목표 중 하나였다. 그는 또한 9월 30일 미국 주도의 국제 연합군이 철수한 후 이란이 지원하는 무장 세력을 통제하기 위한 노력을 강화했다.",
-      "tried": true,
-      "count": 1,
-      "sources": [
-        "Al-Monitor"
-      ],
-      "related": [],
-      "tag": "치안·테러",
-      "impact": {
-        "lv": "g",
-        "line": "현장 직접 영향 낮음",
-        "act": "",
-        "place": "",
-        "km": null
-      },
-      "sourceOrig": "Al-Monitor"
     }
   ],
-  "alerts": [
-    {
-      "kind": "control",
-      "titleKo": "와디 알 셰이 홍수로 키르쿠크-바그다드-하울리 도로가 다시 차단되고 트럭은 티크리트로 방향이 바뀌었습니다.",
-      "title": "سيول وادي الشاي تقطع طريق كركوك–بغداد الحولي مجدداً.. وتحويل الشاحنات إلى تكريت",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPSl84Q0t2QmhJc0RKLTU1aUdNSWgxWkEzRFJYNFJ5aDlUbW1Pd0s0dzNfd216dHA3YXBCQ29LQW9GQjh6X0pqQUVVQTA3ZXA4aFUzV2Z6anN1MmR0RXJYTXFLT2MtQzRjTUVpNG55WlU0UzJwYjNMV1k0SU9SSnZQYS1nNUh5TlV4MG1ELWd4ZVJaRTVWX3JqX0lZaVB2Rm5CT09lb0NTSldXSGpVUWJIbXlNSjlMR2NPVHJLUE40a29fYzZVUkwzMVhVc0ROR1NIb3JNTW90ZmZNXzJuc082ZjZOU2xfVG01RTZNN0F4X3BvdlpKRkJlUjJjLU1FX3ZiUFBQWnZrREpZRHRiekN1R3RZSkRqYWJ2eHJXQmNrVS1NWlZDeVRRb3BVSVNLa0JmbldaVmJidFh4WFIxTWVsWXRweXl4MWxnTkp1NFozckU5UVBuMjNXYk5JU3lDeDE5ZkZGOGFuOXZUZ1VKd011QlVYM1lFVm53cG5RcURiNC03VlZPQmhuaXp4VHFFMmdFbGZSem56ajNfMTdnUjR6LXJKbUNrbmhsbFhmNnI4R2FfM2NwV0hOR1RKdmRCYzBpR2cyb0NfZ3dDb25mQjVLNjBjdmdXX3pUTERhUzhvcktRbzdBeGI0VEUyZTlxNHVQcmlNX25B?oc=5",
-      "source": "알마알루마",
-      "date": "2027-01-01T10:48:11.000Z",
-      "count": 1
-    }
-  ],
+  "alerts": [],
   "announcedHolidays": [],
   "holLog": [
     {
@@ -1238,22 +1036,22 @@
     },
     {
       "lv": "r",
-      "titleKo": "수도 바그다드에서 폭발음이 들렸다.",
+      "titleKo": "이라크, 바그다드 PMF 본부를 포함한 자국 내 보안 시설 4곳이 공격받았다고 밝혀",
       "line": "현장 가까운 치안 사건 (바그다드)",
       "act": "현장 밖 이동 자제 · 보안팀 공지와 출퇴근 경로 확인",
       "km": 27,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JTWc2YTZEeEw5SFNYbDVmdURPVFl6TG9MdkRkUTVtXy1qMWhBNnYtSkliZ0dSMXhqQTJERkswZjZUZnFjcjc0RGhxdi0yV2RBbUx0d0xGY0hNYzA3elpZYQ?oc=5",
-      "date": "2027-01-01T23:45:16.000Z",
-      "more": 0
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1kbGthb1BkaV9FVldyM2NhYlFfQWFhUWlacVNJaTdHV1VnUjBQTGQxcUdZOGZnVkdibTR3?oc=5",
+      "date": "2027-01-02T02:24:47.000Z",
+      "more": 1
     },
     {
-      "lv": "r",
-      "titleKo": "와디 알 셰이 홍수로 키르쿠크-바그다드-하울리 도로가 다시 차단되고 트럭은 티크리트로 방향이 바뀌었습니다.",
-      "line": "통행금지·도로 통제 (바그다드) — 출퇴근·공항 이동 지연 가능",
-      "act": "외부 이동 일정 조정 · 현지 인력 출근 경로 확인",
-      "km": 27,
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPSl84Q0t2QmhJc0RKLTU1aUdNSWgxWkEzRFJYNFJ5aDlUbW1Pd0s0dzNfd216dHA3YXBCQ29LQW9GQjh6X0pqQUVVQTA3ZXA4aFUzV2Z6anN1MmR0RXJYTXFLT2MtQzRjTUVpNG55WlU0UzJwYjNMV1k0SU9SSnZQYS1nNUh5TlV4MG1ELWd4ZVJaRTVWX3JqX0lZaVB2Rm5CT09lb0NTSldXSGpVUWJIbXlNSjlMR2NPVHJLUE40a29fYzZVUkwzMVhVc0ROR1NIb3JNTW90ZmZNXzJuc082ZjZOU2xfVG01RTZNN0F4X3BvdlpKRkJlUjJjLU1FX3ZiUFBQWnZrREpZRHRiekN1R3RZSkRqYWJ2eHJXQmNrVS1NWlZDeVRRb3BVSVNLa0JmbldaVmJidFh4WFIxTWVsWXRweXl4MWxnTkp1NFozckU5UVBuMjNXYk5JU3lDeDE5ZkZGOGFuOXZUZ1VKd011QlVYM1lFVm53cG5RcURiNC03VlZPQmhuaXp4VHFFMmdFbGZSem56ajNfMTdnUjR6LXJKbUNrbmhsbFhmNnI4R2FfM2NwV0hOR1RKdmRCYzBpR2cyb0NfZ3dDb25mQjVLNjBjdmdXX3pUTERhUzhvcktRbzdBeGI0VEUyZTlxNHVQcmlNX25B?oc=5",
-      "date": "2027-01-01T10:48:11.000Z",
+      "lv": "y",
+      "titleKo": "이라크 카르발라를 포함한 4개 지역이 공격을 받았습니다",
+      "line": "현장 주변 지역 치안 사건 (카르발라)",
+      "act": "해당 지역 방문·경유 일정이 있으면 재검토",
+      "km": 86,
+      "link": "https://en.yenisafak.com/world/attacks-hit-four-locations-in-iraq-including-karbala-3727421",
+      "date": "2027-01-02T06:47:59.000Z",
       "more": 0
     }
   ]
